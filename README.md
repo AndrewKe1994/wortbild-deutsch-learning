@@ -9,12 +9,15 @@ Buildless, mobile-first web app. Open `dist/` through an HTTP server; production
 - Eight learning cards and simplified SM-2 review scheduling; daily goals and existing v1 browser data are retained.
 - 42 bundled German MP3 examples with normal or 0.8× pitch-preserving playback. Generated with gTTS (`lang=de`, `tld=de`); synthetic speech, not human recordings. Sources: https://gtts.readthedocs.io/en/latest/ and `scripts/audio-texts.json`.
 - Responsive bottom navigation, mobile bottom-sheet dialogs, touch targets, web app manifest. The HTTPS production URL must be used on a phone; desktop loopback URLs will not work there.
+- A data-driven textbook center. `dist/content/catalog.json` defines products, sections and units with stable IDs. A2 is one product with A2.1 and A2.2 sections. Add future B1/B2 content by extending the catalog rather than editing navigation or page templates. Run `node scripts/validate-catalog.mjs` after each content change.
 
 ## Limits
 
 Local storage is per browser and origin; no account sync or offline service worker. Sites publication is owner-private. Mobile recording depends on browser speech recognition support and microphone consent. The recognition provider may process audio remotely. Typed input remains available.
 
 Conversation feedback matches key expressions and selected intent; it cannot reliably understand arbitrary German, grade full grammar, or score pronunciation. Learning-card completion is self-reported. Reviews adapt to user recall ratings, not a measured personal forgetting curve.
+
+The textbook slots do not contain copied Allango book text or audio. A1.1 includes one original Wortbild café example; the remaining units stay visibly marked as awaiting source material until the exact book titles/ISBNs and authorized files or tables of contents are supplied.
 
 ## Validation
 

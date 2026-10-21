@@ -31,7 +31,7 @@ const routes=[
  {npc:'Etwa zehn Minuten zu Fuß.',cn:'步行大约十分钟。',task:'你知道怎么走了。感谢对方的帮助。',kind:'thanks'}]}
 ];
 let journeyId=0,journeyStep=0,choice='coffee',responseDraft='',stepPassed=false;
-const normalizeGerman=s=>s.toLowerCase().replace(/ä/g,'ae').replace(/ö/g,'oe').replace(/ü/g,'ue').replace(/ß/g,'ss').replace(/[.,!?;:]/g,' ').replace(/\s+/g,' ').trim();
+const normalizeGerman=s=>s.toLowerCase().replace(/ä/g,'ae').replace(/ö/g,'oe').replace(/ü/g,'ue').replace(/ß/g,'ss').replace(/[.,!?;:„“‚‘'"…–—()\-]/g,' ').replace(/\s+/g,' ').trim();
 function stepSpec(){const r=routes[journeyId],kind=r.steps[journeyStep].kind;let options=[],hint='',checks=[];
  if(kind==='order'){options=r.choices;const item=options.find(x=>x[0]===choice)||options[0];hint=`Ich möchte ${item[2]}, bitte.`;const noun={coffee:/\bkaffee\b/,tea:/\btee\b/,water:/\bwasser\b/,rolls:/\bzwei\s+broetchen\b/,bread:/\bein(?:en)?\s+brot\b/}[item[0]];checks=[[noun,'说出所选饮品／数量'],[/\b(moechte|haette|nehme|bitte|gern|gerne)\b/,'表达点单意图']];}
  if(kind==='where'){options=[['takeaway','带着逛街',''],['here','在店里坐一会儿','']];hint=choice==='here'?'Ich möchte hier trinken.':'Zum Mitnehmen, bitte.';checks=[[choice==='here'?/\b(hier|hierbleiben)\b/:/\bmitnehmen\b/,'说明堂食或打包']]}
@@ -64,7 +64,9 @@ render();
 
 // Mobile-friendly speech controller. It stops example audio before listening,
 // surfaces interim recognition, and always leaves typed/dictated input usable.
-let speechTimer=0, speechStoppedByUser=false;
+let speechTimer=0, speechStoppedByUser=false, speechCandidates=[], speechDisplayValue='';
+function resetSpeechCapture(){speechCandidates=[];speechDisplayValue=''}
+function currentSpeechCandidates(visibleText){const visible=String(visibleText||'').trim();if(!visible)return[];return speechDisplayValue&&normalizeGerman(visible)===normalizeGerman(speechDisplayValue)?[...new Set([visible,...speechCandidates].filter(Boolean))]:[visible]}
 record=async function(){
  const note=$('#voiceNote'),mic=$('#mic'),answer=$('#answer');
  if(!mic||!answer)return;
@@ -73,12 +75,12 @@ record=async function(){
  const R=window.SpeechRecognition||window.webkitSpeechRecognition;
  if(!R){answer.focus();note.innerHTML='此浏览器不支持网页内语音转写。请点击输入框后使用<strong>手机键盘上的麦克风</strong>进行德语听写，或直接输入。';mic.textContent='使用键盘麦克风';return}
  const r=new R();recognition=r;speechStoppedByUser=false;
- r.lang='de-DE';r.continuous=false;r.interimResults=true;r.maxAlternatives=3;
- const before=answer.value.trim(),prefix=before?(before+' '):'';let heard='',failed='';
- const finish=()=>{clearTimeout(speechTimer);recognition=null;if(mic){mic.disabled=false;mic.classList.remove('recording');mic.textContent=heard?'◉ 再说一次':'◉ 说德语'}if(note&&!failed)note.innerHTML=heard?'已转成德语文字。你可以先修改，再发送。':'没有听到清晰的德语。请靠近麦克风重试，或使用键盘麦克风。'};
+ r.lang='de-DE';r.continuous=false;r.interimResults=true;r.maxAlternatives=5;
+ resetSpeechCapture();answer.value='';answer.dispatchEvent(new Event('input',{bubbles:true}));const oldResult=$('#result');if(oldResult)oldResult.innerHTML='';let heard='',failed='';
+ const finish=()=>{clearTimeout(speechTimer);recognition=null;speechDisplayValue=answer.value.trim();if(mic){mic.disabled=false;mic.classList.remove('recording');mic.textContent=heard?'◉ 重新读':'◉ 说德语'}if(note&&!failed)note.innerHTML=heard?'已转成德语文字，并保留识别候选用于匹配。再次录音会自动清空本轮结果。':'没有听到清晰的德语。请靠近麦克风重试，或使用键盘麦克风。'};
  r.onstart=()=>{mic.classList.add('recording');mic.textContent='■ 停止并使用';note.textContent='正在听你的德语…说完后稍等一下。';speechTimer=setTimeout(()=>{if(recognition===r)r.stop()},15000)};
  r.onspeechstart=()=>{note.textContent='已检测到声音，正在识别德语…'};
- r.onresult=e=>{let final='',interim='';for(let i=e.resultIndex;i<e.results.length;i++){const t=e.results[i][0].transcript.trim();if(e.results[i].isFinal)final+=(final?' ':'')+t;else interim+=(interim?' ':'')+t}if(final)heard+=(heard?' ':'')+final;answer.value=(prefix+heard+(interim?' '+interim:'')).trim();answer.dispatchEvent(new Event('input',{bubbles:true}));note.textContent=interim?'正在识别：'+interim:'已收到：'+heard};
+ r.onresult=e=>{let final='',interim='';for(let i=e.resultIndex;i<e.results.length;i++){const t=e.results[i][0].transcript.trim();if(e.results[i].isFinal)final+=(final?' ':'')+t;else interim+=(interim?' ':'')+t}if(final)heard+=(heard?' ':'')+final;answer.value=(heard+(interim?' '+interim:'')).trim();const alternatives=[];for(let rank=0;rank<5;rank++){const parts=[];for(let i=0;i<e.results.length;i++){const alt=e.results[i][rank];if(alt?.transcript)parts.push(alt.transcript.trim())}if(parts.length)alternatives.push(parts.join(' '))}speechCandidates=[...new Set([answer.value,...alternatives].filter(Boolean))];speechDisplayValue=answer.value;answer.dispatchEvent(new Event('input',{bubbles:true}));note.textContent=interim?'正在识别：'+interim:'已收到：'+heard};
  r.onerror=e=>{const messages={"not-allowed":'浏览器没有麦克风权限。请在网站设置中允许麦克风。',"service-not-allowed":'此浏览器关闭了语音识别服务，请使用键盘麦克风。',"audio-capture":'没有找到可用的麦克风，请检查系统输入设备。',"no-speech":'没有检测到语音，请靠近麦克风再试一次。',"network":'语音识别服务连接失败，请检查网络或使用键盘麦克风。',"language-not-supported":'当前设备不支持德国德语识别，请使用键盘麦克风。'};if(e.error==='aborted'&&speechStoppedByUser)return;failed=messages[e.error]||'语音识别没有完成，请重试或使用键盘麦克风。';if(note)note.textContent=failed};
  r.onend=finish;
  mic.classList.add('recording');mic.textContent='正在请求麦克风…';note.textContent='请允许此网站使用麦克风；授权后会自动开始识别德国德语。';

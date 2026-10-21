@@ -64,25 +64,30 @@ render();
 
 // Mobile-friendly speech controller. It stops example audio before listening,
 // surfaces interim recognition, and always leaves typed/dictated input usable.
-let speechTimer=0, speechStoppedByUser=false, speechCandidates=[], speechDisplayValue='';
+let speechTimer=0, speechStartTimer=0, speechStopTimer=0, speechStoppedByUser=false, speechCandidates=[], speechDisplayValue='';
 function resetSpeechCapture(){speechCandidates=[];speechDisplayValue=''}
 function currentSpeechCandidates(visibleText){const visible=String(visibleText||'').trim();if(!visible)return[];return speechDisplayValue&&normalizeGerman(visible)===normalizeGerman(speechDisplayValue)?[...new Set([visible,...speechCandidates].filter(Boolean))]:[visible]}
-record=async function(){
+function clearSpeechTimers(){clearTimeout(speechTimer);clearTimeout(speechStartTimer);clearTimeout(speechStopTimer)}
+record=function(){
  const note=$('#voiceNote'),mic=$('#mic'),answer=$('#answer');
  if(!mic||!answer)return;
- if(recognition){speechStoppedByUser=true;mic.disabled=true;mic.textContent='正在完成识别…';try{recognition.stop()}catch{}return}
+ if(recognition){const active=recognition;speechStoppedByUser=true;mic.disabled=true;mic.textContent='正在整理识别结果…';if(note)note.textContent='正在结束录音，并保留已经收到的德语文字…';try{active.stop()}catch{}speechStopTimer=setTimeout(()=>{if(recognition===active){try{active.abort()}catch{}recognition=null;mic.disabled=false;mic.classList.remove('recording');mic.textContent=answer.value.trim()?'◉ 重新读':'◉ 说德语';if(note&&!answer.value.trim())note.innerHTML='这次没有收到文字。请重试，或点击输入框使用<strong>手机键盘麦克风</strong>。'}},2200);return}
  stopAudio();
  const R=window.SpeechRecognition||window.webkitSpeechRecognition;
  if(!R){answer.focus();note.innerHTML='此浏览器不支持网页内语音转写。请点击输入框后使用<strong>手机键盘上的麦克风</strong>进行德语听写，或直接输入。';mic.textContent='使用键盘麦克风';return}
  const r=new R();recognition=r;speechStoppedByUser=false;
  r.lang='de-DE';r.continuous=false;r.interimResults=true;r.maxAlternatives=5;
- resetSpeechCapture();answer.value='';answer.dispatchEvent(new Event('input',{bubbles:true}));const oldResult=$('#result');if(oldResult)oldResult.innerHTML='';let heard='',failed='';
- const finish=()=>{clearTimeout(speechTimer);recognition=null;speechDisplayValue=answer.value.trim();if(mic){mic.disabled=false;mic.classList.remove('recording');mic.textContent=heard?'◉ 重新读':'◉ 说德语'}if(note&&!failed)note.innerHTML=heard?'已转成德语文字，并保留识别候选用于匹配。再次录音会自动清空本轮结果。':'没有听到清晰的德语。请靠近麦克风重试，或使用键盘麦克风。'};
- r.onstart=()=>{mic.classList.add('recording');mic.textContent='■ 停止并使用';note.textContent='正在听你的德语…说完后稍等一下。';speechTimer=setTimeout(()=>{if(recognition===r)r.stop()},15000)};
- r.onspeechstart=()=>{note.textContent='已检测到声音，正在识别德语…'};
- r.onresult=e=>{let final='',interim='';for(let i=e.resultIndex;i<e.results.length;i++){const t=e.results[i][0].transcript.trim();if(e.results[i].isFinal)final+=(final?' ':'')+t;else interim+=(interim?' ':'')+t}if(final)heard+=(heard?' ':'')+final;answer.value=(heard+(interim?' '+interim:'')).trim();const alternatives=[];for(let rank=0;rank<5;rank++){const parts=[];for(let i=0;i<e.results.length;i++){const alt=e.results[i][rank];if(alt?.transcript)parts.push(alt.transcript.trim())}if(parts.length)alternatives.push(parts.join(' '))}speechCandidates=[...new Set([answer.value,...alternatives].filter(Boolean))];speechDisplayValue=answer.value;answer.dispatchEvent(new Event('input',{bubbles:true}));note.textContent=interim?'正在识别：'+interim:'已收到：'+heard};
- r.onerror=e=>{const messages={"not-allowed":'浏览器没有麦克风权限。请在网站设置中允许麦克风。',"service-not-allowed":'此浏览器关闭了语音识别服务，请使用键盘麦克风。',"audio-capture":'没有找到可用的麦克风，请检查系统输入设备。',"no-speech":'没有检测到语音，请靠近麦克风再试一次。',"network":'语音识别服务连接失败，请检查网络或使用键盘麦克风。',"language-not-supported":'当前设备不支持德国德语识别，请使用键盘麦克风。'};if(e.error==='aborted'&&speechStoppedByUser)return;failed=messages[e.error]||'语音识别没有完成，请重试或使用键盘麦克风。';if(note)note.textContent=failed};
+ resetSpeechCapture();clearSpeechTimers();answer.value='';answer.dispatchEvent(new Event('input',{bubbles:true}));const oldResult=$('#result');if(oldResult)oldResult.innerHTML='';let failed='',started=false,finished=false,latest='';
+ const finish=()=>{if(finished)return;finished=true;clearSpeechTimers();if(recognition===r)recognition=null;const captured=(answer.value||latest).trim();speechDisplayValue=captured;if(mic){mic.disabled=false;mic.classList.remove('recording');mic.textContent=captured?'◉ 重新读':'◉ 说德语'}if(!note)return;if(captured)note.textContent='已收到德语文字。再次录音会自动清空本轮结果。';else if(failed)note.innerHTML=failed;else note.innerHTML='没有收到清晰文字。请靠近麦克风重试，或点击输入框使用<strong>手机键盘麦克风</strong>。'};
+ r.onstart=()=>{if(finished)return;started=true;clearTimeout(speechStartTimer);mic.classList.add('recording');mic.textContent='■ 读完点这里';if(note)note.textContent='正在听你的德语…读完可以直接点按钮结束。';speechTimer=setTimeout(()=>{if(recognition===r){if(note)note.textContent='正在自动结束并整理识别结果…';try{r.stop()}catch{finish()}}},12000)};
+ r.onaudiostart=()=>{if(!finished&&note)note.textContent='麦克风已连接，请开始读德语。'};
+ r.onspeechstart=()=>{if(!finished&&note)note.textContent='已检测到声音，正在识别德语…'};
+ r.onspeechend=()=>{if(finished)return;if(note)note.textContent='已听到你说完，正在生成文字…';clearTimeout(speechTimer);speechTimer=setTimeout(()=>{if(recognition===r)try{r.stop()}catch{finish()}},500)};
+ r.onresult=e=>{if(finished)return;const top=[],finalParts=[],interimParts=[];for(let i=0;i<e.results.length;i++){const t=e.results[i][0].transcript.trim();if(t)top.push(t);if(e.results[i].isFinal)finalParts.push(t);else interimParts.push(t)}latest=top.join(' ').trim();answer.value=latest;const alternatives=[];for(let rank=0;rank<5;rank++){const parts=[];for(let i=0;i<e.results.length;i++){const alt=e.results[i][rank];if(alt?.transcript)parts.push(alt.transcript.trim())}if(parts.length)alternatives.push(parts.join(' '))}speechCandidates=[...new Set([latest,...alternatives].filter(Boolean))];speechDisplayValue=latest;answer.dispatchEvent(new Event('input',{bubbles:true}));if(note)note.textContent=interimParts.length?'正在接收：'+interimParts.join(' '):'已识别：'+finalParts.join(' ');if(finalParts.length&&interimParts.length===0){clearTimeout(speechTimer);speechTimer=setTimeout(()=>{if(recognition===r)try{r.stop()}catch{finish()}},250)}};
+ r.onnomatch=()=>{failed='听到了声音，但没有形成德语文字。请放慢一点，并靠近麦克风重试。';if(note)note.textContent=failed};
+ r.onerror=e=>{const messages={"not-allowed":'浏览器没有麦克风权限。请在网站设置中允许麦克风。',"service-not-allowed":'此浏览器关闭了语音识别服务，请使用键盘麦克风。',"audio-capture":'没有找到可用的麦克风，请检查系统输入设备。',"no-speech":'没有检测到语音。请在点击后立即开口，并靠近麦克风。',"network":'语音识别服务连接失败，请检查网络或使用键盘麦克风。',"language-not-supported":'当前设备不支持德国德语识别，请使用键盘麦克风。'};if(e.error==='aborted'&&(speechStoppedByUser||failed))return;failed=messages[e.error]||'语音识别没有完成，请重试或使用键盘麦克风。';if(note&&!answer.value.trim())note.innerHTML=failed};
  r.onend=finish;
- mic.classList.add('recording');mic.textContent='正在请求麦克风…';note.textContent='请允许此网站使用麦克风；授权后会自动开始识别德国德语。';
- try{r.start()}catch{recognition=null;failed='语音服务暂时无法启动。请刷新后重试，或使用键盘麦克风。';note.textContent=failed;mic.classList.remove('recording');mic.textContent='◉ 说德语'}
+ mic.classList.add('recording');mic.textContent='正在连接麦克风…';if(note)note.textContent='正在连接德国德语识别服务…';
+ speechStartTimer=setTimeout(()=>{if(recognition===r&&!started){failed='麦克风或识别服务连接超时。请检查网站麦克风权限后重试；也可以使用手机键盘麦克风。';try{r.abort()}catch{}finish()}},8000);
+ try{r.start()}catch{recognition=null;failed='语音服务暂时无法启动。请刷新后重试，或使用键盘麦克风。';finish()}
 };

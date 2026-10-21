@@ -1,0 +1,24 @@
+# Wortbild — German life practice MVP
+
+Buildless, mobile-first web app. Open `dist/` through an HTTP server; production is deployed with Sites. No API key or installation is needed by learners.
+
+## Included
+
+- Three self-selected Berlin locations, each with three conversation turns and intent choices.
+- A passport stamp for completing each location, resumable conversation drafts, optional portrait collection.
+- Eight learning cards and simplified SM-2 review scheduling; daily goals and existing v1 browser data are retained.
+- 42 bundled German MP3 examples with normal or 0.8× pitch-preserving playback. Generated with gTTS (`lang=de`, `tld=de`); synthetic speech, not human recordings. Sources: https://gtts.readthedocs.io/en/latest/ and `scripts/audio-texts.json`.
+- Responsive bottom navigation, mobile bottom-sheet dialogs, touch targets, web app manifest. The HTTPS production URL must be used on a phone; desktop loopback URLs will not work there.
+
+## Limits
+
+Local storage is per browser and origin; no account sync or offline service worker. Sites publication is owner-private. Mobile recording depends on browser speech recognition support and microphone consent. The recognition provider may process audio remotely. Typed input remains available.
+
+Conversation feedback matches key expressions and selected intent; it cannot reliably understand arbitrary German, grade full grammar, or score pronunciation. Learning-card completion is self-reported. Reviews adapt to user recall ratings, not a measured personal forgetting curve.
+
+## Validation
+
+`node --check dist/app.js` and `node --check dist/journey.js`.
+Audio manifest entries must exist as non-empty MP3s. Browser QA covers mobile layout, alternative ordering, a three-turn café conversation, rejected negation, persisted progress, and stamp collection. No physical iPhone/Android microphone certification is claimed.
+
+To regenerate audio, install gTTS into a project-specific Python virtual environment and run `scripts/generate-audio.py`. Generation transmits only the fixed, non-personal text in `scripts/audio-texts.json` to the TTS service; the deployed app plays the resulting bundled files.

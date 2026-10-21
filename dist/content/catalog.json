@@ -1,71 +1,316 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "updatedAt": "2026-10-21",
   "products": [
     {
       "id": "a1-1",
       "title": "A1.1",
-      "subtitle": "德语基础 · 第一阶段",
+      "subtitle": "Die neue Linie 1 · 第一阶段",
       "cefr": "A1",
       "color": "sage",
-      "sourceStatus": "awaiting-source",
-      "sections": [{
-        "id": "a1-1-main",
-        "title": "A1.1",
-        "units": [
-          {"id":"a1-1-cafe","order":1,"title":"Im Café","subtitle":"原创示例 · 点单与付款","status":"ready","activity":"journey:0"},
-          {"id":"a1-1-u02","order":2,"title":"Lektion 2","subtitle":"等待教材目录映射","status":"awaiting-source"},
-          {"id":"a1-1-u03","order":3,"title":"Lektion 3","subtitle":"等待教材目录映射","status":"awaiting-source"},
-          {"id":"a1-1-u04","order":4,"title":"Lektion 4","subtitle":"等待教材目录映射","status":"awaiting-source"},
-          {"id":"a1-1-u05","order":5,"title":"Lektion 5","subtitle":"等待教材目录映射","status":"awaiting-source"},
-          {"id":"a1-1-u06","order":6,"title":"Lektion 6","subtitle":"等待教材目录映射","status":"awaiting-source"}
-        ]
-      }]
+      "sourceStatus": "imported",
+      "sections": [
+        {
+          "id": "a1-1-main",
+          "title": "A1.1",
+          "units": [
+            {
+              "id": "a1-1-k01",
+              "order": 1,
+              "title": "Kapitel 1 · Herzlich willkommen!",
+              "subtitle": "16 条音轨转录 · 教材原文",
+              "status": "ready",
+              "content": "content/transcripts/a1-1-k01.json"
+            },
+            {
+              "id": "a1-1-k02",
+              "order": 2,
+              "title": "Kapitel 2 · Kontakte",
+              "subtitle": "22 条音轨转录 · 教材原文",
+              "status": "ready",
+              "content": "content/transcripts/a1-1-k02.json"
+            },
+            {
+              "id": "a1-1-k03",
+              "order": 3,
+              "title": "Kapitel 3 · Wie heißt das auf Deutsch?",
+              "subtitle": "11 条音轨转录 · 教材原文",
+              "status": "ready",
+              "content": "content/transcripts/a1-1-k03.json"
+            },
+            {
+              "id": "a1-1-k04",
+              "order": 4,
+              "title": "Kapitel 4 · Einen Kaffee, bitte.",
+              "subtitle": "15 条音轨转录 · 教材原文",
+              "status": "ready",
+              "content": "content/transcripts/a1-1-k04.json",
+              "bonusActivity": "journey:0"
+            },
+            {
+              "id": "a1-1-k05",
+              "order": 5,
+              "title": "Kapitel 5 · Die Woche von Familie Berger",
+              "subtitle": "16 条音轨转录 · 教材原文",
+              "status": "ready",
+              "content": "content/transcripts/a1-1-k05.json"
+            },
+            {
+              "id": "a1-1-k06",
+              "order": 6,
+              "title": "Kapitel 6 · Das schmeckt gut!",
+              "subtitle": "25 条音轨转录 · 教材原文",
+              "status": "ready",
+              "content": "content/transcripts/a1-1-k06.json"
+            },
+            {
+              "id": "a1-1-k07",
+              "order": 7,
+              "title": "Kapitel 7 · Meine Familie und ich",
+              "subtitle": "15 条音轨转录 · 教材原文",
+              "status": "ready",
+              "content": "content/transcripts/a1-1-k07.json"
+            },
+            {
+              "id": "a1-1-k08",
+              "order": 8,
+              "title": "Kapitel 8 · Hier wohnen wir.",
+              "subtitle": "16 条音轨转录 · 教材原文",
+              "status": "ready",
+              "content": "content/transcripts/a1-1-k08.json"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "a1-2",
       "title": "A1.2",
-      "subtitle": "德语基础 · 第二阶段",
+      "subtitle": "Die neue Linie 1 · 第二阶段",
       "cefr": "A1",
       "color": "ochre",
-      "sourceStatus": "awaiting-source",
-      "sections": [{
-        "id": "a1-2-main",
-        "title": "A1.2",
-        "units": [
-          {"id":"a1-2-u01","order":1,"title":"Lektion 1","subtitle":"等待教材目录映射","status":"awaiting-source"},
-          {"id":"a1-2-u02","order":2,"title":"Lektion 2","subtitle":"等待教材目录映射","status":"awaiting-source"},
-          {"id":"a1-2-u03","order":3,"title":"Lektion 3","subtitle":"等待教材目录映射","status":"awaiting-source"},
-          {"id":"a1-2-u04","order":4,"title":"Lektion 4","subtitle":"等待教材目录映射","status":"awaiting-source"},
-          {"id":"a1-2-u05","order":5,"title":"Lektion 5","subtitle":"等待教材目录映射","status":"awaiting-source"},
-          {"id":"a1-2-u06","order":6,"title":"Lektion 6","subtitle":"等待教材目录映射","status":"awaiting-source"}
-        ]
-      }]
+      "sourceStatus": "imported",
+      "sections": [
+        {
+          "id": "a1-2-main",
+          "title": "A1.2",
+          "units": [
+            {
+              "id": "a1-2-k09",
+              "order": 9,
+              "title": "Kapitel 9 · Endlich Freizeit!",
+              "subtitle": "7 条音轨转录 · 教材原文",
+              "status": "ready",
+              "content": "content/transcripts/a1-2-k09.json"
+            },
+            {
+              "id": "a1-2-k10",
+              "order": 10,
+              "title": "Kapitel 10 · Neu hier?",
+              "subtitle": "13 条音轨转录 · 教材原文",
+              "status": "ready",
+              "content": "content/transcripts/a1-2-k10.json"
+            },
+            {
+              "id": "a1-2-k11",
+              "order": 11,
+              "title": "Kapitel 11 · Alles Gute!",
+              "subtitle": "41 条音轨转录 · 教材原文",
+              "status": "ready",
+              "content": "content/transcripts/a1-2-k11.json"
+            },
+            {
+              "id": "a1-2-k12",
+              "order": 12,
+              "title": "Kapitel 12 · Unterwegs",
+              "subtitle": "14 条音轨转录 · 教材原文",
+              "status": "ready",
+              "content": "content/transcripts/a1-2-k12.json"
+            },
+            {
+              "id": "a1-2-k13",
+              "order": 13,
+              "title": "Kapitel 13 · Gute Besserung!",
+              "subtitle": "17 条音轨转录 · 教材原文",
+              "status": "ready",
+              "content": "content/transcripts/a1-2-k13.json"
+            },
+            {
+              "id": "a1-2-k14",
+              "order": 14,
+              "title": "Kapitel 14 · Was kann ich für Sie tun?",
+              "subtitle": "21 条音轨转录 · 教材原文",
+              "status": "ready",
+              "content": "content/transcripts/a1-2-k14.json"
+            },
+            {
+              "id": "a1-2-k15",
+              "order": 15,
+              "title": "Kapitel 15 · Ein Leben lang lernen",
+              "subtitle": "17 条音轨转录 · 教材原文",
+              "status": "ready",
+              "content": "content/transcripts/a1-2-k15.json"
+            },
+            {
+              "id": "a1-2-k16",
+              "order": 16,
+              "title": "Kapitel 16 · Märkte",
+              "subtitle": "19 条音轨转录 · 教材原文",
+              "status": "ready",
+              "content": "content/transcripts/a1-2-k16.json"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "a2",
       "title": "A2",
-      "subtitle": "德语进阶 · 完整阶段",
+      "subtitle": "Die neue Linie 1 · 完整阶段",
       "cefr": "A2",
       "color": "blue",
-      "sourceStatus": "awaiting-source",
+      "sourceStatus": "imported",
       "sections": [
-        {"id":"a2-1","title":"A2.1","units":[
-          {"id":"a2-1-u01","order":1,"title":"Lektion 1","subtitle":"等待教材目录映射","status":"awaiting-source"},
-          {"id":"a2-1-u02","order":2,"title":"Lektion 2","subtitle":"等待教材目录映射","status":"awaiting-source"},
-          {"id":"a2-1-u03","order":3,"title":"Lektion 3","subtitle":"等待教材目录映射","status":"awaiting-source"},
-          {"id":"a2-1-u04","order":4,"title":"Lektion 4","subtitle":"等待教材目录映射","status":"awaiting-source"},
-          {"id":"a2-1-u05","order":5,"title":"Lektion 5","subtitle":"等待教材目录映射","status":"awaiting-source"},
-          {"id":"a2-1-u06","order":6,"title":"Lektion 6","subtitle":"等待教材目录映射","status":"awaiting-source"}
-        ]},
-        {"id":"a2-2","title":"A2.2","units":[
-          {"id":"a2-2-u01","order":7,"title":"Lektion 7","subtitle":"等待教材目录映射","status":"awaiting-source"},
-          {"id":"a2-2-u02","order":8,"title":"Lektion 8","subtitle":"等待教材目录映射","status":"awaiting-source"},
-          {"id":"a2-2-u03","order":9,"title":"Lektion 9","subtitle":"等待教材目录映射","status":"awaiting-source"},
-          {"id":"a2-2-u04","order":10,"title":"Lektion 10","subtitle":"等待教材目录映射","status":"awaiting-source"},
-          {"id":"a2-2-u05","order":11,"title":"Lektion 11","subtitle":"等待教材目录映射","status":"awaiting-source"},
-          {"id":"a2-2-u06","order":12,"title":"Lektion 12","subtitle":"等待教材目录映射","status":"awaiting-source"}
-        ]}
+        {
+          "id": "a2-1",
+          "title": "A2.1",
+          "units": [
+            {
+              "id": "a2-1-k01",
+              "order": 1,
+              "title": "Kapitel 1 · Sind Sie neu hier?",
+              "subtitle": "23 条音轨转录 · 教材原文",
+              "status": "ready",
+              "content": "content/transcripts/a2-1-k01.json"
+            },
+            {
+              "id": "a2-1-k02",
+              "order": 2,
+              "title": "Kapitel 2 · Zusammen wohnen",
+              "subtitle": "10 条音轨转录 · 教材原文",
+              "status": "ready",
+              "content": "content/transcripts/a2-1-k02.json"
+            },
+            {
+              "id": "a2-1-k03",
+              "order": 3,
+              "title": "Kapitel 3 · Arbeit und Freizeit",
+              "subtitle": "10 条音轨转录 · 教材原文",
+              "status": "ready",
+              "content": "content/transcripts/a2-1-k03.json"
+            },
+            {
+              "id": "a2-1-k04",
+              "order": 4,
+              "title": "Kapitel 4 · Was ziehe ich an?",
+              "subtitle": "11 条音轨转录 · 教材原文",
+              "status": "ready",
+              "content": "content/transcripts/a2-1-k04.json"
+            },
+            {
+              "id": "a2-1-k05",
+              "order": 5,
+              "title": "Kapitel 5 · Fahrrad, Auto oder Bus?",
+              "subtitle": "14 条音轨转录 · 教材原文",
+              "status": "ready",
+              "content": "content/transcripts/a2-1-k05.json"
+            },
+            {
+              "id": "a2-1-k06",
+              "order": 6,
+              "title": "Kapitel 6 · Eine Familie – viele Länder",
+              "subtitle": "18 条音轨转录 · 教材原文",
+              "status": "ready",
+              "content": "content/transcripts/a2-1-k06.json"
+            },
+            {
+              "id": "a2-1-k07",
+              "order": 7,
+              "title": "Kapitel 7 · Wir machen einen Ausflug.",
+              "subtitle": "9 条音轨转录 · 教材原文",
+              "status": "ready",
+              "content": "content/transcripts/a2-1-k07.json"
+            },
+            {
+              "id": "a2-1-k08",
+              "order": 8,
+              "title": "Kapitel 8 · Auf nach Berlin!",
+              "subtitle": "17 条音轨转录 · 教材原文",
+              "status": "ready",
+              "content": "content/transcripts/a2-1-k08.json"
+            }
+          ]
+        },
+        {
+          "id": "a2-2",
+          "title": "A2.2",
+          "units": [
+            {
+              "id": "a2-2-k09",
+              "order": 9,
+              "title": "Kapitel 9 · Eltern – Kinder – Schule",
+              "subtitle": "14 条音轨转录 · 教材原文",
+              "status": "ready",
+              "content": "content/transcripts/a2-2-k09.json"
+            },
+            {
+              "id": "a2-2-k10",
+              "order": 10,
+              "title": "Kapitel 10 · Zusammen geht es besser!",
+              "subtitle": "20 条音轨转录 · 教材原文",
+              "status": "ready",
+              "content": "content/transcripts/a2-2-k10.json"
+            },
+            {
+              "id": "a2-2-k11",
+              "order": 11,
+              "title": "Kapitel 11 · Alles digital?",
+              "subtitle": "4 条音轨转录 · 教材原文",
+              "status": "ready",
+              "content": "content/transcripts/a2-2-k11.json"
+            },
+            {
+              "id": "a2-2-k12",
+              "order": 12,
+              "title": "Kapitel 12 · Das finde ich schön!",
+              "subtitle": "17 条音轨转录 · 教材原文",
+              "status": "ready",
+              "content": "content/transcripts/a2-2-k12.json"
+            },
+            {
+              "id": "a2-2-k13",
+              "order": 13,
+              "title": "Kapitel 13 · Handwerk hat Zukunft!",
+              "subtitle": "13 条音轨转录 · 教材原文",
+              "status": "ready",
+              "content": "content/transcripts/a2-2-k13.json"
+            },
+            {
+              "id": "a2-2-k14",
+              "order": 14,
+              "title": "Kapitel 14 · Freundschaft",
+              "subtitle": "14 条音轨转录 · 教材原文",
+              "status": "ready",
+              "content": "content/transcripts/a2-2-k14.json"
+            },
+            {
+              "id": "a2-2-k15",
+              "order": 15,
+              "title": "Kapitel 15 · Ämter und Behörden",
+              "subtitle": "11 条音轨转录 · 教材原文",
+              "status": "ready",
+              "content": "content/transcripts/a2-2-k15.json"
+            },
+            {
+              "id": "a2-2-k16",
+              "order": 16,
+              "title": "Kapitel 16 · Das feiern wir!",
+              "subtitle": "17 条音轨转录 · 教材原文",
+              "status": "ready",
+              "content": "content/transcripts/a2-2-k16.json"
+            }
+          ]
+        }
       ]
     }
   ]

@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "a1-1-k04",
+  "course": "a1-1",
+  "section": "A1.1",
+  "chapter": 4,
+  "title": "Einen Kaffee, bitte.",
+  "source": {
+    "book": "Die neue Linie 1 A1.1",
+    "file": "607239_Die_neue_Linie_1_Transkript_A1_1.pdf",
+    "kind": "publisher-transcript",
+    "language": "de-DE"
+  },
+  "tracks": [
+    {
+      "code": "1.78",
+      "label": "Kapitel 4 Einen Kaffee, bitte.",
+      "text": "Aufgabe 1a\nDialog 1\n● Entschuldigung, ist hier noch frei?\n○ Ja, natürlich.\n● Vielen Dank! Das ist sehr nett.\n○ Bitte, gern!"
+    },
+    {
+      "code": "1.79",
+      "label": "Dialog 2",
+      "text": "● Hallo, zahlen bitte!\n○ Einen Augenblick, bitte. Ich komme sofort. Eine Cola und ein Kuchen? Stimmt das?\n● Ja, genau.\n○ Das macht dann 4,80 Euro, bitte."
+    },
+    {
+      "code": "1.80",
+      "label": "Dialog 3",
+      "text": "● Ich habe Durst. Schau mal, hier: Tee, Kaffee, Milch, Limo, …\n○ Gut, wir trinken etwas. Ich habe auch Durst.\n● Und es gibt Kuchen! Ich habe auch Hunger."
+    },
+    {
+      "code": "1.81",
+      "label": "Dialog 4",
+      "text": "● Guten Tag.\n○ Guten Tag.\n● Ein Wasser, bitte!\n○ Ja, gern. Noch etwas?\n● Was kostet eine Brezel?"
+    },
+    {
+      "code": "1.82",
+      "label": "Dialog 5",
+      "text": "● Der Kuchen ist lecker. Möchtest du probieren?\n○ Nein, danke! Ich trinke nur einen Kaffee."
+    },
+    {
+      "code": "1.85",
+      "label": "Aufgabe 4a",
+      "text": "● Frau Morante, schauen Sie mal bitte auf die Speisekarte. Ist alles aktuell?\n○ Moment … Tee und Kaffee zwei Euro vierzig, Espresso zwei Euro zwanzig …\n● Nein, ich meine das Essen.\n○ Tomatensuppe drei Euro fünfzig. Käsebrötchen, zwei Euro zwanzig, Salamibrötchen …\n● Wir haben heute leider keine Salami, also auch kein Salamibrötchen.\n○ O.k., ich streiche das. Apfelkuchen, Käsekuchen … zwei Euro achtzig…\n● Nein, heute keinen Apfelkuchen. Wir haben heute keinen Apfelkuchen.\n○ O.k. Dann streiche ich das auch. Noch etwas?\n● Nein, alles andere ist o.k.!"
+    },
+    {
+      "code": "1.87",
+      "label": "Aufgabe 5a",
+      "text": "Dialog 1\n● Zahlen, bitte!\n○ Ich komme sofort. Zahlen Sie zusammen?\n● Ja, bitte: einen Tee, einen Apfelsaft und ein Käsebrötchen.\n○ Einen Apfelsaft, einen Tee und ein Brötchen. Das macht dann 6,80 Euro, bitte.\n● Sieben Euro, das stimmt so!\n○ Danke, auf Wiedersehen!"
+    },
+    {
+      "code": "1.88",
+      "label": "Dialog 2",
+      "text": "● Zahlen, bitte.\n○ Sie haben einen Tee und eine Limo. Stimmt\n● Ja, genau.\n○ Einen Tee und eine Limo … das macht dann\n4,40 Euro, bitte.\n□ Und meine Brezel?\n● Natürlich, die Brezel!\n○ Und eine Brezel, dann sind es 5,60 Euro, bitte."
+    },
+    {
+      "code": "1.89",
+      "label": "Dialog 3",
+      "text": "● Hallo! Zahlen, bitte!\n○ Zahlen Sie zusammen?\n● Nein, getrennt bitte. Ich zahle ein Wasser und einen Käsekuchen.\n○ Ein Wasser und einen Käsekuchen. Das macht\n4,60 Euro.\n□ Und ich zahle einen Kaffee.\n● Und Sie zahlen einen Kaffee. Das sind 2,40 Euro, bitte.\n□ Machen Sie 2,50 Euro, bitte.\n● Danke! Auf Wiedersehen!"
+    },
+    {
+      "code": "1.92",
+      "label": "Aufgabe 7a und b",
+      "text": "● Hallo Ourania, wie geht´s?\n○ Super, ich freue mich auf unser Kursfest! – Schau mal, Bella, haben wir alles?\n● Also, wir sind 12 Personen und wir haben\n2 Brote, 10 Brötchen, 5 Brezeln, 6 Äpfel und\n3 Bananen. Tomaten, Oliven und Eier haben wir auch. Aber Minipizzas und Würstchen haben wir nicht.\n○ Und Getränke haben wir auch: Wasser, Saft, Tee, Kaffee … alles ist da! Aber trinkst du Kaffee schwarz?\n● Nein, warum?\n○ Wir haben keine Milch und keinen Zucker!\n● O.k., kein Problem, das hole ich gleich aus dem Café.\n○ Und Kuchen? Wir haben keine Kuchen!\n● Artem macht zwei Kuchen. Er kommt gleich.\n○ Ah ja, stimmt. Gut! Und wir haben 20 Gläser,\n15 Tassen, 12 Teller und 12 Stühle.\n● Super!"
+    },
+    {
+      "code": "1.93",
+      "label": "Kapitel 4 Übungen",
+      "text": "Übung 1e\nDialog 1\n● Was kostet ein Saft, bitte?\n○ Zwei zwanzig.\n● Wie bitte?\n○ 2 Euro 20.\nDialog 2\n● Ein Wasser, bitte.\n○ Ein Wasser, gerne.\n● Was kostet das?\n○ Eins achtzig.\nDialog 3\n● Was kostet die Cola?\n○ 2 Euro.\nDialog 4\n● Was kostet die Brezel?\n● Wie bitte?\n○ 1 Euro 20.\nDialog 5\n● Ein Brötchen, bitte.\n○ O.k., das kostet 2 Euro 20."
+    },
+    {
+      "code": "1.94",
+      "label": "Übung 1f",
+      "text": "● Ah, die Preise sind neu! Was kostet die Cola jetzt?\n○ Die Cola kostet 2 Euro.\n● 2 Euro …, o.k. Und was kostet das Wasser?\n○ Das Wasser kostet eins achtzig.\n● Und was kostet der Kaffee?\n○ Kaffee und Tee kosten 2 Euro 40.\n● 2,40, das ist gut. Und das Müsli?\n○ 3 Euro.\n● 3 Euro?\n○ Ja. Es ist sehr lecker.\n● Und was kostet ein Brötchen?\n○ 2 Euro 20.\n● Und eine Brezel?\n○ 1,20.\n● Wie bitte?\n○ 1 Euro 20.\n● Und ein Kuchen?\n○ 2 Euro 80."
+    },
+    {
+      "code": "1.96",
+      "label": "Übung 5b",
+      "text": "● Zahlen, bitte!\n○ Sie haben einen Apfelsaft und einen Cappuccino. Stimmt das?\n● Ja, das stimmt. Und ein Käsebrötchen.\n○ Einen Apfelsaft, einen Cappuccino und ein Käsebrötchen. Das macht dann 7,60 Euro, bitte.\n● Hier sind 8 Euro, das stimmt so.\n○ Danke! Auf Wiedersehen!"
+    },
+    {
+      "code": "1.97",
+      "label": "Übung 5c",
+      "text": "Dialog 1\n● Hallo, zahlen, bitte.\n○ Zahlen Sie zusammen?\n● Nein, getrennt bitte. Ich zahle einen Kaffee und einen Käsekuchen.\n○ Einen Kaffee und einen Käsekuchen. Das macht 5 Euro 20, bitte.\nDialog 2\n● Hallo Bella. Habt ihr heute Kuchen?\n○ Hallo Max, ja, Apfelkuchen und Käsekuchen. Ach nein, der Käsekuchen ist leider schon weg.\n● Dann bitte einen Apfelkuchen.\n○ Das macht 2 Euro 80.\nDialog 3\n○ Ich möchte gerne ein Käsebrötchen. Was kostet das, bitte?\n● Moment … Brötchen … 3 Euro 20.\n○ 3 Euro 20? So viel?\n● Äh, Entschuldigung. 3 Euro 20 kostet die Minipizza, das Käsebrötchen kostet 2 Euro 20.\n○ Gut, dann ein Käsebrötchen und ein Wasser, bitte.\n● 4 Euro, bitte."
+    },
+    {
+      "code": "1.99",
+      "label": "b",
+      "text": "1 Wie geht es Ihnen?\n2 Arbeitet ihr morgen?\n3 Möchten Sie Tee?\n4 Wir möchten lieber Saft.\n5 Die Brezeln sind sehr gut.\n6 Zehn Äpfel."
+    }
+  ]
+}

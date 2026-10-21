@@ -1,10 +1,14 @@
 import { readFile } from 'node:fs/promises';
+import { dirname, resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
 
 const url = new URL('../dist/content/catalog.json', import.meta.url);
 const catalog = JSON.parse(await readFile(url, 'utf8'));
+const distRoot = resolve(dirname(fileURLToPath(import.meta.url)), '../dist');
 const seen = new Set();
+let chapterCount = 0, trackCount = 0;
 const fail = message => { throw new Error(`Invalid course catalog: ${message}`); };
-if (catalog.schemaVersion !== 1) fail('schemaVersion must be 1');
+if (catalog.schemaVersion !== 2) fail('schemaVersion must be 2');
 if (!Array.isArray(catalog.products) || !catalog.products.length) fail('products must be a non-empty array');
 for (const product of catalog.products) {
   for (const key of ['id', 'title', 'cefr']) if (!product[key]) fail(`${product.id || 'product'} is missing ${key}`);
@@ -17,9 +21,24 @@ for (const product of catalog.products) {
     seen.add(section.id);
     for (const unit of section.units) {
       if (!unit.id || !unit.title || !Number.isInteger(unit.order)) fail(`${section.id} has an invalid unit`);
+      if (unit.status === 'ready' && !unit.content) fail(`${unit.id} is ready but has no content pack`);
       if (seen.has(unit.id)) fail(`duplicate id ${unit.id}`);
       seen.add(unit.id);
+      if (unit.content) {
+        const pack = JSON.parse(await readFile(resolve(distRoot, unit.content), 'utf8'));
+        if (pack.schemaVersion !== 1 || pack.id !== unit.id) fail(`${unit.id} has an invalid content pack`);
+        if (!pack.source?.book || pack.source?.language !== 'de-DE') fail(`${unit.id} has incomplete source metadata`);
+        if (!Array.isArray(pack.tracks) || !pack.tracks.length) fail(`${unit.id} has no transcript tracks`);
+        const codes = new Set();
+        for (const track of pack.tracks) {
+          if (!/^\d\.\d{2}$/.test(track.code) || !track.label || !track.text) fail(`${unit.id} has an invalid track`);
+          if (codes.has(track.code)) fail(`${unit.id} has duplicate track ${track.code}`);
+          codes.add(track.code);
+        }
+        chapterCount++;
+        trackCount += pack.tracks.length;
+      }
     }
   }
 }
-console.log(`PASS: ${catalog.products.length} products, ${[...seen].length} stable catalog ids`);
+console.log(`PASS: ${catalog.products.length} products, ${chapterCount} chapters, ${trackCount} transcript tracks, ${[...seen].length} stable catalog ids`);

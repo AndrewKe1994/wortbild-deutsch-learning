@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "id": "a1-2-k14",
+  "course": "a1-2",
+  "section": "A1.2",
+  "chapter": 14,
+  "title": "Was kann ich für Sie tun?",
+  "source": {
+    "book": "Die neue Linie 1 A1.2",
+    "file": "Die_neue_Linie1_A1_2_TRANSKRIPT.pdf",
+    "kind": "publisher-transcript",
+    "language": "de-DE"
+  },
+  "tracks": [
+    {
+      "code": "4.24",
+      "label": "Kapitel 14 Was kann ich für Sie tun?",
+      "text": "Aufgabe 1c\nDialog 1\n● Kommt unser Essen bald? Wir warten schon eine halbe Stunde und haben es eilig.\n○ Entschuldigung, wir hatten ein Problem in der Küche."
+    },
+    {
+      "code": "4.25",
+      "label": "Dialog 2",
+      "text": "● Wir haben eine Reservierung für die Firma Digipak.\n○ Drei Übernachtungen mit Frühstück, ist das richtig?"
+    },
+    {
+      "code": "4.26",
+      "label": "Dialog 3",
+      "text": "● Katja, ist der Nachtisch für Tisch 9 schon fertig?\n○ In ein paar Sekunden ist er fertig."
+    },
+    {
+      "code": "4.27",
+      "label": "Dialog 4",
+      "text": "● Haben Sie Bier ohne Alkohol?\n○ Ja klar. Möchten Sie Pils oder lieber Weizen?"
+    },
+    {
+      "code": "4.28",
+      "label": "Aufgabe 2b und c",
+      "text": "Telefongespräch 1\n● Digipak GmbH, Sie sprechen mit Mila Kovač. Was kann ich für Sie tun?\n○ Guten Tag, Hotel Radimon Leipzig, mein Name ist Zarah Nuri. Ich rufe wegen Ihrer Buchung an.\n● Guten Tag Frau Nuri. Ist die Reservierung für Digipak o.k.? Ich habe noch keine Antwort von Ihnen bekommen.\n○ Deshalb rufe ich an. Die Reservierung von den Zimmern ist o.k., aber wir haben ein Problem.\n● Was ist das Problem?\n○ Wir haben leider Probleme mit dem Internet. Wir haben Internet im Business Center, aber das Internet auf den Zimmern funktioniert im Moment nicht immer.\n● Hm, das ist schlecht. Mein Chef, Herr Keser, braucht aber Internet. Er ist gerade nicht da. Ich muss ihn fragen. Ich rufe Sie später an.\n○ Gut. Wir reservieren das Zimmer bis zum 18.6. um 18 Uhr.\n● O.k. Ich spreche mit Herrn Keser und rufe Sie spätestens morgen früh zurück."
+    },
+    {
+      "code": "4.29",
+      "label": "Telefongespräch 2",
+      "text": "○ Rezeption, mein Name ist Zarah Nuri.\n● Guten Morgen, Georg Uch, Zimmer 723. Mein Internet funktioniert wieder nicht.\n○ Guten Morgen Herr Uch, das tut mir leid. Ich verbinde Sie mit der Haustechnik.\n□ Haustechnik, Paul Throm.\n● Uch, Zimmer 723. Mein Internet funktioniert nicht.\n□ Ja, wir reparieren gerade die Telefonanlage.\n● Und was mache ich jetzt?\n□ Die Verbindung im Business Center funktioniert.\n● Das ist aber sehr ärgerlich. Ich habe gleich mehrere Online-Besprechungen.\n□ In einer halben Stunde funktioniert alles wieder.\n● Sicher?\n□ Ganz bestimmt.\n● Na, dann hoffen wir mal."
+    },
+    {
+      "code": "4.30",
+      "label": "Aufgabe 3a",
+      "text": "● Guten Tag. Wir haben eine Reservierung für die Firma Digipak.\n○ Wie sind Ihre Namen?\n● Bülent Keser und Alex Zorn.\n○ Ich habe hier ein Doppelzimmer für drei Nächte ohne Frühstück, ist das richtig?\n● Nein, zwei Einzelzimmer mit Frühstück.\n○ Oh, einen Moment bitte. Kein Problem. Wir haben zwei Zimmer für Sie. Unterschreiben Sie bitte noch das Formular."
+    },
+    {
+      "code": "4.35",
+      "label": "Aufgabe 7a und b",
+      "text": "Radio Leipzig: Arbeitswelt Zahra Nuri\n● Guten Tag liebe Zuhörerinnen und Zuhörer, schön, dass Sie wieder dabei sind. Unser Thema heute ist die Arbeit im Hotel. Ich begrüße im Studio Zahra Nuri und Paul Throm vom Hotel Radimon in Leipzig. Frau Nuri, Sie arbeiten seit zwei Jahren im Hotel Radimon. Wie gefällt Ihnen Ihre Arbeit?\n○ Sie ist anstrengend, aber sie macht viel Spaß. Ich habe Kontakt zu vielen Menschen und es ist nie langweilig.\n● Woher kommen die Gäste?\n○ Aus der ganzen Welt, aber die meisten kommen doch aus Europa.\n● Sprechen Sie mehrere Sprachen?\n○ Ja, das ist ganz wichtig für die Arbeit an der Rezeption. Ich spreche natürlich Deutsch, in der Schule habe ich Englisch gelernt. Und ich spreche auch Farsi, meine Muttersprache.\n● Wie haben Sie die Arbeitsstelle gefunden?\n○ Ich habe in Kabul Hotelkauffrau gelernt. In Deutschland habe ich mithilfe einer Freundin zuerst eine Stelle als Mitarbeiterin im Zimmerservice bekommen. Im Zimmerservice habe ich dann zwei Jahre gearbeitet. Ja, und dann habe ich die Anzeige vom Hotel Radimon im Internet gesehen. Ich habe das Job-Interview gemacht und ich habe die Stelle bekommen. Da war ich sehr glücklich und ich bin es heute noch."
+    },
+    {
+      "code": "4.36",
+      "label": "Paul Throm",
+      "text": "● Herr Throm, Sie sind Elektroniker von Beruf, ist das richtig?\n□ Ja, ich habe in Görlitz Elektroniker gelernt.\n● Sie leben jetzt in Leipzig. Arbeiten Sie da auch als Elektroniker?\n□ Na ja. Das ist ein Teil meiner Arbeit im Sachen. Ich arbeite in der Haustechnik. Da mache ich alles, was notwendig ist, damit die Hoteltechnik funktioniert.\n● Und was genau machen Sie da?\n□ Alles. Ich repariere Lampen, Türen, Fenster …\n● Wie gefällt Ihnen die Arbeit?\n□ Am Anfang war sie ganz schön kompliziert. Ich habe viel Neues lernen müssen. Die Arbeit macht mir Spaß und die Kollegen sind nett. Aber ich möchte später gerne Informatik studieren.\n● Haben Sie schon einen Studienplatz?\n□ Nein, aber ab September mache ich sechs Monate ein Praktikum bei einer Softwarefirma.\n● Herzlichen Glückwunsch! Wie haben Sie den Praktikumsplatz gefunden?\n□ Ich habe lange im Internet gesucht, aber ich habe nichts gefunden. Dann hatte ich Glück. Ein Freund von mir arbeitet bei Softel. Die Firma entwickelt Software für Hotels und Gaststätten und hat einen Praktikanten gesucht. Er hat mir das gesagt und ich habe sofort angerufen. Dann bin ich zum Job-Interview gefahren. Meine Erfahrungen im Hotel finden die Leute dort interessant. Seit vorgestern weiß ich: Ich habe den Praktikumsplatz. Danach sehe ich dann weiter. Vielleicht gehe ich auch an eine Duale Hochschule. Da kann ich dann gleichzeitig arbeiten und studieren.\n● Frau Nuri, Herr Throm, vielen Dank bis hierhin, wir sprechen nach der Musik weiter."
+    },
+    {
+      "code": "4.38",
+      "label": "Aufgabe 7d",
+      "text": "1 Ich will später Spanisch studieren.\n2 Magst du deinen Arbeitsplatz?\n3 Die Stelle macht Spaß.\n4 Mein Arbeitstag ist acht Stunden lang."
+    },
+    {
+      "code": "4.39",
+      "label": "Kapitel 14 Übungen",
+      "text": "Übung 1b\nDialog 1\n● Ist alles in Ordnung?\n○ Ja, das Essen hat gut geschmeckt. Danke!\n● Möchten Sie noch einen Nachtisch oder einen Kaffee?\n○ Nein danke, heute nicht. Zahlen, bitte.\n● Natürlich. Das macht 18 Euro 90, bitte."
+    },
+    {
+      "code": "4.40",
+      "label": "Dialog 2",
+      "text": "● Hallo Frau Meyer.\n○ Guten Tag Frau Reichenbach.\n● Frau Meyer, können Sie am Wochenende arbeiten?\n○ Dieses Wochenende? Das tut mir leid, da kann ich nicht. Meine Tochter Lisa hat Geburtstag und wir feiern.\n● Und wie ist es am Montagabend? Können Sie\n○ Montagabend? Ja, das geht. Ich hole Lisa um\n16 Uhr von der Kita ab. Um 18 Uhr kann ich hier sein.\n● Vielen Dank, Frau Meyer!"
+    },
+    {
+      "code": "4.41",
+      "label": "Dialog 3",
+      "text": "○ Guten Morgen, Nuri, Rezeption.\n● Guten Morgen, hier spricht Anke Schulz. Ich habe ein Problem.\n○ Was ist denn das Problem? Ist Ihr Zimmer zu laut?\n● Nein, ich kann nicht duschen. Das Wasser ist kalt.\n○ Oh, das tut mir leid. Ich rufe sofort den Haustechniker.\n● Und wann kommt er?\n○ Herr Throm ist in 15 Minuten bei Ihnen.\n● Gut, dann gehe ich zuerst frühstücken und dusche später."
+    },
+    {
+      "code": "4.42",
+      "label": "Übung 3a",
+      "text": "● Rezeption, Koukidis. Guten Morgen.\n○ Miriam Hertel, guten Morgen.\n● Guten Morgen Frau Hertel, wie kann ich Ihnen helfen?\n○ Ich habe ein Problem. Mein Zimmer ist sehr laut und ich kann nicht schlafen.\n● Sie haben Zimmer 218, richtig?\n○ Ja, Zimmer 218 ist zur Straße und sehr laut. Haben Sie ein anderes Zimmer?\n● Einen Moment, bitte, ich sehe nach … Ja, Zimmer 301 ist ab heute Mittag frei. Das Zimmer ist sehr ruhig.\n○ Das ist gut. Wann kann ich das Zimmer haben?\n● Kommen Sie bitte nach 13 Uhr zur Rezeption."
+    },
+    {
+      "code": "4.43",
+      "label": "Übung 3b",
+      "text": "1 Guten Tag, ich habe ein Zimmer reserviert.\n2 Ich möchte ein Doppelzimmer reservieren.\n3 Wie weit ist es vom Hotel zum Bahnhof?\n4 Ich komme mit dem Auto. Wo kann ich parken?"
+    },
+    {
+      "code": "4.46",
+      "label": "Richtig schreiben: Aussage- und",
+      "text": "Fragesätze Hallo Lea, ich habe gerade deine Nachricht gehört und möchte dir kurz antworten. PUNKT Wo fange ich an? FRAGEZEICHEN Mir geht es sehr gut in Lissabon. PUNKT Du fragst: Kannst du die Sprache schon gut? FRAGEZEICHEN Was heißt gut? FRAGEZEICHEN Ich kann einkaufen und ich kann ein wenig online Nachrichten lesen. PUNKT Aber ich lerne jeden Tag mehr. PUNKT Mein Studium macht mir Spaß. PUNKT Die Kurse sind auf Englisch. PUNKT Und wie geht es dir? FRAGEZEICHEN Viele Grüße Alex"
+    },
+    {
+      "code": "4.47",
+      "label": "Haltestelle G: Testtraining",
+      "text": "Aufgabe 1 Beispiel Hallo Herr Kallmeier, hier Brunner, Schillerapotheke. Wir haben Ihre Tabletten leider nicht bekommen, aber wir können Ihnen andere Tabletten bestellen, die sind genauso gut. Möchten Sie das? Bitte rufen Sie uns an, die\nNummer ist 740 56 83. Danke schön!"
+    },
+    {
+      "code": "4.48",
+      "label": "1 Guten Tag Frau Fauser. Sie haben ja morgen,",
+      "text": "Donnerstag, um 11 Uhr einen Termin. Die Ärztin ist leider krank und kann nicht arbeiten. Ich kann Ihnen nächste Woche, Dienstag, 9 Uhr, einen neuen Termin geben. Bitte rufen Sie uns an, danke!"
+    },
+    {
+      "code": "4.49",
+      "label": "2 Sehr geehrte Fahrgäste, Achtung, gleich",
+      "text": "fährt ein Zug durch. Er hält nicht in diesem Bahnhof. Bitte steigen Sie nicht ein! Die nächste U-Bahn der Linie 3 kommt um 18:10 Uhr. Wir wünschen Ihnen eine gute Fahrt!"
+    },
+    {
+      "code": "4.50",
+      "label": "3 Achtung, Achtung, eine wichtige Information",
+      "text": "für Fernando Giménez, gelandet mit dem Flug AES 1245 aus Madrid. Bitte kommen Sie sofort zu Ausgang 4, Ihre Tochter wartet dort auf Sie. Herr Giménez zu Ausgang 4, bitte!"
+    },
+    {
+      "code": "4.51",
+      "label": "4 Wir begrüßen die neu zugestiegenen",
+      "text": "Fahrgäste im ICE von Berlin nach Stuttgart. Unser nächster planmäßiger Halt ist Göttingen. Aufgrund technischer Probleme gibt es heute in unserem Restaurant leider nur Getränke. Wir wünschen Ihnen eine gute Fahrt."
+    }
+  ]
+}

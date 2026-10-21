@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": "a2-1-k01",
+  "course": "a2-1",
+  "section": "A2.1",
+  "chapter": 1,
+  "title": "Sind Sie neu hier?",
+  "source": {
+    "book": "Die neue Linie 1 A2.1",
+    "file": "Die_neue_Linie1_A2_1_TRANSKRIPT.pdf",
+    "kind": "publisher-transcript",
+    "language": "de-DE"
+  },
+  "tracks": [
+    {
+      "code": "1.02",
+      "label": "Kapitel 1: Sind Sie neu hier?",
+      "text": "Aufgabe 1b\nDialog 1\n● Morgen, Herr Kramarić.\n○ Guten Morgen, Frau Weber.\n● Herr Kramarić, das ist Herr Boyko. Er ist der neue Fahrer und fängt heute bei uns an. Erklären Sie ihm bitte die Arbeit. Und bringen Sie ihn dann ins Personalbüro.\n○ Ja, das mach ich gern, Frau Weber. Tschüss. Hallo. Entschuldigung, wie ist der Name?\n■ Ivan Boyko.\n○ Und ich bin Tim, Tim Kramarić. Unter Kollegen sagen wir hier „du“.\n■ Ah, das ist nett. Ich bin Ivan.\n○ Komm mit, Ivan, ich zeige dir die Firma."
+    },
+    {
+      "code": "1.03",
+      "label": "Dialog 2",
+      "text": "● Möchtest du noch Kaffee?\n○ Ja gern, danke.\n● Ah, da kommt Tim. Tim, wir sind draußen. Wir haben Besuch.\n■ Oh, hallo.\n● Kennt ihr euch?\n■ Noch nicht. Ich bin Tim.\n● Das ist Betty. Sie arbeitet mit mir zusammen.\n○ Hallo Tim. Freut mich. Endlich lerne ich dich kennen. Celia hat mir schon von dir erzählt.\n● Trinkst du auch einen Kaffee mit uns?\n■ Ja, gern."
+    },
+    {
+      "code": "1.04",
+      "label": "Dialog 3",
+      "text": "● Guten Morgen.\n○ Guten Morgen. Was kann ich für Sie tun?\n● Mein Name ist Casas. Es geht um mein Konto.\n○ Einen Moment bitte, Frau Casas. Das macht Frau Schmid. Ich hole sie.\n● Ja, danke.\n○ Frau Schmid, können Sie bitte zum Schalter kommen?\n■ Guten Tag, mein Name ist Lenka Schmid. Was kann ich für Sie tun?\n● Guten Tag Frau Schmid. Es geht um mein Konto."
+    },
+    {
+      "code": "1.05",
+      "label": "Aufgabe 2b",
+      "text": "Dialog 1\n● Erzähl mal was von dir, Ivan. Was hast du denn bisher schon gemacht?\n○ Wo fange ich an? Nach der Schule habe ich zuerst eine Ausbildung gemacht, eine Ausbildung als Techniker. Aber das hat mir nicht so gefallen, ich habe die Ausbildung nicht fertig gemacht. Dann hatte ich verschiedene Jobs und habe auch den Führerschein gemacht: Ich habe dann viele Jahre auf Baustellen gearbeitet und bin Lkws und andere Maschinen gefahren. Und du, Tim?\n● Ich habe ein Studium angefangen, aber ich habe nur ein Jahr lang studiert. Dann habe ich eine Arbeit gesucht und war zwei Jahre lang Lkw-Fahrer, wie du.\n○ Warst du hier in der Firma Fahrer, Tim?\n● Nein, ich bin erst vor zwei Jahren nach Düsseldorf gekommen. Meine Frau hat hier eine gute Stelle gefunden. Und wie bist du zu uns gekommen, Ivan?\n○ Ganz einfach. Meine Freundin wohnt schon lange hier in Düsseldorf. Vor kurzem haben wir geheiratet. Und jetzt bin ich hier. Gefällt es dir hier?"
+    },
+    {
+      "code": "1.06",
+      "label": "Dialog 2",
+      "text": "● Noch einen Kaffee für dich, Betty?\n○ Ja, gern! Danke. Wohnst du schon lange hier, Celia?\n● Ja, schon fünf Jahre. Vorher habe ich in Greifswald gelebt.\n○ Warum bist du nach Düsseldorf gekommen?\n● In Greifswald hat es nur wenig Jobs gegeben, ich war kurz arbeitslos. Und dann habe ich hier eine Stelle gefunden und zum Glück auch gleich eine Wohnung. Da bin ich umgezogen.\n○ Und wie gefällt dir die Arbeit?\n● Es geht so. Aber ich kann flexibel arbeiten, und das ist gut. Unsere Kleine ist ja noch in der Kita. Was hast du denn so gemacht, Betty?\n○ Ich habe eine Zeit lang studiert und auch im Kino gearbeitet.\n● Dann hast du ja viele Filme gesehen?\n○ Leider nein. Ich habe die Tickets kontrolliert und sauber gemacht. Später habe ich ein Praktikum in einem Altenheim gemacht. Aber das hat mir nicht so gut gefallen.\n● Studierst du eigentlich noch?\n○ Nein, nicht mehr. Ich bin froh, dass ich jetzt hier einen Job gefunden habe."
+    },
+    {
+      "code": "1.08",
+      "label": "Aufgabe 6e",
+      "text": "Können Sie mir bitte helfen? Kannst du mir helfen? Kann ich bezahlen? Kannst du bitte das Fenster schließen?"
+    },
+    {
+      "code": "1.09",
+      "label": "Aufgabe 7a und b",
+      "text": "Dialog 1\n○ Waren Sie heute schon im Personalbüro, Herr Boyko?\n● Nein. Gibt es ein Problem?\n○ Nein, kein Problem. Es fehlt nur noch eine Unterschrift auf einem Formular.\n● Oje, das habe ich wohl vergessen. Dann gehe ich gleich ins Personalbüro und unterschreibe.\n○ Übrigens, haben Sie schon den Schlüssel für den Mitarbeiterraum bekommen?\n● Ja, der Hausmeister hat mir den Schlüssel gegeben. Da habe ich auch ein Formular ausgefüllt."
+    },
+    {
+      "code": "1.10",
+      "label": "Dialog 2",
+      "text": "● Hallo Tim. Da sind die Dokumente von gestern, von der Firma Kowald. Ich bin gestern erst spät zurückgekommen.\n○ Was war los? Hattest du ein Problem mit dem Lkw? Oder hattest du auf der Straße Probleme? War zu viel Verkehr?\n● Nein, nein, es ist alles gut. Aber ich bin nicht direkt zur Firma Kowald gefahren. Ich habe zuerst noch Waren zur Firma Jais gebracht. Das hat lange gedauert.\n○ Ja, stimmt. Da war auch ein Auftrag für die Firma Jais. Das habe ich ganz vergessen."
+    },
+    {
+      "code": "1.11",
+      "label": "Dialog 3",
+      "text": "● Guten Appetit!\n○ Danke, ebenso! Wie gefällt es dir bei uns?\n● Gut, es ist alles o.k.\n○ Das Essen in der Kantine auch?\n● Ich weiß nicht, ich bin heute zum ersten Mal hier.\n○ Isst du nicht immer zu Mittag?\n● Doch, aber meistens esse ich im Lkw. Und gestern bin ich schnell in ein Autobahn- Restaurant gegangen. Aber das dauert lang und ist auch teuer.\n○ Aha, deshalb habe ich dich hier noch nie gesehen. Übrigens, wann feierst du Einstand?\n● Einstand feiern? Was ist denn das?"
+    },
+    {
+      "code": "1.12",
+      "label": "Kapitel 1 Übungen",
+      "text": "Übung 1b\n1\n● Hallo! Sind Sie neu hier?\n○ Ja, ich habe gestern angefangen. Mein Name ist Lenka Schmid.\n● Freut mich. Ich heiße Mara Fischer."
+    },
+    {
+      "code": "1.13",
+      "label": "2",
+      "text": "● Hallo Mario. Kennst du unsere neue Kollegin? Das ist Eva, Eva Kowal.\n○ Hallo Eva, ich bin Mario.\n■ Freut mich. Was machst du hier in der Firma, Mario?\n○ Ich arbeite in der Werkstatt."
+    },
+    {
+      "code": "1.14",
+      "label": "3",
+      "text": "● Guten Tag. Ich heiße Felix Meißner.\n○ Ich bin Yvonne Ringer. Aber in unserem Kurs sagen wir alle „du“. Ist das o.k.?\n● Ja klar, Yvonne. Ich bin Felix."
+    },
+    {
+      "code": "1.15",
+      "label": "Übung 1c",
+      "text": "● Leandro, ich möchte dir unsere neue Kollegin vorstellen. Das ist Hanna Palmer.\n○ Freut mich, Frau Palmer. Ich heiße Leandro Koller. Wie gefällt es Ihnen hier?\n■ Sehr gut, danke. Was machen Sie?\n○ Ich bin der Haustechniker. Und Sie?\n■ Ich bin die Assistentin von Frau Aschauer im Personalbüro.\n● Oh, mein Telefon. Ich muss zurück ins Büro. Bis später."
+    },
+    {
+      "code": "1.16",
+      "label": "Übung 3a",
+      "text": "Dialog 1\n● Hallo Celia. Ich mache Mittagspause. Kommst du mit zum Bäcker?\n○ Nein, heute nicht, Betty.\n● Hast du keinen Hunger?\n○ Doch, schon. Aber ich esse heute einen Salat.\n● Ach so. Dann bis gleich.\n○ Kannst du mir bitte ein Stück Kuchen mitbringen? Ich habe bestimmt später …"
+    },
+    {
+      "code": "1.17",
+      "label": "Dialog 2",
+      "text": "● So, da bin ich wieder. Hier ist dein Kuchen, Celia.\n○ Der sieht lecker aus. Wie viel hat er gekostet?\n● Zwei Euro 70.\n○ Moment, hier. Danke.\n● Gern. Tut mir leid, dass ich so lange weg war. Es waren so viele Leute in der Bäckerei.\n○ Ach ja, klar. Morgen ist die Bäckerei geschlossen. Es ist Feiertag und alle kaufen heute noch ein."
+    },
+    {
+      "code": "1.18",
+      "label": "Dialog 3",
+      "text": "● Was machst du morgen?\n○ Ich weiß es noch nicht genau. Ich will lange schlafen. Das ist sicher.\n● Du hast es gut. Aber ich muss früh aufstehen.\n○ Aber morgen musst du doch nicht arbeiten.\n● Nein, das nicht. Aber ich fahre zu einer Freundin nach Hamburg. Sie hat mich zum Geburtstag eingeladen. Ich habe sie schon lange nicht mehr gesehen. Und du weißt ja, wie das ist …"
+    },
+    {
+      "code": "1.19",
+      "label": "Dialog 4",
+      "text": "○ Wie war dein Besuch in Hamburg?\n● Ach, schön, aber viel zu kurz. Und was machst du am Sonntag?\n○ Tim und ich machen am Nachmittag einen Spaziergang. Am Abend gehe ich ins Kino.\n● Kommt Tim mit ins Kino?\n○ Nein.\n● Geht er nicht gern ins Kino?\n○ Doch, aber er trifft ein paar Freunde. Er hat den Film schon gesehen. Möchtest du mitkommen? Der Film ist für dich bestimmt auch …"
+    },
+    {
+      "code": "1.21",
+      "label": "Übung 6d",
+      "text": "Wann rufst du mich an? Was ist los? Warum kommst du nicht mit?"
+    },
+    {
+      "code": "1.22",
+      "label": "Übung 8a",
+      "text": "● Hey, hallo Ines!\n○ Hi Jan. Wie geht’s? Ich habe gehört, du bist umgezogen. Wo wohnst du jetzt?\n● In der Elisenstraße. Maia und ich haben dort eine Wohnung gefunden. Ziemlich klein, aber schön und mit Balkon.\n○ Hast du nette Nachbarn?\n● Das weiß ich noch nicht. Ich habe erst einen Mann im Erdgeschoss kennengelernt. Wir sind im zweiten Stock.\n○ Wie viele Wohnungen gibt es in eurem Stock?\n● Bei uns im zweiten Stock sind noch drei andere Wohnungen. Maia und ich möchten unsere Nachbarn gern kennenlernen. Wie machen wir das am besten? Was hast du gemacht, Ines?\n○ Ich bin zu den Nachbarn gegangen und habe mich vorgestellt. Und die Frau direkt gegenüber habe ich zum Kaffee eingeladen. Sie hat einen Kuchen mitgebracht. Das war nett, wir haben viel geredet.\n● Ich glaube, das machen wir auch. Maia findet das bestimmt auch gut.\n○ Bei uns gibt es im Sommer auch immer ein kleines Fest draußen im Hof. Ein Nachbar grillt, andere bringen Getränke und Kuchen. Das ist immer schön, da kann man mit allen reden.\n● Das mache ich nicht so gern, die Nachbarn müssen nicht alles wissen.\n○ Du musst auch nicht so viel erzählen. Aber du willst doch die Leute besser kennenlernen.\n● Ja, ja, da hast du recht. Wir machen das so und …"
+    },
+    {
+      "code": "1.23",
+      "label": "Übung 8b",
+      "text": "Nachricht 1 Hier ist Lilli Zeller aus der Nebenwohnung. Liebe Nachbarn, danke für die Einladung. Das ist sehr nett von Ihnen und ich möchte gern kommen. Es gibt nur ein kleines Problem. Ich arbeite am Samstag immer bis vier und komme erst gegen halb fünf nach Hause. Vielleicht sind Sie dann noch da. Ich hoffe, es klappt am Samstag."
+    },
+    {
+      "code": "1.24",
+      "label": "Nachricht 2",
+      "text": "Hallo, hier ist Branco Simić. Meine Frau und ich sind am Samstag leider nicht da, wir besuchen unseren Sohn und seine Familie. Aber wir möchten Sie gern kennenlernen. Haben Sie am Sonntag Zeit? Am Abend, so um sechs? Dann kommen Sie zu uns. Geben Sie uns doch kurz Bescheid: 0891/98675423. Hoffentlich bis Sonntag."
+    },
+    {
+      "code": "1.25",
+      "label": "Nachricht 3",
+      "text": "Danke für die Einladung, ich komme gern. Ich habe nur eine Frage: Ich habe zwei kleine Kinder und einen Hund. Können wir alle zusammen kommen? Die Kinder kann ich nicht allein lassen. Wenn der Hund ein Problem ist, rufen Sie mich doch bitte zurück. Wir sehen uns aber vielleicht auch mal im Treppenhaus. Bis dann, Xenia Holzer."
+    },
+    {
+      "code": "1.26",
+      "label": "Mediation und Sprachvergleich",
+      "text": "● Für alle, die jetzt langsam müde werden: Wir sind gleich fertig. Zum Schluss noch eine wichtige Information für alle: Im Sommer gibt es ein Fest, ein großes Sommerfest. Wir feiern\n30 Jahre Firma Köhne und Co. In der nächsten Woche gibt es genaue Informationen.\n○ Wann ist denn das Fest? Gibt es schon ein Datum?\n● Ja, das Sommerfest ist am Freitag, dem 9. Juli. Das Fest beginnt am Nachmittag um 16:00 Uhr.\n■ Und wo ist das Fest? Gibt es schon einen Ort?\n● Das Fest ist im Seepark, im Restaurant Eden. Da kann man sehr gut essen und trinken. Wichtig: Man muss sich anmelden, die Firma muss das Fest planen. Bis zum 18. Juni muss man sich anmelden.\n□ Bis wann muss man sich anmelden? Das habe ich nicht verstanden.\n● Bis zum 18. Juni. Die Anmeldung ist im Personalbüro bei Frau Aschauer. Und noch etwas: Auch die Partnerinnen und Partner sind eingeladen. Nächste Woche gibt es genaue Informationen. Sie bekommen alle noch eine E-Mail …"
+    }
+  ]
+}

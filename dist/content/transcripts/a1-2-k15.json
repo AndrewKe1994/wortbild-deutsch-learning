@@ -97,5 +97,13 @@
       "label": "Übung 6a",
       "text": "● Fernanda, wie lernst du eigentlich Deutsch? Hast du Tipps für mich?\n○ Ich übe mit Lern-Apps und ich sehe Videos an. Das hilft mir sehr. Ich höre die Texte und spreche sie laut nach. Und ich höre deutsche Lieder und singe mit. Ich habe viele Liedtexte auswendig gelernt. Und du, Ali?\n● Ich muss alles sehen. Neue Wörter schreibe ich immer auf. So kann ich sie gut lernen. Ich mache zu Hause gerne Lernplakate. Die sind bei mir an der Wand. Dann sehe ich sie oft und lerne so. Probier das auch mal aus, es funktioniert wirklich gut! Und bei der Arbeit spreche ich viel Deutsch. Meine Kollegen schreiben mir jetzt auch immer die E-Mails auf Deutsch und nicht mehr auf Englisch. Und ich verstehe schon ziemlich viel.\n○ Na, perfekt! Du, Ali, müssen wir überhaupt noch in den Deutschkurs gehen?\n● Also ich finde schon – wir müssen noch viel lernen. Und unsere Lehrerin ist so nett.\n○ Stimmt!"
     }
+  ],
+  "speakingQuests": [
+    {
+      "track": "4.52",
+      "text": "Hast du die selbst gemacht?",
+      "zh": "是你自己做的吗？",
+      "en": "Did you make it yourself?"
+    }
   ]
 }

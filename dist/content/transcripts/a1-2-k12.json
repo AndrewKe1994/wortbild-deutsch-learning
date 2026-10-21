@@ -82,5 +82,13 @@
       "label": "Haltestelle F",
       "text": "Aufgabe 1a\n● Ich habe ein Ticket reserviert auf den Namen Bahrinipour.\n○ Wie war der Name, bitte?\n● Bahrinipour.\n○ Buchstabieren Sie bitte.\n● Bwie Berlin, A wie Aachen, H wie Hamburg, R wie Rostock, I wie Ingelheim, N wie Nürnberg, I wie Ingelheim, P wie Potsdam, O wie Offenbach, U wie Unna, R wie Rostock.\n○ Bahrinipour.\n● Ja, richtig. Brauchen Sie auch den Vornamen?\n○ Ja, gerne.\n● Ich buchstabiere: Nariman. N wie Nürnberg, A wie Aachen, R wie Rostock, I wie Ingelheim, M wie München, A wie Aachen, N wie Nürnberg.\n○ Danke. Hier ist Ihr Ticket.\n● Vielen Dank."
     }
+  ],
+  "speakingQuests": [
+    {
+      "track": "3.69",
+      "text": "Ja, das passt gut! Kommst du mit dem Zug oder mit dem Bus?",
+      "zh": "对，这样很合适！你坐火车来还是坐公交车来？",
+      "en": "Yes, that's a good fit! Are you coming by train or bus?"
+    }
   ]
 }

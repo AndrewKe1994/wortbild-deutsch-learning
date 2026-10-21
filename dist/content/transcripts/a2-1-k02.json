@@ -62,5 +62,13 @@
       "label": "Haltestelle A: Testtraining",
       "text": "Aufgabe 1 Sie hören fünf Ansagen am Telefon. Zu jedem\nText gibt es eine Aufgabe. Ergänzen Sie die Telefonnotizen. Hören Sie jeden Text zweimal. Beispiel Hallo Frau Novak, Lorenz hier, aus dem Supermarkt. Es ist jetzt Freitag, 11 Uhr, hoffentlich hören Sie die Nachricht bald. Drei Leute sind krank, und morgen ist Samstag, da haben wir immer ganz viele Kunden! Können Sie vielleicht morgen ab 10 Uhr arbeiten? Bitte rufen Sie schnell zurück, danke!\nNummer 1 Hallo, hier ist Nils. Du kommst ja morgen zum Essen, ich freue mich schon sehr! Also, es gibt Suppe und dann Spaghetti, aber ich habe keine Idee für einen Nachtisch. Kannst du vielleicht einen Nachtisch machen? Du kannst das doch so gut! Das wäre super!\nNummer 2 Hallo Herr Bauer, Fendt hier, Ihre Vermieterin. Sie brauchen ja noch den Wohnungsschlüssel. Könnten Sie den bei mir im Büro abholen, vielleicht am Mittwoch um 12 Uhr? Ah nein, ich sehe gerade, da geht es nicht. Dann am Donnerstag um 12? Bitte rufen Sie zurück, danke!\nNummer 3 Schönen guten Tag, hier ist die Praxis Dr. Neubert. Frau Doktor Neubert ist leider krank, wir müssen Ihren Termin morgen um 16 Uhr absagen. Bitte rufen Sie uns an, dann machen wir einen neuen Termin. Die Nummer ist die 98 34 89 78. Danke!\nNummer 4 Hallo, mein Name ist Kaulbach, meine Telefonnummer ist die 74 53 21. Ich rufe wegen Ihrer Anzeige an. Es geht um die Möbel. Kann ich sie morgen ansehen? Mich interessiert das Bett, und ich hätte auch gerne den Tisch, aber nur den Tisch ohne die Stühle, Stühle habe ich schon. Bitte rufen Sie mich zurück.\nNummer 5 Hallo Frau Tosun, hier Maschke vom Reisebüro. Es geht um Ihren Flug nach Istanbul im Dezember. Wir haben jetzt sehr günstige Tickets, der Flug kostet normal 75 Euro, aber heute nur 55 Euro. Sollen wir das gleich für Sie buchen? Bitte rufen Sie uns schnell an, danke!"
     }
+  ],
+  "speakingQuests": [
+    {
+      "track": "1.27",
+      "text": "Alles gut. Machen wir doch gerne.",
+      "zh": "没关系，我们很乐意帮忙。",
+      "en": "No problem. We're happy to do it."
+    }
   ]
 }

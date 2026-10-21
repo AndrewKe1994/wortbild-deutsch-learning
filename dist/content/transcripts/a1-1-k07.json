@@ -87,5 +87,13 @@
       "label": "Richtig schreiben: o und ö",
       "text": "● Ich habe eine Tochter.\n○ Das ist schön. Ich habe zwei Töchter und einen Sohn.\n● Wo ist dein Sohn?\n○ Er ist schon hier.\n● Das Brot ist köstlich!"
     }
+  ],
+  "speakingQuests": [
+    {
+      "track": "2.52",
+      "text": "Ja, ich habe ein superschönes Foto von meinen Geschwistern. Hier auf dem Handy. Warte … Ach hier.",
+      "zh": "对，我有一张兄弟姐妹特别好看的照片，就在手机里。等等……啊，在这里。",
+      "en": "Yes, I have a really beautiful photo of my siblings here on my phone. Wait … Ah, here it is."
+    }
   ]
 }

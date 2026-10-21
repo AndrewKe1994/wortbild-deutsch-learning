@@ -92,5 +92,13 @@
       "label": "b",
       "text": "1 ● Entschuldigung. Wie spät ist es?\n○ Es ist Viertel nach zehn.\n2 ● Wo spielt ihr Fußball?\n○ Auf der Straße.\n3 ● Möchten Sie einen Stuhl?\n○ Nein, danke.\n4 ● Wie schreibt man die Stadt Stuttgart?\n○ Ich buchstabiere: S-T-U-T-T-G-A-R-T.\n5 ● Sprichst du Spanisch?\n○ Ja, und ich spreche auch Portugiesisch."
     }
+  ],
+  "speakingQuests": [
+    {
+      "track": "2.01",
+      "text": "Was machen wir denn heute?",
+      "zh": "我们今天做什么呢？",
+      "en": "What are we doing today?"
+    }
   ]
 }

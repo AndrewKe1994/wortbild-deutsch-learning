@@ -217,5 +217,13 @@
       "label": "2 Hi Annabel, ich bin es, Carmen. Ich hatte",
       "text": "gestern Geburtstag und ich möchte dich zum Frühstück einladen, am neunten Juni um 10 Uhr. Ich feiere im Café Sonneneck. Es gibt leckere Brötchen, Getränke, Müsli und Kuchen! Bis dann! Tschüss!"
     }
+  ],
+  "speakingQuests": [
+    {
+      "track": "3.26",
+      "text": "Herzlichen Glückwunsch, liebe Frau Bitok!",
+      "zh": "衷心祝贺您，亲爱的 Bitok 女士！",
+      "en": "Congratulations, dear Ms. Bitok!"
+    }
   ]
 }

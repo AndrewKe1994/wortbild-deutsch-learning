@@ -97,5 +97,13 @@
       "label": "Nummer 7 und 8",
       "text": "● Hallo Leo! Und, wie weit bist du mit deiner neuen Wohnung?\n○ Hallo Marina! Stimmt, du hast meine Wohnung ja noch nicht gesehen. Ja, es ist schon alles sehr schön! Und weißt du was? Ich finde, dass meine alten Stühle gut in die neue Küche passen.\n● Das klingt super, ich bin schon wirklich neugierig auf deine Wohnung!\n○ Du musst mich bald mal besuchen, dann können wir zusammen kochen und ich zeige dir alles.\n● Sehr gerne!\n○ Die Wohnung gefällt dir sicher! Eigentlich ist auch alles fertig, es fehlt nur noch ein Licht am Bett.\n● Ah ja. Und dein Arbeitszimmer? Kannst du schon wieder zu Hause arbeiten?\n○ Ja, ich habe einen ganz schönen neuen Tisch, den habe ich günstig gebraucht bekommen. Er ist sehr groß, da hat endlich alles Platz!\n● Ich besuch dich bald mal, ja?\n○ Gerne!"
     }
+  ],
+  "speakingQuests": [
+    {
+      "track": "3.49",
+      "text": "Sehr gut, danke. Artem, warst du schon mal auf einem Flohmarkt?",
+      "zh": "非常好，谢谢。Artem，你以前去过跳蚤市场吗？",
+      "en": "Very good, thanks. Artem, have you ever been to a flea market?"
+    }
   ]
 }

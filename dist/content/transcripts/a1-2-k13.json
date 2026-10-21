@@ -97,5 +97,13 @@
       "label": "b",
       "text": "jobben – das Hobby – die Kartoffel – das Schiff – treffen – toll – wollen – kommen – der Sommer – der Sonntag – beginnen – die Sonne – das Wasser – das Messer – der Sessel – das Bett – kaputt – das Wetter"
     }
+  ],
+  "speakingQuests": [
+    {
+      "track": "4.02",
+      "text": "Chef, Raluka ist krank.",
+      "zh": "老板，Raluka 生病了。",
+      "en": "Boss, Raluka is sick."
+    }
   ]
 }

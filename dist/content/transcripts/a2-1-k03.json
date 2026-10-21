@@ -62,5 +62,13 @@
       "label": "Übung 5b",
       "text": "● Hallo Emma!\n○ Hallo Simon, hast du am Donnerstagabend Zeit?\n● Donnerstagabend … einen Moment, bitte. Was willst du denn machen?\n○ Adrian und ich wollen ins Kino gehen. Kommst du mit?\n● Ins Kino? Wann denn?\n○ Um 19 Uhr.\n● Oh, da kann ich nicht. Ich muss am Donnerstag bis 20 Uhr arbeiten.\n○ Schade. Aber weißt du was? Der Film läuft auch um 21:30 Uhr.\n● Ja, da kann ich, aber das ist zu spät für mich. Was ist mit Freitag? Könnt ihr am Freitag nicht?\n○ Doch, für mich ist Freitag o.k. Ich frage mal Adrian.\n● Super! Rufst du mich gleich nochmal an?"
     }
+  ],
+  "speakingQuests": [
+    {
+      "track": "1.39",
+      "text": "Frau Bitok, wie gefällt Ihnen die neue Stelle?",
+      "zh": "Bitok 女士，您觉得这个新职位怎么样？",
+      "en": "Ms. Bitok, how do you like the new position?"
+    }
   ]
 }

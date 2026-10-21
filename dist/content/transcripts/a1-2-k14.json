@@ -117,5 +117,13 @@
       "label": "4 Wir begrüßen die neu zugestiegenen",
       "text": "Fahrgäste im ICE von Berlin nach Stuttgart. Unser nächster planmäßiger Halt ist Göttingen. Aufgrund technischer Probleme gibt es heute in unserem Restaurant leider nur Getränke. Wir wünschen Ihnen eine gute Fahrt."
     }
+  ],
+  "speakingQuests": [
+    {
+      "track": "4.25",
+      "text": "Wir haben eine Reservierung für die Firma Digipak.",
+      "zh": "我们以 Digipak 公司的名义预订了。",
+      "en": "We have a reservation under the name of the company Digipak."
+    }
   ]
 }

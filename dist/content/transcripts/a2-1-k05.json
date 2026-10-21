@@ -82,5 +82,13 @@
       "label": "Richtig schreiben: Umlaute",
       "text": "Die Lösung heißt: Mehr Fahrräder und Fahrradwege in die Städte! Viele Bürgerinnen und Bürger in den Städten möchten mehr Fahrradwege. So können wir täglich viel Öl sparen. Das ist schön und günstiger als Autofahren. Väter und Söhne können täglich mit ihren Fahrrädern fahren und Mütter und Töchter auch. Schüler und Schülerinnen kommen sicher zur Schule."
     }
+  ],
+  "speakingQuests": [
+    {
+      "track": "2.02",
+      "text": "Dann ist Taxifahrer auch kein Traumberuf mehr, oder?",
+      "zh": "那么开出租车也不再是理想职业了，对吧？",
+      "en": "Being a taxi driver isn't a dream job anymore either, is it?"
+    }
   ]
 }

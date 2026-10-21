@@ -67,5 +67,13 @@
       "label": "Kapitel 3 Übungen",
       "text": "Übung 2\n1\n● Sie gehen aus dem Haus. Was ist wichtig für Sie? Was ist immer dabei?\n○ Das Handy.\n● Was noch?\n○ Ähm, also, der Schlüssel und – was noch? – Das Geld.\n● Danke.\n2\n● Sie gehen aus dem Haus. Was ist wichtig für Sie? Was ist immer dabei?\n○ Die Tasche. Da ist alles drin.\n● Was ist immer in der Tasche?\n○ Taschentuch und Brille. Die Brille ist wichtig. Und noch viel mehr.\n● Danke.\n3\n● Du gehst zur Schule. Was ist wichtig für dich? Was ist immer dabei?\n○ Der Rucksack.\n● Was ist immer im Rucksack?\n○ Äh, der Laptop. Und die Flasche.\n● Danke."
     }
+  ],
+  "speakingQuests": [
+    {
+      "track": "1.62",
+      "text": "Oh, der Tisch ist schön. Und der Stuhl ist auch super.",
+      "zh": "哦，桌子很漂亮。椅子也很棒。",
+      "en": "Oh, the table is nice. And the chair is great too."
+    }
   ]
 }

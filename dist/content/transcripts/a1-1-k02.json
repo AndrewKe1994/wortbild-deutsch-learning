@@ -122,5 +122,13 @@
       "label": "b sieben – Türkei – zwei – mein – vier – sie –",
       "text": "spielen – ein – wie – nein – Griechisch – Auf Wiedersehen!"
     }
+  ],
+  "speakingQuests": [
+    {
+      "track": "1.31",
+      "text": "Wie ist deine E-Mail-Adresse?",
+      "zh": "你的电子邮箱地址是什么？",
+      "en": "What is your email address?"
+    }
   ]
 }

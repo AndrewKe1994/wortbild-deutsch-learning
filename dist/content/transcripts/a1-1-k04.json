@@ -87,5 +87,13 @@
       "label": "b",
       "text": "1 Wie geht es Ihnen?\n2 Arbeitet ihr morgen?\n3 Möchten Sie Tee?\n4 Wir möchten lieber Saft.\n5 Die Brezeln sind sehr gut.\n6 Zehn Äpfel."
     }
+  ],
+  "speakingQuests": [
+    {
+      "track": "1.78",
+      "text": "Entschuldigung, ist hier noch frei?",
+      "zh": "不好意思，这里有人坐吗？",
+      "en": "Excuse me, is this seat taken?"
+    }
   ]
 }

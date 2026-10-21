@@ -97,5 +97,13 @@
       "label": "Haltestelle H",
       "text": "Station 2\n● Selina, hast du einen Moment Zeit?\n○ Ja, klar. Was ist denn?\n● Ich habe gestern Brot und Käse gekauft. Und jetzt ist nichts mehr da.\n○ Entschuldige, bitte. Ich hatte so einen Hunger.\n● Kannst du nicht einkaufen gehen, wenn du alles isst?\n○ Es war so stressig in der Uni, deshalb war ich nicht im Supermarkt.\n● Na gut. Wann willst du heute einkaufen? Soll ich vielleicht etwas holen?\n○ Nein, danke, ich mach das schon. Ich muss noch eine halbe Stunde lernen. Dann gehe"
     }
+  ],
+  "speakingQuests": [
+    {
+      "track": "4.47",
+      "text": "Hallo Anna, schön, dass du da bist!",
+      "zh": "嗨，Anna，很高兴你来了！",
+      "en": "Hello Anna, it's great that you're here!"
+    }
   ]
 }

@@ -67,5 +67,13 @@
       "label": "Übung 5a",
       "text": "● Guten Tag. Bin ich hier richtig im Fundbüro?\n○ Ja. Was kann ich für Sie tun? Haben Sie etwas gefunden oder verloren?\n● Ich habe meinen Autoschlüssel verloren. Zum Glück habe ich einen zweiten und konnte hierherfahren.\n○ Erst einmal: Seit wann vermissen Sie den Autoschlüssel?\n● Seit gestern Nacht.\n○ Und wo haben Sie Ihren Autoschlüssel verloren?\n● Ich habe keine Ahnung. Vielleicht am Hähnchengrill in der Gustavstraße. Da habe ich schon gefragt, aber niemand hat ihn gefunden.\n○ Autoschlüssel haben wir ein paar hier. Mal sehen. Vielleicht ist Ihrer dabei. Wie sieht Ihr Autoschlüssel denn aus?\n● Ganz normal. Er ist in einer kleinen Tasche aus Leder.\n○ Welche Farbe?\n● Hellrot.\n○ Ist noch etwas in der Tasche?\n● Nichts Besonderes. Nur ein paar Münzen und ein 10-Euro-Schein. Und der Autoschlüssel gehört zu meinem VW. Da ist das VW-Zeichen drauf.\n○ Augenblick mal. … Ihren Autoschlüssel haben wir leider nicht hier.\n● Niemand hat ihn abgegeben? So ein Pech.\n○ Tut mir leid. Vielleicht kommt er ja noch rein. Können wir Sie anrufen?\n● Ja. Ich gebe Ihnen mal meine Nummer: 0163 …"
     }
+  ],
+  "speakingQuests": [
+    {
+      "track": "4.34",
+      "text": "Gut. Dann brauche ich hier nur noch Ihre Unterschrift.",
+      "zh": "好的。现在只需要您在这里签字。",
+      "en": "Good. Then I just need your signature here."
+    }
   ]
 }

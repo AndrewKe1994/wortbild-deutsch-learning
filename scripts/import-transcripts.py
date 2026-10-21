@@ -18,6 +18,8 @@ import pdfplumber
 ROOT = Path(__file__).resolve().parents[1]
 CONTENT = ROOT / "dist" / "content"
 TRANSCRIPTS = CONTENT / "transcripts"
+QUESTS_FILE = ROOT / "scripts" / "speaking-quests.json"
+QUESTS = json.loads(QUESTS_FILE.read_text(encoding="utf-8")) if QUESTS_FILE.exists() else {}
 
 
 @dataclass(frozen=True)
@@ -140,6 +142,8 @@ def chapters_for(source: Source) -> list[dict]:
             },
             "tracks": chapter["tracks"],
         }
+        if unit_id in QUESTS:
+            payload["speakingQuests"] = [QUESTS[unit_id]]
         target = TRANSCRIPTS / f"{unit_id}.json"
         target.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
         result.append({

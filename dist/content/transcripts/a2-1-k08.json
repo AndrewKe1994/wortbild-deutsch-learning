@@ -97,5 +97,13 @@
       "label": "Haltestelle D",
       "text": "Aufgabe 2b\n● So, was darf es für Sie sein?\n○ Ich hätte gerne eine Kartoffelsuppe.\n● Mit Speck oder vegetarisch?\n○ Vegetarisch, bitte.\n● Möchten Sie auch eine Hauptspeise?\n○ Ja, was ist Matjesfilet?\n● Das ist Fisch, Hering. Schmeckt sehr gut.\n○ O.k., ich probiere das. Und ein Mineralwasser, bitte.\n● Und für Sie?\n■ Ich hätte gerne die Frikadellen mit Kartoffelsalat.\n● Und was möchten Sie trinken?\n■ Ein Bier bitte."
     }
+  ],
+  "speakingQuests": [
+    {
+      "track": "2.55",
+      "text": "Hi, wie geht es dir, mein lieber Cousin?",
+      "zh": "嗨，我亲爱的表亲，你好吗？",
+      "en": "Hi, how are you, my dear cousin?"
+    }
   ]
 }

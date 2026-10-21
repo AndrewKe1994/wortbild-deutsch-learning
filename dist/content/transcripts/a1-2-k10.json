@@ -77,5 +77,13 @@
       "label": "5 Hi Maxim, hier Renate. Ich habe heute das",
       "text": "Auto und hole dich ab, dann sind wir um acht im Kino, okay? Das Konzert gestern war toll! Wir sind auch noch in eine Kneipe gegangen, es war so lustig! Heute Abend erzähle ich dir alles."
     }
+  ],
+  "speakingQuests": [
+    {
+      "track": "3.11",
+      "text": "Möchtest du auch ein Bonbon?",
+      "zh": "你也想吃一颗糖吗？",
+      "en": "Would you like a sweet too?"
+    }
   ]
 }

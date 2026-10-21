@@ -1,0 +1,194 @@
+{
+  "a1-1-k01": {
+    "track": "1.02",
+    "text": "Guten Tag, ich heiße Rafael Díaz. Ich bin in Quito, Ecuador.",
+    "zh": "您好，我叫 Rafael Díaz。我在厄瓜多尔的基多。",
+    "en": "Hello, my name is Rafael Díaz. I'm in Quito, Ecuador."
+  },
+  "a1-1-k02": {
+    "track": "1.31",
+    "text": "Wie ist deine E-Mail-Adresse?",
+    "zh": "你的电子邮箱地址是什么？",
+    "en": "What is your email address?"
+  },
+  "a1-1-k03": {
+    "track": "1.62",
+    "text": "Oh, der Tisch ist schön. Und der Stuhl ist auch super.",
+    "zh": "哦，桌子很漂亮。椅子也很棒。",
+    "en": "Oh, the table is nice. And the chair is great too."
+  },
+  "a1-1-k04": {
+    "track": "1.78",
+    "text": "Entschuldigung, ist hier noch frei?",
+    "zh": "不好意思，这里有人坐吗？",
+    "en": "Excuse me, is this seat taken?"
+  },
+  "a1-1-k05": {
+    "track": "2.01",
+    "text": "Was machen wir denn heute?",
+    "zh": "我们今天做什么呢？",
+    "en": "What are we doing today?"
+  },
+  "a1-1-k06": {
+    "track": "2.21",
+    "text": "Tim, bist du noch auf dem Markt?",
+    "zh": "Tim，你还在市场吗？",
+    "en": "Tim, are you still in the market?"
+  },
+  "a1-1-k07": {
+    "track": "2.52",
+    "text": "Ja, ich habe ein superschönes Foto von meinen Geschwistern. Hier auf dem Handy. Warte … Ach hier.",
+    "zh": "对，我有一张兄弟姐妹特别好看的照片，就在手机里。等等……啊，在这里。",
+    "en": "Yes, I have a really beautiful photo of my siblings here on my phone. Wait … Ah, here it is."
+  },
+  "a1-1-k08": {
+    "track": "2.69",
+    "text": "Kommt rein. Das ist meine Mama. Und das ist mein Papa.",
+    "zh": "进来，这是我妈妈。这是我爸爸。",
+    "en": "Come in. This is my mom. And this is my dad."
+  },
+  "a1-2-k09": {
+    "track": "3.03",
+    "text": "Hallo Kai, was machst du hier?",
+    "zh": "你好，Kai，你在这里做什么？",
+    "en": "Hello Kai, what are you doing here?"
+  },
+  "a1-2-k10": {
+    "track": "3.11",
+    "text": "Möchtest du auch ein Bonbon?",
+    "zh": "你也想吃一颗糖吗？",
+    "en": "Would you like a sweet too?"
+  },
+  "a1-2-k11": {
+    "track": "3.26",
+    "text": "Herzlichen Glückwunsch, liebe Frau Bitok!",
+    "zh": "衷心祝贺您，亲爱的 Bitok 女士！",
+    "en": "Congratulations, dear Ms. Bitok!"
+  },
+  "a1-2-k12": {
+    "track": "3.69",
+    "text": "Ja, das passt gut! Kommst du mit dem Zug oder mit dem Bus?",
+    "zh": "对，这样很合适！你坐火车来还是坐公交车来？",
+    "en": "Yes, that's a good fit! Are you coming by train or bus?"
+  },
+  "a1-2-k13": {
+    "track": "4.02",
+    "text": "Chef, Raluka ist krank.",
+    "zh": "老板，Raluka 生病了。",
+    "en": "Boss, Raluka is sick."
+  },
+  "a1-2-k14": {
+    "track": "4.25",
+    "text": "Wir haben eine Reservierung für die Firma Digipak.",
+    "zh": "我们以 Digipak 公司的名义预订了。",
+    "en": "We have a reservation under the name of the company Digipak."
+  },
+  "a1-2-k15": {
+    "track": "4.52",
+    "text": "Hast du die selbst gemacht?",
+    "zh": "是你自己做的吗？",
+    "en": "Did you make it yourself?"
+  },
+  "a1-2-k16": {
+    "track": "4.73",
+    "text": "Oh, der Markt ist so schön dieses Jahr.",
+    "zh": "哦，今年的市场真漂亮。",
+    "en": "Oh, the market is so beautiful this year."
+  },
+  "a2-1-k01": {
+    "track": "1.02",
+    "text": "Und ich bin Tim, Tim Kramarić. Unter Kollegen sagen wir hier „du“.",
+    "zh": "我是 Tim，Tim Kramarić。同事之间，我们都用非正式的“du”相称。",
+    "en": "And I'm Tim, Tim Kramarić. Among colleagues, we use the informal “du” here."
+  },
+  "a2-1-k02": {
+    "track": "1.27",
+    "text": "Alles gut. Machen wir doch gerne.",
+    "zh": "没关系，我们很乐意帮忙。",
+    "en": "No problem. We're happy to do it."
+  },
+  "a2-1-k03": {
+    "track": "1.39",
+    "text": "Frau Bitok, wie gefällt Ihnen die neue Stelle?",
+    "zh": "Bitok 女士，您觉得这个新职位怎么样？",
+    "en": "Ms. Bitok, how do you like the new position?"
+  },
+  "a2-1-k04": {
+    "track": "1.51",
+    "text": "Opa Carl feiert bald Geburtstag. Da brauche ich was zum Anziehen!",
+    "zh": "Carl 爷爷快过生日了。我得找件衣服穿！",
+    "en": "Grandpa Carl is celebrating his birthday soon. I need something to wear!"
+  },
+  "a2-1-k05": {
+    "track": "2.02",
+    "text": "Dann ist Taxifahrer auch kein Traumberuf mehr, oder?",
+    "zh": "那么开出租车也不再是理想职业了，对吧？",
+    "en": "Being a taxi driver isn't a dream job anymore either, is it?"
+  },
+  "a2-1-k06": {
+    "track": "2.20",
+    "text": "Schau mal, Schatz, mein Bruder hat ein neues Foto gepostet.",
+    "zh": "你看，亲爱的，我哥哥发了一张新照片。",
+    "en": "Look, honey, my brother posted a new photo."
+  },
+  "a2-1-k07": {
+    "track": "2.40",
+    "text": "Ja, mit Marmelade. Du, Papa, wir machen im September einen Schulausflug.",
+    "zh": "嗯，要抹果酱。对了，爸爸，我们九月份要参加一次学校郊游。",
+    "en": "Yes, with jam. Dad, we're going on a school trip in September."
+  },
+  "a2-1-k08": {
+    "track": "2.55",
+    "text": "Hi, wie geht es dir, mein lieber Cousin?",
+    "zh": "嗨，我亲爱的表亲，你好吗？",
+    "en": "Hi, how are you, my dear cousin?"
+  },
+  "a2-2-k09": {
+    "track": "3.02",
+    "text": "Am Donnerstag ist der Elternsprechtag von Jonas.",
+    "zh": "星期四是 Jonas 的家长面谈日。",
+    "en": "Jonas has his parent-teacher conference on Thursday."
+  },
+  "a2-2-k10": {
+    "track": "3.20",
+    "text": "Entschuldige bitte. Aber weißt du, nächste Woche ist die Prüfung und ich muss noch so viel lernen!",
+    "zh": "不好意思。可是你知道，下周就要考试了，我还有那么多东西要学！",
+    "en": "I'm sorry. But you know, the exam is next week and I still have so much to study!"
+  },
+  "a2-2-k11": {
+    "track": "3.42",
+    "text": "Welche zwei Geräte benutzen Sie denn am meisten? Ich nehme an, das Mobiltelefon ist dabei?",
+    "zh": "您最常使用哪两种设备？我猜手机肯定是其中之一吧？",
+    "en": "Which two devices do you use most? I assume the mobile phone is one of them."
+  },
+  "a2-2-k12": {
+    "track": "3.49",
+    "text": "Sehr gut, danke. Artem, warst du schon mal auf einem Flohmarkt?",
+    "zh": "非常好，谢谢。Artem，你以前去过跳蚤市场吗？",
+    "en": "Very good, thanks. Artem, have you ever been to a flea market?"
+  },
+  "a2-2-k13": {
+    "track": "4.02",
+    "text": "Hi Celia, wie war die Arbeit heute?",
+    "zh": "嗨，Celia，今天工作怎么样？",
+    "en": "Hi Celia, how was work today?"
+  },
+  "a2-2-k14": {
+    "track": "4.17",
+    "text": "Der Zug ist ganz schön voll heute.",
+    "zh": "今天火车里真够挤的。",
+    "en": "The train is pretty full today."
+  },
+  "a2-2-k15": {
+    "track": "4.34",
+    "text": "Gut. Dann brauche ich hier nur noch Ihre Unterschrift.",
+    "zh": "好的。现在只需要您在这里签字。",
+    "en": "Good. Then I just need your signature here."
+  },
+  "a2-2-k16": {
+    "track": "4.47",
+    "text": "Hallo Anna, schön, dass du da bist!",
+    "zh": "嗨，Anna，很高兴你来了！",
+    "en": "Hello Anna, it's great that you're here!"
+  }
+}

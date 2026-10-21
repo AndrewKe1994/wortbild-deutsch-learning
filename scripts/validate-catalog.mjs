@@ -5,6 +5,7 @@ import { fileURLToPath } from 'node:url';
 const url = new URL('../dist/content/catalog.json', import.meta.url);
 const catalog = JSON.parse(await readFile(url, 'utf8'));
 const distRoot = resolve(dirname(fileURLToPath(import.meta.url)), '../dist');
+const audioManifest = JSON.parse(await readFile(resolve(distRoot, 'audio/manifest.json'), 'utf8'));
 const seen = new Set();
 let chapterCount = 0, trackCount = 0;
 const fail = message => { throw new Error(`Invalid course catalog: ${message}`); };
@@ -34,6 +35,12 @@ for (const product of catalog.products) {
           if (!/^\d\.\d{2}$/.test(track.code) || !track.label || !track.text) fail(`${unit.id} has an invalid track`);
           if (codes.has(track.code)) fail(`${unit.id} has duplicate track ${track.code}`);
           codes.add(track.code);
+        }
+        if (!Array.isArray(pack.speakingQuests) || !pack.speakingQuests.length) fail(`${unit.id} has no speaking quest`);
+        for (const quest of pack.speakingQuests) {
+          if (!quest.track || !quest.text || !quest.zh || !quest.en) fail(`${unit.id} has an incomplete speaking quest`);
+          if (!codes.has(quest.track)) fail(`${unit.id} speaking quest references missing track ${quest.track}`);
+          if (!audioManifest[quest.text]) fail(`${unit.id} speaking quest has no bundled reference audio`);
         }
         chapterCount++;
         trackCount += pack.tracks.length;

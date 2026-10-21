@@ -137,5 +137,13 @@
       "label": "Aufgabe 2a",
       "text": "Mein Name ist Marietta Grassi. Ich bin 33 Jahre alt. Ich komme aus Italien. Jetzt wohne ich in Dresden. Ich spreche Italienisch, Englisch und ein bisschen Deutsch. Ich bin Schauspielerin von Beruf. Meine Hobbys sind Fahrrad fahren und tanzen."
     }
+  ],
+  "speakingQuests": [
+    {
+      "track": "2.21",
+      "text": "Tim, bist du noch auf dem Markt?",
+      "zh": "Tim，你还在市场吗？",
+      "en": "Tim, are you still in the market?"
+    }
   ]
 }

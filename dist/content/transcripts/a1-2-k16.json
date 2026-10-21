@@ -107,5 +107,13 @@
       "label": "Haltestelle H",
       "text": "Station 5\n● Praxis Dr. Hauff, guten Tag.\n○ Guten Tag, mein Name ist Moll, ich brauche heute einen Termin, bitte.\n● Das geht leider nicht. Aber am Freitagvormittag um 11 Uhr ist ein Termin frei.\n○ Aber ich habe Schmerzen. Mein Knie tut sehr weh.\n● Gut, dann kommen Sie heute um 16 Uhr. Aber Sie müssen dann warten.\n○ Ja, kein Problem.\n● Waren Sie schon einmal hier in der Praxis?\n○ Ja, vor zwei Monaten.\n● Gut. Dann bis später.\n○ Danke und auf Wiederhören."
     }
+  ],
+  "speakingQuests": [
+    {
+      "track": "4.73",
+      "text": "Oh, der Markt ist so schön dieses Jahr.",
+      "zh": "哦，今年的市场真漂亮。",
+      "en": "Oh, the market is so beautiful this year."
+    }
   ]
 }

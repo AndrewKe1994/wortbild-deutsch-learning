@@ -92,5 +92,13 @@
       "label": "b",
       "text": "v ielleicht – Flasche – herzlich – München – Schlafzimmer – Tisch – sechzig – sprechen – waschen – Italienisch – schreiben – richtig"
     }
+  ],
+  "speakingQuests": [
+    {
+      "track": "2.69",
+      "text": "Kommt rein. Das ist meine Mama. Und das ist mein Papa.",
+      "zh": "进来，这是我妈妈。这是我爸爸。",
+      "en": "Come in. This is my mom. And this is my dad."
+    }
   ]
 }

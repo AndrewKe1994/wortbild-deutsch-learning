@@ -82,5 +82,13 @@
       "label": "Nummer 3",
       "text": "Ein halber Tag Schule ist genug. Ich will nachmittags Freizeit haben und machen, was mir Spaß macht: Freundinnen besuchen, ins Kino gehen, Musik hören … Dafür bleibt aber viel zu wenig Zeit, wenn ich den ganzen Tag in der Schule bin. Ich will mir auch meine Zeit selbst einteilen. Wenn zum Beispiel im Sommer schönes Wetter ist, dann gehe ich nach der Schule gleich ins Schwimmbad und mache meine Hausaufgaben danach. Ich finde, dass die Ganztagsschule mehr Nachteile als Vorteile hat."
     }
+  ],
+  "speakingQuests": [
+    {
+      "track": "3.02",
+      "text": "Am Donnerstag ist der Elternsprechtag von Jonas.",
+      "zh": "星期四是 Jonas 的家长面谈日。",
+      "en": "Jonas has his parent-teacher conference on Thursday."
+    }
   ]
 }

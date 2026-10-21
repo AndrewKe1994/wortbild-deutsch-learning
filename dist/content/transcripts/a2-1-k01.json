@@ -127,5 +127,13 @@
       "label": "Mediation und Sprachvergleich",
       "text": "● Für alle, die jetzt langsam müde werden: Wir sind gleich fertig. Zum Schluss noch eine wichtige Information für alle: Im Sommer gibt es ein Fest, ein großes Sommerfest. Wir feiern\n30 Jahre Firma Köhne und Co. In der nächsten Woche gibt es genaue Informationen.\n○ Wann ist denn das Fest? Gibt es schon ein Datum?\n● Ja, das Sommerfest ist am Freitag, dem 9. Juli. Das Fest beginnt am Nachmittag um 16:00 Uhr.\n■ Und wo ist das Fest? Gibt es schon einen Ort?\n● Das Fest ist im Seepark, im Restaurant Eden. Da kann man sehr gut essen und trinken. Wichtig: Man muss sich anmelden, die Firma muss das Fest planen. Bis zum 18. Juni muss man sich anmelden.\n□ Bis wann muss man sich anmelden? Das habe ich nicht verstanden.\n● Bis zum 18. Juni. Die Anmeldung ist im Personalbüro bei Frau Aschauer. Und noch etwas: Auch die Partnerinnen und Partner sind eingeladen. Nächste Woche gibt es genaue Informationen. Sie bekommen alle noch eine E-Mail …"
     }
+  ],
+  "speakingQuests": [
+    {
+      "track": "1.02",
+      "text": "Und ich bin Tim, Tim Kramarić. Unter Kollegen sagen wir hier „du“.",
+      "zh": "我是 Tim，Tim Kramarić。同事之间，我们都用非正式的“du”相称。",
+      "en": "And I'm Tim, Tim Kramarić. Among colleagues, we use the informal “du” here."
+    }
   ]
 }

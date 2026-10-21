@@ -82,5 +82,13 @@
       "label": "Haltestelle G: Testtraining",
       "text": "Aufgabe 3b und c\n● Du, wir müssen zusammen das Fest organisieren.\n○ Stimmt. Was brauchen wir?\n● Ich habe schon eine kleine Liste gemacht. Zuerst brauchen wir einen Termin. Ich schlage vor, dass wir am Mittwoch vor den Ferien feiern.\n○ Mittwoch? Das finde ich nicht gut. Am Freitag feiern ist besser. Vor dem Wochenende sind die Leute entspannter.\n● Gut, einverstanden. Und wen laden wir ein?\n○ Ich finde, wir sollten alle Kinder, Eltern, Geschwister, alle Erzieherinnen und auch den Praktikanten und die Kindergartenleiterin einladen.\n● Ja, das finde ich auch.\n○ Und wie machen wir das mit dem Essen und den Getränken?\n● Wir könnten alle bitten, dass sie etwas mitbringen.\n○ Das ist ein guter Vorschlag, das schreibe ich gleich in die Einladung.\n● Wir brauchen auch noch ein paar Spiele.\n○ Wir fragen einfach den Praktikanten, der hat immer gute Ideen.\n● Super, so machen wir das. Was brauchen wir noch?\n○ Geschenke für die Erzieherinnen?\n● Ja, natürlich! Weißt du was, wir gehen morgen zusammen in die Stadt, da finden wir sicher etwas!\n○ Gerne! Super, dann haben wir alles, oder?\n● Ja. Ich freue mich schon. Das wird sicher ein tolles Fest!"
     }
+  ],
+  "speakingQuests": [
+    {
+      "track": "4.17",
+      "text": "Der Zug ist ganz schön voll heute.",
+      "zh": "今天火车里真够挤的。",
+      "en": "The train is pretty full today."
+    }
   ]
 }

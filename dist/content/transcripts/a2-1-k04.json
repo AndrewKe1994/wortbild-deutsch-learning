@@ -67,5 +67,13 @@
       "label": "Richtig schreiben: ei oder ie",
       "text": "1 Sie liebt weiße Kleidung.\n2 Bei meiner Hochzeit hat meine Freundin viel fotografiert.\n3 Sara zieht ihr schickes Winterkleid an.\n4 Michael findet, dass seine Stiefel sehr schön sind.\n5 Die grüne Hose kann er nicht bei der Feier anziehen.\n6 Es tut mir leid, dass sie am Dienstag nicht mitkommen kann."
     }
+  ],
+  "speakingQuests": [
+    {
+      "track": "1.51",
+      "text": "Opa Carl feiert bald Geburtstag. Da brauche ich was zum Anziehen!",
+      "zh": "Carl 爷爷快过生日了。我得找件衣服穿！",
+      "en": "Grandpa Carl is celebrating his birthday soon. I need something to wear!"
+    }
   ]
 }

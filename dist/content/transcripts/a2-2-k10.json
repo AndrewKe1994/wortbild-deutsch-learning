@@ -112,5 +112,13 @@
       "label": "5 Hallo Miriam, danke für die Rosen, die du",
       "text": "mir geschickt hast. Toll, dass du an meinen Geburtstag gedacht hast! Ach ja, und ich wollte dich auch noch bitten, zur Party ein paar Songs zum Tanzen mitzubringen. Den Rest habe ich schon organisiert. Jens bringt einen Salat mit und Rosa einen Nachtisch. Dann bis Samstag, ich freu mich schon!"
     }
+  ],
+  "speakingQuests": [
+    {
+      "track": "3.20",
+      "text": "Entschuldige bitte. Aber weißt du, nächste Woche ist die Prüfung und ich muss noch so viel lernen!",
+      "zh": "不好意思。可是你知道，下周就要考试了，我还有那么多东西要学！",
+      "en": "I'm sorry. But you know, the exam is next week and I still have so much to study!"
+    }
   ]
 }

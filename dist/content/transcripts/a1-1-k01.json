@@ -92,5 +92,13 @@
       "label": "Übung 8d",
       "text": "a\n● Wie ist deine Telefonnummer?\n○ Meine Nummer ist 06203 81654.\n● 06203 81654.\n○ Ja, richtig. b\n● Wie ist deine Telefonnummer?\n○ 01978 9032457.\n● 01978 9022457?\n○ Nein, 01978 9032457. c\n● Name?\n○ Ramil Agra.\n● Telefon?\n○ 030 7819632.\n● Danke. d Ruf mich bitte an. Meine Telefonnummer ist\n01123 485760."
     }
+  ],
+  "speakingQuests": [
+    {
+      "track": "1.02",
+      "text": "Guten Tag, ich heiße Rafael Díaz. Ich bin in Quito, Ecuador.",
+      "zh": "您好，我叫 Rafael Díaz。我在厄瓜多尔的基多。",
+      "en": "Hello, my name is Rafael Díaz. I'm in Quito, Ecuador."
+    }
   ]
 }

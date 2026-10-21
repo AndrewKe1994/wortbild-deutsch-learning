@@ -47,5 +47,13 @@
       "label": "Übung 6a und b",
       "text": "● Hallo Inga, wie geht’s? Wie war dein Tag heute?\n○ Hallo Attila. Ich liebe Sonntage! Am Sonntag geht’s mir immer gut. Da habe ich immer frei. Ich habe diese Woche von Montag bis Freitag gearbeitet und hatte auch am Samstag frei. Aber wir hatten richtig viel Stress im Laden. Gestern habe ich dann mit meiner Freundin eine Fahrradtour gemacht. Das Wetter war so schön. Und du?\n● Alles gut! Mein Job als Tanzlehrer ist einfach super! Ich hatte von Montag bis Freitag frei, und am Wochenende habe ich dann gearbeitet. Ich habe einen Kurs mit Kindern gemacht. Es waren zehn Kinder. Sie waren so fünf, sechs Jahre alt und echt süß! Jetzt bin ich total müde und bleibe zu Hause. Aber morgen habe ich erst am Nachmittag einen Termin und kann lange schlafen. Musst du morgen wieder früh aufstehen?\n○ Ja, wie immer um halb sieben. Der Laden öffnet um halb zehn. Komm doch mal wieder vorbei. Wir haben …"
     }
+  ],
+  "speakingQuests": [
+    {
+      "track": "3.03",
+      "text": "Hallo Kai, was machst du hier?",
+      "zh": "你好，Kai，你在这里做什么？",
+      "en": "Hello Kai, what are you doing here?"
+    }
   ]
 }

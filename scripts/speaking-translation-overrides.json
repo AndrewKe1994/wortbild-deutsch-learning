@@ -1,0 +1,54 @@
+{
+  "null eins zwei drei vier fünf sechs sieben acht neun zehn": {
+    "en": "zero, one, two, three, four, five, six, seven, eight, nine, ten",
+    "zh": "零、一、二、三、四、五、六、七、八、九、十"
+  },
+  "h Minus w Unterstrich kurrer at info Punkt com": {
+    "en": "h, hyphen, w, underscore, kurrer, at, info, dot, com",
+    "zh": "h、连字符、w、下划线、kurrer、at、info、点、com"
+  },
+  "artem Minus melnik at postel Punkt de": {
+    "en": "artem, hyphen, melnik, at, postel, dot, de",
+    "zh": "artem、连字符、melnik、at、postel、点、de"
+  },
+  "bella Minus morante at wupp Punkt it": {
+    "en": "bella, hyphen, morante, at, wupp, dot, it",
+    "zh": "bella、连字符、morante、at、wupp、点、it"
+  },
+  "Guten Tag Herr Brunner. Der Chef möchte Sie um Viertel nach elf in seinem Büro sprechen.": {
+    "en": "Hello, Mr Brunner. The boss would like to speak with you in his office at a quarter past eleven.",
+    "zh": "您好，布伦纳先生。老板想在十一点一刻在办公室和您谈谈。"
+  },
+  "Guten Morgen! … Es ist Viertel nach sieben. Der Kaffee ist fertig!": {
+    "en": "Good morning! … It is a quarter past seven. The coffee is ready!",
+    "zh": "早上好！……现在是七点一刻。咖啡煮好了！"
+  },
+  "… bitte grüß Mutti! Und gute Besserung! Ja, mache ich. Tschüss!": {
+    "en": "… Please say hello to Mum! And wish her a speedy recovery! Yes, I will. Bye!",
+    "zh": "……请代我向妈妈问好！也祝她早日康复！好的，我会的。再见！"
+  },
+  "… und an vier Tagen pro Woche arbeite ich.": {
+    "en": "… and I work four days a week.",
+    "zh": "……而且我每周工作四天。"
+  },
+  "… ja, das fand ich auch witzig.": {
+    "en": "… yes, I thought that was funny too.",
+    "zh": "……是的，我也觉得那很好笑。"
+  },
+  "… Frau Noll, eine Frage, die uns interessiert, ist: Was sind Ihre Stärken?": {
+    "en": "… Ms Noll, one question we are interested in is: What are your strengths?",
+    "zh": "……诺尔女士，我们感兴趣的一个问题是：您的优势是什么？"
+  },
+  "… zum nächsten Teil. Sehen Sie das Bild an. Was sehen Sie?": {
+    "en": "… to the next part. Look at the picture. What do you see?",
+    "zh": "……进入下一部分。请看这幅图。您看到了什么？"
+  },
+  "Ich habe nächste Woche mein erstes Bewerbungsgespräch. Kann ich da meine blaue Jeans anziehen?": {
+    "en": "I have my first job interview next week. Can I wear my blue jeans for it?",
+    "zh": "我下周要参加第一次求职面试。我可以穿蓝色牛仔裤去吗？"
+  },
+  "Ach, das ist ganz gemischt. Natürlich spielen wir bekannte Stücke, aber wir spielen auch Lieder von mir.": {
+    "en": "Oh, it is quite a mixture. Of course we play well-known pieces, but we also play songs that I wrote.",
+    "zh": "我们的曲目很丰富。当然，我们会演奏知名作品，也会演奏我创作的歌曲。"
+  }
+}

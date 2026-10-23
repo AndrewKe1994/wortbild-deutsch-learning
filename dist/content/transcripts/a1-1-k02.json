@@ -125,10 +125,106 @@
   ],
   "speakingQuests": [
     {
+      "track": "1.30",
+      "text": "Willkommen bei Digipak, Frau Bitok! Und alles Gute für das Praktikum!",
+      "en": "Welcome to Digipak, Mrs. Bitok! And all the best for the internship!",
+      "zh": "欢迎光临迪波克,比特克夫人! 祝你实习顺利"
+    },
+    {
       "track": "1.31",
       "text": "Wie ist deine E-Mail-Adresse?",
       "zh": "你的电子邮箱地址是什么？",
       "en": "What is your email address?"
+    },
+    {
+      "track": "1.32",
+      "text": "Wie heißt deine Tochter?",
+      "en": "What's your daughter's name?",
+      "zh": "你女儿叫什么名字?"
+    },
+    {
+      "track": "1.33",
+      "text": "Und, wie ist Kroatien?",
+      "en": "So, what's Croatia like?",
+      "zh": "克罗地亚怎么样?"
+    },
+    {
+      "track": "1.34",
+      "text": "h Minus w Unterstrich kurrer at info Punkt com",
+      "en": "h, hyphen, w, underscore, kurrer, at, info, dot, com",
+      "zh": "h、连字符、w、下划线、kurrer、at、info、点、com"
+    },
+    {
+      "track": "1.35",
+      "text": "artem Minus melnik at postel Punkt de",
+      "en": "artem, hyphen, melnik, at, postel, dot, de",
+      "zh": "artem、连字符、melnik、at、postel、点、de"
+    },
+    {
+      "track": "1.36",
+      "text": "Wie ist Ihre E-Mail-Adresse?",
+      "en": "What is your e-mail address?",
+      "zh": "你的电子邮件地址是什么?"
+    },
+    {
+      "track": "1.37",
+      "text": "bella Minus morante at wupp Punkt it",
+      "en": "bella, hyphen, morante, at, wupp, dot, it",
+      "zh": "bella、连字符、morante、at、wupp、点、it"
+    },
+    {
+      "track": "1.38",
+      "text": "Hi Adita, wo bist du? Alle sind schon da!",
+      "en": "Hi Adita, where are you? Everybody's already here!",
+      "zh": "嗨,阿迪塔,你在哪里? 大家都到齐了!"
+    },
+    {
+      "track": "1.42",
+      "text": "Guten Abend Bella.",
+      "en": "Good evening, Bella.",
+      "zh": "晚上好 Bella"
+    },
+    {
+      "track": "1.43",
+      "text": "Sag mal, Abbas, ist Pavlos bei Facebook?",
+      "en": "Tell me, Abbas, is Pavlos on Facebook?",
+      "zh": "告诉我,阿巴斯,帕沃斯在脸书吗?"
+    },
+    {
+      "track": "1.50",
+      "text": "Wir machen jetzt die Anmeldung. Wie ist Ihre Handynummer, bitte?",
+      "en": "We'll do the registration now. What's your phone number, please?",
+      "zh": "我们现在开始登记了你的手机号是多少?"
+    },
+    {
+      "track": "1.52",
+      "text": "Hallo Abbas, wo bist du?",
+      "en": "Hello Abbas, where are you?",
+      "zh": "你好,阿巴斯,你在哪里?"
+    },
+    {
+      "track": "1.56",
+      "text": "Haben Sie WhatsApp?",
+      "en": "Do you have WhatsApp?",
+      "zh": "你有WhetsApp吗?"
+    },
+    {
+      "track": "1.57",
+      "text": "Ich heiße Halina. Ich komme aus Polen und wohne in Deutschland. Ich spreche Englisch und Polnisch.",
+      "en": "My name is Halina. I come from Poland and live in Germany. I speak English and Polish.",
+      "zh": "我叫哈琳娜我是波兰人,住在德国我会说英语和波兰语"
+    },
+    {
+      "track": "1.58",
+      "text": "1 ● Ah, Aua, Ah …",
+      "en": "1 ● Ah, Aua, Ah ...",
+      "zh": "啊,啊,啊..."
+    },
+    {
+      "track": "1.60",
+      "text": "spielen – ein – wie – nein – Griechisch – Auf Wiedersehen!",
+      "en": "play – a – how – no – Greek – Goodbye!",
+      "zh": "弹奏\"不,希腊语再见\"吧!"
     }
   ]
 }

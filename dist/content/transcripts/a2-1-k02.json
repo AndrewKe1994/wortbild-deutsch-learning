@@ -69,6 +69,54 @@
       "text": "Alles gut. Machen wir doch gerne.",
       "zh": "没关系，我们很乐意帮忙。",
       "en": "No problem. We're happy to do it."
+    },
+    {
+      "track": "1.28",
+      "text": "Bin ich kaputt!",
+      "en": "I'm broken!",
+      "zh": "我累死了!"
+    },
+    {
+      "track": "1.29",
+      "text": "Minka, Minka …! Selina, schau mal, liegt sie da in dem Karton und schläft?",
+      "en": "Minka, Minka ...! Selina, look, is she in that box sleeping?",
+      "zh": "Minka,Minka... 瑟琳娜,看,她躺在盒子里睡觉吗?"
+    },
+    {
+      "track": "1.30",
+      "text": "Hallo Leute! Gibt es noch Apfelsaft? Ja, ich bin soo durstig.",
+      "en": "Hey, guys! Is there any more apple juice? Yeah, I'm so thirsty.",
+      "zh": "嗨,伙计们! 还有苹果汁吗? 是的,我好渴"
+    },
+    {
+      "track": "1.32",
+      "text": "Dein Wohnzimmer ist ja toll. Ist das Sofa neu?",
+      "en": "Your living room is great. Is the sofa new?",
+      "zh": "你的客厅真不错沙发是新的吗?"
+    },
+    {
+      "track": "1.33",
+      "text": "Guten Tag, kann ich Ihnen helfen?",
+      "en": "Hello, can I help you?",
+      "zh": "下午好有什么可以效劳的吗?"
+    },
+    {
+      "track": "1.34",
+      "text": "Guten Tag, Hausmeisterservice.",
+      "en": "Hello, janitor service.",
+      "zh": "你好清洁工"
+    },
+    {
+      "track": "1.35",
+      "text": "Hallo Frau Meyer, wir bringen die Möbel.",
+      "en": "Hello, Mrs. Meyer, we bring the furniture.",
+      "zh": "你好,梅耶太太,我们把家具带来了"
+    },
+    {
+      "track": "1.36",
+      "text": "Guten Morgen, Klengel. Ich habe gelesen, Sie verkaufen ein Sofa.",
+      "en": "Good morning, Klengel. I read you're selling a sofa.",
+      "zh": "早安,小叮当我读到你们在卖沙发"
     }
   ]
 }

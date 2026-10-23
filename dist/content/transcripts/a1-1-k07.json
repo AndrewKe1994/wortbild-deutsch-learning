@@ -94,6 +94,78 @@
       "text": "Ja, ich habe ein superschönes Foto von meinen Geschwistern. Hier auf dem Handy. Warte … Ach hier.",
       "zh": "对，我有一张兄弟姐妹特别好看的照片，就在手机里。等等……啊，在这里。",
       "en": "Yes, I have a really beautiful photo of my siblings here on my phone. Wait … Ah, here it is."
+    },
+    {
+      "track": "2.53",
+      "text": "Hallo Sven, hier ist Jenny.",
+      "en": "Hi Sven, it's Jenny.",
+      "zh": "你好,Sven,我是Jenny."
+    },
+    {
+      "track": "2.54",
+      "text": "Was ist denn, Mama?",
+      "en": "What is it, Mama?",
+      "zh": "怎么了,妈妈?"
+    },
+    {
+      "track": "2.55",
+      "text": "Hallo Jenny. Schön, dass du anrufst!",
+      "en": "Hello, Jenny. I'm glad you called.",
+      "zh": "你好 Jenny 你打来真好!"
+    },
+    {
+      "track": "2.58",
+      "text": "Hallo Mama, ich bin’s.",
+      "en": "Hello, Mom, I'm...",
+      "zh": "嗨,妈妈,是我"
+    },
+    {
+      "track": "2.59",
+      "text": "Hallo Frau Jordan. Schön, Sie zu sehen.",
+      "en": "Hello, Mrs Jordan. Good to see you.",
+      "zh": "你好乔丹夫人见到你很高兴"
+    },
+    {
+      "track": "2.60",
+      "text": "Möchten Sie auch einen Kaffee?",
+      "en": "Would you like some coffee?",
+      "zh": "要喝咖啡吗?"
+    },
+    {
+      "track": "2.61",
+      "text": "Ist der Platz noch frei?",
+      "en": "Is the seat still open?",
+      "zh": "座位有人坐吗?"
+    },
+    {
+      "track": "2.62",
+      "text": "Timo, was sind deine Lieblingssachen?",
+      "en": "Timo, what are your favorite things?",
+      "zh": "蒂莫,你最喜欢的东西是什么?"
+    },
+    {
+      "track": "2.63",
+      "text": "Du, wir machen das Interview zusammen, o.k.?",
+      "en": "You, we're doing the interview together, okay?",
+      "zh": "我们一起做采访,好吗?"
+    },
+    {
+      "track": "2.66",
+      "text": "Hallo Sabine, können wir heute shoppen gehen?",
+      "en": "Hello Sabine, can we go shopping today?",
+      "zh": "你好,萨宾,我们能去逛街吗?"
+    },
+    {
+      "track": "2.67",
+      "text": "Und, wie geht es dir?",
+      "en": "So, how are you?",
+      "zh": "你好吗?"
+    },
+    {
+      "track": "2.68",
+      "text": "Ich habe eine Tochter.",
+      "en": "I have a daughter.",
+      "zh": "我有个女儿"
     }
   ]
 }

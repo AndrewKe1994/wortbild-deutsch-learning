@@ -7,10 +7,10 @@ ROOT = Path(__file__).resolve().parents[1]
 VOICE = "de-DE-KatjaNeural"
 async def main():
     texts = json.loads((ROOT / 'scripts/audio-texts.json').read_text(encoding='utf-8'))
-    quests_path = ROOT / 'scripts/speaking-quests.json'
-    if quests_path.exists():
-        quests = json.loads(quests_path.read_text(encoding='utf-8'))
-        texts.extend(item['text'] for item in quests.values())
+    transcripts = ROOT / 'dist/content/transcripts'
+    for pack_path in transcripts.glob('*.json'):
+        pack = json.loads(pack_path.read_text(encoding='utf-8'))
+        texts.extend(item['text'] for item in pack.get('speakingQuests', []))
     dest = ROOT / 'dist/audio'
     dest.mkdir(exist_ok=True)
     limit = asyncio.Semaphore(3)

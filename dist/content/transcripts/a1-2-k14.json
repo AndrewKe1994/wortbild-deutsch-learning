@@ -120,10 +120,94 @@
   ],
   "speakingQuests": [
     {
+      "track": "4.24",
+      "text": "Kommt unser Essen bald? Wir warten schon eine halbe Stunde und haben es eilig.",
+      "en": "Is our dinner coming soon? We've been waiting for half an hour and we're in a hurry.",
+      "zh": "我们的食物快来了吗? 我们已经等了半小时,而且很赶时间"
+    },
+    {
       "track": "4.25",
       "text": "Wir haben eine Reservierung für die Firma Digipak.",
       "zh": "我们以 Digipak 公司的名义预订了。",
       "en": "We have a reservation under the name of the company Digipak."
+    },
+    {
+      "track": "4.26",
+      "text": "Katja, ist der Nachtisch für Tisch 9 schon fertig?",
+      "en": "Katja, is the dessert for table 9 ready yet?",
+      "zh": "Katja,9号桌的甜点准备好了吗?"
+    },
+    {
+      "track": "4.27",
+      "text": "Haben Sie Bier ohne Alkohol?",
+      "en": "Do you have any beer without alcohol?",
+      "zh": "你有不含酒精的啤酒吗?"
+    },
+    {
+      "track": "4.28",
+      "text": "Digipak GmbH, Sie sprechen mit Mila Kovač. Was kann ich für Sie tun?",
+      "en": "Digipak GmbH, you're talking to Mila Kovač. What can I do for you?",
+      "zh": "迪皮克GmbH,你在和米拉·科瓦拉斯通话有什么事吗?"
+    },
+    {
+      "track": "4.29",
+      "text": "Rezeption, mein Name ist Zarah Nuri.",
+      "en": "Reception, my name is Zarah Nuri.",
+      "zh": "前台,我叫扎拉·努里"
+    },
+    {
+      "track": "4.30",
+      "text": "Guten Tag. Wir haben eine Reservierung für die Firma Digipak.",
+      "en": "Hello. We have a reservation for the company Digipak.",
+      "zh": "午安我们替迪皮克公司订了位"
+    },
+    {
+      "track": "4.35",
+      "text": "Radio Leipzig: Arbeitswelt Zahra Nuri",
+      "en": "Radio Leipzig: Working world Zahra Nuri",
+      "zh": "莱比锡电台: 工作界Zahra Norri"
+    },
+    {
+      "track": "4.36",
+      "text": "Herr Throm, Sie sind Elektroniker von Beruf, ist das richtig?",
+      "en": "Mr. Throm, you're an electronician by profession, is that right?",
+      "zh": "斯洛姆先生,你是一个电子商务家,对吗?"
+    },
+    {
+      "track": "4.38",
+      "text": "Ich will später Spanisch studieren.",
+      "en": "I want to study Spanish later.",
+      "zh": "晚些时候我要学西班牙文"
+    },
+    {
+      "track": "4.39",
+      "text": "Ist alles in Ordnung?",
+      "en": "Are you all right?",
+      "zh": "你没事吧?"
+    },
+    {
+      "track": "4.40",
+      "text": "Hallo Frau Meyer.",
+      "en": "Hello, Mrs. Meyer.",
+      "zh": "你好,梅耶太太"
+    },
+    {
+      "track": "4.41",
+      "text": "Guten Morgen, Nuri, Rezeption.",
+      "en": "Good morning, Nuri, reception.",
+      "zh": "早上好努里前台"
+    },
+    {
+      "track": "4.42",
+      "text": "Rezeption, Koukidis. Guten Morgen.",
+      "en": "Reception, Koukidis. Good morning.",
+      "zh": "前台库基底斯早上好"
+    },
+    {
+      "track": "4.43",
+      "text": "Guten Tag, ich habe ein Zimmer reserviert.",
+      "en": "Hello, I've booked a room.",
+      "zh": "你好,我预订了一间房间"
     }
   ]
 }

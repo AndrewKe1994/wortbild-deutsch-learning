@@ -104,6 +104,90 @@
       "text": "Sehr gut, danke. Artem, warst du schon mal auf einem Flohmarkt?",
       "zh": "非常好，谢谢。Artem，你以前去过跳蚤市场吗？",
       "en": "Very good, thanks. Artem, have you ever been to a flea market?"
+    },
+    {
+      "track": "3.50",
+      "text": "Guten Tag, was kostet der schwarze Hut hier?",
+      "en": "Hello, how much does this black hat cost here?",
+      "zh": "你好,这顶黑帽子多少钱?"
+    },
+    {
+      "track": "3.51",
+      "text": "Entschuldigung, was kostet denn der Schmuck hier?",
+      "en": "Excuse me, what's the price of this jewelry?",
+      "zh": "对不起,这首饰多少钱?"
+    },
+    {
+      "track": "3.52",
+      "text": "Hallo, was kostet die Kanne, bitte?",
+      "en": "Hello, how much is the pot, please?",
+      "zh": "咖啡壶多少钱?"
+    },
+    {
+      "track": "3.53",
+      "text": "Ja, klar! Und vielleicht irgendwo etwas essen. Ich habe da einen Stand mit Waffeln gesehen.",
+      "en": "Yeah, sure! And maybe something to eat somewhere. I saw a stand with waffles.",
+      "zh": "是的,当然! 找个地方吃点东西吧我看到那边有个华夫饼摊"
+    },
+    {
+      "track": "3.57",
+      "text": "Hallo Sandro, guten Abend!",
+      "en": "Hello Sandro, good evening!",
+      "zh": "你好,桑德罗,晚上好"
+    },
+    {
+      "track": "3.58",
+      "text": "Also, zuerst einmal gehst du auf die Seite für den Ticketverkauf, hier zum Beispiel: Ticket.de.",
+      "en": "So, first of all, you go to the ticket sales page, here for example: Ticket.de.",
+      "zh": "首先,你到售票站的一页,例如票价. de."
+    },
+    {
+      "track": "3.60",
+      "text": "Hallo Anton, wie war es denn auf dem Flohmarkt?",
+      "en": "Hello, Anton, how was it at the flea market?",
+      "zh": "嗨,安东,跳蚤市场怎么样?"
+    },
+    {
+      "track": "3.64",
+      "text": "Vielen Dank für Ihr Geschenk. Die Lieder höre ich mir gerne an.",
+      "en": "Thank you for your gift. I like to listen to the songs.",
+      "zh": "谢谢你的礼物我喜欢听这些歌"
+    },
+    {
+      "track": "3.65",
+      "text": "Wellen, junger Seehund",
+      "en": "Waves, young seal",
+      "zh": "海浪,年轻的海狗"
+    },
+    {
+      "track": "3.66",
+      "text": "Grüß dich Carola!",
+      "en": "Say hello to Carola!",
+      "zh": "你好 Carola!"
+    },
+    {
+      "track": "3.67",
+      "text": "Tag Miriam, lange nichts gehört!",
+      "en": "Day Miriam, long time no hear!",
+      "zh": "米里亚姆好久没有消息了"
+    },
+    {
+      "track": "3.68",
+      "text": "Pension Seeblick, Greiner, was kann ich für Sie tun?",
+      "en": "Pension Seeblick, Greiner, what can I do for you?",
+      "zh": "退休金望远镜 Greiner 我能为你做什么?"
+    },
+    {
+      "track": "3.69",
+      "text": "Ach so, na ja, alles klar.",
+      "en": "Oh, well, all right.",
+      "zh": "哦,好吧,好吧."
+    },
+    {
+      "track": "3.70",
+      "text": "Hallo Leo! Und, wie weit bist du mit deiner neuen Wohnung?",
+      "en": "Hello Leo! So, how far are you with your new apartment?",
+      "zh": "你好,里欧! 你的新公寓怎么样了?"
     }
   ]
 }

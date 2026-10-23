@@ -100,10 +100,88 @@
   ],
   "speakingQuests": [
     {
+      "track": "2.54",
+      "text": "Und was sind eure Vorschläge für den Berlin- Ausflug? Du hast doch die anderen gefragt, Lea.",
+      "en": "And what are your suggestions for the Berlin trip? You asked the others, Lea.",
+      "zh": "柏林之旅有什么建议? 你问过其他人了莉亚"
+    },
+    {
       "track": "2.55",
       "text": "Hi, wie geht es dir, mein lieber Cousin?",
       "zh": "嗨，我亲爱的表亲，你好吗？",
       "en": "Hi, how are you, my dear cousin?"
+    },
+    {
+      "track": "2.56",
+      "text": "Weißt du schon, dass ich nach Berlin gehe?",
+      "en": "Do you know I'm going to Berlin?",
+      "zh": "你知道我要去柏林吗?"
+    },
+    {
+      "track": "2.58",
+      "text": "Ooo Oo oOoooo Ooooo oOooo",
+      "en": "Ooo Oo oOoo Ooooo oOooo",
+      "zh": "哦,哇,哇,哇,哇,哇,哇,哇"
+    },
+    {
+      "track": "2.59",
+      "text": "Das war sehr interessant auf dem Schiff! Und wohin gehen wir jetzt?",
+      "en": "That was very interesting on the ship! And where are we going now?",
+      "zh": "那艘船很有意思! 那我们现在去哪?"
+    },
+    {
+      "track": "2.60",
+      "text": "Du kannst gerne hier bei uns übernachten!",
+      "en": "You can stay here with us!",
+      "zh": "你可以来我们家过夜"
+    },
+    {
+      "track": "2.61",
+      "text": "Stimmt es, dass du Elektronikerin werden willst, Pina?",
+      "en": "Is it true you want to be an electronician, Pina?",
+      "zh": "你真的想当电子家吗皮纳"
+    },
+    {
+      "track": "2.62",
+      "text": "Woher kommen Sie denn?",
+      "en": "Where are you from?",
+      "zh": "你是哪里人?"
+    },
+    {
+      "track": "2.63",
+      "text": "Hallo Lea, seid ihr schon in Berlin angekommen?",
+      "en": "Hello Lea, have you arrived in Berlin yet?",
+      "zh": "嗨,莉亚,你们到了柏林吗?"
+    },
+    {
+      "track": "2.65",
+      "text": "Entschuldigen Sie bitte, wie komme ich zum Brandenburger Tor?",
+      "en": "Excuse me, how do I get to the Brandenburg Gate?",
+      "zh": "请问勃兰登堡门怎么走?"
+    },
+    {
+      "track": "2.66",
+      "text": "Entschuldigung, könnt ihr uns helfen? Wir wollen zum Brandenburger Tor.",
+      "en": "Excuse me, can you help us? We want to go to the Brandenburg Gate.",
+      "zh": "对不起,你们能帮助我们吗? 我们要去勃兰登堡大门"
+    },
+    {
+      "track": "2.67",
+      "text": "Entschuldigen Sie, wie komme ich von hier zum Brandenburger Tor?",
+      "en": "Excuse me, how do I get to the Brandenburg Gate from here?",
+      "zh": "不好意思,我怎么才能从这儿到勃兰登堡门?"
+    },
+    {
+      "track": "2.71",
+      "text": "Möchten Sie diesen Platz hier?",
+      "en": "Would you like this place?",
+      "zh": "你想坐这里吗?"
+    },
+    {
+      "track": "2.72",
+      "text": "So, was darf es für Sie sein?",
+      "en": "So, what can it be for you?",
+      "zh": "有什么事吗?"
     }
   ]
 }

@@ -39,6 +39,24 @@
       "text": "Welche zwei Geräte benutzen Sie denn am meisten? Ich nehme an, das Mobiltelefon ist dabei?",
       "zh": "您最常使用哪两种设备？我猜手机肯定是其中之一吧？",
       "en": "Which two devices do you use most? I assume the mobile phone is one of them."
+    },
+    {
+      "track": "3.44",
+      "text": "Guten Tag, was kann ich für Sie tun?",
+      "en": "Hello, what can I do for you?",
+      "zh": "你好,有何贵干?"
+    },
+    {
+      "track": "3.45",
+      "text": "Hallo Marie. Was ist los? Magst du mich nicht mehr?",
+      "en": "Hello, Marie. What's going on? Don't you like me anymore?",
+      "zh": "你好,玛丽. 怎么了? 你不喜欢我了?"
+    },
+    {
+      "track": "3.48",
+      "text": "Vielen Dank für die Einladung.",
+      "en": "Thank you for the invitation.",
+      "zh": "谢谢你的邀请"
     }
   ]
 }

@@ -109,6 +109,96 @@
       "text": "Schau mal, Schatz, mein Bruder hat ein neues Foto gepostet.",
       "zh": "你看，亲爱的，我哥哥发了一张新照片。",
       "en": "Look, honey, my brother posted a new photo."
+    },
+    {
+      "track": "2.21",
+      "text": "Hallo Sebastian, wie geht es dir?",
+      "en": "Hello Sebastian, how are you?",
+      "zh": "嗨,塞巴斯安,你好吗?"
+    },
+    {
+      "track": "2.23",
+      "text": "Eine tolle Hochzeit. Und Kim und Philipp sind das perfekte Paar.",
+      "en": "It's a great wedding. And Kim and Philipp are the perfect couple.",
+      "zh": "很棒的婚礼而金正恩和菲利浦是最完美的一对"
+    },
+    {
+      "track": "2.24",
+      "text": "Seit wann leben Sie in Deutschland?",
+      "en": "Since when do you live in Germany?",
+      "zh": "你在德国住多久了?"
+    },
+    {
+      "track": "2.25",
+      "text": "Von wann bis wann hat dein Bruder in den USA gelebt?",
+      "en": "When to when did your brother live in the U.S.?",
+      "zh": "从什么时候起,你哥哥住在美国?"
+    },
+    {
+      "track": "2.26",
+      "text": "Wann sind Sie nach Deutschland gekommen?",
+      "en": "When did you come to Germany?",
+      "zh": "你何时到德国的?"
+    },
+    {
+      "track": "2.27",
+      "text": "Wo hast du studiert?",
+      "en": "Where did you study?",
+      "zh": "你在哪里念书的?"
+    },
+    {
+      "track": "2.28",
+      "text": "Hast du manchmal Heimweh?",
+      "en": "Do you ever feel homesick?",
+      "zh": "你曾经想家吗?"
+    },
+    {
+      "track": "2.29",
+      "text": "Gefällt es Ihren Eltern in Deutschland?",
+      "en": "Do your parents like it in Germany?",
+      "zh": "你父母喜欢德国吗?"
+    },
+    {
+      "track": "2.30",
+      "text": "Wie alt ist Ihr Sohn?",
+      "en": "How old is your son?",
+      "zh": "你儿子多大了?"
+    },
+    {
+      "track": "2.31",
+      "text": "Wie lange kennen Sie Philipp schon?",
+      "en": "How long have you known Philip?",
+      "zh": "你认识Philipp多久了?"
+    },
+    {
+      "track": "2.32",
+      "text": "Bist du schon lange in Deutschland?",
+      "en": "Have you been in Germany for a long time?",
+      "zh": "你来德国多久了?"
+    },
+    {
+      "track": "2.33",
+      "text": "Sag mal, Tina, wie hast du eigentlich deinen Mann kennengelernt?",
+      "en": "Tell me, Tina, how did you meet your husband?",
+      "zh": "蒂娜,你怎么认识你丈夫的?"
+    },
+    {
+      "track": "2.34",
+      "text": "Als was hast du in Spanien gearbeitet?",
+      "en": "What did you work as in Spain?",
+      "zh": "你在西班牙做什么工作?"
+    },
+    {
+      "track": "2.35",
+      "text": "Tom, wer ist eigentlich dein bester Freund?",
+      "en": "Tom, who's your best friend anyway?",
+      "zh": "汤姆,你最要好的朋友是谁?"
+    },
+    {
+      "track": "2.36",
+      "text": "Anil, wo hast du eigentlich so gut Deutsch gelernt?",
+      "en": "Anil, where did you learn German so well?",
+      "zh": "阿尼,你在哪里学的德语这么精致?"
     }
   ]
 }

@@ -94,6 +94,90 @@
       "text": "Entschuldigung, ist hier noch frei?",
       "zh": "不好意思，这里有人坐吗？",
       "en": "Excuse me, is this seat taken?"
+    },
+    {
+      "track": "1.79",
+      "text": "Hallo, zahlen bitte!",
+      "en": "Hello, pay me!",
+      "zh": "你好,请付帐!"
+    },
+    {
+      "track": "1.80",
+      "text": "Ich habe Durst. Schau mal, hier: Tee, Kaffee, Milch, Limo, …",
+      "en": "I'm thirsty. Look, here: tea, coffee, milk, soda, ...",
+      "zh": "我渴了你看,茶,咖啡,牛奶,苏打水"
+    },
+    {
+      "track": "1.81",
+      "text": "Ein Wasser, bitte!",
+      "en": "Water, please!",
+      "zh": "请给我一杯水"
+    },
+    {
+      "track": "1.82",
+      "text": "Der Kuchen ist lecker. Möchtest du probieren?",
+      "en": "The cake is delicious. Would you like to try?",
+      "zh": "蛋糕真好吃你想尝尝吗?"
+    },
+    {
+      "track": "1.85",
+      "text": "Frau Morante, schauen Sie mal bitte auf die Speisekarte. Ist alles aktuell?",
+      "en": "Mrs. Morante, please look at the menu. Is everything up to date?",
+      "zh": "莫兰特小姐,请看一下菜单一切都在进行中吗?"
+    },
+    {
+      "track": "1.87",
+      "text": "Ich komme sofort. Zahlen Sie zusammen?",
+      "en": "I'll be right there. Do you pay together?",
+      "zh": "我马上过去汇款吗?"
+    },
+    {
+      "track": "1.88",
+      "text": "Sie haben einen Tee und eine Limo. Stimmt",
+      "en": "You have a tea and a soda. That's right.",
+      "zh": "你有茶和苏打水对呀!"
+    },
+    {
+      "track": "1.89",
+      "text": "Zahlen Sie zusammen?",
+      "en": "Do you pay together?",
+      "zh": "汇款吗?"
+    },
+    {
+      "track": "1.92",
+      "text": "Hallo Ourania, wie geht´s?",
+      "en": "Hello, Ourania, how are you?",
+      "zh": "你好,欧拉尼娅,你好吗?"
+    },
+    {
+      "track": "1.93",
+      "text": "Was kostet ein Saft, bitte?",
+      "en": "How much for a juice, please?",
+      "zh": "一瓶果汁多少钱?"
+    },
+    {
+      "track": "1.94",
+      "text": "Ah, die Preise sind neu! Was kostet die Cola jetzt?",
+      "en": "Ah, the prices are new! What's the cost of the Coke now?",
+      "zh": "啊,价格是新的! 可乐现在要多少钱?"
+    },
+    {
+      "track": "1.96",
+      "text": "Sie haben einen Apfelsaft und einen Cappuccino. Stimmt das?",
+      "en": "They have an apple juice and a cappuccino. Is that true?",
+      "zh": "你有苹果汁和卡布奇诺咖啡是真的吗?"
+    },
+    {
+      "track": "1.97",
+      "text": "Nein, getrennt bitte. Ich zahle einen Kaffee und einen Käsekuchen.",
+      "en": "No, separate, please. I'll buy you a coffee and a cheesecake.",
+      "zh": "不,请分开. 我请客,咖啡和芝士蛋糕"
+    },
+    {
+      "track": "1.99",
+      "text": "Wie geht es Ihnen?",
+      "en": "How are you?",
+      "zh": "你好吗?"
     }
   ]
 }

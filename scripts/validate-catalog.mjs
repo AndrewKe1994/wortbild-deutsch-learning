@@ -1,4 +1,4 @@
-import { readFile } from 'node:fs/promises';
+import { readFile, stat } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -7,7 +7,7 @@ const catalog = JSON.parse(await readFile(url, 'utf8'));
 const distRoot = resolve(dirname(fileURLToPath(import.meta.url)), '../dist');
 const audioManifest = JSON.parse(await readFile(resolve(distRoot, 'audio/manifest.json'), 'utf8'));
 const seen = new Set();
-let chapterCount = 0, trackCount = 0;
+let chapterCount = 0, trackCount = 0, questCount = 0;
 const fail = message => { throw new Error(`Invalid course catalog: ${message}`); };
 if (catalog.schemaVersion !== 2) fail('schemaVersion must be 2');
 if (!Array.isArray(catalog.products) || !catalog.products.length) fail('products must be a non-empty array');
@@ -37,10 +37,17 @@ for (const product of catalog.products) {
           codes.add(track.code);
         }
         if (!Array.isArray(pack.speakingQuests) || !pack.speakingQuests.length) fail(`${unit.id} has no speaking quest`);
+        const questTracks = new Set();
         for (const quest of pack.speakingQuests) {
           if (!quest.track || !quest.text || !quest.zh || !quest.en) fail(`${unit.id} has an incomplete speaking quest`);
+          if (!/[\u3400-\u9fff]/.test(quest.zh) || !/[A-Za-z]/.test(quest.en)) fail(`${unit.id} ${quest.track} has an invalid bilingual translation`);
           if (!codes.has(quest.track)) fail(`${unit.id} speaking quest references missing track ${quest.track}`);
+          if (questTracks.has(quest.track)) fail(`${unit.id} has duplicate speaking quest track ${quest.track}`);
+          questTracks.add(quest.track);
           if (!audioManifest[quest.text]) fail(`${unit.id} speaking quest has no bundled reference audio`);
+          const audio = await stat(resolve(distRoot, audioManifest[quest.text]));
+          if (audio.size < 1000) fail(`${unit.id} ${quest.track} has an empty reference audio file`);
+          questCount++;
         }
         chapterCount++;
         trackCount += pack.tracks.length;
@@ -48,4 +55,4 @@ for (const product of catalog.products) {
     }
   }
 }
-console.log(`PASS: ${catalog.products.length} products, ${chapterCount} chapters, ${trackCount} transcript tracks, ${[...seen].length} stable catalog ids`);
+console.log(`PASS: ${catalog.products.length} products, ${chapterCount} chapters, ${trackCount} transcript tracks, ${questCount} complete speaking quests, ${[...seen].length} stable catalog ids`);

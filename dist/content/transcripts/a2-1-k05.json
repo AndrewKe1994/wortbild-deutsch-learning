@@ -89,6 +89,66 @@
       "text": "Dann ist Taxifahrer auch kein Traumberuf mehr, oder?",
       "zh": "那么开出租车也不再是理想职业了，对吧？",
       "en": "Being a taxi driver isn't a dream job anymore either, is it?"
+    },
+    {
+      "track": "2.03",
+      "text": "Ja, am Apparat.",
+      "en": "Yeah, on the phone.",
+      "zh": "是的,我是."
+    },
+    {
+      "track": "2.04",
+      "text": "Kann ich Ihnen in den Bus helfen?",
+      "en": "Can I help you on the bus?",
+      "zh": "需要搭便车吗?"
+    },
+    {
+      "track": "2.05",
+      "text": "Schatz, brauchst du heute das Auto?",
+      "en": "Honey, do you need the car today?",
+      "zh": "亲爱的,你今天需要车吗?"
+    },
+    {
+      "track": "2.06",
+      "text": "Hallo Elli, ich brauche etwa 30 Minuten länger. Ich stehe im Stau. Es gibt jeden Tag mehr Autos.",
+      "en": "Hello, Elli, I need about 30 minutes longer. I'm in traffic. There are more cars every day.",
+      "zh": "你好,艾莉,我还需要30分钟我堵车了每天都有很多车"
+    },
+    {
+      "track": "2.07",
+      "text": "So ein Mist. Der Bus kommt schon wieder später! Das Auto ist doch praktischer.",
+      "en": "That's bullshit. The bus will be back later! The car's more practical.",
+      "zh": "狗屎. 校车会晚点到车比较方便"
+    },
+    {
+      "track": "2.10",
+      "text": "Mann, dauert das wieder lange heute! Es gibt einfach zu viele Taxis und zu wenig Kunden.",
+      "en": "Man, this is gonna take a long time! There are just too many taxis and too few customers.",
+      "zh": "今天又是这么长时间啊! 出租車太多了,顧客太少"
+    },
+    {
+      "track": "2.11",
+      "text": "Das Benzin wird auch immer teurer.",
+      "en": "The gasoline is getting more expensive.",
+      "zh": "汽油也越来越贵了"
+    },
+    {
+      "track": "2.12",
+      "text": "Sind Sie der Nächste?",
+      "en": "Are you next?",
+      "zh": "你是下一个吗?"
+    },
+    {
+      "track": "2.13",
+      "text": "Guten Morgen, Frau Zorn. Sind Sie jetzt erst gekommen?",
+      "en": "Good morning, Mrs. Zorn. Did you just get here?",
+      "zh": "早上好愤怒女士你才刚来?"
+    },
+    {
+      "track": "2.18",
+      "text": "Minuten. Züge aus Hannover kommen mit einer Verspätung von etwa 40 Minuten in Hamburg Hauptbahnhof an.",
+      "en": "Minutes. Trains from Hanover arrive at Hamburg Hauptbahnhof with a delay of about 40 minutes.",
+      "zh": "分钟. 从汉诺威来的火车会延误40分钟到达汉堡中央火车站"
     }
   ]
 }

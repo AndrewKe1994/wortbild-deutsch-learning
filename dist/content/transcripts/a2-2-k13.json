@@ -84,6 +84,36 @@
       "text": "Hi Celia, wie war die Arbeit heute?",
       "zh": "嗨，Celia，今天工作怎么样？",
       "en": "Hi Celia, how was work today?"
+    },
+    {
+      "track": "4.03",
+      "text": "Du hast gesagt, dass du mit deinem Job nicht mehr zufrieden bist. Willst du etwas anderes machen?",
+      "en": "You said you weren't happy with your job anymore. Do you want to do something else?",
+      "zh": "你说你对工作不满意了你想干点别的吗?"
+    },
+    {
+      "track": "4.10",
+      "text": "So, fertig. Schauen Sie mal. Alles gut so?",
+      "en": "Here we go. Look. Are you all right?",
+      "zh": "好了,好了看这里你没事吧?"
+    },
+    {
+      "track": "4.11",
+      "text": "Guten Tag! Vielen Dank, dass ich hier sein darf.",
+      "en": "Hello! Thank you so much for letting me be here.",
+      "zh": "午安! 谢谢你让我来"
+    },
+    {
+      "track": "4.14",
+      "text": "… Frau Noll, eine Frage, die uns interessiert, ist: Was sind Ihre Stärken?",
+      "en": "… Ms Noll, one question we are interested in is: What are your strengths?",
+      "zh": "……诺尔女士，我们感兴趣的一个问题是：您的优势是什么？"
+    },
+    {
+      "track": "4.15",
+      "text": "Herr Rosso, wie lange gibt es den Friseurladen eigentlich schon?",
+      "en": "Mr. Rosso, how long has the barber shop been around?",
+      "zh": "罗索先生,理发店有多久了?"
     }
   ]
 }

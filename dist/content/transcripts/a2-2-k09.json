@@ -89,6 +89,66 @@
       "text": "Am Donnerstag ist der Elternsprechtag von Jonas.",
       "zh": "星期四是 Jonas 的家长面谈日。",
       "en": "Jonas has his parent-teacher conference on Thursday."
+    },
+    {
+      "track": "3.03",
+      "text": "Ich habe „etwas Neues“ gelernt. Schreibt man „Neues“ da groß oder klein?",
+      "en": "I have \"learned something new.\" Do you write \"news big or small?",
+      "zh": "我学到了一些新东西你在那里写字还是写字?"
+    },
+    {
+      "track": "3.04",
+      "text": "Ja, ich auch. Wenn ich das wissen will, dann frage ich sowieso Herrn Google! Der weiß alles.",
+      "en": "Yeah, me too. If I want to know, I'll ask Mr. Google anyway! He knows everything.",
+      "zh": "是啊,我也是. 我若想知道,我一定会问谷歌先生他什么都知道"
+    },
+    {
+      "track": "3.05",
+      "text": "Das war ja total interessant heute.",
+      "en": "That was really interesting today.",
+      "zh": "今天真是有趣极了"
+    },
+    {
+      "track": "3.06",
+      "text": "Zeig mal deine Hausaufgabe. (a + b)2 = a2 + 2ab + b2",
+      "en": "Let's see your homework. (a + b)2 = a2 + 2ab + b2",
+      "zh": "让我看看你的家庭作业 (a +b) 2 = a2 + 2ab + b2"
+    },
+    {
+      "track": "3.07",
+      "text": "Hast du schon das Referat über Picasso geschrieben?",
+      "en": "Have you written the paper on Picasso yet?",
+      "zh": "你写毕加索的论文了吗?"
+    },
+    {
+      "track": "3.10",
+      "text": "Guten Tag Herr Wächter. Vielen Dank, dass Sie zum Elternsprechtag gekommen sind.",
+      "en": "Hello, Mr. Guardian. Thank you for coming to the parents' meeting.",
+      "zh": "你好守护者先生感谢各位出席家长会议"
+    },
+    {
+      "track": "3.11",
+      "text": "Guten Abend Frau Roth. Schön, dass Sie gekommen sind. Ich wollte ja mit Ihnen über Katja sprechen.",
+      "en": "Good evening, Mrs. Roth. I'm glad you came. I wanted to talk to you about Katja.",
+      "zh": "晚上好,罗斯夫人. 很高兴你能来我想跟你谈谈卡提亚的事"
+    },
+    {
+      "track": "3.12",
+      "text": "Guten Tag Frau Schneider. Schön, dass Sie gekommen sind.",
+      "en": "Hello, Mrs. Schneider. I'm glad you came.",
+      "zh": "你好,施耐德女士很高兴你能来"
+    },
+    {
+      "track": "3.13",
+      "text": "Wer von Ihnen möchte das Interview vorspielen?",
+      "en": "Which one of you would like to play the interview?",
+      "zh": "你们谁想试镜?"
+    },
+    {
+      "track": "3.17",
+      "text": "Uhr nachmittags in der Schule sind.",
+      "en": "In the afternoon you will be in school.",
+      "zh": "下午四点到学校"
     }
   ]
 }

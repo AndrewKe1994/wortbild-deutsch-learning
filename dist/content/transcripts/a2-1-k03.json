@@ -69,6 +69,30 @@
       "text": "Frau Bitok, wie gefällt Ihnen die neue Stelle?",
       "zh": "Bitok 女士，您觉得这个新职位怎么样？",
       "en": "Ms. Bitok, how do you like the new position?"
+    },
+    {
+      "track": "1.40",
+      "text": "Firma Digipak, Sie sprechen mit Herrn Keser, was kann ich für Sie tun?",
+      "en": "Company Digipak, you're talking to Mr. Keser, what can I do for you?",
+      "zh": "迪皮克公司,你在和凯瑟先生说话我能为你做什么?"
+    },
+    {
+      "track": "1.43",
+      "text": "Pferd im Galopp, schnaubt",
+      "en": "Horse in a gallop, snorts",
+      "zh": "骑在马背上摇摆不定"
+    },
+    {
+      "track": "1.48",
+      "text": "Hallo Fabian! Das ist ja nett, dass du anrufst! Wie geht´s? Ich habe lange nichts von dir gehört.",
+      "en": "Hello, Fabian! That's nice of you to call! How are you? I haven't heard from you in a while.",
+      "zh": "你好,费宾! 你打来真好咋样了? 好久没你的消息了"
+    },
+    {
+      "track": "1.49",
+      "text": "Hallo Simon, hast du am Donnerstagabend Zeit?",
+      "en": "Hello Simon, do you have time on Thursday night?",
+      "zh": "你好,西蒙,星期四晚上有空吗?"
     }
   ]
 }

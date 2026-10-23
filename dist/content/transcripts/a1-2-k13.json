@@ -104,6 +104,90 @@
       "text": "Chef, Raluka ist krank.",
       "zh": "老板，Raluka 生病了。",
       "en": "Boss, Raluka is sick."
+    },
+    {
+      "track": "4.03",
+      "text": "ja richtig krank aus. Gehen Sie jetzt nach Hause.",
+      "en": "That's really sick. Go home now.",
+      "zh": "病得很厉害回家吧"
+    },
+    {
+      "track": "4.04",
+      "text": "Nein, aber es geht nicht mehr. Ich bin krank.",
+      "en": "No, but I can't do it anymore. I'm sick.",
+      "zh": "不,但不能再这样了我生病了"
+    },
+    {
+      "track": "4.06",
+      "text": "Praxis Dr. Pohl, Schmitz. Was kann ich für Sie tun?",
+      "en": "Practice Dr. Pohl, Schmitz. What can I do for you?",
+      "zh": "医生办公室普尔,施密茨有什么事吗?"
+    },
+    {
+      "track": "4.07",
+      "text": "Guten Tag Frau Doktor.",
+      "en": "Hello, Doctor.",
+      "zh": "你好,医生"
+    },
+    {
+      "track": "4.10",
+      "text": "Guten Tag. Ich habe hier ein Rezept.",
+      "en": "Hello. I have a prescription here.",
+      "zh": "午安我这里有处方"
+    },
+    {
+      "track": "4.11",
+      "text": "Hallo Alina. Ich brauche deine Hilfe, bitte. Ich muss zum Arzt.",
+      "en": "Hello, Alina. I need your help, please. I have to see the doctor.",
+      "zh": "你好,艾琳娜我需要你的幫助,拜託我得去看医生了"
+    },
+    {
+      "track": "4.12",
+      "text": "1 ● Praxis Dr. Pohl, Schmitz. Was kann ich für Sie tun?",
+      "en": "1 ● Practice Dr. Pohl, Schmitz. What can I do for you?",
+      "zh": "1號診所,醫生普尔,施密茨有什么事吗?"
+    },
+    {
+      "track": "4.13",
+      "text": "Guten Morgen. Mein Name ist Wegmann. Ich habe Husten und Fieber. Kann ich heute einen Termin haben?",
+      "en": "Good morning. My name is Wegmann. I have cough and fever. Can I have an appointment today?",
+      "zh": "早上好我叫韦格曼咳嗽和发烧我今天能预约吗?"
+    },
+    {
+      "track": "4.14",
+      "text": "Guten Tag. Mein Name ist Pérez, Veronica Pérez.",
+      "en": "Hello. My name is Pérez, Veronica Pérez.",
+      "zh": "午安我叫佩雷斯维罗妮卡·佩雷斯"
+    },
+    {
+      "track": "4.15",
+      "text": "Guten Tag. Wie kann ich Ihnen helfen?",
+      "en": "Hello. How can I help you?",
+      "zh": "午安有什么事吗?"
+    },
+    {
+      "track": "4.18",
+      "text": "Guten Tag. Bitte?",
+      "en": "Hello. Please?",
+      "zh": "午安求你了?"
+    },
+    {
+      "track": "4.19",
+      "text": "1 ● Mein Arzt sagt, ich soll mehr Sport machen. Machen wir was zusammen?",
+      "en": "1 ● My doctor says I should do more exercise. Shall we do something together?",
+      "zh": "我的医生说我应该多做运动一起干点什么吧?"
+    },
+    {
+      "track": "4.20",
+      "text": "Entschuldigung, ich möchte gerne wissen, wie Ihre Öffnungszeiten am Wochenende sind.",
+      "en": "Excuse me, I'd like to know what your weekend opening hours are like.",
+      "zh": "抱歉我想知道你周末的开放时间"
+    },
+    {
+      "track": "4.21",
+      "text": "Am Marktplatz 3?",
+      "en": "At Marketplace 3?",
+      "zh": "3号广场?"
     }
   ]
 }

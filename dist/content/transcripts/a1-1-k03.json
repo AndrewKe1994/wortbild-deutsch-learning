@@ -70,10 +70,64 @@
   ],
   "speakingQuests": [
     {
+      "track": "1.61",
+      "text": "Hast du alles?",
+      "en": "Do you have everything?",
+      "zh": "东西都拿齐了吗?"
+    },
+    {
       "track": "1.62",
       "text": "Oh, der Tisch ist schön. Und der Stuhl ist auch super.",
       "zh": "哦，桌子很漂亮。椅子也很棒。",
       "en": "Oh, the table is nice. And the chair is great too."
+    },
+    {
+      "track": "1.63",
+      "text": "Hi Ines. Wie geht’s?",
+      "en": "Hi Ines. How's it going?",
+      "zh": "嗨,伊内斯. 你好吗?"
+    },
+    {
+      "track": "1.64",
+      "text": "So, der Koffer ist im Auto.",
+      "en": "Well, the suitcase's in the car.",
+      "zh": "箱子在车里"
+    },
+    {
+      "track": "1.67",
+      "text": "Hier ist ein Stift. Ist das dein Stift, Noah?",
+      "en": "Here's a pen. Is that your pen, Noah?",
+      "zh": "这里有支笔这是你的笔吗诺亚"
+    },
+    {
+      "track": "1.68",
+      "text": "Ist das ein Hund?",
+      "en": "Is that a dog?",
+      "zh": "那是狗吗?"
+    },
+    {
+      "track": "1.70",
+      "text": "Guten Morgen Frau Becker, hier ist Thomas Weger.",
+      "en": "Good morning, Mrs. Becker, it's Thomas Weger.",
+      "zh": "早上好,贝克夫人,我是汤玛斯韦格"
+    },
+    {
+      "track": "1.71",
+      "text": "Was ist los?",
+      "en": "What's going on?",
+      "zh": "怎么了?"
+    },
+    {
+      "track": "1.72",
+      "text": "Mist! Meine Brille!",
+      "en": "Shit! My glasses!",
+      "zh": "该死! 我的眼镜!"
+    },
+    {
+      "track": "1.76",
+      "text": "Sie gehen aus dem Haus. Was ist wichtig für Sie? Was ist immer dabei?",
+      "en": "They're going out of the house. What's important to you? What's always there?",
+      "zh": "他们离开房子了什么对你很重要? 每次都有什么问题吗?"
     }
   ]
 }

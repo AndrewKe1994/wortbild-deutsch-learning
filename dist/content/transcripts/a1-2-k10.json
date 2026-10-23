@@ -83,43 +83,50 @@
       "track": "3.11",
       "text": "Möchtest du auch ein Bonbon?",
       "zh": "你也想吃一颗糖吗？",
-      "en": "Would you like a sweet too?"
+      "en": "Would you like a sweet too?",
+      "audio": "audio/1c84f8beddc111ef.mp3"
     },
     {
       "track": "3.12",
       "text": "Hi Aydan, wie geht’s? Ist Orhan schon da?",
       "en": "Hi Aydan, how's it going? Is Orhan here yet?",
-      "zh": "嗨,艾丹,你好吗? Orhan来了吗?"
+      "zh": "嗨,艾丹,你好吗? Orhan来了吗?",
+      "audio": "audio/1fef08df2b0160e7.mp3"
     },
     {
       "track": "3.13",
       "text": "Guten Morgen, ich bin Frau Radu.",
       "en": "Good morning, I'm Mrs. Radu.",
-      "zh": "早安,我是拉杜太太"
+      "zh": "早安,我是拉杜太太",
+      "audio": "audio/31954d6a83abe722.mp3"
     },
     {
       "track": "3.15",
       "text": "Guten Tag, was kann ich für Sie tun?",
       "en": "Hello, what can I do for you?",
-      "zh": "你好,有何贵干?"
+      "zh": "你好,有何贵干?",
+      "audio": "audio/02c689464f19c4e3.mp3"
     },
     {
       "track": "3.16",
       "text": "Guten Tag, mein Name ist Orhan Meral.",
       "en": "Hello, my name is Orhan Meral.",
-      "zh": "下午好,我叫Orhan Meral."
+      "zh": "下午好,我叫Orhan Meral.",
+      "audio": "audio/df1892f85e5cf0ed.mp3"
     },
     {
       "track": "3.17",
       "text": "Hallo, Raluka! Wie geht’s? Bist du gut angekommen?",
       "en": "Hello, Raluka! How's it going? Did you get there well?",
-      "zh": "你好,拉鲁卡! 你好吗? 安全抵达吗?"
+      "zh": "你好,拉鲁卡! 你好吗? 安全抵达吗?",
+      "audio": "audio/ac48efdece385750.mp3"
     },
     {
       "track": "3.19",
       "text": "Also, das ist das Formular. Wir machen das zusammen, o.k.?",
       "en": "Well, that's the form. We'll do this together, okay?",
-      "zh": "这张是表格我们一起做,好吗?"
+      "zh": "这张是表格我们一起做,好吗?",
+      "audio": "audio/678c7cd75f2c95cd.mp3"
     }
   ]
 }

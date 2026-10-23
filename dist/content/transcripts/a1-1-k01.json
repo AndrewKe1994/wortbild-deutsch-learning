@@ -98,97 +98,113 @@
       "track": "1.02",
       "text": "Guten Tag, ich heiße Rafael Díaz. Ich bin in Quito, Ecuador.",
       "zh": "您好，我叫 Rafael Díaz。我在厄瓜多尔的基多。",
-      "en": "Hello, my name is Rafael Díaz. I'm in Quito, Ecuador."
+      "en": "Hello, my name is Rafael Díaz. I'm in Quito, Ecuador.",
+      "audio": "audio/a4c6352bcabb2df6.mp3"
     },
     {
       "track": "1.03",
       "text": "Guten Morgen Papa, hallo Mama, hallo Leon. Das ist Molly, Molly Bell.",
       "en": "Good morning, Dad, hello, Mom, hello, Leon. This is Molly, Molly Bell.",
-      "zh": "早上好爸爸你好妈妈你好里昂这是莫莉,莫莉・贝尔."
+      "zh": "早上好爸爸你好妈妈你好里昂这是莫莉,莫莉・贝尔.",
+      "audio": "audio/c8aed08821596617.mp3"
     },
     {
       "track": "1.10",
       "text": "Guten Tag, ich bin Adita Bitok. Ich komme aus Nairobi in Kenia. Ich lerne Deutsch.",
       "en": "Hello, I'm Adita Bitok. I'm from Nairobi, Kenya. I'm learning German.",
-      "zh": "你好,我是阿迪塔比特克我来自肯尼亚内罗毕我在学德语"
+      "zh": "你好,我是阿迪塔比特克我来自肯尼亚内罗毕我在学德语",
+      "audio": "audio/b6aaa9d2864fc6bb.mp3"
     },
     {
       "track": "1.17",
       "text": "Guten Tag, wie heißen Sie, bitte?",
       "en": "Hello, what's your name, please?",
-      "zh": "你好请问贵姓大名?"
+      "zh": "你好请问贵姓大名?",
+      "audio": "audio/059f4241a627e39c.mp3"
     },
     {
       "track": "1.18",
       "text": "Woher kommst du?",
       "en": "Where are you from?",
-      "zh": "你是哪里人?"
+      "zh": "你是哪里人?",
+      "audio": "audio/1f0fecc9a9f597a3.mp3"
     },
     {
       "track": "1.19",
       "text": "Wo wohnst du?",
       "en": "Where do you live?",
-      "zh": "你住哪?"
+      "zh": "你住哪?",
+      "audio": "audio/697124233ae597f7.mp3"
     },
     {
       "track": "1.20",
       "text": "Aus München. I bin aus Bayern.",
       "en": "From Munich. I'm from Bavaria.",
-      "zh": "从慕尼黑来的我是巴伐利亚人"
+      "zh": "从慕尼黑来的我是巴伐利亚人",
+      "audio": "audio/9acc0821f410728c.mp3"
     },
     {
       "track": "1.21",
       "text": "Guten Tag Frau Kovač.",
       "en": "Hello, Mrs. Kovač.",
-      "zh": "你好,柯娃太太"
+      "zh": "你好,柯娃太太",
+      "audio": "audio/fe17c863ace3e381.mp3"
     },
     {
       "track": "1.22",
       "text": "Guten Morgen, ich bin Bülent Keser. Wie heißen Sie?",
       "en": "Good morning, I'm Bülent Keser. What's your name?",
-      "zh": "早安,我是比伦特·凯瑟你叫什么名字?"
+      "zh": "早安,我是比伦特·凯瑟你叫什么名字?",
+      "audio": "audio/27437086d16d0c38.mp3"
     },
     {
       "track": "1.23",
       "text": "Guten Tag. Ich heiße Kovač. Und Sie?",
       "en": "Hello. My name is Kovač. And you?",
-      "zh": "午安我叫科瓦拉斯你呢?"
+      "zh": "午安我叫科瓦拉斯你呢?",
+      "audio": "audio/5acad6617c678867.mp3"
     },
     {
       "track": "1.24",
       "text": "Ich heiße Sandra und du?",
       "en": "My name's Sandra and you?",
-      "zh": "我叫桑德拉,你呢?"
+      "zh": "我叫桑德拉,你呢?",
+      "audio": "audio/c9d8890e2ff2908d.mp3"
     },
     {
       "track": "1.25",
       "text": "Ich komme aus Frankfurt.",
       "en": "I'm from Frankfurt.",
-      "zh": "我来自法兰克福"
+      "zh": "我来自法兰克福",
+      "audio": "audio/3db8c5380a240e98.mp3"
     },
     {
       "track": "1.26",
       "text": "Guten Tag Herr Keser, woher kommen Sie?",
       "en": "Hello, Mr. Keser, where are you from?",
-      "zh": "你好,凯瑟先生,你是哪里人?"
+      "zh": "你好,凯瑟先生,你是哪里人?",
+      "audio": "audio/fd95780c5a68fe8e.mp3"
     },
     {
       "track": "1.27",
       "text": "Hallo, ich bin Ada. Und wer bist du?",
       "en": "Hello, I'm Ada. And who are you?",
-      "zh": "你好,我是艾达你是谁?"
+      "zh": "你好,我是艾达你是谁?",
+      "audio": "audio/9172cfba92ffa135.mp3"
     },
     {
       "track": "1.28",
       "text": "null eins zwei drei vier fünf sechs sieben acht neun zehn",
       "en": "zero, one, two, three, four, five, six, seven, eight, nine, ten",
-      "zh": "零、一、二、三、四、五、六、七、八、九、十"
+      "zh": "零、一、二、三、四、五、六、七、八、九、十",
+      "audio": "audio/00b250d18d162777.mp3"
     },
     {
       "track": "1.29",
       "text": "Wie ist deine Telefonnummer?",
       "en": "What's your phone number?",
-      "zh": "你的号码是多少?"
+      "zh": "你的号码是多少?",
+      "audio": "audio/925a1c4018d997e6.mp3"
     }
   ]
 }

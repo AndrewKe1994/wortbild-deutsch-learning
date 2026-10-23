@@ -73,67 +73,78 @@
       "track": "4.34",
       "text": "Gut. Dann brauche ich hier nur noch Ihre Unterschrift.",
       "zh": "好的。现在只需要您在这里签字。",
-      "en": "Good. Then I just need your signature here."
+      "en": "Good. Then I just need your signature here.",
+      "audio": "audio/a68552eafafcfed2.mp3"
     },
     {
       "track": "4.35",
       "text": "Bitte kommen Sie doch herein.",
       "en": "Please come in.",
-      "zh": "请进"
+      "zh": "请进",
+      "audio": "audio/25e8c956924fa26e.mp3"
     },
     {
       "track": "4.36",
       "text": "Guten Morgen! Können Sie mir helfen?",
       "en": "Good morning! Can you help me?",
-      "zh": "早上好! 你能帮帮我吗?"
+      "zh": "早上好! 你能帮帮我吗?",
+      "audio": "audio/860b7b4a5f2d0959.mp3"
     },
     {
       "track": "4.37",
       "text": "Guten Abend, allgemeine Verkehrskontrolle.",
       "en": "Good evening, general traffic control.",
-      "zh": "晚上好交通总管"
+      "zh": "晚上好交通总管",
+      "audio": "audio/3ebc1136e60c95bd.mp3"
     },
     {
       "track": "4.38",
       "text": "Guten Tag, mein Name ist Tomás Silva Torres.",
       "en": "Hello, my name is Tomás Silva Torres.",
-      "zh": "下午好,我是汤玛斯·席尔瓦·托勒斯"
+      "zh": "下午好,我是汤玛斯·席尔瓦·托勒斯",
+      "audio": "audio/00ac0a0318cc7f81.mp3"
     },
     {
       "track": "4.39",
       "text": "Tomás, schau mal, was ich gefunden habe.",
       "en": "Tomás, look what I found.",
-      "zh": "汤玛斯,看我找到了什么"
+      "zh": "汤玛斯,看我找到了什么",
+      "audio": "audio/bf5481836f349aa4.mp3"
     },
     {
       "track": "4.40",
       "text": "Guten Tag. Bin ich hier richtig im Fundbüro?",
       "en": "Hello. Am I right here at the find office?",
-      "zh": "午安我是真的在失物招领处吗?"
+      "zh": "午安我是真的在失物招领处吗?",
+      "audio": "audio/2356743bd277e84b.mp3"
     },
     {
       "track": "4.41",
       "text": "Guten Tag, Fundbüro, Schneider. Was kann ich für Sie tun?",
       "en": "Good afternoon, find office, tailor. What can I do for you?",
-      "zh": "你好失物招领处施耐德有什么事吗?"
+      "zh": "你好失物招领处施耐德有什么事吗?",
+      "audio": "audio/09a3289c400a56c2.mp3"
     },
     {
       "track": "4.42",
       "text": "Was bedeutet das?",
       "en": "What does that mean?",
-      "zh": "那是什么意思?"
+      "zh": "那是什么意思?",
+      "audio": "audio/bb44a7dc19d88e23.mp3"
     },
     {
       "track": "4.43",
       "text": "Tomás, hast du schon mit Dalius gesprochen? Also, ich finde 50 Euro ziemlich viel für ein Bußgeld.",
       "en": "Tomás, have you spoken to Dalius yet? Well, I find 50 euros pretty much for a fine.",
-      "zh": "托马斯,你和达利乌斯谈过了吗? 罚款的话,我发现50欧元."
+      "zh": "托马斯,你和达利乌斯谈过了吗? 罚款的话,我发现50欧元.",
+      "audio": "audio/a59361ef96704eea.mp3"
     },
     {
       "track": "4.44",
       "text": "Ja. Was kann ich für Sie tun? Haben Sie etwas gefunden oder verloren?",
       "en": "Yeah. What can I do for you? Did you find or lose anything?",
-      "zh": "是的有什么事吗? 你找到什么了吗? 丢了什么?"
+      "zh": "是的有什么事吗? 你找到什么了吗? 丢了什么?",
+      "audio": "audio/5eedeb9397156c80.mp3"
     }
   ]
 }

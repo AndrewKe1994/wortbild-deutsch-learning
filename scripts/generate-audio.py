@@ -28,7 +28,13 @@ async def main():
                         await asyncio.sleep(1)
         return text, 'audio/' + name
     pairs = await asyncio.gather(*(generate(t) for t in dict.fromkeys(texts)))
-    (dest / 'manifest.json').write_text(json.dumps(dict(pairs), ensure_ascii=False, indent=2), encoding='utf-8')
+    manifest = dict(pairs)
+    (dest / 'manifest.json').write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding='utf-8')
+    for pack_path in transcripts.glob('*.json'):
+        pack = json.loads(pack_path.read_text(encoding='utf-8'))
+        for item in pack.get('speakingQuests', []):
+            item['audio'] = manifest[item['text']]
+        pack_path.write_text(json.dumps(pack, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     (dest / 'meta.json').write_text(json.dumps({"language":"de-DE","voice":VOICE,"kind":"neural-reference","rate":"-3%"}, ensure_ascii=False, indent=2), encoding='utf-8')
     print(f'Generated and indexed {len(pairs)} German audio files with {VOICE}.')
 asyncio.run(main())

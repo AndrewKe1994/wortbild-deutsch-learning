@@ -5,15 +5,18 @@ state.audioRate ||= 1;
 let playingAudio=null, audioRequest=0;
 const audioReady=fetch('audio/manifest.json').then(r=>{if(!r.ok)throw Error('audio');return r.json()}).catch(()=>({}));
 function stopAudio(){audioRequest++;if(playingAudio){playingAudio.pause();playingAudio.remove();playingAudio=null}if('speechSynthesis'in window)speechSynthesis.cancel()}
-speak=async function(text){stopAudio();const request=audioRequest;const tracks=await audioReady;if(request!==audioRequest)return;
- if(tracks[text]){const a=new Audio(tracks[text]);a.id="learningAudio";a.hidden=true;document.body.appendChild(a);playingAudio=a;a.playbackRate=state.audioRate;a.preservesPitch=true;try{await a.play()}catch{if(request===audioRequest)toast('音频未能播放，请检查网络并再次点击播放。')}return}
+speak=async function(text,directSource=''){stopAudio();const request=audioRequest;
+ const playBundled=source=>{const a=new Audio(source);a.id="learningAudio";a.preload='auto';document.body.appendChild(a);playingAudio=a;a.playbackRate=state.audioRate;a.preservesPitch=true;const started=a.play();if(started?.catch)started.catch(()=>{if(request===audioRequest)toast('音频未能播放，请再次点击“播放原句”。')});return true};
+ if(directSource)return playBundled(directSource);
+ const tracks=await audioReady;if(request!==audioRequest)return;
+ if(tracks[text])return playBundled(tracks[text]);
  if(!('speechSynthesis'in window)){toast('此内容暂时没有可用的德语音频。');return}
  const voices=speechSynthesis.getVoices().filter(v=>/^de[-_]DE$/i.test(v.lang));if(!voices.length){toast('设备没有德国德语音色，请使用已有示范音频。');return}
  const u=new SpeechSynthesisUtterance(text);u.voice=voices.find(v=>/natural|premium|google/i.test(v.name))||voices[0];u.lang='de-DE';u.rate=state.audioRate;u.onerror=()=>toast('设备朗读失败，请重试。');speechSynthesis.speak(u);
 };
 $('#lesson').addEventListener('close',()=>{stopAudio();$('#lesson').classList.remove('journey-dialog')});
-function audioControls(text){return `<div class="audio-controls"><button class="secondary audio-play" data-say="${esc(text)}" aria-label="播放德国标准德语参考音">🔊 播放原句</button><div class="speed-switch" aria-label="朗读速度"><button data-speed="0.8" class="${state.audioRate===.8?'selected':''}" aria-pressed="${state.audioRate===.8}">慢速</button><button data-speed="1" class="${state.audioRate===1?'selected':''}" aria-pressed="${state.audioRate===1}">正常</button><button data-speed="1.15" class="${state.audioRate===1.15?'selected':''}" aria-pressed="${state.audioRate===1.15}">快速</button></div><small>de-DE · Katja 神经参考音</small></div>`}
-function bindAudio(){document.querySelectorAll('[data-say]').forEach(b=>b.onclick=()=>speak(b.dataset.say));document.querySelectorAll('[data-speed]').forEach(b=>b.onclick=()=>{state.audioRate=+b.dataset.speed;save();if(playingAudio)playingAudio.playbackRate=state.audioRate;document.querySelectorAll('[data-speed]').forEach(x=>{x.classList.toggle('selected',+x.dataset.speed===state.audioRate);x.setAttribute('aria-pressed',+x.dataset.speed===state.audioRate)})})}
+function audioControls(text,source=''){return `<div class="audio-controls"><button class="secondary audio-play" data-say="${esc(text)}" ${source?`data-audio="${esc(source)}"`:''} aria-label="播放德国标准德语参考音">🔊 播放原句</button><div class="speed-switch" aria-label="朗读速度"><button data-speed="0.8" class="${state.audioRate===.8?'selected':''}" aria-pressed="${state.audioRate===.8}">慢速</button><button data-speed="1" class="${state.audioRate===1?'selected':''}" aria-pressed="${state.audioRate===1}">正常</button><button data-speed="1.15" class="${state.audioRate===1.15?'selected':''}" aria-pressed="${state.audioRate===1.15}">快速</button></div><small>de-DE · Katja 神经参考音</small></div>`}
+function bindAudio(){document.querySelectorAll('[data-say]').forEach(b=>b.onclick=()=>speak(b.dataset.say,b.dataset.audio||''));document.querySelectorAll('[data-speed]').forEach(b=>b.onclick=()=>{state.audioRate=+b.dataset.speed;save();if(playingAudio)playingAudio.playbackRate=state.audioRate;document.querySelectorAll('[data-speed]').forEach(x=>{x.classList.toggle('selected',+x.dataset.speed===state.audioRate);x.setAttribute('aria-pressed',+x.dataset.speed===state.audioRate)})})}
 const oldShowCard=showCard;
 showCard=function(){oldShowCard();const listen=$('#listen');listen.outerHTML=audioControls(cards[currentCard][0]);if(flipped){const ex=$('#lessonContent .example');ex.insertAdjacentHTML('beforeend',`<button class="text-btn example-listen" data-say="${esc(cards[currentCard][2])}">◖ 听例句</button>`)}bindAudio()};
 const routes=[

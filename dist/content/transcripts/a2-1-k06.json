@@ -108,97 +108,113 @@
       "track": "2.20",
       "text": "Schau mal, Schatz, mein Bruder hat ein neues Foto gepostet.",
       "zh": "你看，亲爱的，我哥哥发了一张新照片。",
-      "en": "Look, honey, my brother posted a new photo."
+      "en": "Look, honey, my brother posted a new photo.",
+      "audio": "audio/6c97eb0cfa037ecd.mp3"
     },
     {
       "track": "2.21",
       "text": "Hallo Sebastian, wie geht es dir?",
       "en": "Hello Sebastian, how are you?",
-      "zh": "嗨,塞巴斯安,你好吗?"
+      "zh": "嗨,塞巴斯安,你好吗?",
+      "audio": "audio/90e5b13cfa95f46b.mp3"
     },
     {
       "track": "2.23",
       "text": "Eine tolle Hochzeit. Und Kim und Philipp sind das perfekte Paar.",
       "en": "It's a great wedding. And Kim and Philipp are the perfect couple.",
-      "zh": "很棒的婚礼而金正恩和菲利浦是最完美的一对"
+      "zh": "很棒的婚礼而金正恩和菲利浦是最完美的一对",
+      "audio": "audio/b223da3efc1d0ee6.mp3"
     },
     {
       "track": "2.24",
       "text": "Seit wann leben Sie in Deutschland?",
       "en": "Since when do you live in Germany?",
-      "zh": "你在德国住多久了?"
+      "zh": "你在德国住多久了?",
+      "audio": "audio/6d1590d575675944.mp3"
     },
     {
       "track": "2.25",
       "text": "Von wann bis wann hat dein Bruder in den USA gelebt?",
       "en": "When to when did your brother live in the U.S.?",
-      "zh": "从什么时候起,你哥哥住在美国?"
+      "zh": "从什么时候起,你哥哥住在美国?",
+      "audio": "audio/0d6bb0f32b015226.mp3"
     },
     {
       "track": "2.26",
       "text": "Wann sind Sie nach Deutschland gekommen?",
       "en": "When did you come to Germany?",
-      "zh": "你何时到德国的?"
+      "zh": "你何时到德国的?",
+      "audio": "audio/c7a31c58f550bd07.mp3"
     },
     {
       "track": "2.27",
       "text": "Wo hast du studiert?",
       "en": "Where did you study?",
-      "zh": "你在哪里念书的?"
+      "zh": "你在哪里念书的?",
+      "audio": "audio/427840564ba7f4de.mp3"
     },
     {
       "track": "2.28",
       "text": "Hast du manchmal Heimweh?",
       "en": "Do you ever feel homesick?",
-      "zh": "你曾经想家吗?"
+      "zh": "你曾经想家吗?",
+      "audio": "audio/7074616360cd8b1d.mp3"
     },
     {
       "track": "2.29",
       "text": "Gefällt es Ihren Eltern in Deutschland?",
       "en": "Do your parents like it in Germany?",
-      "zh": "你父母喜欢德国吗?"
+      "zh": "你父母喜欢德国吗?",
+      "audio": "audio/97d1257acc9bb04f.mp3"
     },
     {
       "track": "2.30",
       "text": "Wie alt ist Ihr Sohn?",
       "en": "How old is your son?",
-      "zh": "你儿子多大了?"
+      "zh": "你儿子多大了?",
+      "audio": "audio/4515103e60780336.mp3"
     },
     {
       "track": "2.31",
       "text": "Wie lange kennen Sie Philipp schon?",
       "en": "How long have you known Philip?",
-      "zh": "你认识Philipp多久了?"
+      "zh": "你认识Philipp多久了?",
+      "audio": "audio/5c32188796fe134a.mp3"
     },
     {
       "track": "2.32",
       "text": "Bist du schon lange in Deutschland?",
       "en": "Have you been in Germany for a long time?",
-      "zh": "你来德国多久了?"
+      "zh": "你来德国多久了?",
+      "audio": "audio/ffe23620beaedc5c.mp3"
     },
     {
       "track": "2.33",
       "text": "Sag mal, Tina, wie hast du eigentlich deinen Mann kennengelernt?",
       "en": "Tell me, Tina, how did you meet your husband?",
-      "zh": "蒂娜,你怎么认识你丈夫的?"
+      "zh": "蒂娜,你怎么认识你丈夫的?",
+      "audio": "audio/b1420f807b10ca8b.mp3"
     },
     {
       "track": "2.34",
       "text": "Als was hast du in Spanien gearbeitet?",
       "en": "What did you work as in Spain?",
-      "zh": "你在西班牙做什么工作?"
+      "zh": "你在西班牙做什么工作?",
+      "audio": "audio/d69895d22946c4b9.mp3"
     },
     {
       "track": "2.35",
       "text": "Tom, wer ist eigentlich dein bester Freund?",
       "en": "Tom, who's your best friend anyway?",
-      "zh": "汤姆,你最要好的朋友是谁?"
+      "zh": "汤姆,你最要好的朋友是谁?",
+      "audio": "audio/3737bcef9e7ea394.mp3"
     },
     {
       "track": "2.36",
       "text": "Anil, wo hast du eigentlich so gut Deutsch gelernt?",
       "en": "Anil, where did you learn German so well?",
-      "zh": "阿尼,你在哪里学的德语这么精致?"
+      "zh": "阿尼,你在哪里学的德语这么精致?",
+      "audio": "audio/abf548a29b52212a.mp3"
     }
   ]
 }

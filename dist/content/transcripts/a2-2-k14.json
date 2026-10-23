@@ -88,73 +88,85 @@
       "track": "4.17",
       "text": "Der Zug ist ganz schön voll heute.",
       "zh": "今天火车里真够挤的。",
-      "en": "The train is pretty full today."
+      "en": "The train is pretty full today.",
+      "audio": "audio/98f859aca53d5cb3.mp3"
     },
     {
       "track": "4.19",
       "text": "So ein Mist, ich muss meinen Laptop reparieren lassen.",
       "en": "Shit, I gotta get my laptop fixed.",
-      "zh": "该死,我得把电脑修好"
+      "zh": "该死,我得把电脑修好",
+      "audio": "audio/2b10c368042dbf7e.mp3"
     },
     {
       "track": "4.20",
       "text": "Wer spricht da? Warte … Ken aus dem Zug?",
       "en": "Who is this? Wait... Ken off the train?",
-      "zh": "你是谁? 等等... 肯在火车上?"
+      "zh": "你是谁? 等等... 肯在火车上?",
+      "audio": "audio/3cd5d990da561def.mp3"
     },
     {
       "track": "4.21",
       "text": "Guten Tag, ich möchte mein Fahrrad kontrollieren lassen.",
       "en": "Hello, I'd like to have my bike checked.",
-      "zh": "你好,我想检查我的自行车"
+      "zh": "你好,我想检查我的自行车",
+      "audio": "audio/5852d546e7c0bb82.mp3"
     },
     {
       "track": "4.24",
       "text": "Isa, ich geh dann mal.",
       "en": "Isa, I'll go.",
-      "zh": "伊莎,我要走了"
+      "zh": "伊莎,我要走了",
+      "audio": "audio/27039f5537390a2f.mp3"
     },
     {
       "track": "4.25",
       "text": "Azad, dein Freund wartet draußen auf dich. Mit seinem Fahrrad.",
       "en": "Azad, your friend is waiting for you outside. With his bike.",
-      "zh": "阿扎德你的朋友在外面等你骑他的自行车"
+      "zh": "阿扎德你的朋友在外面等你骑他的自行车",
+      "audio": "audio/fea9a723340229d0.mp3"
     },
     {
       "track": "4.26",
       "text": "Hallo Kyara, mein Schatz! Du kommst aber spät nach Hause. Wie war’s heute?",
       "en": "Hello Kyara, my darling! You're coming home late. How was today?",
-      "zh": "嗨, Kyara, 亲爱的! 你回家很晚啊今天过得怎么样?"
+      "zh": "嗨, Kyara, 亲爱的! 你回家很晚啊今天过得怎么样?",
+      "audio": "audio/e9ce9af1a3b67447.mp3"
     },
     {
       "track": "4.28",
       "text": "Petra hat letztes Jahr einen Hund aus dem Tierheim geholt.",
       "en": "Petra took a dog out of the shelter last year.",
-      "zh": "佩特拉去年从收容所带狗过来"
+      "zh": "佩特拉去年从收容所带狗过来",
+      "audio": "audio/9c14b3f0d4e8ceb7.mp3"
     },
     {
       "track": "4.29",
       "text": "Ah, und da meldet sich schon der erste Hörer, hallo!",
       "en": "Ah, and that's where the first listener comes in, hello!",
-      "zh": "啊,第一个电话来了,哈啰!"
+      "zh": "啊,第一个电话来了,哈啰!",
+      "audio": "audio/65aa63095b3e8e37.mp3"
     },
     {
       "track": "4.30",
       "text": "Danke, Emil! Und hier ist auch schon die nächste Anruferin! Hallo!",
       "en": "Thank you, Emil! And here's the next caller! Hello!",
-      "zh": "谢谢你,艾米尔! 这是下一个电话! 你好!"
+      "zh": "谢谢你,艾米尔! 这是下一个电话! 你好!",
+      "audio": "audio/1bff0482c6e454ee.mp3"
     },
     {
       "track": "4.31",
       "text": "So, und jetzt hören wir noch einen Anrufer. Hallo!",
       "en": "Now we hear another caller. Hello!",
-      "zh": "现在我们听到另一个电话了你好!"
+      "zh": "现在我们听到另一个电话了你好!",
+      "audio": "audio/095c7e88d481a0f2.mp3"
     },
     {
       "track": "4.33",
       "text": "Du, wir müssen zusammen das Fest organisieren.",
       "en": "You, we have to organize the party together.",
-      "zh": "你,我们得一起举办宴会"
+      "zh": "你,我们得一起举办宴会",
+      "audio": "audio/a7e7fe68fad5d99b.mp3"
     }
   ]
 }

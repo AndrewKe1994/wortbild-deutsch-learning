@@ -63,55 +63,64 @@
       "track": "2.40",
       "text": "Ja, mit Marmelade. Du, Papa, wir machen im September einen Schulausflug.",
       "zh": "嗯，要抹果酱。对了，爸爸，我们九月份要参加一次学校郊游。",
-      "en": "Yes, with jam. Dad, we're going on a school trip in September."
+      "en": "Yes, with jam. Dad, we're going on a school trip in September.",
+      "audio": "audio/549c111f9fbadd44.mp3"
     },
     {
       "track": "2.41",
       "text": "Also, was machen wir jetzt?",
       "en": "So, what do we do now?",
-      "zh": "现在怎么办?"
+      "zh": "现在怎么办?",
+      "audio": "audio/472ff0e8ebdaf302.mp3"
     },
     {
       "track": "2.42",
       "text": "Steht schon fest, wann der Betriebsausflug ist?",
       "en": "Is it clear when the business trip is?",
-      "zh": "工作时间确定了吗?"
+      "zh": "工作时间确定了吗?",
+      "audio": "audio/f2866a32e95726d7.mp3"
     },
     {
       "track": "2.47",
       "text": "Ist das eine Hitze heute: 35 Grad!",
       "en": "Is that a heat today: 35 degrees!",
-      "zh": "今天天气真热 35度"
+      "zh": "今天天气真热 35度",
+      "audio": "audio/f650889133967ad7.mp3"
     },
     {
       "track": "2.48",
       "text": "Es regnet. Hast du einen Regenschirm?",
       "en": "It's raining. Do you have an umbrella?",
-      "zh": "下雨了你有雨伞吗?"
+      "zh": "下雨了你有雨伞吗?",
+      "audio": "audio/c16f45cbd2919b80.mp3"
     },
     {
       "track": "2.49",
       "text": "Ich hoffe, das Wetter wird morgen besser und wärmer. Heute ist es echt zu kalt für mich.",
       "en": "I hope the weather gets better and warmer tomorrow. It's really too cold for me today.",
-      "zh": "我希望明天天气会更好今天对我来说太冷了"
+      "zh": "我希望明天天气会更好今天对我来说太冷了",
+      "audio": "audio/3c34bb5eb0228154.mp3"
     },
     {
       "track": "2.50",
       "text": "Und hier der Wetterbericht für heute, den",
       "en": "And here's the weather report for today, the",
-      "zh": "今天的气象预报"
+      "zh": "今天的气象预报",
+      "audio": "audio/4a541b75b34241fb.mp3"
     },
     {
       "track": "2.51",
       "text": "Und hier der Wetterbericht für morgen, den",
       "en": "And here's the weather forecast for tomorrow, the",
-      "zh": "还有明天的天气预报"
+      "zh": "还有明天的天气预报",
+      "audio": "audio/aa376d36b9f054f5.mp3"
     },
     {
       "track": "2.53",
       "text": "Guten Morgen Hedi! Hier ist Mika. Wie geht’s dir?",
       "en": "Good morning Hedi! This is Mika. How are you?",
-      "zh": "早安,海迪! 我是米卡你好吗?"
+      "zh": "早安,海迪! 我是米卡你好吗?",
+      "audio": "audio/b1d2cc3b6c29dfaf.mp3"
     }
   ]
 }

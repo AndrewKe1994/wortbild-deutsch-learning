@@ -103,97 +103,113 @@
       "track": "4.52",
       "text": "Hast du die selbst gemacht?",
       "zh": "是你自己做的吗？",
-      "en": "Did you make it yourself?"
+      "en": "Did you make it yourself?",
+      "audio": "audio/34bce7c5228af194.mp3"
     },
     {
       "track": "4.53",
       "text": "Hallo Fariba. Ich freue mich, dich und die Mädchen zu sehen.",
       "en": "Hello, Fariba. I'm glad to see you and the girls.",
-      "zh": "你好法利巴看到你和女孩们真好"
+      "zh": "你好法利巴看到你和女孩们真好",
+      "audio": "audio/eccff70866712e56.mp3"
     },
     {
       "track": "4.54",
       "text": "1 ● Kannst du mal etwas auf deiner Geige spielen?",
       "en": "1 ● Can you play something on your violin?",
-      "zh": "你能弹奏一下你的小提琴吗?"
+      "zh": "你能弹奏一下你的小提琴吗?",
+      "audio": "audio/e5729a6fbfad1f0e.mp3"
     },
     {
       "track": "4.55",
       "text": "Gib mal das Tempo vor. Eins-zwei-drei-vier.",
       "en": "Give me the tempo. One-two-three-four.",
-      "zh": "动作要快一二三四"
+      "zh": "动作要快一二三四",
+      "audio": "audio/7925ce81d5f9f27c.mp3"
     },
     {
       "track": "4.56",
       "text": "Und jetzt alle zusammen.",
       "en": "And now all of them together.",
-      "zh": "现在,大家一起."
+      "zh": "现在,大家一起.",
+      "audio": "audio/2489306ca6058358.mp3"
     },
     {
       "track": "4.57",
       "text": "Oh, schau, ein Xylophon. Wie klingt denn das?",
       "en": "Oh, look, a xylophone. How does that sound?",
-      "zh": "哦,看,一个Xylophone. 听上去怎么样?"
+      "zh": "哦,看,一个Xylophone. 听上去怎么样?",
+      "audio": "audio/49d580a2bc80467c.mp3"
     },
     {
       "track": "4.58",
       "text": "Und trommelt jetzt bitte ganz leise.",
       "en": "And now, please, drum very quietly.",
-      "zh": "现在安静地敲鼓"
+      "zh": "现在安静地敲鼓",
+      "audio": "audio/88dd4a7203debe9b.mp3"
     },
     {
       "track": "4.59",
       "text": "Ungefähr zwei Jahre.",
       "en": "About two years.",
-      "zh": "大概两年吧"
+      "zh": "大概两年吧",
+      "audio": "audio/c8cd98f0ef026e50.mp3"
     },
     {
       "track": "4.60",
       "text": "Ja, ich bin da der Sänger und Gitarrist.",
       "en": "Yeah, I'm the singer and guitarist.",
-      "zh": "是的,我是歌手兼吉他手"
+      "zh": "是的,我是歌手兼吉他手",
+      "audio": "audio/702b0495622f351d.mp3"
     },
     {
       "track": "4.62",
       "text": "1 ● Hi Jasmin, was machst du hier? Hast du heute keinen Klavierunterricht?",
       "en": "1 ● Hi Jasmine, what are you doing here? Don't you have piano lessons today?",
-      "zh": "嗨,茉莉,你在这里干什么? 你今天没有钢琴课吗?"
+      "zh": "嗨,茉莉,你在这里干什么? 你今天没有钢琴课吗?",
+      "audio": "audio/17a6a8f7d663c538.mp3"
     },
     {
       "track": "4.63",
       "text": "Ja natürlich, ich habe es jeden Tag geübt.",
       "en": "Yes, of course, I practiced it every day.",
-      "zh": "当然,我每天都练习"
+      "zh": "当然,我每天都练习",
+      "audio": "audio/794ac9a71b81d78d.mp3"
     },
     {
       "track": "4.64",
       "text": "bei Herrn Bell. Ich kenne ihn. Er ist nicht nett. Was meinst du?",
       "en": "Mr. Bell. I know him. He's not nice. What do you mean?",
-      "zh": "贝尔先生家我认识他他人不好什么意思?"
+      "zh": "贝尔先生家我认识他他人不好什么意思?",
+      "audio": "audio/84152a2de863c44f.mp3"
     },
     {
       "track": "4.65",
       "text": "du sie nicht gekauft?",
       "en": "you didn't buy it?",
-      "zh": "你不买吗?"
+      "zh": "你不买吗?",
+      "audio": "audio/6a7b59e81f08f65a.mp3"
     },
     {
       "track": "4.70",
       "text": "Hallo Igor. Wie geht´s?",
       "en": "Hello, Igor. How are you?",
-      "zh": "你好,伊果咋样了?"
+      "zh": "你好,伊果咋样了?",
+      "audio": "audio/efa8284db779867b.mp3"
     },
     {
       "track": "4.71",
       "text": "Sie kann Klavier spielen?",
       "en": "She can play the piano?",
-      "zh": "她能弹钢琴?"
+      "zh": "她能弹钢琴?",
+      "audio": "audio/7c2ebbc2fcdd436b.mp3"
     },
     {
       "track": "4.72",
       "text": "Fernanda, wie lernst du eigentlich Deutsch? Hast du Tipps für mich?",
       "en": "Fernanda, how do you learn German? Do you have any tips for me?",
-      "zh": "Fernanda,你怎么学德文的? 你有什么建议吗?"
+      "zh": "Fernanda,你怎么学德文的? 你有什么建议吗?",
+      "audio": "audio/0d8041e5b0958f9b.mp3"
     }
   ]
 }

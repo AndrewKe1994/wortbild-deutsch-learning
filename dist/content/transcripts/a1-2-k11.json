@@ -223,205 +223,239 @@
       "track": "3.26",
       "text": "Herzlichen Glückwunsch, liebe Frau Bitok!",
       "zh": "衷心祝贺您，亲爱的 Bitok 女士！",
-      "en": "Congratulations, dear Ms. Bitok!"
+      "en": "Congratulations, dear Ms. Bitok!",
+      "audio": "audio/5231e2bf96ebe9ad.mp3"
     },
     {
       "track": "3.27",
       "text": "/□ Happy Birthday to you, Marmelade im Schuh, Aprikose in der Hose und viel Ketchup dazu.",
       "en": "Happy Birthday to you, jam in your shoe, apricot in your pants and lots of ketchup.",
-      "zh": "生日快乐鞋里放着果酱裤子里有杏仁还有番茄酱"
+      "zh": "生日快乐鞋里放着果酱裤子里有杏仁还有番茄酱",
+      "audio": "audio/42ccd3a555bdd907.mp3"
     },
     {
       "track": "3.28",
       "text": "Hast du deinem Chef schon gratuliert?",
       "en": "Have you congratulated your boss yet?",
-      "zh": "你祝贺你老板了吗?"
+      "zh": "你祝贺你老板了吗?",
+      "audio": "audio/3c9ebb095871bfab.mp3"
     },
     {
       "track": "3.31",
       "text": "Adita, wann hast du Geburtstag? Am 5. Mai?",
       "en": "Adita, when's your birthday? ==References== May?",
-      "zh": "阿迪塔,你生日是什么时候? 5月5日五月?"
+      "zh": "阿迪塔,你生日是什么时候? 5月5日五月?",
+      "audio": "audio/851a8998c73c55f9.mp3"
     },
     {
       "track": "3.32",
       "text": "Hallo Tom, wie geht’s?",
       "en": "Hello Tom, how are you?",
-      "zh": "汤姆,你好吗?"
+      "zh": "汤姆,你好吗?",
+      "audio": "audio/bce529f2afc89eae.mp3"
     },
     {
       "track": "3.33",
       "text": "Hallo Tarek, alles o.k.?",
       "en": "Hello Tarek, are you okay?",
-      "zh": "你好,Tarek,你还好吧?"
+      "zh": "你好,Tarek,你还好吧?",
+      "audio": "audio/e44fd19ab8965deb.mp3"
     },
     {
       "track": "3.34",
       "text": "Ja, Adita und ich lernen oft zusammen Deutsch.",
       "en": "Yes, Adita and I often learn German together.",
-      "zh": "是的阿迪塔和我经常一起学德语"
+      "zh": "是的阿迪塔和我经常一起学德语",
+      "audio": "audio/6c42ec7c44b04121.mp3"
     },
     {
       "track": "3.35",
       "text": "Hallo, ich bin Keli.",
       "en": "Hello, I'm Keli.",
-      "zh": "你好,我是Kelly."
+      "zh": "你好,我是Kelly.",
+      "audio": "audio/0b86a8ee9d10e3a9.mp3"
     },
     {
       "track": "3.36",
       "text": "… und an vier Tagen pro Woche arbeite ich.",
       "en": "… and I work four days a week.",
-      "zh": "……而且我每周工作四天。"
+      "zh": "……而且我每周工作四天。",
+      "audio": "audio/427ada9c67e1eabe.mp3"
     },
     {
       "track": "3.37",
       "text": "Wohnst du schon lange hier?",
       "en": "Have you lived here long?",
-      "zh": "你住这很久了吗?"
+      "zh": "你住这很久了吗?",
+      "audio": "audio/d6a6228a4c3f2d61.mp3"
     },
     {
       "track": "3.38",
       "text": "Sind Sie auch in Aditas Deutschkurs?",
       "en": "Are you also in Adita's German course?",
-      "zh": "你也上阿迪塔的德语课吗?"
+      "zh": "你也上阿迪塔的德语课吗?",
+      "audio": "audio/6c9b0da9d500abdb.mp3"
     },
     {
       "track": "3.39",
       "text": "Schmeckt Ihnen der Salat?",
       "en": "Do you like the salad?",
-      "zh": "你喜欢沙拉吗?"
+      "zh": "你喜欢沙拉吗?",
+      "audio": "audio/fb0affacd7651737.mp3"
     },
     {
       "track": "3.40",
       "text": "Wie hast du deine Wohnung gekriegt?",
       "en": "How did you get your apartment?",
-      "zh": "你是怎么找到公寓的?"
+      "zh": "你是怎么找到公寓的?",
+      "audio": "audio/3b0bdb37b850014d.mp3"
     },
     {
       "track": "3.41",
       "text": "Wo arbeitest du?",
       "en": "Where do you work?",
-      "zh": "你在哪工作?"
+      "zh": "你在哪工作?",
+      "audio": "audio/566cb649aec28f17.mp3"
     },
     {
       "track": "3.42",
       "text": "Wer ist das da hinten?",
       "en": "Who's that back there?",
-      "zh": "后面那个是谁?"
+      "zh": "后面那个是谁?",
+      "audio": "audio/d98d35f5b8277fa1.mp3"
     },
     {
       "track": "3.43",
       "text": "Kann ich dir noch was anbieten?",
       "en": "Can I get you anything else?",
-      "zh": "还需要别的吗?"
+      "zh": "还需要别的吗?",
+      "audio": "audio/e68be6a15d56ab95.mp3"
     },
     {
       "track": "3.44",
       "text": "Wie findest du die Party?",
       "en": "What do you think of the party?",
-      "zh": "派对怎么样?"
+      "zh": "派对怎么样?",
+      "audio": "audio/4e234f6470393dbc.mp3"
     },
     {
       "track": "3.45",
       "text": "Ist heute der neunundzwanzigste Februar?",
       "en": "Is today the twenty-ninth of February?",
-      "zh": "今天是2月9日吗?"
+      "zh": "今天是2月9日吗?",
+      "audio": "audio/87de4e6f24786ad6.mp3"
     },
     {
       "track": "3.46",
       "text": "Ich finde den Winter langweilig.",
       "en": "I find winter boring.",
-      "zh": "我觉得冬天很无聊"
+      "zh": "我觉得冬天很无聊",
+      "audio": "audio/4531852ba70cc0d0.mp3"
     },
     {
       "track": "3.47",
       "text": "Alles Liebe zum Geburtstag!",
       "en": "Happy birthday!",
-      "zh": "生日快乐!"
+      "zh": "生日快乐!",
+      "audio": "audio/e392cb397c28b7fe.mp3"
     },
     {
       "track": "3.48",
       "text": "Mein Geburtstag ist im Oktober. Wann ist dein Geburtstag?",
       "en": "My birthday is in October. When's your birthday?",
-      "zh": "我的生日是在10月你的生日是什麼時候?"
+      "zh": "我的生日是在10月你的生日是什麼時候?",
+      "audio": "audio/545aad9463f1f22c.mp3"
     },
     {
       "track": "3.49",
       "text": "Am Freitag ist Elternabend.",
       "en": "It's a parents' night on Friday.",
-      "zh": "周五有家长会"
+      "zh": "周五有家长会",
+      "audio": "audio/2a1393da15db4153.mp3"
     },
     {
       "track": "3.50",
       "text": "Volkshochschule Bonn, guten Tag. Was kann ich für Sie tun?",
       "en": "Volkshochschule Bonn, good day. What can I do for you?",
-      "zh": "波恩公立学校,午安有什么事吗?"
+      "zh": "波恩公立学校,午安有什么事吗?",
+      "audio": "audio/d1c04265176b5d04.mp3"
     },
     {
       "track": "3.51",
       "text": "Nächste Woche hat Tim Geburtstag.",
       "en": "It's Tim's birthday next week.",
-      "zh": "下星期是蒂姆的生日"
+      "zh": "下星期是蒂姆的生日",
+      "audio": "audio/6b55a728612cb07b.mp3"
     },
     {
       "track": "3.52",
       "text": "Kann ich am Donnerstag Kevin besuchen?",
       "en": "Can I see Kevin on Thursday?",
-      "zh": "我星期四能去看望凯文吗?"
+      "zh": "我星期四能去看望凯文吗?",
+      "audio": "audio/2308edfea016e5b3.mp3"
     },
     {
       "track": "3.53",
       "text": "Wann fahren wir zu Oma?",
       "en": "When are we going to Grandma's?",
-      "zh": "我们什么时候去奶奶家?"
+      "zh": "我们什么时候去奶奶家?",
+      "audio": "audio/3aa2340a508d9dd2.mp3"
     },
     {
       "track": "3.54",
       "text": "1 ● Wann hat Karla Geburtstag?",
       "en": "1 ● When is Karla's birthday?",
-      "zh": "Karla的生日是什麼時候?"
+      "zh": "Karla的生日是什麼時候?",
+      "audio": "audio/b18eeae1ee7ee778.mp3"
     },
     {
       "track": "3.55",
       "text": "Am 28. Juli.",
       "en": "==References== July.",
-      "zh": "8月28日七月."
+      "zh": "8月28日七月.",
+      "audio": "audio/3cbee1de8e9ac93f.mp3"
     },
     {
       "track": "3.56",
       "text": "Er hat am 9. Februar Geburtstag.",
       "en": "==References== February birthday.",
-      "zh": "9月9日他接了电话二月生日"
+      "zh": "9月9日他接了电话二月生日",
+      "audio": "audio/37bb7109dd543985.mp3"
     },
     {
       "track": "3.57",
       "text": "Am 23. Mai.",
       "en": "==References== May.",
-      "zh": "23号五月."
+      "zh": "23号五月.",
+      "audio": "audio/9314418b517ab8ab.mp3"
     },
     {
       "track": "3.62",
       "text": "1 ● Schatz, welches Datum ist heute?",
       "en": "1 ● Sweetheart, what is the date today?",
-      "zh": "亲爱的,今天几号?"
+      "zh": "亲爱的,今天几号?",
+      "audio": "audio/deda9f1c95952334.mp3"
     },
     {
       "track": "3.63",
       "text": "Heute ist der 18.05.",
       "en": "Today is the 18.05.",
-      "zh": "今天是18.05日"
+      "zh": "今天是18.05日",
+      "audio": "audio/11cbe6e5a5a00078.mp3"
     },
     {
       "track": "3.64",
       "text": "Heute? Heute ist der 13. Oktober.",
       "en": "Today? Today is the 13th. October.",
-      "zh": "今天? 今天是13号十月"
+      "zh": "今天? 今天是13号十月",
+      "audio": "audio/29420eddc24ab0bb.mp3"
     },
     {
       "track": "3.65",
       "text": "Heute? Das fragst du? Heute ist doch Annas Geburtstag!",
       "en": "Today? That's what you're asking? It's Anna's birthday.",
-      "zh": "今天? 你问这个? 今天是安娜的生日!"
+      "zh": "今天? 你问这个? 今天是安娜的生日!",
+      "audio": "audio/bedb0ce40dee78af.mp3"
     }
   ]
 }

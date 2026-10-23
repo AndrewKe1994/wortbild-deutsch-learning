@@ -53,43 +53,50 @@
       "track": "3.02",
       "text": "Freizeit? Ich brauche keine Aktivitäten: nichts tun, chillen, ausruhen …",
       "en": "Leisure time? I don't need any activities: do nothing, chill, rest ...",
-      "zh": "休闲时间? 我不需要活动,什么都不做,坐着,休息..."
+      "zh": "休闲时间? 我不需要活动,什么都不做,坐着,休息...",
+      "audio": "audio/6270232fcfc2d90c.mp3"
     },
     {
       "track": "3.03",
       "text": "Hallo Kai, was machst du hier?",
       "zh": "你好，Kai，你在这里做什么？",
-      "en": "Hello Kai, what are you doing here?"
+      "en": "Hello Kai, what are you doing here?",
+      "audio": "audio/5c6f3f5822db59fe.mp3"
     },
     {
       "track": "3.04",
       "text": "Du, hast du am Samstag Zeit?",
       "en": "You, do you have time on Saturday?",
-      "zh": "星期六有空吗?"
+      "zh": "星期六有空吗?",
+      "audio": "audio/b9bb225dde210369.mp3"
     },
     {
       "track": "3.05",
       "text": "Was machen wir am Samstag?",
       "en": "What do we do on Saturday?",
-      "zh": "星期六我们做什么?"
+      "zh": "星期六我们做什么?",
+      "audio": "audio/87f5fcd6adfd9a19.mp3"
     },
     {
       "track": "3.06",
       "text": "Hallo Kai, herzlich willkommen! Komm rein!",
       "en": "Hello Kai, welcome! Come on in!",
-      "zh": "你好,凯,欢迎! 進來吧!"
+      "zh": "你好,凯,欢迎! 進來吧!",
+      "audio": "audio/de9410960ff1aa8b.mp3"
     },
     {
       "track": "3.08",
       "text": "Igor, was machst du oft am Wochenende?",
       "en": "Igor, what do you do on the weekends?",
-      "zh": "伊果,你周末常做什么?"
+      "zh": "伊果,你周末常做什么?",
+      "audio": "audio/1084cd018f4701e6.mp3"
     },
     {
       "track": "3.10",
       "text": "Hallo Inga, wie geht’s? Wie war dein Tag heute?",
       "en": "Hello Inga, how are you? How was your day today?",
-      "zh": "嗨,英嘉,你好吗? 今天过得怎么样?"
+      "zh": "嗨,英嘉,你好吗? 今天过得怎么样?",
+      "audio": "audio/55dfb65affbef148.mp3"
     }
   ]
 }

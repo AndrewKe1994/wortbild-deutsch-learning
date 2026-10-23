@@ -88,67 +88,78 @@
       "track": "3.69",
       "text": "Ja, das passt gut! Kommst du mit dem Zug oder mit dem Bus?",
       "zh": "对，这样很合适！你坐火车来还是坐公交车来？",
-      "en": "Yes, that's a good fit! Are you coming by train or bus?"
+      "en": "Yes, that's a good fit! Are you coming by train or bus?",
+      "audio": "audio/eb2920dc3b5c9f9e.mp3"
     },
     {
       "track": "3.76",
       "text": "Bella, am Freitag fahre ich nach Bremen! Ich habe da ein Konzert und besuche einen Freund.",
       "en": "Bella, I'm going to Bremen on Friday! I have a concert and I'm visiting a friend.",
-      "zh": "Bella 我星期五要去Breemen! 我在那儿有场音乐会去见一个朋友"
+      "zh": "Bella 我星期五要去Breemen! 我在那儿有场音乐会去见一个朋友",
+      "audio": "audio/1e45d5a103b8c597.mp3"
     },
     {
       "track": "3.79",
       "text": "Durchsage 1 Achtung, Reisende nach München: Der ICE 519 von Bremen nach München fährt heute von Gleis",
       "en": "Average 1 Attention, travellers to Munich: The ICE 519 from Bremen to Munich today runs from track",
-      "zh": "请注意,前往慕尼黑的旅行者布里梅的519号列车今天从火车站下车"
+      "zh": "请注意,前往慕尼黑的旅行者布里梅的519号列车今天从火车站下车",
+      "audio": "audio/1768765720b58608.mp3"
     },
     {
       "track": "3.80",
       "text": "14:21 Uhr von Gleis 9 ab.",
       "en": "2:21 p.m. from track 9.",
-      "zh": "下午2: 21从9号站台出发"
+      "zh": "下午2: 21从9号站台出发",
+      "audio": "audio/8607a06eefd91404.mp3"
     },
     {
       "track": "3.82",
       "text": "Und wo treffe ich dich später?",
       "en": "And where do I meet you later?",
-      "zh": "稍后我在哪里见你?"
+      "zh": "稍后我在哪里见你?",
+      "audio": "audio/b90bc49452c1ff08.mp3"
     },
     {
       "track": "3.83",
       "text": "Entschuldigen Sie bitte, wo ist hier ein Post- Shop?",
       "en": "Excuse me, where's a post shop?",
-      "zh": "不好意思,邮局在哪里?"
+      "zh": "不好意思,邮局在哪里?",
+      "audio": "audio/d96a18231f21a351.mp3"
     },
     {
       "track": "3.85",
       "text": "Dürfen wir Sie auch kurz etwas fragen?",
       "en": "Can we ask you a question?",
-      "zh": "能问你个问题吗?"
+      "zh": "能问你个问题吗?",
+      "audio": "audio/82af3297142439fa.mp3"
     },
     {
       "track": "3.86",
       "text": "Und Sie? Welche Verkehrsmittel benutzen Sie oft?",
       "en": "And you? Which means of transport do you use often?",
-      "zh": "你呢? 你经常用哪一种交通工具?"
+      "zh": "你呢? 你经常用哪一种交通工具?",
+      "audio": "audio/ecc369d1e4eb11b9.mp3"
     },
     {
       "track": "3.90",
       "text": "Guten Tag! Was kann ich für Sie tun?",
       "en": "Hello! What can I do for you?",
-      "zh": "午安! 有什么事吗?"
+      "zh": "午安! 有什么事吗?",
+      "audio": "audio/55449899c5340328.mp3"
     },
     {
       "track": "3.91",
       "text": "1 ● Entschuldigung, ich suche die U-Bahn.",
       "en": "1 ● Sorry, I'm looking for the subway.",
-      "zh": "对不起,我在找地铁"
+      "zh": "对不起,我在找地铁",
+      "audio": "audio/c4b220aa7a4f5258.mp3"
     },
     {
       "track": "3.93",
       "text": "Ich habe ein Ticket reserviert auf den Namen Bahrinipour.",
       "en": "I have reserved a ticket in the name Bahrinipour.",
-      "zh": "我预订了一张巴林普尔的票"
+      "zh": "我预订了一张巴林普尔的票",
+      "audio": "audio/d88d3237fde1a5a8.mp3"
     }
   ]
 }

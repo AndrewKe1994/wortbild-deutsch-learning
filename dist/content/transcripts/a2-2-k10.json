@@ -118,67 +118,78 @@
       "track": "3.20",
       "text": "Entschuldige bitte. Aber weißt du, nächste Woche ist die Prüfung und ich muss noch so viel lernen!",
       "zh": "不好意思。可是你知道，下周就要考试了，我还有那么多东西要学！",
-      "en": "I'm sorry. But you know, the exam is next week and I still have so much to study!"
+      "en": "I'm sorry. But you know, the exam is next week and I still have so much to study!",
+      "audio": "audio/703e5d406a701f71.mp3"
     },
     {
       "track": "3.21",
       "text": "Äh … sag mal, Janosch?",
       "en": "Uh... Tell me, Janosh?",
-      "zh": "呃... 告诉我,雅诺什?"
+      "zh": "呃... 告诉我,雅诺什?",
+      "audio": "audio/714b6d8a3260f1a9.mp3"
     },
     {
       "track": "3.22",
       "text": "Hi Laura! Mensch, du hattest ja einen langen Tag heute!",
       "en": "Hi Laura! Man, you've had a long day today!",
-      "zh": "嗨,劳拉! 你今天真累啊!"
+      "zh": "嗨,劳拉! 你今天真累啊!",
+      "audio": "audio/62a74d1f6904f566.mp3"
     },
     {
       "track": "3.23",
       "text": "Ja! Und das Spiel ist aus!",
       "en": "Yes! And the game is over!",
-      "zh": "耶! 游戏结束了!"
+      "zh": "耶! 游戏结束了!",
+      "audio": "audio/99e962c5a5217fd3.mp3"
     },
     {
       "track": "3.24",
       "text": "… ja, das fand ich auch witzig.",
       "en": "… yes, I thought that was funny too.",
-      "zh": "……是的，我也觉得那很好笑。"
+      "zh": "……是的，我也觉得那很好笑。",
+      "audio": "audio/dee56f19cef08a32.mp3"
     },
     {
       "track": "3.25",
       "text": "Sag mal Rita, das geht so nicht!",
       "en": "Rita, you can't do that!",
-      "zh": "告诉我,丽塔,你不能这样做."
+      "zh": "告诉我,丽塔,你不能这样做.",
+      "audio": "audio/96c0973b59d76e41.mp3"
     },
     {
       "track": "3.26",
       "text": "Herr Fendela, ich muss etwas mit Ihnen besprechen.",
       "en": "Mr. Fendela, I need to talk to you about something.",
-      "zh": "芬德拉先生,我有事找你谈"
+      "zh": "芬德拉先生,我有事找你谈",
+      "audio": "audio/ddcc7d01a32a2325.mp3"
     },
     {
       "track": "3.28",
       "text": "So, guten Appetit!",
       "en": "Have a good meal.",
-      "zh": "用餐愉快!"
+      "zh": "用餐愉快!",
+      "audio": "audio/a60e32f6e8024aa1.mp3"
     },
     {
       "track": "3.32",
       "text": "Hallo Jule, hallo Marius. Ich glaube, wir müssen ein paar Sachen besprechen!",
       "en": "Hello Jule, hello Marius. I think we need to talk about a few things.",
-      "zh": "尤乐,你好马吕斯有些事我们得谈谈"
+      "zh": "尤乐,你好马吕斯有些事我们得谈谈",
+      "audio": "audio/9b6c599dcb9089bb.mp3"
     },
     {
       "track": "3.34",
       "text": "1 ● Haben Sie einen Moment Zeit, bitte?",
       "en": "1 ● Do you have a moment, please?",
-      "zh": "有时间吗?"
+      "zh": "有时间吗?",
+      "audio": "audio/71e1a38d06790457.mp3"
     },
     {
       "track": "3.35",
       "text": "Haben Sie einen Moment Zeit, bitte?",
       "en": "Do you have a moment, please?",
-      "zh": "有时间吗?"
+      "zh": "有时间吗?",
+      "audio": "audio/77cea5853a5085f3.mp3"
     }
   ]
 }

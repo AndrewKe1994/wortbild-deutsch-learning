@@ -73,49 +73,57 @@
       "track": "1.51",
       "text": "Opa Carl feiert bald Geburtstag. Da brauche ich was zum Anziehen!",
       "zh": "Carl 爷爷快过生日了。我得找件衣服穿！",
-      "en": "Grandpa Carl is celebrating his birthday soon. I need something to wear!"
+      "en": "Grandpa Carl is celebrating his birthday soon. I need something to wear!",
+      "audio": "audio/abcbd74c7f7f131d.mp3"
     },
     {
       "track": "1.52",
       "text": "Kann ich Ihnen helfen?",
       "en": "Can I help you?",
-      "zh": "有什么事吗?"
+      "zh": "有什么事吗?",
+      "audio": "audio/91e0d5226d299b5c.mp3"
     },
     {
       "track": "1.53",
       "text": "Oskar, die Hose sieht sehr schön aus.",
       "en": "Oskar, these pants look very nice.",
-      "zh": "奥斯卡,这裤子真漂亮"
+      "zh": "奥斯卡,这裤子真漂亮",
+      "audio": "audio/605492bc7d7b7c3a.mp3"
     },
     {
       "track": "1.54",
       "text": "Oskar, wollen wir jetzt im Internet nach einer Hose für dich suchen?",
       "en": "Oskar, are we looking for a pair of pants for you on the Internet now?",
-      "zh": "奥斯卡,要不要上网帮你找条裤子?"
+      "zh": "奥斯卡,要不要上网帮你找条裤子?",
+      "audio": "audio/6040a65cc767131b.mp3"
     },
     {
       "track": "1.56",
       "text": "Guckt mal, Mama und Papa, was ich gemalt habe …",
       "en": "Look, Mom and Dad, what I painted...",
-      "zh": "你看,爸爸妈妈,我画的..."
+      "zh": "你看,爸爸妈妈,我画的...",
+      "audio": "audio/4089ef5db764035b.mp3"
     },
     {
       "track": "1.60",
       "text": "Ja, gerne. Ich brauche einen Mantel.",
       "en": "Yeah, I'd love to. I need a coat.",
-      "zh": "乐意之至我需要一件大衣"
+      "zh": "乐意之至我需要一件大衣",
+      "audio": "audio/a1ceff78cc39bf09.mp3"
     },
     {
       "track": "1.61",
       "text": "Ich habe nächste Woche mein erstes Bewerbungsgespräch. Kann ich da meine blaue Jeans anziehen?",
       "en": "I have my first job interview next week. Can I wear my blue jeans for it?",
-      "zh": "我下周要参加第一次求职面试。我可以穿蓝色牛仔裤去吗？"
+      "zh": "我下周要参加第一次求职面试。我可以穿蓝色牛仔裤去吗？",
+      "audio": "audio/0a6570b3edb089f8.mp3"
     },
     {
       "track": "1.63",
       "text": "Sie liebt weiße Kleidung.",
       "en": "She loves white clothes.",
-      "zh": "她喜欢白衣服"
+      "zh": "她喜欢白衣服",
+      "audio": "audio/840169e3f5adc286.mp3"
     }
   ]
 }

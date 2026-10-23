@@ -143,121 +143,141 @@
       "track": "2.21",
       "text": "Tim, bist du noch auf dem Markt?",
       "zh": "Tim，你还在市场吗？",
-      "en": "Tim, are you still in the market?"
+      "en": "Tim, are you still in the market?",
+      "audio": "audio/51dd6d4421d344fd.mp3"
     },
     {
       "track": "2.22",
       "text": "Und was kochen wir am Samstag?",
       "en": "And what do we cook on Saturday?",
-      "zh": "星期六我们做什麽?"
+      "zh": "星期六我们做什麽?",
+      "audio": "audio/88851f671ecd62a2.mp3"
     },
     {
       "track": "2.23",
       "text": "Guten Tag. Was hätten Sie gern?",
       "en": "Hello. What would you like?",
-      "zh": "午安你要喝什么?"
+      "zh": "午安你要喝什么?",
+      "audio": "audio/95664afba0953a76.mp3"
     },
     {
       "track": "2.25",
       "text": "Was hätten Sie gern?",
       "en": "What would you like?",
-      "zh": "你要喝什么?"
+      "zh": "你要喝什么?",
+      "audio": "audio/711df5d4db94b010.mp3"
     },
     {
       "track": "2.26",
       "text": "Der Schinken sieht lecker aus. Was kostet der?",
       "en": "The ham looks delicious. How much is it?",
-      "zh": "火腿看起来很好吃多少钱?"
+      "zh": "火腿看起来很好吃多少钱?",
+      "audio": "audio/88a0a5ef8b64572f.mp3"
     },
     {
       "track": "2.30",
       "text": "Möchtest du noch Reis?",
       "en": "Would you like some more rice?",
-      "zh": "要来点米饭吗?"
+      "zh": "要来点米饭吗?",
+      "audio": "audio/13e7726b29133344.mp3"
     },
     {
       "track": "2.31",
       "text": "Wie schmeckt dir der Obstsalat?",
       "en": "How do you like the fruit salad?",
-      "zh": "你喜欢水果沙拉吗?"
+      "zh": "你喜欢水果沙拉吗?",
+      "audio": "audio/2cda4e9f1752fbd6.mp3"
     },
     {
       "track": "2.32",
       "text": "Der Kaffee schmeckt gut.",
       "en": "The coffee tastes good.",
-      "zh": "咖啡很好喝"
+      "zh": "咖啡很好喝",
+      "audio": "audio/5a97b8b6e341f3fb.mp3"
     },
     {
       "track": "2.34",
       "text": "Isst du gern Gemüse, Abbas?",
       "en": "Do you like to eat vegetables, Abbas?",
-      "zh": "阿巴斯,你喜欢蔬菜吗?"
+      "zh": "阿巴斯,你喜欢蔬菜吗?",
+      "audio": "audio/6474d9e4e6eb5e17.mp3"
     },
     {
       "track": "2.35",
       "text": "Ourania, du trinkst oft Orangensaft. Was trinkst du noch gern?",
       "en": "Ourania, you often drink orange juice. What else do you like to drink?",
-      "zh": "你经常喝橙汁你还要喝什么?"
+      "zh": "你经常喝橙汁你还要喝什么?",
+      "audio": "audio/6ce7f9337feecba2.mp3"
     },
     {
       "track": "2.36",
       "text": "Und du, Adita, was magst du?",
       "en": "And you, Adita, what do you like?",
-      "zh": "你呢阿迪塔你喜欢什么"
+      "zh": "你呢阿迪塔你喜欢什么",
+      "audio": "audio/7f5efe2ce398104d.mp3"
     },
     {
       "track": "2.39",
       "text": "Ein Kilo Kartoffeln, bitte.",
       "en": "A kilo of potatoes, please.",
-      "zh": "请给我一公斤马铃薯"
+      "zh": "请给我一公斤马铃薯",
+      "audio": "audio/f251cc1ab7350067.mp3"
     },
     {
       "track": "2.40",
       "text": "Heute bei uns im Angebot: Bio-Eier: 10 Stück",
       "en": "Today we offer: organic eggs: 10 pieces",
-      "zh": "今天的出价是10块有机蛋"
+      "zh": "今天的出价是10块有机蛋",
+      "audio": "audio/fc38b4bd2a70e412.mp3"
     },
     {
       "track": "2.41",
       "text": "Hallo Nele. Hier ist Lea.",
       "en": "Hello, Nele. This is Lea.",
-      "zh": "你好,奈勒我是莉亚"
+      "zh": "你好,奈勒我是莉亚",
+      "audio": "audio/eea767b5b0b70541.mp3"
     },
     {
       "track": "2.42",
       "text": "1 ● Trinkst du auch noch einen Kaffee?",
       "en": "1 ● Do you still drink coffee?",
-      "zh": "你还要喝咖啡吗?"
+      "zh": "你还要喝咖啡吗?",
+      "audio": "audio/834063d75338124e.mp3"
     },
     {
       "track": "2.45",
       "text": "Was möchten Sie bitte?",
       "en": "What do you want?",
-      "zh": "你要什么?"
+      "zh": "你要什么?",
+      "audio": "audio/68e3a98911b71cd1.mp3"
     },
     {
       "track": "2.46",
       "text": "Hallo Timo! Hast du morgen Zeit? Kochen wir zusammen?",
       "en": "Hello Timo! Do you have time tomorrow? Shall we cook together?",
-      "zh": "你好,蒂莫! 你明天有空吗? 一起做饭吗?"
+      "zh": "你好,蒂莫! 你明天有空吗? 一起做饭吗?",
+      "audio": "audio/861afc6c95145148.mp3"
     },
     {
       "track": "2.47",
       "text": "Gehst du heute einkaufen?",
       "en": "Are you going shopping today?",
-      "zh": "你今天去买东西吗?"
+      "zh": "你今天去买东西吗?",
+      "audio": "audio/4a75a61cbf38d1bb.mp3"
     },
     {
       "track": "2.48",
       "text": "Tag Leonie! Na, wie geht’s?",
       "en": "Day Leonie! How's it going?",
-      "zh": "里昂日! 你好吗?"
+      "zh": "里昂日! 你好吗?",
+      "audio": "audio/4643db5ce72afc89.mp3"
     },
     {
       "track": "2.49",
       "text": "Hi Rebecca! Lernen wir am Samstag zusammen?",
       "en": "Hi Rebecca! Are we going to study together on Saturday?",
-      "zh": "嗨,丽贝卡! 周六我们一起学习好吗?"
+      "zh": "嗨,丽贝卡! 周六我们一起学习好吗?",
+      "audio": "audio/29f617f515845f6b.mp3"
     }
   ]
 }

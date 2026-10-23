@@ -93,91 +93,106 @@
       "track": "1.78",
       "text": "Entschuldigung, ist hier noch frei?",
       "zh": "不好意思，这里有人坐吗？",
-      "en": "Excuse me, is this seat taken?"
+      "en": "Excuse me, is this seat taken?",
+      "audio": "audio/17fb7e597f7ee9b9.mp3"
     },
     {
       "track": "1.79",
       "text": "Hallo, zahlen bitte!",
       "en": "Hello, pay me!",
-      "zh": "你好,请付帐!"
+      "zh": "你好,请付帐!",
+      "audio": "audio/2b9f095632676cc7.mp3"
     },
     {
       "track": "1.80",
       "text": "Ich habe Durst. Schau mal, hier: Tee, Kaffee, Milch, Limo, …",
       "en": "I'm thirsty. Look, here: tea, coffee, milk, soda, ...",
-      "zh": "我渴了你看,茶,咖啡,牛奶,苏打水"
+      "zh": "我渴了你看,茶,咖啡,牛奶,苏打水",
+      "audio": "audio/427d314dcaffb9b4.mp3"
     },
     {
       "track": "1.81",
       "text": "Ein Wasser, bitte!",
       "en": "Water, please!",
-      "zh": "请给我一杯水"
+      "zh": "请给我一杯水",
+      "audio": "audio/42bbe3270f46d8cf.mp3"
     },
     {
       "track": "1.82",
       "text": "Der Kuchen ist lecker. Möchtest du probieren?",
       "en": "The cake is delicious. Would you like to try?",
-      "zh": "蛋糕真好吃你想尝尝吗?"
+      "zh": "蛋糕真好吃你想尝尝吗?",
+      "audio": "audio/0e13c3264894ea04.mp3"
     },
     {
       "track": "1.85",
       "text": "Frau Morante, schauen Sie mal bitte auf die Speisekarte. Ist alles aktuell?",
       "en": "Mrs. Morante, please look at the menu. Is everything up to date?",
-      "zh": "莫兰特小姐,请看一下菜单一切都在进行中吗?"
+      "zh": "莫兰特小姐,请看一下菜单一切都在进行中吗?",
+      "audio": "audio/0967e7f1d917a0cb.mp3"
     },
     {
       "track": "1.87",
       "text": "Ich komme sofort. Zahlen Sie zusammen?",
       "en": "I'll be right there. Do you pay together?",
-      "zh": "我马上过去汇款吗?"
+      "zh": "我马上过去汇款吗?",
+      "audio": "audio/0681adb9bf8d1174.mp3"
     },
     {
       "track": "1.88",
       "text": "Sie haben einen Tee und eine Limo. Stimmt",
       "en": "You have a tea and a soda. That's right.",
-      "zh": "你有茶和苏打水对呀!"
+      "zh": "你有茶和苏打水对呀!",
+      "audio": "audio/9424778a74bddd00.mp3"
     },
     {
       "track": "1.89",
       "text": "Zahlen Sie zusammen?",
       "en": "Do you pay together?",
-      "zh": "汇款吗?"
+      "zh": "汇款吗?",
+      "audio": "audio/8e5367ae7929bb12.mp3"
     },
     {
       "track": "1.92",
       "text": "Hallo Ourania, wie geht´s?",
       "en": "Hello, Ourania, how are you?",
-      "zh": "你好,欧拉尼娅,你好吗?"
+      "zh": "你好,欧拉尼娅,你好吗?",
+      "audio": "audio/93a542ab013e2090.mp3"
     },
     {
       "track": "1.93",
       "text": "Was kostet ein Saft, bitte?",
       "en": "How much for a juice, please?",
-      "zh": "一瓶果汁多少钱?"
+      "zh": "一瓶果汁多少钱?",
+      "audio": "audio/ca53946ff552d0cb.mp3"
     },
     {
       "track": "1.94",
       "text": "Ah, die Preise sind neu! Was kostet die Cola jetzt?",
       "en": "Ah, the prices are new! What's the cost of the Coke now?",
-      "zh": "啊,价格是新的! 可乐现在要多少钱?"
+      "zh": "啊,价格是新的! 可乐现在要多少钱?",
+      "audio": "audio/ca38dbd016f97306.mp3"
     },
     {
       "track": "1.96",
       "text": "Sie haben einen Apfelsaft und einen Cappuccino. Stimmt das?",
       "en": "They have an apple juice and a cappuccino. Is that true?",
-      "zh": "你有苹果汁和卡布奇诺咖啡是真的吗?"
+      "zh": "你有苹果汁和卡布奇诺咖啡是真的吗?",
+      "audio": "audio/bfe49e5d62e7a12a.mp3"
     },
     {
       "track": "1.97",
       "text": "Nein, getrennt bitte. Ich zahle einen Kaffee und einen Käsekuchen.",
       "en": "No, separate, please. I'll buy you a coffee and a cheesecake.",
-      "zh": "不,请分开. 我请客,咖啡和芝士蛋糕"
+      "zh": "不,请分开. 我请客,咖啡和芝士蛋糕",
+      "audio": "audio/c63e56949404e43f.mp3"
     },
     {
       "track": "1.99",
       "text": "Wie geht es Ihnen?",
       "en": "How are you?",
-      "zh": "你好吗?"
+      "zh": "你好吗?",
+      "audio": "audio/95a85431b0077bbb.mp3"
     }
   ]
 }

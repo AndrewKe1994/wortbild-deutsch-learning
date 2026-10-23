@@ -39,12 +39,13 @@ for (const product of catalog.products) {
         if (!Array.isArray(pack.speakingQuests) || !pack.speakingQuests.length) fail(`${unit.id} has no speaking quest`);
         const questTracks = new Set();
         for (const quest of pack.speakingQuests) {
-          if (!quest.track || !quest.text || !quest.zh || !quest.en) fail(`${unit.id} has an incomplete speaking quest`);
+          if (!quest.track || !quest.text || !quest.zh || !quest.en || !quest.audio) fail(`${unit.id} has an incomplete speaking quest`);
           if (!/[\u3400-\u9fff]/.test(quest.zh) || !/[A-Za-z]/.test(quest.en)) fail(`${unit.id} ${quest.track} has an invalid bilingual translation`);
           if (!codes.has(quest.track)) fail(`${unit.id} speaking quest references missing track ${quest.track}`);
           if (questTracks.has(quest.track)) fail(`${unit.id} has duplicate speaking quest track ${quest.track}`);
           questTracks.add(quest.track);
           if (!audioManifest[quest.text]) fail(`${unit.id} speaking quest has no bundled reference audio`);
+          if (quest.audio !== audioManifest[quest.text]) fail(`${unit.id} ${quest.track} has a mismatched reference audio path`);
           const audio = await stat(resolve(distRoot, audioManifest[quest.text]));
           if (audio.size < 1000) fail(`${unit.id} ${quest.track} has an empty reference audio file`);
           questCount++;

@@ -133,121 +133,141 @@
       "track": "1.02",
       "text": "Und ich bin Tim, Tim Kramarić. Unter Kollegen sagen wir hier „du“.",
       "zh": "我是 Tim，Tim Kramarić。同事之间，我们都用非正式的“du”相称。",
-      "en": "And I'm Tim, Tim Kramarić. Among colleagues, we use the informal “du” here."
+      "en": "And I'm Tim, Tim Kramarić. Among colleagues, we use the informal “du” here.",
+      "audio": "audio/c5b35a4f77604464.mp3"
     },
     {
       "track": "1.03",
       "text": "Möchtest du noch Kaffee?",
       "en": "Would you like some more coffee?",
-      "zh": "还要咖啡吗?"
+      "zh": "还要咖啡吗?",
+      "audio": "audio/e0e145e42c1c6f4d.mp3"
     },
     {
       "track": "1.04",
       "text": "Guten Morgen. Was kann ich für Sie tun?",
       "en": "Good morning. What can I do for you?",
-      "zh": "早上好有什么事吗?"
+      "zh": "早上好有什么事吗?",
+      "audio": "audio/0e3c1506cae63a36.mp3"
     },
     {
       "track": "1.05",
       "text": "Erzähl mal was von dir, Ivan. Was hast du denn bisher schon gemacht?",
       "en": "Tell me about yourself, Ivan. What have you done so far?",
-      "zh": "说说你自己吧,伊万你之前做过什么?"
+      "zh": "说说你自己吧,伊万你之前做过什么?",
+      "audio": "audio/22a7107b3db3b44b.mp3"
     },
     {
       "track": "1.06",
       "text": "Noch einen Kaffee für dich, Betty?",
       "en": "Another coffee for you, Betty?",
-      "zh": "贝蒂,你还要咖啡吗?"
+      "zh": "贝蒂,你还要咖啡吗?",
+      "audio": "audio/e9fe199ae323db1c.mp3"
     },
     {
       "track": "1.08",
       "text": "Können Sie mir bitte helfen? Kannst du mir helfen? Kann ich bezahlen? Kannst du bitte das Fenster schließen?",
       "en": "Can you help me, please? Can you help me? Can I pay? Can you please close the window?",
-      "zh": "你能帮帮我吗? 你能帮帮我吗? 我能付钱吗? 你能关上窗户吗?"
+      "zh": "你能帮帮我吗? 你能帮帮我吗? 我能付钱吗? 你能关上窗户吗?",
+      "audio": "audio/d3426e4c4eb472f0.mp3"
     },
     {
       "track": "1.09",
       "text": "Waren Sie heute schon im Personalbüro, Herr Boyko?",
       "en": "Have you been to the personnel office today, Mr Boyko?",
-      "zh": "你今天去过人事部吗,博科先生?"
+      "zh": "你今天去过人事部吗,博科先生?",
+      "audio": "audio/c9e0339d5f0e0f62.mp3"
     },
     {
       "track": "1.10",
       "text": "Hallo Tim. Da sind die Dokumente von gestern, von der Firma Kowald. Ich bin gestern erst spät zurückgekommen.",
       "en": "Hello, Tim. There are the documents from yesterday, from Kowald. I came back late yesterday.",
-      "zh": "你好,蒂姆. 这是昨天 Kowald公司的文件昨天我回来晚了"
+      "zh": "你好,蒂姆. 这是昨天 Kowald公司的文件昨天我回来晚了",
+      "audio": "audio/d30bda29cf3b27de.mp3"
     },
     {
       "track": "1.11",
       "text": "Danke, ebenso! Wie gefällt es dir bei uns?",
       "en": "Thank you, too! How do you like it with us?",
-      "zh": "谢谢,也谢谢你你喜欢我们这儿吗?"
+      "zh": "谢谢,也谢谢你你喜欢我们这儿吗?",
+      "audio": "audio/2a2fe1a6b3eb54bd.mp3"
     },
     {
       "track": "1.12",
       "text": "Hallo! Sind Sie neu hier?",
       "en": "Hello! Are you new here?",
-      "zh": "你好! 你是新来的吗?"
+      "zh": "你好! 你是新来的吗?",
+      "audio": "audio/5bb3aff31d8da62a.mp3"
     },
     {
       "track": "1.13",
       "text": "Hallo Mario. Kennst du unsere neue Kollegin? Das ist Eva, Eva Kowal.",
       "en": "Hello, Mario. Do you know our new colleague? This is Eva, Eva Kowal.",
-      "zh": "你好,马里奥. 你认识我们的新同事吗? 这是伊娃,伊娃·科瓦尔."
+      "zh": "你好,马里奥. 你认识我们的新同事吗? 这是伊娃,伊娃·科瓦尔.",
+      "audio": "audio/4da9a64199098d91.mp3"
     },
     {
       "track": "1.14",
       "text": "Guten Tag. Ich heiße Felix Meißner.",
       "en": "Hello. My name is Felix Meißner.",
-      "zh": "午安我叫菲利克斯·麦什纳"
+      "zh": "午安我叫菲利克斯·麦什纳",
+      "audio": "audio/22a6081d01790690.mp3"
     },
     {
       "track": "1.15",
       "text": "Leandro, ich möchte dir unsere neue Kollegin vorstellen. Das ist Hanna Palmer.",
       "en": "Leandro, I'd like you to meet our new colleague. This is Hanna Palmer.",
-      "zh": "莱安乔,见见我们的新同事这是汉娜・帕尔默"
+      "zh": "莱安乔,见见我们的新同事这是汉娜・帕尔默",
+      "audio": "audio/c1d125f44b67c297.mp3"
     },
     {
       "track": "1.16",
       "text": "Hallo Celia. Ich mache Mittagspause. Kommst du mit zum Bäcker?",
       "en": "Hello, Celia. I'm on lunch break. Are you coming to the baker's?",
-      "zh": "你好西莉亚我午休时间呢跟我一起去面包店吗?"
+      "zh": "你好西莉亚我午休时间呢跟我一起去面包店吗?",
+      "audio": "audio/b7f522c0b4b7def5.mp3"
     },
     {
       "track": "1.17",
       "text": "So, da bin ich wieder. Hier ist dein Kuchen, Celia.",
       "en": "Here I am again. Here's your cake, Celia.",
-      "zh": "我回来了这是你的蛋糕西莉亚"
+      "zh": "我回来了这是你的蛋糕西莉亚",
+      "audio": "audio/ccd17107a83f8c75.mp3"
     },
     {
       "track": "1.18",
       "text": "Was machst du morgen?",
       "en": "What are you doing tomorrow?",
-      "zh": "你明天做什么?"
+      "zh": "你明天做什么?",
+      "audio": "audio/0b953f161ba3ca5e.mp3"
     },
     {
       "track": "1.19",
       "text": "Wie war dein Besuch in Hamburg?",
       "en": "How was your visit to Hamburg?",
-      "zh": "你到汉堡去得如何?"
+      "zh": "你到汉堡去得如何?",
+      "audio": "audio/4eaa144413091f8b.mp3"
     },
     {
       "track": "1.21",
       "text": "Wann rufst du mich an? Was ist los? Warum kommst du nicht mit?",
       "en": "When are you gonna call me? What's going on? Why don't you come with me?",
-      "zh": "你什么时候给我打电话? 怎么了? 你为什么不跟我一起去?"
+      "zh": "你什么时候给我打电话? 怎么了? 你为什么不跟我一起去?",
+      "audio": "audio/f0efae4fec55a080.mp3"
     },
     {
       "track": "1.22",
       "text": "Hey, hallo Ines!",
       "en": "Hey, hello, Ines!",
-      "zh": "嗨,你好,伊内斯!"
+      "zh": "嗨,你好,伊内斯!",
+      "audio": "audio/044aac25b711ffd8.mp3"
     },
     {
       "track": "1.26",
       "text": "Jahre Firma Köhne und Co. In der nächsten Woche gibt es genaue Informationen.",
       "en": "Years Company Köhne and Co. There'll be detailed information next week.",
-      "zh": "科恩公司和公司多年之久下星期就会得到准确的信息"
+      "zh": "科恩公司和公司多年之久下星期就会得到准确的信息",
+      "audio": "audio/2c1d435d0e0bdadd.mp3"
     }
   ]
 }

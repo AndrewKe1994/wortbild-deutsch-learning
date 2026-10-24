@@ -5,6 +5,19 @@ import edge_tts
 
 ROOT = Path(__file__).resolve().parents[1]
 VOICE = "de-DE-KatjaNeural"
+BITRATE = "32k"
+
+async def save_compact_audio(text, target):
+    source = target.with_suffix('.source.mp3')
+    await edge_tts.Communicate(text, VOICE, rate="-3%").save(str(source))
+    process = await asyncio.create_subprocess_exec(
+        "ffmpeg", "-y", "-loglevel", "error", "-i", str(source),
+        "-ar", "24000", "-ac", "1", "-b:a", BITRATE, str(target)
+    )
+    if await process.wait() != 0:
+        raise RuntimeError(f"ffmpeg could not encode {target.name}")
+    source.unlink(missing_ok=True)
+
 async def main():
     texts = json.loads((ROOT / 'scripts/audio-texts.json').read_text(encoding='utf-8'))
     transcripts = ROOT / 'dist/content/transcripts'
@@ -21,7 +34,7 @@ async def main():
             if not target.exists() or target.stat().st_size < 1000:
                 for attempt in range(3):
                     try:
-                        await edge_tts.Communicate(text, VOICE, rate="-3%").save(str(target))
+                        await save_compact_audio(text, target)
                         break
                     except Exception:
                         if attempt == 2: raise
@@ -35,6 +48,6 @@ async def main():
         for item in pack.get('speakingQuests', []):
             item['audio'] = manifest[item['text']]
         pack_path.write_text(json.dumps(pack, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
-    (dest / 'meta.json').write_text(json.dumps({"language":"de-DE","voice":VOICE,"kind":"neural-reference","rate":"-3%"}, ensure_ascii=False, indent=2), encoding='utf-8')
+    (dest / 'meta.json').write_text(json.dumps({"language":"de-DE","voice":VOICE,"kind":"neural-reference","rate":"-3%","bitrate":BITRATE}, ensure_ascii=False, indent=2), encoding='utf-8')
     print(f'Generated and indexed {len(pairs)} German audio files with {VOICE}.')
 asyncio.run(main())

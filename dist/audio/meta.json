@@ -2,5 +2,6 @@
   "language": "de-DE",
   "voice": "de-DE-KatjaNeural",
   "kind": "neural-reference",
-  "rate": "-3%"
+  "rate": "-3%",
+  "bitrate": "32k"
 }

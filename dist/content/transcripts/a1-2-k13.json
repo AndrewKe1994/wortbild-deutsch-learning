@@ -100,1281 +100,2253 @@
   ],
   "speakingQuests": [
     {
-      "id": "4.02-1",
+      "id": "4.02-0-0",
+      "track": "4.02",
+      "line": 0,
+      "sentence": 0,
+      "text": "und c",
+      "zh": "和C",
+      "en": "and c",
+      "audio": "audio/d0b1df8cdf75a060.mp3"
+    },
+    {
+      "id": "4.02-1-0",
       "track": "4.02",
       "line": 1,
-      "text": "1 ○ Gesundheit! Du siehst nicht gut aus. Was ist los?",
-      "en": "1 ) Health! You don't look good. What's going on?",
-      "zh": "健康! 你看起来不太好. 怎么了?",
-      "audio": "audio/899d5b5a7e6f41fb.mp3"
+      "sentence": 0,
+      "text": "1 ○ Gesundheit!",
+      "zh": "健康!",
+      "en": "1 ) Health!",
+      "audio": "audio/dc851027d5413bbe.mp3"
     },
     {
-      "id": "4.02-2",
+      "id": "4.02-1-1",
+      "track": "4.02",
+      "line": 1,
+      "sentence": 1,
+      "text": "Du siehst nicht gut aus.",
+      "zh": "你看起来不太好.",
+      "en": "You don't look good.",
+      "audio": "audio/4143b73e807b6b63.mp3"
+    },
+    {
+      "id": "4.02-1-2",
+      "track": "4.02",
+      "line": 1,
+      "sentence": 2,
+      "text": "Was ist los?",
+      "zh": "怎么了?",
+      "en": "What's going on?",
+      "audio": "audio/47cb8f355f395547.mp3"
+    },
+    {
+      "id": "4.02-2-0",
       "track": "4.02",
       "line": 2,
-      "text": "Ich war am Wochenende bei Freunden. Wir waren lange im Freien, und es war kalt. Ich glaube, ich habe eine Erkältung.",
-      "en": "I was with friends this weekend. We've been out for a long time, and it was cold. I think I have a cold.",
-      "zh": "我周末去朋友家了我们在户外待了很久天气很冷我想我感冒了",
-      "audio": "audio/f01fe8f698199271.mp3"
+      "sentence": 0,
+      "text": "Ich war am Wochenende bei Freunden.",
+      "zh": "我周末去朋友家了",
+      "en": "I was with friends this weekend.",
+      "audio": "audio/1de9bc0c42386d8e.mp3"
     },
     {
-      "id": "4.02-3",
+      "id": "4.02-2-1",
+      "track": "4.02",
+      "line": 2,
+      "sentence": 1,
+      "text": "Wir waren lange im Freien, und es war kalt.",
+      "zh": "我们在户外待了很久天气很冷",
+      "en": "We've been out for a long time, and it was cold.",
+      "audio": "audio/d9e5c55c9657a970.mp3"
+    },
+    {
+      "id": "4.02-2-2",
+      "track": "4.02",
+      "line": 2,
+      "sentence": 2,
+      "text": "Ich glaube, ich habe eine Erkältung.",
+      "zh": "我想我感冒了",
+      "en": "I think I have a cold.",
+      "audio": "audio/4b8c94b8465c053b.mp3"
+    },
+    {
+      "id": "4.02-3-0",
       "track": "4.02",
       "line": 3,
-      "text": "Nein, du hast ganz sicher eine Erkältung. Das hört und sieht man. Deine Nase ist ganz rot.",
-      "en": "No, I'm sure you have a cold. That's what you hear and see. Your nose is all red.",
-      "zh": "不,你肯定是感冒了传言也可知你的鼻子都红了",
-      "audio": "audio/40015a37897db612.mp3"
+      "sentence": 0,
+      "text": "Nein, du hast ganz sicher eine Erkältung.",
+      "zh": "不,你肯定是感冒了",
+      "en": "No, I'm sure you have a cold.",
+      "audio": "audio/825e4d76391120b4.mp3"
     },
     {
-      "id": "4.02-4",
+      "id": "4.02-3-1",
+      "track": "4.02",
+      "line": 3,
+      "sentence": 1,
+      "text": "Das hört und sieht man.",
+      "zh": "传言也可知",
+      "en": "That's what you hear and see.",
+      "audio": "audio/732a96a679298358.mp3"
+    },
+    {
+      "id": "4.02-3-2",
+      "track": "4.02",
+      "line": 3,
+      "sentence": 2,
+      "text": "Deine Nase ist ganz rot.",
+      "zh": "你的鼻子都红了",
+      "en": "Your nose is all red.",
+      "audio": "audio/453d3c319f99c765.mp3"
+    },
+    {
+      "id": "4.02-4-0",
       "track": "4.02",
       "line": 4,
+      "sentence": 0,
       "text": "Raluka, ist die Suppe schon fertig?",
-      "en": "Raluka, is the soup ready yet?",
       "zh": "罗鲁卡,汤好了吗?",
+      "en": "Raluka, is the soup ready yet?",
       "audio": "audio/24c400ca4b14721e.mp3"
     },
     {
-      "id": "4.02-5",
+      "id": "4.02-5-0",
       "track": "4.02",
       "line": 5,
+      "sentence": 0,
       "text": "Chef, Raluka ist krank.",
       "zh": "老板，Raluka 生病了。",
       "en": "Boss, Raluka is sick.",
       "audio": "audio/c4b18a87790eeed1.mp3"
     },
     {
-      "id": "4.02-6",
+      "id": "4.02-6-0",
       "track": "4.02",
       "line": 6,
-      "text": "Krank? Raluka, kommen Sie gleich ins Büro.",
-      "en": "Sick? Raluka, come to the office in a minute.",
-      "zh": "生病? 罗卡,请马上到办公室来",
-      "audio": "audio/f21db8331a062c56.mp3"
+      "sentence": 0,
+      "text": "Krank?",
+      "zh": "生病?",
+      "en": "Sick?",
+      "audio": "audio/64d54f3d6c788687.mp3"
     },
     {
-      "id": "4.02-7",
+      "id": "4.02-6-1",
+      "track": "4.02",
+      "line": 6,
+      "sentence": 1,
+      "text": "Raluka, kommen Sie gleich ins Büro.",
+      "zh": "罗卡,请马上到办公室来",
+      "en": "Raluka, come to the office in a minute.",
+      "audio": "audio/965854b237687305.mp3"
+    },
+    {
+      "id": "4.02-7-0",
       "track": "4.02",
       "line": 7,
-      "text": "Ich mache zuerst noch die Suppe fertig. Das schaffe ich schon!",
-      "en": "I'll finish the soup first. I'll be all right!",
-      "zh": "我先去把汤煮好我能搞定的!",
-      "audio": "audio/a8735e77d7549f19.mp3"
+      "sentence": 0,
+      "text": "Ich mache zuerst noch die Suppe fertig.",
+      "zh": "我先去把汤煮好",
+      "en": "I'll finish the soup first.",
+      "audio": "audio/c688c64d33ffdcbb.mp3"
     },
     {
-      "id": "4.02-8",
+      "id": "4.02-7-1",
+      "track": "4.02",
+      "line": 7,
+      "sentence": 1,
+      "text": "Das schaffe ich schon!",
+      "zh": "我能搞定的!",
+      "en": "I'll be all right!",
+      "audio": "audio/efc7815893200907.mp3"
+    },
+    {
+      "id": "4.02-8-0",
       "track": "4.02",
       "line": 8,
-      "text": "Nein, das mache ich. Du gehst jetzt nach Hause.",
-      "en": "No, I will. You're going home now.",
-      "zh": "不,我会的回家去吧",
-      "audio": "audio/24b79746fab2b522.mp3"
+      "sentence": 0,
+      "text": "Nein, das mache ich.",
+      "zh": "不,我会的",
+      "en": "No, I will.",
+      "audio": "audio/1f00acbb1e04460e.mp3"
     },
     {
-      "id": "4.02-9",
+      "id": "4.02-8-1",
+      "track": "4.02",
+      "line": 8,
+      "sentence": 1,
+      "text": "Du gehst jetzt nach Hause.",
+      "zh": "回家去吧",
+      "en": "You're going home now.",
+      "audio": "audio/ce28bf8c71f8bb4e.mp3"
+    },
+    {
+      "id": "4.02-9-0",
       "track": "4.02",
       "line": 9,
+      "sentence": 0,
       "text": "O .k., danke.",
-      "en": "Okay, thank you.",
       "zh": "好的,谢谢",
+      "en": "Okay, thank you.",
       "audio": "audio/6c776faa01bba991.mp3"
     },
     {
-      "id": "4.03-0",
+      "id": "4.03-0-0",
       "track": "4.03",
       "line": 0,
-      "text": "ja richtig krank aus. Gehen Sie jetzt nach Hause.",
-      "zh": "病得很厉害回家吧",
-      "en": "That's really sick. Go home now.",
-      "audio": "audio/645007263b5acc12.mp3"
+      "sentence": 0,
+      "text": "ja richtig krank aus.",
+      "zh": "病得很厉害",
+      "en": "I'm really sick.",
+      "audio": "audio/bc30b6cd4abfb045.mp3"
     },
     {
-      "id": "4.03-1",
+      "id": "4.03-0-1",
+      "track": "4.03",
+      "line": 0,
+      "sentence": 1,
+      "text": "Gehen Sie jetzt nach Hause.",
+      "zh": "回家吧",
+      "en": "Go home now.",
+      "audio": "audio/ba998d48cb80f367.mp3"
+    },
+    {
+      "id": "4.03-1-0",
       "track": "4.03",
       "line": 1,
-      "text": "Ja, danke. Ich gehe jetzt gleich zur Apotheke und hole Medikamente.",
-      "en": "Yes, thank you. I'm gonna go to the pharmacy and get some medication.",
-      "zh": "是的,谢谢. 我现在去药房拿药",
-      "audio": "audio/ead52a1a922a90f5.mp3"
+      "sentence": 0,
+      "text": "Ja, danke.",
+      "zh": "是的,谢谢.",
+      "en": "Yes, thank you.",
+      "audio": "audio/82bd765d6249453a.mp3"
     },
     {
-      "id": "4.03-2",
+      "id": "4.03-1-1",
+      "track": "4.03",
+      "line": 1,
+      "sentence": 1,
+      "text": "Ich gehe jetzt gleich zur Apotheke und hole Medikamente.",
+      "zh": "我现在去药房拿药",
+      "en": "I'm gonna go to the pharmacy and get some medication.",
+      "audio": "audio/2866ade1689d5a71.mp3"
+    },
+    {
+      "id": "4.03-2-0",
       "track": "4.03",
       "line": 2,
-      "text": "Nein, Frau Radu. Gehen Sie gleich zum Arzt.",
-      "en": "No, Mrs. Radu. Go to the doctor in a minute.",
-      "zh": "不,拉杜太太马上去看医生",
-      "audio": "audio/c40e73cad8e50f53.mp3"
+      "sentence": 0,
+      "text": "Nein, Frau Radu.",
+      "zh": "不,拉杜太太",
+      "en": "No, Mrs. Radu.",
+      "audio": "audio/847dbc4fc4491360.mp3"
     },
     {
-      "id": "4.03-3",
+      "id": "4.03-2-1",
+      "track": "4.03",
+      "line": 2,
+      "sentence": 1,
+      "text": "Gehen Sie gleich zum Arzt.",
+      "zh": "马上去看医生",
+      "en": "Go to the doctor in a minute.",
+      "audio": "audio/38404ebebb726b3b.mp3"
+    },
+    {
+      "id": "4.03-3-0",
       "track": "4.03",
       "line": 3,
+      "sentence": 0,
       "text": "Zum Arzt?",
-      "en": "To the doctor?",
       "zh": "去看医生?",
+      "en": "To the doctor?",
       "audio": "audio/323b19c42907e82a.mp3"
     },
     {
-      "id": "4.03-4",
+      "id": "4.03-4-0",
       "track": "4.03",
       "line": 4,
-      "text": "Oh ja, Sie brauchen wirklich einen Arzt. Nehmen Sie auch die Versichertenkarte mit.",
-      "en": "Oh, yes, you really need a doctor. Take the insured card with you.",
-      "zh": "哦,是的,你真的需要医生. 把保险卡也带上",
-      "audio": "audio/e25f8faa3afd9ed5.mp3"
+      "sentence": 0,
+      "text": "Oh ja, Sie brauchen wirklich einen Arzt.",
+      "zh": "哦,是的,你真的需要医生.",
+      "en": "Oh, yes, you really need a doctor.",
+      "audio": "audio/9a1c99a0987d25af.mp3"
     },
     {
-      "id": "4.03-5",
+      "id": "4.03-4-1",
+      "track": "4.03",
+      "line": 4,
+      "sentence": 1,
+      "text": "Nehmen Sie auch die Versichertenkarte mit.",
+      "zh": "把保险卡也带上",
+      "en": "Take the insured card with you.",
+      "audio": "audio/af07466b8620f04d.mp3"
+    },
+    {
+      "id": "4.03-5-0",
       "track": "4.03",
       "line": 5,
+      "sentence": 0,
       "text": "Danke, das mache ich.",
-      "en": "Thank you, I will.",
       "zh": "谢谢,我会的",
+      "en": "Thank you, I will.",
       "audio": "audio/ad663284f55dc826.mp3"
     },
     {
-      "id": "4.03-6",
+      "id": "4.03-6-0",
       "track": "4.03",
       "line": 6,
-      "text": "Noch etwas: Trinken Sie viel Tee. Das hilft. Und gute Besserung!",
-      "en": "One more thing: Drink a lot of tea. That helps. And a good improvement!",
-      "zh": "还有一件事,请多喝茶会有帮助的祝你早日康复",
-      "audio": "audio/7fd016aff558c97a.mp3"
+      "sentence": 0,
+      "text": "Noch etwas: Trinken Sie viel Tee.",
+      "zh": "还有一件事,请多喝茶",
+      "en": "One more thing: Drink a lot of tea.",
+      "audio": "audio/0a04ff53e39695f6.mp3"
     },
     {
-      "id": "4.03-7",
+      "id": "4.03-6-1",
+      "track": "4.03",
+      "line": 6,
+      "sentence": 1,
+      "text": "Das hilft.",
+      "zh": "会有帮助的",
+      "en": "That helps.",
+      "audio": "audio/255a4bb561462976.mp3"
+    },
+    {
+      "id": "4.03-6-2",
+      "track": "4.03",
+      "line": 6,
+      "sentence": 2,
+      "text": "Und gute Besserung!",
+      "zh": "祝你早日康复",
+      "en": "And a good improvement!",
+      "audio": "audio/02ad7788b47c4b1b.mp3"
+    },
+    {
+      "id": "4.03-7-0",
       "track": "4.03",
       "line": 7,
-      "text": "Danke. Auf Wiedersehen.",
-      "en": "Thank you. Goodbye.",
-      "zh": "谢谢再见",
-      "audio": "audio/c8777b9aca3334dd.mp3"
+      "sentence": 0,
+      "text": "Danke.",
+      "zh": "谢谢",
+      "en": "Thank you.",
+      "audio": "audio/d1b9146e204a1483.mp3"
     },
     {
-      "id": "4.04-0",
+      "id": "4.03-7-1",
+      "track": "4.03",
+      "line": 7,
+      "sentence": 1,
+      "text": "Auf Wiedersehen.",
+      "zh": "再见",
+      "en": "Goodbye.",
+      "audio": "audio/bea2e9a5dcf0b88a.mp3"
+    },
+    {
+      "id": "4.04-0-0",
       "track": "4.04",
       "line": 0,
-      "text": "Nein, aber es geht nicht mehr. Ich bin krank.",
-      "zh": "不,但不能再这样了我生病了",
-      "en": "No, but I can't do it anymore. I'm sick.",
-      "audio": "audio/7e6269b502531296.mp3"
+      "sentence": 0,
+      "text": "Nein, aber es geht nicht mehr.",
+      "zh": "不,但不能再这样了",
+      "en": "No, but I can't do it anymore.",
+      "audio": "audio/11b3d87175a0bb80.mp3"
     },
     {
-      "id": "4.04-1",
+      "id": "4.04-0-1",
+      "track": "4.04",
+      "line": 0,
+      "sentence": 1,
+      "text": "Ich bin krank.",
+      "zh": "我生病了",
+      "en": "I'm sick.",
+      "audio": "audio/b453450fc435fe0c.mp3"
+    },
+    {
+      "id": "4.04-1-0",
       "track": "4.04",
       "line": 1,
+      "sentence": 0,
       "text": "Das sieht man.",
-      "en": "You can see that.",
       "zh": "看得出来",
+      "en": "You can see that.",
       "audio": "audio/57709cca9d820233.mp3"
     },
     {
-      "id": "4.04-2",
+      "id": "4.04-2-0",
       "track": "4.04",
       "line": 2,
-      "text": "Der Chef sagt, ich soll zum Arzt gehen. Kennst du eine Ärztin? Ich möchte zu einer Ärztin gehen.",
-      "en": "The boss says I should go to the doctor. Do you know a doctor? I want to go to a doctor.",
-      "zh": "社长要我去看医生 - 你认识医生吗? 我想去看医生",
-      "audio": "audio/8a7ee3b71f0cb352.mp3"
+      "sentence": 0,
+      "text": "Der Chef sagt, ich soll zum Arzt gehen.",
+      "zh": "社长要我去看医生",
+      "en": "The boss says I should go to the doctor.",
+      "audio": "audio/0d66b098d315aadc.mp3"
     },
     {
-      "id": "4.04-3",
+      "id": "4.04-2-1",
+      "track": "4.04",
+      "line": 2,
+      "sentence": 1,
+      "text": "Kennst du eine Ärztin?",
+      "zh": "- 你认识医生吗?",
+      "en": "Do you know a doctor?",
+      "audio": "audio/d68a456b70f81291.mp3"
+    },
+    {
+      "id": "4.04-2-2",
+      "track": "4.04",
+      "line": 2,
+      "sentence": 2,
+      "text": "Ich möchte zu einer Ärztin gehen.",
+      "zh": "我想去看医生",
+      "en": "I want to go to a doctor.",
+      "audio": "audio/f8560ded225a326e.mp3"
+    },
+    {
+      "id": "4.04-3-0",
       "track": "4.04",
       "line": 3,
-      "text": "Also, ich gehe zu Frau Dr. Pohl. Die ist sehr nett.",
-      "en": "Well, I'm going to see Mrs. Dr. Pohl. She's very nice.",
-      "zh": "我去看看医生夫人 Pohl. 她人很好",
-      "audio": "audio/92e63d6f927b2582.mp3"
+      "sentence": 0,
+      "text": "Also, ich gehe zu Frau Dr. Pohl.",
+      "zh": "我要去见波尔医生夫人",
+      "en": "Well, I'm going to see Dr. Pohl.",
+      "audio": "audio/e68af43b94b8cec2.mp3"
     },
     {
-      "id": "4.04-4",
+      "id": "4.04-3-1",
+      "track": "4.04",
+      "line": 3,
+      "sentence": 1,
+      "text": "Die ist sehr nett.",
+      "zh": "她人很好",
+      "en": "She's very nice.",
+      "audio": "audio/4b9de8e1b7df3e90.mp3"
+    },
+    {
+      "id": "4.04-4-1",
       "track": "4.04",
       "line": 4,
-      "text": "Danke. Wie heißt sie?",
-      "en": "Thank you. What's her name?",
-      "zh": "谢谢她叫什么名字?",
-      "audio": "audio/f77b678fefdb35d6.mp3"
+      "sentence": 1,
+      "text": "Wie heißt sie?",
+      "zh": "她叫什么名字?",
+      "en": "What's her name?",
+      "audio": "audio/0818f0b87f207477.mp3"
     },
     {
-      "id": "4.04-5",
+      "id": "4.04-5-0",
       "track": "4.04",
       "line": 5,
-      "text": "Pohl. Ich schicke dir eine Nachricht. Dann hast du den Namen und die Adresse.",
-      "en": "Pohl. I'll send you a message. Then you have the name and address.",
-      "zh": "Pohl. 我发短信给你那你有名字和地址了",
-      "audio": "audio/4d752c533e2794df.mp3"
+      "sentence": 0,
+      "text": "Pohl.",
+      "zh": "读作：Pohl.",
+      "en": "Pohl.",
+      "audio": "audio/1582824b133ed128.mp3"
     },
     {
-      "id": "4.04-6",
+      "id": "4.04-5-1",
+      "track": "4.04",
+      "line": 5,
+      "sentence": 1,
+      "text": "Ich schicke dir eine Nachricht.",
+      "zh": "我发短信给你",
+      "en": "I'll send you a message.",
+      "audio": "audio/99ccafa1830ba1dc.mp3"
+    },
+    {
+      "id": "4.04-5-2",
+      "track": "4.04",
+      "line": 5,
+      "sentence": 2,
+      "text": "Dann hast du den Namen und die Adresse.",
+      "zh": "那你有名字和地址了",
+      "en": "Then you have the name and address.",
+      "audio": "audio/47081984886f4560.mp3"
+    },
+    {
+      "id": "4.04-6-0",
       "track": "4.04",
       "line": 6,
+      "sentence": 0,
       "text": "Oh, danke, Mesut.",
-      "en": "Oh, thank you, Mesut.",
       "zh": "哦,谢谢,梅塞特",
+      "en": "Oh, thank you, Mesut.",
       "audio": "audio/8fc2f6e8948ffa0b.mp3"
     },
     {
-      "id": "4.04-7",
+      "id": "4.04-7-0",
       "track": "4.04",
       "line": 7,
-      "text": "Gern. Und gute Besserung!",
-      "en": "Sure. And a good improvement!",
-      "zh": "乐意之至祝你早日康复",
-      "audio": "audio/b338fffea99c90f7.mp3"
+      "sentence": 0,
+      "text": "Gern.",
+      "zh": "乐意之至",
+      "en": "Sure.",
+      "audio": "audio/c380c4c7501e5ac9.mp3"
     },
     {
-      "id": "4.06-0",
+      "id": "4.06-0-0",
       "track": "4.06",
       "line": 0,
-      "text": "Praxis Dr. Pohl, Schmitz. Was kann ich für Sie tun?",
-      "zh": "医生办公室普尔,施密茨有什么事吗?",
-      "en": "Practice Dr. Pohl, Schmitz. What can I do for you?",
-      "audio": "audio/ffc042b748ad9712.mp3"
+      "sentence": 0,
+      "text": "Praxis Dr. Pohl, Schmitz.",
+      "zh": "Phl医生办公室 Schmitz",
+      "en": "Practice Dr. Pohl, Schmitz.",
+      "audio": "audio/9b511065fac5de68.mp3"
     },
     {
-      "id": "4.06-1",
+      "id": "4.06-0-1",
+      "track": "4.06",
+      "line": 0,
+      "sentence": 1,
+      "text": "Was kann ich für Sie tun?",
+      "zh": "有什么事吗?",
+      "en": "What can I do for you?",
+      "audio": "audio/c52b1374574832c0.mp3"
+    },
+    {
+      "id": "4.06-1-0",
       "track": "4.06",
       "line": 1,
-      "text": "Guten Tag. Mein Name ist Raluka Radu. Ich möchte einen Termin, bitte.",
-      "en": "Hello. My name is Raluka Radu. I'd like an appointment, please.",
-      "zh": "你好我叫拉鲁卡·拉杜我想预约一下",
-      "audio": "audio/79f4340e1d989692.mp3"
+      "sentence": 0,
+      "text": "Guten Tag.",
+      "zh": "你好",
+      "en": "Hello.",
+      "audio": "audio/631a435cac6254ed.mp3"
     },
     {
-      "id": "4.06-2",
+      "id": "4.06-1-1",
+      "track": "4.06",
+      "line": 1,
+      "sentence": 1,
+      "text": "Mein Name ist Raluka Radu.",
+      "zh": "我叫拉鲁卡·拉杜",
+      "en": "My name is Raluka Radu.",
+      "audio": "audio/3a0bb4b4e951c890.mp3"
+    },
+    {
+      "id": "4.06-1-2",
+      "track": "4.06",
+      "line": 1,
+      "sentence": 2,
+      "text": "Ich möchte einen Termin, bitte.",
+      "zh": "我想预约一下",
+      "en": "I'd like an appointment, please.",
+      "audio": "audio/21ce0a3ddfa8d04c.mp3"
+    },
+    {
+      "id": "4.06-2-0",
       "track": "4.06",
       "line": 2,
+      "sentence": 0,
       "text": "Ich habe am Donnerstagnachmittag um 16:30 Uhr einen Termin frei.",
-      "en": "I have an appointment at 4:30 on Thursday afternoon.",
       "zh": "星期四下午四点半我有空",
+      "en": "I have an appointment at 4:30 on Thursday afternoon.",
       "audio": "audio/5e33be76b2ff1f78.mp3"
     },
     {
-      "id": "4.06-3",
+      "id": "4.06-3-1",
       "track": "4.06",
       "line": 3,
-      "text": "Ich bin krank. Kann ich morgen Vormittag kommen?",
-      "en": "I'm sick. Can I come tomorrow morning?",
-      "zh": "我生病了我明早能去吗?",
-      "audio": "audio/92a8120b93f749ed.mp3"
+      "sentence": 1,
+      "text": "Kann ich morgen Vormittag kommen?",
+      "zh": "我明早能去吗?",
+      "en": "Can I come tomorrow morning?",
+      "audio": "audio/f606cfaa787aa3ad.mp3"
     },
     {
-      "id": "4.06-4",
+      "id": "4.06-4-0",
       "track": "4.06",
       "line": 4,
-      "text": "Mittwochs haben wir leider geschlossen. Haben Sie Fieber?",
-      "en": "We're closed on Wednesdays. Do you have a fever?",
-      "zh": "很遗憾,星期三关门了你发烧了吗?",
-      "audio": "audio/ffefec3a45f71bee.mp3"
+      "sentence": 0,
+      "text": "Mittwochs haben wir leider geschlossen.",
+      "zh": "很遗憾,星期三关门了",
+      "en": "We're closed on Wednesdays.",
+      "audio": "audio/855d0c6084e5a1d5.mp3"
     },
     {
-      "id": "4.06-5",
+      "id": "4.06-4-1",
+      "track": "4.06",
+      "line": 4,
+      "sentence": 1,
+      "text": "Haben Sie Fieber?",
+      "zh": "你发烧了吗?",
+      "en": "Do you have a fever?",
+      "audio": "audio/cd1dd6ed2ca46c75.mp3"
+    },
+    {
+      "id": "4.06-5-0",
       "track": "4.06",
       "line": 5,
+      "sentence": 0,
       "text": "Ja, und mein Kopf tut sehr weh.",
-      "en": "Yeah, and my head hurts a lot.",
       "zh": "是的,我的头好痛",
+      "en": "Yeah, and my head hurts a lot.",
       "audio": "audio/7fa76de796410607.mp3"
     },
     {
-      "id": "4.06-6",
+      "id": "4.06-6-0",
       "track": "4.06",
       "line": 6,
-      "text": "Dann kommen Sie bitte gleich. Vergessen Sie Ihre Versichertenkarte nicht.",
-      "en": "Then please come in a minute. Don't forget your insurance card.",
-      "zh": "麻烦你马上过来别忘了你的保险卡",
-      "audio": "audio/5531fb26eec33c98.mp3"
+      "sentence": 0,
+      "text": "Dann kommen Sie bitte gleich.",
+      "zh": "麻烦你马上过来",
+      "en": "Then please come in a minute.",
+      "audio": "audio/340bf4b4179ca4fe.mp3"
     },
     {
-      "id": "4.06-7",
+      "id": "4.06-6-1",
+      "track": "4.06",
+      "line": 6,
+      "sentence": 1,
+      "text": "Vergessen Sie Ihre Versichertenkarte nicht.",
+      "zh": "别忘了你的保险卡",
+      "en": "Don't forget your insurance card.",
+      "audio": "audio/553705e76cd646c8.mp3"
+    },
+    {
+      "id": "4.06-7-0",
       "track": "4.06",
       "line": 7,
-      "text": "Ja, ich bringe sie mit. Vielen Dank.",
-      "en": "Yeah, I'll bring her. Thank you.",
-      "zh": "是的,我会带她来谢谢",
-      "audio": "audio/fc9a3e2edfe7f718.mp3"
+      "sentence": 0,
+      "text": "Ja, ich bringe sie mit.",
+      "zh": "是的,我会带她来",
+      "en": "Yeah, I'll bring her.",
+      "audio": "audio/2059d16b5479bc7a.mp3"
     },
     {
-      "id": "4.06-8",
+      "id": "4.06-7-1",
+      "track": "4.06",
+      "line": 7,
+      "sentence": 1,
+      "text": "Vielen Dank.",
+      "zh": "谢谢",
+      "en": "Thank you.",
+      "audio": "audio/16c48d3be01c19bf.mp3"
+    },
+    {
+      "id": "4.06-8-0",
       "track": "4.06",
       "line": 8,
-      "text": "Bis dann. Auf Wiederhören.",
-      "en": "See you. Goodbye.",
-      "zh": "再见. 再见",
-      "audio": "audio/180b362a2b233b5f.mp3"
+      "sentence": 0,
+      "text": "Bis dann.",
+      "zh": "再见.",
+      "en": "See you.",
+      "audio": "audio/5cf8908b3259466d.mp3"
     },
     {
-      "id": "4.06-9",
+      "id": "4.06-8-1",
+      "track": "4.06",
+      "line": 8,
+      "sentence": 1,
+      "text": "Auf Wiederhören.",
+      "zh": "再见",
+      "en": "Goodbye.",
+      "audio": "audio/0d51ce041e0325e2.mp3"
+    },
+    {
+      "id": "4.06-9-0",
       "track": "4.06",
       "line": 9,
+      "sentence": 0,
       "text": "Bis gleich.",
-      "en": "See you soon.",
       "zh": "一会儿见",
+      "en": "See you soon.",
       "audio": "audio/d9cecb3898758691.mp3"
     },
     {
-      "id": "4.07-0",
+      "id": "4.07-0-0",
       "track": "4.07",
       "line": 0,
+      "sentence": 0,
       "text": "Guten Tag Frau Doktor.",
       "zh": "你好,医生",
       "en": "Hello, Doctor.",
       "audio": "audio/8b72a9d01e7b7989.mp3"
     },
     {
-      "id": "4.07-1",
+      "id": "4.07-1-0",
       "track": "4.07",
       "line": 1,
-      "text": "Guten Tag Frau Radu. Wie kann ich Ihnen helfen?",
-      "en": "Hello, Mrs. Radu. How can I help you?",
-      "zh": "你好,拉杜太太有什么事吗?",
-      "audio": "audio/35e0758cd6dd6457.mp3"
+      "sentence": 0,
+      "text": "Guten Tag Frau Radu.",
+      "zh": "你好,拉杜太太",
+      "en": "Hello, Mrs. Radu.",
+      "audio": "audio/259028f7a9c264fe.mp3"
     },
     {
-      "id": "4.07-2",
+      "id": "4.07-1-1",
+      "track": "4.07",
+      "line": 1,
+      "sentence": 1,
+      "text": "Wie kann ich Ihnen helfen?",
+      "zh": "有什么事吗?",
+      "en": "How can I help you?",
+      "audio": "audio/9e00538d54935f4b.mp3"
+    },
+    {
+      "id": "4.07-2-0",
       "track": "4.07",
       "line": 2,
-      "text": "Mir geht es nicht gut. Mein Hals tut sehr weh.",
-      "en": "I'm not well. My throat hurts a lot.",
-      "zh": "我不舒服我脖子疼死了",
-      "audio": "audio/47245e33c4b8e3c5.mp3"
+      "sentence": 0,
+      "text": "Mir geht es nicht gut.",
+      "zh": "我不舒服",
+      "en": "I'm not well.",
+      "audio": "audio/2f15b36002453762.mp3"
     },
     {
-      "id": "4.07-3",
+      "id": "4.07-2-1",
+      "track": "4.07",
+      "line": 2,
+      "sentence": 1,
+      "text": "Mein Hals tut sehr weh.",
+      "zh": "我脖子疼死了",
+      "en": "My throat hurts a lot.",
+      "audio": "audio/52d73e36dab5d484.mp3"
+    },
+    {
+      "id": "4.07-3-0",
       "track": "4.07",
       "line": 3,
+      "sentence": 0,
       "text": "Haben Sie auch Husten und Schnupfen?",
-      "en": "Do you also have cough and sniffing?",
       "zh": "你有咳嗽和感冒吗?",
+      "en": "Do you also have cough and sniffing?",
       "audio": "audio/3ff8cee865d7c79e.mp3"
     },
     {
-      "id": "4.07-4",
+      "id": "4.07-4-0",
       "track": "4.07",
       "line": 4,
-      "text": "Nur Schnupfen. Aber ich habe auch Halsschmerzen und Kopfschmerzen.",
-      "en": "Just sniffing. But I also have sore throat and headaches.",
-      "zh": "只是感冒而已但我的脖子也痛,头也疼",
-      "audio": "audio/19d6909ba9facb52.mp3"
+      "sentence": 0,
+      "text": "Nur Schnupfen.",
+      "zh": "只是感冒而已",
+      "en": "Just sniffing.",
+      "audio": "audio/c08dce730c815df0.mp3"
     },
     {
-      "id": "4.07-5",
+      "id": "4.07-4-1",
+      "track": "4.07",
+      "line": 4,
+      "sentence": 1,
+      "text": "Aber ich habe auch Halsschmerzen und Kopfschmerzen.",
+      "zh": "但我的脖子也痛,头也疼",
+      "en": "But I also have sore throat and headaches.",
+      "audio": "audio/9abe1f6593f50e41.mp3"
+    },
+    {
+      "id": "4.07-5-0",
       "track": "4.07",
       "line": 5,
-      "text": "Öffnen Sie bitte den Mund. Sagen Sie „Ah“.",
-      "en": "Open your mouth, please. Say, \"Ahhhh.",
-      "zh": "请把嘴张开说\"啊\"",
-      "audio": "audio/f0e93c1c8f8de972.mp3"
+      "sentence": 0,
+      "text": "Öffnen Sie bitte den Mund.",
+      "zh": "请把嘴张开",
+      "en": "Open your mouth, please.",
+      "audio": "audio/190bbd91c6066d75.mp3"
     },
     {
-      "id": "4.07-6",
+      "id": "4.07-5-1",
+      "track": "4.07",
+      "line": 5,
+      "sentence": 1,
+      "text": "Sagen Sie „Ah“.",
+      "zh": "说\"啊\"",
+      "en": "Say, \"Ahhhh.",
+      "audio": "audio/e827948a21cedab1.mp3"
+    },
+    {
+      "id": "4.07-6-0",
       "track": "4.07",
       "line": 6,
+      "sentence": 0,
       "text": "Aaaahh.",
-      "en": "Aaaahh.",
       "zh": "啊哈",
+      "en": "Aaaahh.",
       "audio": "audio/d32253b5633570f9.mp3"
     },
     {
-      "id": "4.07-7",
+      "id": "4.07-7-1",
       "track": "4.07",
       "line": 7,
-      "text": "Danke. Ihr Hals ist ganz rot. Haben Sie Fieber?",
-      "en": "Thank you. Her neck is all red. Do you have a fever?",
-      "zh": "谢谢她的脖子都红了你发烧了吗?",
-      "audio": "audio/55a5fe4dafd0a43b.mp3"
+      "sentence": 1,
+      "text": "Ihr Hals ist ganz rot.",
+      "zh": "她的脖子都红了",
+      "en": "Her neck is all red.",
+      "audio": "audio/01ee02856031926d.mp3"
     },
     {
-      "id": "4.07-8",
+      "id": "4.07-8-0",
       "track": "4.07",
       "line": 8,
+      "sentence": 0,
       "text": "Ja, heute Morgen hatte ich 38,5 Grad.",
-      "en": "Yeah, this morning I had 38.5 degrees.",
       "zh": "是的,我今天早上有38.5度.",
+      "en": "Yeah, this morning I had 38.5 degrees.",
       "audio": "audio/2e2d368b72b616f8.mp3"
     },
     {
-      "id": "4.07-9",
+      "id": "4.07-9-0",
       "track": "4.07",
       "line": 9,
-      "text": "Ich gebe Ihnen ein Rezept. Holen Sie dann sofort die Medikamente.",
-      "en": "I'll give you a prescription. Then get the medication right away.",
-      "zh": "我给你开处方马上去拿药",
-      "audio": "audio/7d41df9399d7f28d.mp3"
+      "sentence": 0,
+      "text": "Ich gebe Ihnen ein Rezept.",
+      "zh": "我给你开处方",
+      "en": "I'll give you a prescription.",
+      "audio": "audio/3e9b710bffac4d38.mp3"
     },
     {
-      "id": "4.07-10",
+      "id": "4.07-9-1",
+      "track": "4.07",
+      "line": 9,
+      "sentence": 1,
+      "text": "Holen Sie dann sofort die Medikamente.",
+      "zh": "马上去拿药",
+      "en": "Then get the medication right away.",
+      "audio": "audio/d1bed8d03a737ff0.mp3"
+    },
+    {
+      "id": "4.07-10-0",
       "track": "4.07",
       "line": 10,
+      "sentence": 0,
       "text": "Ich gehe gleich in die Apotheke.",
-      "en": "I'm going to the pharmacy.",
       "zh": "我要去药房了",
+      "en": "I'm going to the pharmacy.",
       "audio": "audio/d1baba959b221370.mp3"
     },
     {
-      "id": "4.07-11",
+      "id": "4.07-11-0",
       "track": "4.07",
       "line": 11,
-      "text": "Ich schreibe Sie auch krank. Sie müssen zu Hause bleiben.",
-      "en": "I'll write you sick too. You have to stay home.",
-      "zh": "我也写你病了. 你得待在家里",
-      "audio": "audio/e097702322f71f8d.mp3"
+      "sentence": 0,
+      "text": "Ich schreibe Sie auch krank.",
+      "zh": "我也写你病了.",
+      "en": "I'll write you sick too.",
+      "audio": "audio/ba93e7d4e74b5e70.mp3"
     },
     {
-      "id": "4.07-12",
+      "id": "4.07-11-1",
+      "track": "4.07",
+      "line": 11,
+      "sentence": 1,
+      "text": "Sie müssen zu Hause bleiben.",
+      "zh": "你得待在家里",
+      "en": "You have to stay home.",
+      "audio": "audio/6714f47bb17f42ce.mp3"
+    },
+    {
+      "id": "4.07-12-0",
       "track": "4.07",
       "line": 12,
+      "sentence": 0,
       "text": "Wie lange darf ich nicht arbeiten?",
-      "en": "How long can I not work?",
       "zh": "我多久不能工作了?",
+      "en": "How long can I not work?",
       "audio": "audio/da3e21e4bdc3f69b.mp3"
     },
     {
-      "id": "4.07-13",
+      "id": "4.07-13-0",
       "track": "4.07",
       "line": 13,
-      "text": "Auf jeden Fall bis Donnerstag. Kommen Sie am Freitag noch mal zur Kontrolle.",
-      "en": "Definitely until Thursday. Come back to check on Friday.",
-      "zh": "至少在周四之前周五再来检查",
-      "audio": "audio/dadb9bc78a1d334c.mp3"
+      "sentence": 0,
+      "text": "Auf jeden Fall bis Donnerstag.",
+      "zh": "至少在周四之前",
+      "en": "Definitely until Thursday.",
+      "audio": "audio/f0c8421376c99cbe.mp3"
     },
     {
-      "id": "4.07-14",
+      "id": "4.07-13-1",
+      "track": "4.07",
+      "line": 13,
+      "sentence": 1,
+      "text": "Kommen Sie am Freitag noch mal zur Kontrolle.",
+      "zh": "周五再来检查",
+      "en": "Come back to check on Friday.",
+      "audio": "audio/8e8ff68829accd98.mp3"
+    },
+    {
+      "id": "4.07-14-0",
       "track": "4.07",
       "line": 14,
+      "sentence": 0,
       "text": "Brauche ich einen Termin?",
-      "en": "Do I need an appointment?",
       "zh": "我需要预约吗?",
+      "en": "Do I need an appointment?",
       "audio": "audio/6d10b3082069e5c4.mp3"
     },
     {
-      "id": "4.07-15",
+      "id": "4.07-15-0",
       "track": "4.07",
       "line": 15,
-      "text": "Ja. Machen Sie mit Frau Schmitz einen Termin. Gute Besserung.",
-      "en": "Yeah. Make an appointment with Mrs. Schmitz. Get better.",
-      "zh": "是的约见施密茨小姐早日康复",
-      "audio": "audio/79cf6a1c2dbe13ff.mp3"
+      "sentence": 0,
+      "text": "Ja.",
+      "zh": "是的",
+      "en": "Yeah.",
+      "audio": "audio/fcc082b205888e4f.mp3"
     },
     {
-      "id": "4.07-16",
+      "id": "4.07-15-1",
+      "track": "4.07",
+      "line": 15,
+      "sentence": 1,
+      "text": "Machen Sie mit Frau Schmitz einen Termin.",
+      "zh": "约见施密茨小姐",
+      "en": "Make an appointment with Mrs. Schmitz.",
+      "audio": "audio/d611350677269ae1.mp3"
+    },
+    {
+      "id": "4.07-15-2",
+      "track": "4.07",
+      "line": 15,
+      "sentence": 2,
+      "text": "Gute Besserung.",
+      "zh": "早日康复",
+      "en": "Get better.",
+      "audio": "audio/362f3e648e3d151f.mp3"
+    },
+    {
+      "id": "4.07-16-1",
       "track": "4.07",
       "line": 16,
-      "text": "Vielen Dank. Bis Freitag.",
-      "en": "Thank you. See you Friday.",
-      "zh": "谢谢周五见",
-      "audio": "audio/78b07ab819dce4b1.mp3"
+      "sentence": 1,
+      "text": "Bis Freitag.",
+      "zh": "周五见",
+      "en": "See you Friday.",
+      "audio": "audio/0fa0af98cec29e16.mp3"
     },
     {
-      "id": "4.10-0",
-      "track": "4.10",
-      "line": 0,
-      "text": "Guten Tag.",
-      "en": "Hello.",
-      "zh": "你好",
-      "audio": "audio/631a435cac6254ed.mp3"
-    },
-    {
-      "id": "4.10-1",
+      "id": "4.10-1-1",
       "track": "4.10",
       "line": 1,
-      "text": "Guten Tag. Ich habe hier ein Rezept.",
-      "zh": "午安我这里有处方",
-      "en": "Hello. I have a prescription here.",
-      "audio": "audio/91abb0ce33be0cfe.mp3"
-    },
-    {
-      "id": "4.10-2",
-      "track": "4.10",
-      "line": 2,
-      "text": "Danke. Einen Moment, bitte. … So, das sind Ihre drei Medikamente: Erstens, die Tabletten sind gegen die Schmerzen im Hals. Nehmen Sie zweimal täglich eine Tablette, eine am Morgen und eine am Abend.",
-      "en": "Thank you. One moment, please. ... So, these are your three medications: First, the tablets are against the pain in the neck. Take one tablet twice a day, one in the morning and one in the evening.",
-      "zh": "谢谢请稍等 ... 这是你们的三种药第一治喉痛的药一天吃两次药,早上吃一次,晚上吃一次",
-      "audio": "audio/368c5773ba59242b.mp3"
-    },
-    {
-      "id": "4.10-3",
-      "track": "4.10",
-      "line": 3,
-      "text": "Morgens und abends je eine Tablette?",
-      "en": "One pill in the morning and one in the evening?",
-      "zh": "早晨和晚上,有没有药片?",
-      "audio": "audio/dc24d09c5ae519a9.mp3"
-    },
-    {
-      "id": "4.10-4",
-      "track": "4.10",
-      "line": 4,
-      "text": "Ja, genau. Das zweite Medikament ist das Nasenspray. Das nehmen sie fünfmal pro Tag, nicht öfter! Und nicht vor dem Schlafen.",
-      "en": "Yeah, that's right. The second drug is the nasal spray. They take this five times a day, not more often! And not before sleeping.",
-      "zh": "对,没错第二种药物是鼻涕喷雾剂他们一天吃五次,不常吃睡觉前也不准",
-      "audio": "audio/ad376f233e02374a.mp3"
-    },
-    {
-      "id": "4.10-5",
-      "track": "4.10",
-      "line": 5,
-      "text": "Gut.",
-      "en": "Good.",
-      "zh": "很好",
-      "audio": "audio/b789cd1e78c58b1f.mp3"
-    },
-    {
-      "id": "4.10-6",
-      "track": "4.10",
-      "line": 6,
-      "text": "Und dann sind hier noch die Tropfen, die sind gegen das Fieber. Nehmen sie dreimal täglich je zehn Tropfen morgens, mittags und abends. Ich schreib es Ihnen auf die Packung.",
-      "en": "And then here are the drops, which are against the fever. Take ten drops of each drop three times a day in the morning, noon and evening. I'll put it on the box.",
-      "zh": "还有这些药水用来止发烧的每天三次他们每天喝十滴中午和晚上我会写在盒子上",
-      "audio": "audio/7d89398b2e026d02.mp3"
-    },
-    {
-      "id": "4.10-7",
-      "track": "4.10",
-      "line": 7,
-      "text": "Danke.",
-      "en": "Thank you.",
-      "zh": "谢谢",
-      "audio": "audio/d1b9146e204a1483.mp3"
-    },
-    {
-      "id": "4.10-8",
-      "track": "4.10",
-      "line": 8,
-      "text": "Brauchen Sie auch einen Hustensaft?",
-      "en": "Do you need a cough juice?",
-      "zh": "你也需要咳嗽药吗?",
-      "audio": "audio/dece33926fbd0878.mp3"
-    },
-    {
-      "id": "4.10-9",
-      "track": "4.10",
-      "line": 9,
-      "text": "Nein.",
-      "en": "Nope.",
-      "zh": "不",
-      "audio": "audio/e5a9d22863505671.mp3"
-    },
-    {
-      "id": "4.10-10",
-      "track": "4.10",
-      "line": 10,
-      "text": "Noch etwas?",
-      "en": "Anything else?",
-      "zh": "还有别的吗?",
-      "audio": "audio/483e7f20407de9ac.mp3"
-    },
-    {
-      "id": "4.10-11",
-      "track": "4.10",
-      "line": 11,
-      "text": "Nein, danke.",
-      "en": "No, thank you.",
-      "zh": "不用了,谢谢",
-      "audio": "audio/662f1d08c5c1c483.mp3"
-    },
-    {
-      "id": "4.10-12",
-      "track": "4.10",
-      "line": 12,
-      "text": "Dann bekomme ich zehn Euro Rezeptgebühr für die Medikamente.",
-      "en": "Then I get ten euros prescription fee for the drugs.",
-      "zh": "然后给我10欧元的药费",
-      "audio": "audio/6ee72fcc494601b3.mp3"
-    },
-    {
-      "id": "4.10-13",
-      "track": "4.10",
-      "line": 13,
-      "text": "Kann ich mit Kreditkarte zahlen?",
-      "en": "Can I pay by credit card?",
-      "zh": "我能用信用卡付账吗?",
-      "audio": "audio/3cdb218db980a55d.mp3"
-    },
-    {
-      "id": "4.10-14",
-      "track": "4.10",
-      "line": 14,
-      "text": "Nein, bis 20 Euro geht es leider nur bar.",
-      "en": "No, I'm afraid until 20 euros it's only cash.",
-      "zh": "不,恐怕20欧元只能用现金",
-      "audio": "audio/1b22493f2d109242.mp3"
-    },
-    {
-      "id": "4.10-15",
-      "track": "4.10",
-      "line": 15,
-      "text": "Alles klar. Bitte sehr.",
-      "en": "All right. Here you go.",
-      "zh": "好吧给你 Here you go.",
-      "audio": "audio/d727a0d6f3f37550.mp3"
-    },
-    {
-      "id": "4.10-16",
-      "track": "4.10",
-      "line": 16,
-      "text": "Hier noch ein Päckchen Taschentücher für Sie.",
-      "en": "Here's a package of handkerchiefs for you.",
-      "zh": "还有一包纸巾给你",
-      "audio": "audio/1a32fed82221bef7.mp3"
-    },
-    {
-      "id": "4.10-17",
-      "track": "4.10",
-      "line": 17,
-      "text": "Vielen Dank. Auf Wiedersehen.",
-      "en": "Thank you. Goodbye.",
-      "zh": "谢谢再见",
-      "audio": "audio/1eac8e80e522d096.mp3"
-    },
-    {
-      "id": "4.10-18",
-      "track": "4.10",
-      "line": 18,
-      "text": "Auf Wiedersehen. Und gute Besserung!",
-      "en": "Goodbye. And a good improvement!",
-      "zh": "再见祝你早日康复",
-      "audio": "audio/6b96a3985842f57e.mp3"
-    },
-    {
-      "id": "4.11-1",
-      "track": "4.11",
-      "line": 1,
-      "text": "Hallo Alina. Ich brauche deine Hilfe, bitte. Ich muss zum Arzt.",
-      "zh": "你好,艾琳娜我需要你的幫助,拜託我得去看医生了",
-      "en": "Hello, Alina. I need your help, please. I have to see the doctor.",
-      "audio": "audio/41727fb4a1ce1350.mp3"
-    },
-    {
-      "id": "4.11-2",
-      "track": "4.11",
-      "line": 2,
-      "text": "Was ist los, Rifat? Bist du krank?",
-      "en": "What's going on, Rifat? Are you sick?",
-      "zh": "怎么了,理法特? 你病了吗?",
-      "audio": "audio/4cf3284e24e619e8.mp3"
-    },
-    {
-      "id": "4.11-3",
-      "track": "4.11",
-      "line": 3,
-      "text": "Ja, ich habe eine Erkältung und Fieber. Hast du einen Tipp für mich?",
-      "en": "Yeah, I have a cold and a fever. Do you have a tip for me?",
-      "zh": "是的,我感冒发烧有什么建议吗?",
-      "audio": "audio/88ab1f3113025d02.mp3"
-    },
-    {
-      "id": "4.11-4",
-      "track": "4.11",
-      "line": 4,
-      "text": "Oh ja. Geh zu Doktor Heidegger. Er ist gut und sehr nett.",
-      "en": "Oh, yes. Go to Doctor Heidegger. He's good and very nice.",
-      "zh": "哦,是的. 去找海德格尔医生他很好,也很好",
-      "audio": "audio/66546264b5bf71ac.mp3"
-    },
-    {
-      "id": "4.11-5",
-      "track": "4.11",
-      "line": 5,
-      "text": "Kann ich heute Nachmittag zu ihm gehen?",
-      "en": "Can I go to him this afternoon?",
-      "zh": "今天下午我能去他家吗?",
-      "audio": "audio/a01da80801e5b4fd.mp3"
-    },
-    {
-      "id": "4.11-6",
-      "track": "4.11",
-      "line": 6,
-      "text": "Moment, bitte! Da habe ich die Praxiszeiten. Heute Nachmittag ist die Praxis geschlossen. Morgen ist sie ab 8:00 Uhr geöffnet.",
-      "en": "Wait a minute, please! I've got the practice hours. This afternoon, the practice is closed. It's open from 8:00 a.m. tomorrow.",
-      "zh": "请等一下! 工作时间到了今天下午诊所关闭了明天8点开始营业",
-      "audio": "audio/2ebe8de9f652bc3f.mp3"
-    },
-    {
-      "id": "4.11-7",
-      "track": "4.11",
-      "line": 7,
-      "text": "O.k., dann gehe ich morgen gleich um acht zum Arzt.",
-      "en": "Okay, then I'll go to the doctor at eight tomorrow.",
-      "zh": "好吧,我明天8点去看医生",
-      "audio": "audio/c5ef06efca19ec2c.mp3"
-    },
-    {
-      "id": "4.11-8",
-      "track": "4.11",
-      "line": 8,
-      "text": "Ruf besser zuerst an. Ich schicke dir die Telefonnummer.",
-      "en": "Better call first. I'll send you the phone number.",
-      "zh": "你最好先打个电话我把电话号码发给你",
-      "audio": "audio/c81b81857c8d88b6.mp3"
-    },
-    {
-      "id": "4.11-9",
-      "track": "4.11",
-      "line": 9,
-      "text": "Super, danke. Was muss ich mitnehmen?",
-      "en": "Great, thank you. What do I have to take with me?",
-      "zh": "很好,谢谢我要带什么?",
-      "audio": "audio/8a7b9566d72d1c2c.mp3"
-    },
-    {
-      "id": "4.11-10",
-      "track": "4.11",
-      "line": 10,
-      "text": "Die Versichertenkarte ist wichtig.",
-      "en": "The insured card is important.",
-      "zh": "保险卡很重要",
-      "audio": "audio/c4a7ac779bbbcd3a.mp3"
-    },
-    {
-      "id": "4.11-11",
-      "track": "4.11",
-      "line": 11,
-      "text": "Ja, ich nehme sie mit.",
-      "en": "Yeah, I'll take her with me.",
-      "zh": "是的,我要带她走",
-      "audio": "audio/d325f8c9d7c56c0f.mp3"
-    },
-    {
-      "id": "4.11-12",
-      "track": "4.11",
-      "line": 12,
-      "text": "Brauchst du sonst noch was?",
-      "en": "Do you need anything else?",
-      "zh": "还需要什么吗?",
-      "audio": "audio/53df3c102369fc51.mp3"
-    },
-    {
-      "id": "4.11-14",
-      "track": "4.11",
-      "line": 14,
-      "text": "Gute Besserung, Rifat. Tschüss.",
-      "en": "Get better, Rifat. Bye.",
-      "zh": "早日康复,理法特再见",
-      "audio": "audio/815852e6036d7f7a.mp3"
-    },
-    {
-      "id": "4.12-0",
-      "track": "4.12",
-      "line": 0,
-      "text": "1 ● Praxis Dr. Pohl, Schmitz. Was kann ich für Sie tun?",
-      "zh": "1號診所,醫生普尔,施密茨有什么事吗?",
-      "en": "1 ● Practice Dr. Pohl, Schmitz. What can I do for you?",
-      "audio": "audio/97cb7b5bda4de57b.mp3"
-    },
-    {
-      "id": "4.12-1",
-      "track": "4.12",
-      "line": 1,
-      "text": "Guten Tag, mein Name ist Höller. Mein Bein tut weh. Ich möchte einen Termin, bitte.",
-      "en": "Hello, my name is Höller. My leg hurts. I'd like an appointment, please.",
-      "zh": "下午好,我叫地狱骑士我的腿好痛我想预约一下",
-      "audio": "audio/a07987d38ce791d7.mp3"
-    },
-    {
-      "id": "4.12-2",
-      "track": "4.12",
-      "line": 2,
-      "text": "Ich habe erst am Donnerstag einen Termin frei. Um 16:30 Uhr?",
-      "en": "I don't have an appointment until Thursday. At 4:30?",
-      "zh": "我周四才有空四点半?",
-      "audio": "audio/90fb3d9cb6c703af.mp3"
-    },
-    {
-      "id": "4.12-3",
-      "track": "4.12",
-      "line": 3,
-      "text": "Geht es nicht früher?",
-      "en": "Can't we get out sooner?",
-      "zh": "不能早点吗?",
-      "audio": "audio/8b618c0366a9acd3.mp3"
-    },
-    {
-      "id": "4.12-4",
-      "track": "4.12",
-      "line": 4,
-      "text": "Nein, leider nicht.",
-      "en": "No, I'm afraid not.",
-      "zh": "没有,恐怕没有",
-      "audio": "audio/0a685d4ac4952df3.mp3"
-    },
-    {
-      "id": "4.12-5",
-      "track": "4.12",
-      "line": 5,
-      "text": "Gut, dann komme ich am Donnerstag um",
-      "en": "All right, then I'll be dead on Thursday.",
-      "zh": "好吧,那么我星期四就会死亡",
-      "audio": "audio/c96af63286015eff.mp3"
-    },
-    {
-      "id": "4.12-6",
-      "track": "4.12",
-      "line": 6,
-      "text": "16:30 Uhr. Vielen Dank. Auf Wiederhören.",
-      "en": "4:30. Thank you. Goodbye.",
-      "zh": "四点半谢谢再见",
-      "audio": "audio/791a42f52e825a2e.mp3"
-    },
-    {
-      "id": "4.12-7",
-      "track": "4.12",
-      "line": 7,
-      "text": "Auf Wiederhören.",
-      "en": "Goodbye.",
-      "zh": "再见",
-      "audio": "audio/0d51ce041e0325e2.mp3"
-    },
-    {
-      "id": "4.13-0",
-      "track": "4.13",
-      "line": 0,
-      "text": "Guten Morgen. Mein Name ist Wegmann. Ich habe Husten und Fieber. Kann ich heute einen Termin haben?",
-      "zh": "早上好我叫韦格曼咳嗽和发烧我今天能预约吗?",
-      "en": "Good morning. My name is Wegmann. I have cough and fever. Can I have an appointment today?",
-      "audio": "audio/283286bf5e05ca1e.mp3"
-    },
-    {
-      "id": "4.13-1",
-      "track": "4.13",
-      "line": 1,
-      "text": "Kommen Sie um 10 Uhr. Aber es kann ein bisschen dauern. Wir haben heute viele Patienten.",
-      "en": "Come here at 10:00. But it may take a while. We have a lot of patients today.",
-      "zh": "十点钟来我家但可能要花些时间今天有很多病人",
-      "audio": "audio/be4c20443e8cc371.mp3"
-    },
-    {
-      "id": "4.13-2",
-      "track": "4.13",
-      "line": 2,
-      "text": "Gut, vielen Dank. Bis später.",
-      "en": "Well, thank you. See you later.",
-      "zh": "很好,谢谢待会见",
-      "audio": "audio/83f61c0638f41cf9.mp3"
-    },
-    {
-      "id": "4.13-3",
-      "track": "4.13",
-      "line": 3,
-      "text": "Bis später, Herr Wegmann.",
-      "en": "See you later, Mr. Wegmann.",
-      "zh": "待会见,韦曼先生",
-      "audio": "audio/cfd10a5f87852f0d.mp3"
-    },
-    {
-      "id": "4.14-0",
-      "track": "4.14",
-      "line": 0,
-      "text": "Guten Tag. Mein Name ist Pérez, Veronica Pérez.",
-      "zh": "午安我叫佩雷斯维罗妮卡·佩雷斯",
-      "en": "Hello. My name is Pérez, Veronica Pérez.",
-      "audio": "audio/2713b220a5a5fd91.mp3"
-    },
-    {
-      "id": "4.14-1",
-      "track": "4.14",
-      "line": 1,
-      "text": "Was kann ich für Sie tun, Frau Pérez?",
-      "en": "What can I do for you, Mrs Pérez?",
-      "zh": "我能为你做什么佩雷斯夫人?",
-      "audio": "audio/b27c567a84cbe2a1.mp3"
-    },
-    {
-      "id": "4.14-2",
-      "track": "4.14",
-      "line": 2,
-      "text": "Mein Bauch tut weh.",
-      "en": "My stomach hurts.",
-      "zh": "我肚子疼",
-      "audio": "audio/cdd99d642db695bc.mp3"
-    },
-    {
-      "id": "4.14-3",
-      "track": "4.14",
-      "line": 3,
-      "text": "Haben Sie auch Fieber?",
-      "en": "Do you have a fever?",
-      "zh": "你发烧了吗?",
-      "audio": "audio/318e50c713bc2e5a.mp3"
-    },
-    {
-      "id": "4.14-4",
-      "track": "4.14",
-      "line": 4,
-      "text": "Nein, aber mein Bauch tut weh. Heute Nacht und jetzt auch.",
-      "en": "No, but my stomach hurts. Tonight and now.",
-      "zh": "不,但我肚子疼今晚现在也是",
-      "audio": "audio/c4fc53d3a6314602.mp3"
-    },
-    {
-      "id": "4.14-5",
-      "track": "4.14",
-      "line": 5,
-      "text": "Dann kommen Sie bitte gleich morgen früh in die Praxis. Wir sind ab 8 Uhr da.",
-      "en": "Then please come to the practice in the morning. We'll be there from 8:00.",
-      "zh": "明天早上请到诊所来我们8点就到",
-      "audio": "audio/8df111d2088574c2.mp3"
-    },
-    {
-      "id": "4.14-6",
-      "track": "4.14",
-      "line": 6,
-      "text": "Danke, ich komme morgen früh.",
-      "en": "Thank you. I'll be there in the morning.",
-      "zh": "谢谢,我明早就过去",
-      "audio": "audio/e3061a39aec3b958.mp3"
-    },
-    {
-      "id": "4.14-7",
-      "track": "4.14",
-      "line": 7,
-      "text": "Bis dann, Frau Pérez.",
-      "en": "See you, Mrs. Pérez.",
-      "zh": "再见,佩雷斯夫人",
-      "audio": "audio/5deeb2b3aeee7937.mp3"
-    },
-    {
-      "id": "4.14-8",
-      "track": "4.14",
-      "line": 8,
-      "text": "Bis dann.",
-      "en": "See you.",
-      "zh": "再见.",
-      "audio": "audio/5cf8908b3259466d.mp3"
-    },
-    {
-      "id": "4.15-0",
-      "track": "4.15",
-      "line": 0,
-      "text": "Guten Tag. Wie kann ich Ihnen helfen?",
-      "zh": "午安有什么事吗?",
-      "en": "Hello. How can I help you?",
-      "audio": "audio/4adba20419b73c35.mp3"
-    },
-    {
-      "id": "4.15-1",
-      "track": "4.15",
-      "line": 1,
-      "text": "Ich habe Kopfschmerzen. Und ich habe Husten.",
-      "en": "I have a headache. And I'm coughing.",
-      "zh": "我头疼我咳嗽了",
-      "audio": "audio/9323af442b691c4d.mp3"
-    },
-    {
-      "id": "4.15-2",
-      "track": "4.15",
-      "line": 2,
-      "text": "Hmm. Öffnen Sie den Mund, bitte … Ihr Hals ist sehr rot. Sie haben eine Erkältung. Ich gebe Ihnen ein Rezept.",
-      "en": "Hmm. Open your mouth, please... Her neck is very red. You have a cold. I'll give you a prescription.",
-      "zh": "嗯. 请把嘴张开她的脖子很红你感冒了我给你开处方",
-      "audio": "audio/aa4c6962346a57d6.mp3"
-    },
-    {
-      "id": "4.15-3",
-      "track": "4.15",
-      "line": 3,
-      "text": "Muss ich zu Hause bleiben?",
-      "en": "Do I have to stay home?",
-      "zh": "我必须呆在家里吗?",
-      "audio": "audio/7ae092d0a19f373d.mp3"
-    },
-    {
-      "id": "4.15-4",
-      "track": "4.15",
-      "line": 4,
-      "text": "Ja, ich schreibe Sie drei Tage krank. Kommen Sie am Donnerstag bitte zur Kontrolle.",
-      "en": "Yeah, I'll write you sick for three days. Please come to check on Thursday.",
-      "zh": "是的,我会让你生病三天请星期四来检查",
-      "audio": "audio/4de50f5d351fe4c5.mp3"
-    },
-    {
-      "id": "4.15-5",
-      "track": "4.15",
-      "line": 5,
-      "text": "Am Vormittag oder am Nachmittag?",
-      "en": "In the morning or in the afternoon?",
-      "zh": "上午还是下午?",
-      "audio": "audio/5674332893a25165.mp3"
-    },
-    {
-      "id": "4.15-6",
-      "track": "4.15",
-      "line": 6,
-      "text": "Wie Sie wollen. Machen Sie bitte einen Termin mit Frau Košir. Gute Besserung.",
-      "en": "Suit yourself. Please make an appointment with Mrs. Košir. Get better.",
-      "zh": "随你便安排和科赫希尔夫人见面早日康复",
-      "audio": "audio/f3ad0e400e263dc3.mp3"
-    },
-    {
-      "id": "4.18-0",
-      "track": "4.18",
-      "line": 0,
-      "text": "Guten Tag. Bitte?",
-      "zh": "午安求你了?",
-      "en": "Hello. Please?",
-      "audio": "audio/b45303080613d2b2.mp3"
-    },
-    {
-      "id": "4.18-1",
-      "track": "4.18",
-      "line": 1,
+      "sentence": 1,
       "text": "Ich habe hier ein Rezept.",
-      "en": "I have a prescription here.",
       "zh": "我这里有处方",
+      "en": "I have a prescription here.",
       "audio": "audio/6be010b8aedc5e88.mp3"
     },
     {
-      "id": "4.18-2",
-      "track": "4.18",
+      "id": "4.10-2-1",
+      "track": "4.10",
       "line": 2,
-      "text": "Einen Moment, bitte. … So, hier ist der Hustensaft. Nehmen Sie bitte zweimal täglich einen Löffel.",
-      "en": "One moment, please. ... So, here's the cough juice. Please take a spoon twice a day.",
-      "zh": "请稍等 ... 咳嗽药来了请每天吃两次汤匙",
-      "audio": "audio/c2261a03ff323925.mp3"
+      "sentence": 1,
+      "text": "Einen Moment, bitte.",
+      "zh": "请稍等",
+      "en": "One moment, please.",
+      "audio": "audio/ed7344ef544f6647.mp3"
     },
     {
-      "id": "4.18-3",
+      "id": "4.10-2-3",
+      "track": "4.10",
+      "line": 2,
+      "sentence": 3,
+      "text": "So, das sind Ihre drei Medikamente: Erstens, die Tabletten sind gegen die Schmerzen im Hals.",
+      "zh": "这是你们的三种药第一治喉痛的药",
+      "en": "So, these are your three medications: First, the tablets are against the pain in the neck.",
+      "audio": "audio/170881596ae52b6f.mp3"
+    },
+    {
+      "id": "4.10-2-4",
+      "track": "4.10",
+      "line": 2,
+      "sentence": 4,
+      "text": "Nehmen Sie zweimal täglich eine Tablette, eine am Morgen und eine am Abend.",
+      "zh": "一天吃两次药,早上吃一次,晚上吃一次",
+      "en": "Take one tablet twice a day, one in the morning and one in the evening.",
+      "audio": "audio/f01a5deb8dcf0f74.mp3"
+    },
+    {
+      "id": "4.10-3-0",
+      "track": "4.10",
+      "line": 3,
+      "sentence": 0,
+      "text": "Morgens und abends je eine Tablette?",
+      "zh": "早晨和晚上,有没有药片?",
+      "en": "One pill in the morning and one in the evening?",
+      "audio": "audio/dc24d09c5ae519a9.mp3"
+    },
+    {
+      "id": "4.10-4-0",
+      "track": "4.10",
+      "line": 4,
+      "sentence": 0,
+      "text": "Ja, genau.",
+      "zh": "对,没错",
+      "en": "Yeah, that's right.",
+      "audio": "audio/7a2050b4b776c5a6.mp3"
+    },
+    {
+      "id": "4.10-4-1",
+      "track": "4.10",
+      "line": 4,
+      "sentence": 1,
+      "text": "Das zweite Medikament ist das Nasenspray.",
+      "zh": "第二种药物是鼻涕喷雾剂",
+      "en": "The second drug is the nasal spray.",
+      "audio": "audio/b84ab55450b0629f.mp3"
+    },
+    {
+      "id": "4.10-4-2",
+      "track": "4.10",
+      "line": 4,
+      "sentence": 2,
+      "text": "Das nehmen sie fünfmal pro Tag, nicht öfter!",
+      "zh": "他们一天吃五次,不常吃",
+      "en": "They take this five times a day, not more often!",
+      "audio": "audio/8b0b4cbc58d0b190.mp3"
+    },
+    {
+      "id": "4.10-4-3",
+      "track": "4.10",
+      "line": 4,
+      "sentence": 3,
+      "text": "Und nicht vor dem Schlafen.",
+      "zh": "睡觉前也不准",
+      "en": "And not before sleeping.",
+      "audio": "audio/ccf50f8d8eae9745.mp3"
+    },
+    {
+      "id": "4.10-5-0",
+      "track": "4.10",
+      "line": 5,
+      "sentence": 0,
+      "text": "Gut.",
+      "zh": "很好",
+      "en": "Good.",
+      "audio": "audio/b789cd1e78c58b1f.mp3"
+    },
+    {
+      "id": "4.10-6-0",
+      "track": "4.10",
+      "line": 6,
+      "sentence": 0,
+      "text": "Und dann sind hier noch die Tropfen, die sind gegen das Fieber.",
+      "zh": "还有这些药水用来止发烧的",
+      "en": "And then here are the drops, which are against the fever.",
+      "audio": "audio/e5f54d8912dec307.mp3"
+    },
+    {
+      "id": "4.10-6-1",
+      "track": "4.10",
+      "line": 6,
+      "sentence": 1,
+      "text": "Nehmen sie dreimal täglich je zehn Tropfen morgens, mittags und abends.",
+      "zh": "每天三次他们每天喝十滴中午和晚上",
+      "en": "Take ten drops of each drop three times a day in the morning, noon and evening.",
+      "audio": "audio/e0cd5b39b4da702b.mp3"
+    },
+    {
+      "id": "4.10-6-2",
+      "track": "4.10",
+      "line": 6,
+      "sentence": 2,
+      "text": "Ich schreib es Ihnen auf die Packung.",
+      "zh": "我会写在盒子上",
+      "en": "I'll put it on the box.",
+      "audio": "audio/ac0a9c6758de4bf1.mp3"
+    },
+    {
+      "id": "4.10-8-0",
+      "track": "4.10",
+      "line": 8,
+      "sentence": 0,
+      "text": "Brauchen Sie auch einen Hustensaft?",
+      "zh": "你也需要咳嗽药吗?",
+      "en": "Do you need a cough juice?",
+      "audio": "audio/dece33926fbd0878.mp3"
+    },
+    {
+      "id": "4.10-9-0",
+      "track": "4.10",
+      "line": 9,
+      "sentence": 0,
+      "text": "Nein.",
+      "zh": "不",
+      "en": "Nope.",
+      "audio": "audio/e5a9d22863505671.mp3"
+    },
+    {
+      "id": "4.10-10-0",
+      "track": "4.10",
+      "line": 10,
+      "sentence": 0,
+      "text": "Noch etwas?",
+      "zh": "还有别的吗?",
+      "en": "Anything else?",
+      "audio": "audio/483e7f20407de9ac.mp3"
+    },
+    {
+      "id": "4.10-11-0",
+      "track": "4.10",
+      "line": 11,
+      "sentence": 0,
+      "text": "Nein, danke.",
+      "zh": "不用了,谢谢",
+      "en": "No, thank you.",
+      "audio": "audio/662f1d08c5c1c483.mp3"
+    },
+    {
+      "id": "4.10-12-0",
+      "track": "4.10",
+      "line": 12,
+      "sentence": 0,
+      "text": "Dann bekomme ich zehn Euro Rezeptgebühr für die Medikamente.",
+      "zh": "然后给我10欧元的药费",
+      "en": "Then I get ten euros prescription fee for the drugs.",
+      "audio": "audio/6ee72fcc494601b3.mp3"
+    },
+    {
+      "id": "4.10-13-0",
+      "track": "4.10",
+      "line": 13,
+      "sentence": 0,
+      "text": "Kann ich mit Kreditkarte zahlen?",
+      "zh": "我能用信用卡付账吗?",
+      "en": "Can I pay by credit card?",
+      "audio": "audio/3cdb218db980a55d.mp3"
+    },
+    {
+      "id": "4.10-14-0",
+      "track": "4.10",
+      "line": 14,
+      "sentence": 0,
+      "text": "Nein, bis 20 Euro geht es leider nur bar.",
+      "zh": "不,恐怕20欧元只能用现金",
+      "en": "No, I'm afraid until 20 euros it's only cash.",
+      "audio": "audio/1b22493f2d109242.mp3"
+    },
+    {
+      "id": "4.10-15-0",
+      "track": "4.10",
+      "line": 15,
+      "sentence": 0,
+      "text": "Alles klar.",
+      "zh": "好吧",
+      "en": "All right.",
+      "audio": "audio/0b59bc98a972fa7c.mp3"
+    },
+    {
+      "id": "4.10-15-1",
+      "track": "4.10",
+      "line": 15,
+      "sentence": 1,
+      "text": "Bitte sehr.",
+      "zh": "给你 Here you go.",
+      "en": "Here you go.",
+      "audio": "audio/21afe5bad4478c1a.mp3"
+    },
+    {
+      "id": "4.10-16-0",
+      "track": "4.10",
+      "line": 16,
+      "sentence": 0,
+      "text": "Hier noch ein Päckchen Taschentücher für Sie.",
+      "zh": "还有一包纸巾给你",
+      "en": "Here's a package of handkerchiefs for you.",
+      "audio": "audio/1a32fed82221bef7.mp3"
+    },
+    {
+      "id": "4.11-1-0",
+      "track": "4.11",
+      "line": 1,
+      "sentence": 0,
+      "text": "Hallo Alina.",
+      "zh": "你好,艾琳娜",
+      "en": "Hello, Alina.",
+      "audio": "audio/611700f13068b163.mp3"
+    },
+    {
+      "id": "4.11-1-1",
+      "track": "4.11",
+      "line": 1,
+      "sentence": 1,
+      "text": "Ich brauche deine Hilfe, bitte.",
+      "zh": "我需要你的幫助,拜託",
+      "en": "I need your help, please.",
+      "audio": "audio/49ccea807c6a9e4d.mp3"
+    },
+    {
+      "id": "4.11-1-2",
+      "track": "4.11",
+      "line": 1,
+      "sentence": 2,
+      "text": "Ich muss zum Arzt.",
+      "zh": "我得去看医生",
+      "en": "I have to see the doctor.",
+      "audio": "audio/52bc060adb1e40a9.mp3"
+    },
+    {
+      "id": "4.11-2-0",
+      "track": "4.11",
+      "line": 2,
+      "sentence": 0,
+      "text": "Was ist los, Rifat?",
+      "zh": "怎么了,理法特?",
+      "en": "What's going on, Rifat?",
+      "audio": "audio/b3adbee167ffd078.mp3"
+    },
+    {
+      "id": "4.11-2-1",
+      "track": "4.11",
+      "line": 2,
+      "sentence": 1,
+      "text": "Bist du krank?",
+      "zh": "你病了吗?",
+      "en": "Are you sick?",
+      "audio": "audio/a6400f3a9835a681.mp3"
+    },
+    {
+      "id": "4.11-3-0",
+      "track": "4.11",
+      "line": 3,
+      "sentence": 0,
+      "text": "Ja, ich habe eine Erkältung und Fieber.",
+      "zh": "是的,我感冒发烧",
+      "en": "Yeah, I have a cold and a fever.",
+      "audio": "audio/e18c809af2b66b78.mp3"
+    },
+    {
+      "id": "4.11-3-1",
+      "track": "4.11",
+      "line": 3,
+      "sentence": 1,
+      "text": "Hast du einen Tipp für mich?",
+      "zh": "有什么建议吗?",
+      "en": "Do you have a tip for me?",
+      "audio": "audio/81e6968aff3f1ac2.mp3"
+    },
+    {
+      "id": "4.11-4-0",
+      "track": "4.11",
+      "line": 4,
+      "sentence": 0,
+      "text": "Oh ja.",
+      "zh": "哦,是的.",
+      "en": "Oh, yes.",
+      "audio": "audio/d093c2718c5fdc09.mp3"
+    },
+    {
+      "id": "4.11-4-1",
+      "track": "4.11",
+      "line": 4,
+      "sentence": 1,
+      "text": "Geh zu Doktor Heidegger.",
+      "zh": "去找海德格尔医生",
+      "en": "Go to Doctor Heidegger.",
+      "audio": "audio/623bcd4cb6de5b60.mp3"
+    },
+    {
+      "id": "4.11-4-2",
+      "track": "4.11",
+      "line": 4,
+      "sentence": 2,
+      "text": "Er ist gut und sehr nett.",
+      "zh": "他很好,也很好",
+      "en": "He's good and very nice.",
+      "audio": "audio/ed4f8637ee7bcd48.mp3"
+    },
+    {
+      "id": "4.11-5-0",
+      "track": "4.11",
+      "line": 5,
+      "sentence": 0,
+      "text": "Kann ich heute Nachmittag zu ihm gehen?",
+      "zh": "今天下午我能去他家吗?",
+      "en": "Can I go to him this afternoon?",
+      "audio": "audio/a01da80801e5b4fd.mp3"
+    },
+    {
+      "id": "4.11-6-0",
+      "track": "4.11",
+      "line": 6,
+      "sentence": 0,
+      "text": "Moment, bitte!",
+      "zh": "请等一下!",
+      "en": "Wait a minute, please!",
+      "audio": "audio/1a24a0ca86427d4b.mp3"
+    },
+    {
+      "id": "4.11-6-1",
+      "track": "4.11",
+      "line": 6,
+      "sentence": 1,
+      "text": "Da habe ich die Praxiszeiten.",
+      "zh": "工作时间到了",
+      "en": "I've got the practice hours.",
+      "audio": "audio/22afaf2747f7abb5.mp3"
+    },
+    {
+      "id": "4.11-6-2",
+      "track": "4.11",
+      "line": 6,
+      "sentence": 2,
+      "text": "Heute Nachmittag ist die Praxis geschlossen.",
+      "zh": "今天下午诊所关闭了",
+      "en": "This afternoon, the practice is closed.",
+      "audio": "audio/a8fc00cbbbb6269f.mp3"
+    },
+    {
+      "id": "4.11-6-3",
+      "track": "4.11",
+      "line": 6,
+      "sentence": 3,
+      "text": "Morgen ist sie ab 8:00 Uhr geöffnet.",
+      "zh": "明天8点开始营业",
+      "en": "It's open from 8:00 a.m. tomorrow.",
+      "audio": "audio/7d2c87dbea328cb6.mp3"
+    },
+    {
+      "id": "4.11-7-0",
+      "track": "4.11",
+      "line": 7,
+      "sentence": 0,
+      "text": "O.k., dann gehe ich morgen gleich um acht zum Arzt.",
+      "zh": "好吧,我明天8点去看医生",
+      "en": "Okay, then I'll go to the doctor at eight tomorrow.",
+      "audio": "audio/c5ef06efca19ec2c.mp3"
+    },
+    {
+      "id": "4.11-8-0",
+      "track": "4.11",
+      "line": 8,
+      "sentence": 0,
+      "text": "Ruf besser zuerst an.",
+      "zh": "你最好先打个电话",
+      "en": "Better call first.",
+      "audio": "audio/9f2cd721b0f19401.mp3"
+    },
+    {
+      "id": "4.11-8-1",
+      "track": "4.11",
+      "line": 8,
+      "sentence": 1,
+      "text": "Ich schicke dir die Telefonnummer.",
+      "zh": "我把电话号码发给你",
+      "en": "I'll send you the phone number.",
+      "audio": "audio/95804bd2a25fc6c0.mp3"
+    },
+    {
+      "id": "4.11-9-0",
+      "track": "4.11",
+      "line": 9,
+      "sentence": 0,
+      "text": "Super, danke.",
+      "zh": "很好,谢谢",
+      "en": "Great, thank you.",
+      "audio": "audio/d690f046d850ea8f.mp3"
+    },
+    {
+      "id": "4.11-9-1",
+      "track": "4.11",
+      "line": 9,
+      "sentence": 1,
+      "text": "Was muss ich mitnehmen?",
+      "zh": "我要带什么?",
+      "en": "What do I have to take with me?",
+      "audio": "audio/7ffc415ac0a74529.mp3"
+    },
+    {
+      "id": "4.11-10-0",
+      "track": "4.11",
+      "line": 10,
+      "sentence": 0,
+      "text": "Die Versichertenkarte ist wichtig.",
+      "zh": "保险卡很重要",
+      "en": "The insured card is important.",
+      "audio": "audio/c4a7ac779bbbcd3a.mp3"
+    },
+    {
+      "id": "4.11-11-0",
+      "track": "4.11",
+      "line": 11,
+      "sentence": 0,
+      "text": "Ja, ich nehme sie mit.",
+      "zh": "是的,我要带她走",
+      "en": "Yeah, I'll take her with me.",
+      "audio": "audio/d325f8c9d7c56c0f.mp3"
+    },
+    {
+      "id": "4.11-12-0",
+      "track": "4.11",
+      "line": 12,
+      "sentence": 0,
+      "text": "Brauchst du sonst noch was?",
+      "zh": "还需要什么吗?",
+      "en": "Do you need anything else?",
+      "audio": "audio/53df3c102369fc51.mp3"
+    },
+    {
+      "id": "4.11-14-0",
+      "track": "4.11",
+      "line": 14,
+      "sentence": 0,
+      "text": "Gute Besserung, Rifat.",
+      "zh": "早日康复,理法特",
+      "en": "Get better, Rifat.",
+      "audio": "audio/b83ddd226e3ced0d.mp3"
+    },
+    {
+      "id": "4.11-14-1",
+      "track": "4.11",
+      "line": 14,
+      "sentence": 1,
+      "text": "Tschüss.",
+      "zh": "再见",
+      "en": "Bye.",
+      "audio": "audio/2857e1c1e819d001.mp3"
+    },
+    {
+      "id": "4.12-0-0",
+      "track": "4.12",
+      "line": 0,
+      "sentence": 0,
+      "text": "1 ● Praxis Dr. Pohl, Schmitz.",
+      "zh": "斯密茨,波尔医生办公室",
+      "en": "1 ● Practice Dr. Pohl, Schmitz.",
+      "audio": "audio/e6f0b850bba56f06.mp3"
+    },
+    {
+      "id": "4.12-1-0",
+      "track": "4.12",
+      "line": 1,
+      "sentence": 0,
+      "text": "Guten Tag, mein Name ist Höller.",
+      "zh": "下午好,我叫地狱骑士",
+      "en": "Hello, my name is Höller.",
+      "audio": "audio/119d72bcb35a0492.mp3"
+    },
+    {
+      "id": "4.12-1-1",
+      "track": "4.12",
+      "line": 1,
+      "sentence": 1,
+      "text": "Mein Bein tut weh.",
+      "zh": "我的腿好痛",
+      "en": "My leg hurts.",
+      "audio": "audio/de0df7f6becb39d0.mp3"
+    },
+    {
+      "id": "4.12-2-0",
+      "track": "4.12",
+      "line": 2,
+      "sentence": 0,
+      "text": "Ich habe erst am Donnerstag einen Termin frei.",
+      "zh": "我周四才有空",
+      "en": "I don't have an appointment until Thursday.",
+      "audio": "audio/0761f5107e1d6d83.mp3"
+    },
+    {
+      "id": "4.12-2-1",
+      "track": "4.12",
+      "line": 2,
+      "sentence": 1,
+      "text": "Um 16:30 Uhr?",
+      "zh": "四点半?",
+      "en": "At 4:30?",
+      "audio": "audio/c3734993aded947f.mp3"
+    },
+    {
+      "id": "4.12-3-0",
+      "track": "4.12",
+      "line": 3,
+      "sentence": 0,
+      "text": "Geht es nicht früher?",
+      "zh": "不能早点吗?",
+      "en": "Can't we get out sooner?",
+      "audio": "audio/8b618c0366a9acd3.mp3"
+    },
+    {
+      "id": "4.12-4-0",
+      "track": "4.12",
+      "line": 4,
+      "sentence": 0,
+      "text": "Nein, leider nicht.",
+      "zh": "没有,恐怕没有",
+      "en": "No, I'm afraid not.",
+      "audio": "audio/0a685d4ac4952df3.mp3"
+    },
+    {
+      "id": "4.12-5-0",
+      "track": "4.12",
+      "line": 5,
+      "sentence": 0,
+      "text": "Gut, dann komme ich am Donnerstag um",
+      "zh": "好吧,那么我星期四就会死亡",
+      "en": "All right, then I'll be dead on Thursday.",
+      "audio": "audio/c96af63286015eff.mp3"
+    },
+    {
+      "id": "4.12-6-0",
+      "track": "4.12",
+      "line": 6,
+      "sentence": 0,
+      "text": "16:30 Uhr.",
+      "zh": "四点半",
+      "en": "Read as: 4:30.",
+      "audio": "audio/d65251fae44d3836.mp3"
+    },
+    {
+      "id": "4.13-0-0",
+      "track": "4.13",
+      "line": 0,
+      "sentence": 0,
+      "text": "Guten Morgen.",
+      "zh": "早上好",
+      "en": "Good morning.",
+      "audio": "audio/ce47a5cafe2b9cde.mp3"
+    },
+    {
+      "id": "4.13-0-1",
+      "track": "4.13",
+      "line": 0,
+      "sentence": 1,
+      "text": "Mein Name ist Wegmann.",
+      "zh": "我叫韦格曼",
+      "en": "My name is Wegmann.",
+      "audio": "audio/ff5fc9574b8326ca.mp3"
+    },
+    {
+      "id": "4.13-0-2",
+      "track": "4.13",
+      "line": 0,
+      "sentence": 2,
+      "text": "Ich habe Husten und Fieber.",
+      "zh": "我咳嗽了,发烧",
+      "en": "I have cough and fever.",
+      "audio": "audio/9f6dc0b24fc8f9da.mp3"
+    },
+    {
+      "id": "4.13-0-3",
+      "track": "4.13",
+      "line": 0,
+      "sentence": 3,
+      "text": "Kann ich heute einen Termin haben?",
+      "zh": "我今天能预约吗?",
+      "en": "Can I have an appointment today?",
+      "audio": "audio/365984f57137f72a.mp3"
+    },
+    {
+      "id": "4.13-1-0",
+      "track": "4.13",
+      "line": 1,
+      "sentence": 0,
+      "text": "Kommen Sie um 10 Uhr.",
+      "zh": "十点钟来我家",
+      "en": "Come here at 10:00.",
+      "audio": "audio/4540cb2191e7c53e.mp3"
+    },
+    {
+      "id": "4.13-1-1",
+      "track": "4.13",
+      "line": 1,
+      "sentence": 1,
+      "text": "Aber es kann ein bisschen dauern.",
+      "zh": "但可能要花些时间",
+      "en": "But it may take a while.",
+      "audio": "audio/9f29c9e6918e79b6.mp3"
+    },
+    {
+      "id": "4.13-1-2",
+      "track": "4.13",
+      "line": 1,
+      "sentence": 2,
+      "text": "Wir haben heute viele Patienten.",
+      "zh": "今天有很多病人",
+      "en": "We have a lot of patients today.",
+      "audio": "audio/6b462db620e44f94.mp3"
+    },
+    {
+      "id": "4.13-2-0",
+      "track": "4.13",
+      "line": 2,
+      "sentence": 0,
+      "text": "Gut, vielen Dank.",
+      "zh": "很好,谢谢",
+      "en": "Well, thank you.",
+      "audio": "audio/2ab5a3acbf721430.mp3"
+    },
+    {
+      "id": "4.13-2-1",
+      "track": "4.13",
+      "line": 2,
+      "sentence": 1,
+      "text": "Bis später.",
+      "zh": "待会见",
+      "en": "See you later.",
+      "audio": "audio/36ef34b23df7c4f8.mp3"
+    },
+    {
+      "id": "4.13-3-0",
+      "track": "4.13",
+      "line": 3,
+      "sentence": 0,
+      "text": "Bis später, Herr Wegmann.",
+      "zh": "待会见,韦曼先生",
+      "en": "See you later, Mr. Wegmann.",
+      "audio": "audio/cfd10a5f87852f0d.mp3"
+    },
+    {
+      "id": "4.14-0-1",
+      "track": "4.14",
+      "line": 0,
+      "sentence": 1,
+      "text": "Mein Name ist Pérez, Veronica Pérez.",
+      "zh": "我叫佩雷斯维罗妮卡·佩雷斯",
+      "en": "My name is Pérez, Veronica Pérez.",
+      "audio": "audio/ce885c52fc65a199.mp3"
+    },
+    {
+      "id": "4.14-1-0",
+      "track": "4.14",
+      "line": 1,
+      "sentence": 0,
+      "text": "Was kann ich für Sie tun, Frau Pérez?",
+      "zh": "我能为你做什么佩雷斯夫人?",
+      "en": "What can I do for you, Mrs Pérez?",
+      "audio": "audio/b27c567a84cbe2a1.mp3"
+    },
+    {
+      "id": "4.14-2-0",
+      "track": "4.14",
+      "line": 2,
+      "sentence": 0,
+      "text": "Mein Bauch tut weh.",
+      "zh": "我肚子疼",
+      "en": "My stomach hurts.",
+      "audio": "audio/cdd99d642db695bc.mp3"
+    },
+    {
+      "id": "4.14-3-0",
+      "track": "4.14",
+      "line": 3,
+      "sentence": 0,
+      "text": "Haben Sie auch Fieber?",
+      "zh": "你发烧了吗?",
+      "en": "Do you have a fever?",
+      "audio": "audio/318e50c713bc2e5a.mp3"
+    },
+    {
+      "id": "4.14-4-0",
+      "track": "4.14",
+      "line": 4,
+      "sentence": 0,
+      "text": "Nein, aber mein Bauch tut weh.",
+      "zh": "不,但我肚子疼",
+      "en": "No, but my stomach hurts.",
+      "audio": "audio/1f77454b675204c2.mp3"
+    },
+    {
+      "id": "4.14-4-1",
+      "track": "4.14",
+      "line": 4,
+      "sentence": 1,
+      "text": "Heute Nacht und jetzt auch.",
+      "zh": "今晚现在也是",
+      "en": "Tonight and now.",
+      "audio": "audio/7d7148eb91c0eb2a.mp3"
+    },
+    {
+      "id": "4.14-5-0",
+      "track": "4.14",
+      "line": 5,
+      "sentence": 0,
+      "text": "Dann kommen Sie bitte gleich morgen früh in die Praxis.",
+      "zh": "明天早上请到诊所来",
+      "en": "Then please come to the practice in the morning.",
+      "audio": "audio/3f2c3c41062a09ea.mp3"
+    },
+    {
+      "id": "4.14-5-1",
+      "track": "4.14",
+      "line": 5,
+      "sentence": 1,
+      "text": "Wir sind ab 8 Uhr da.",
+      "zh": "我们8点就到",
+      "en": "We'll be there from 8:00.",
+      "audio": "audio/889db888acb304b8.mp3"
+    },
+    {
+      "id": "4.14-6-0",
+      "track": "4.14",
+      "line": 6,
+      "sentence": 0,
+      "text": "Danke, ich komme morgen früh.",
+      "zh": "谢谢,我明早就过去",
+      "en": "Thank you. I'll be there in the morning.",
+      "audio": "audio/e3061a39aec3b958.mp3"
+    },
+    {
+      "id": "4.14-7-0",
+      "track": "4.14",
+      "line": 7,
+      "sentence": 0,
+      "text": "Bis dann, Frau Pérez.",
+      "zh": "再见,佩雷斯夫人",
+      "en": "See you, Mrs. Pérez.",
+      "audio": "audio/5deeb2b3aeee7937.mp3"
+    },
+    {
+      "id": "4.15-1-0",
+      "track": "4.15",
+      "line": 1,
+      "sentence": 0,
+      "text": "Ich habe Kopfschmerzen.",
+      "zh": "我头疼",
+      "en": "I have a headache.",
+      "audio": "audio/57dfbe16059027c9.mp3"
+    },
+    {
+      "id": "4.15-1-1",
+      "track": "4.15",
+      "line": 1,
+      "sentence": 1,
+      "text": "Und ich habe Husten.",
+      "zh": "我咳嗽了",
+      "en": "And I'm coughing.",
+      "audio": "audio/ab65f5f618670ccf.mp3"
+    },
+    {
+      "id": "4.15-2-0",
+      "track": "4.15",
+      "line": 2,
+      "sentence": 0,
+      "text": "Hmm.",
+      "zh": "嗯.",
+      "en": "Hmm.",
+      "audio": "audio/d4d23b53ea66af4d.mp3"
+    },
+    {
+      "id": "4.15-2-1",
+      "track": "4.15",
+      "line": 2,
+      "sentence": 1,
+      "text": "Öffnen Sie den Mund, bitte …",
+      "zh": "请把嘴张开",
+      "en": "Open your mouth, please...",
+      "audio": "audio/befaa1c191d8f566.mp3"
+    },
+    {
+      "id": "4.15-2-2",
+      "track": "4.15",
+      "line": 2,
+      "sentence": 2,
+      "text": "Ihr Hals ist sehr rot.",
+      "zh": "她的脖子很红",
+      "en": "Her neck is very red.",
+      "audio": "audio/e8c76aa7ca278443.mp3"
+    },
+    {
+      "id": "4.15-2-3",
+      "track": "4.15",
+      "line": 2,
+      "sentence": 3,
+      "text": "Sie haben eine Erkältung.",
+      "zh": "你感冒了",
+      "en": "You have a cold.",
+      "audio": "audio/a004f02646c79670.mp3"
+    },
+    {
+      "id": "4.15-3-0",
+      "track": "4.15",
+      "line": 3,
+      "sentence": 0,
+      "text": "Muss ich zu Hause bleiben?",
+      "zh": "我必须呆在家里吗?",
+      "en": "Do I have to stay home?",
+      "audio": "audio/7ae092d0a19f373d.mp3"
+    },
+    {
+      "id": "4.15-4-0",
+      "track": "4.15",
+      "line": 4,
+      "sentence": 0,
+      "text": "Ja, ich schreibe Sie drei Tage krank.",
+      "zh": "是的,我会让你生病三天",
+      "en": "Yeah, I'll write you sick for three days.",
+      "audio": "audio/c95e4becb3f68c14.mp3"
+    },
+    {
+      "id": "4.15-4-1",
+      "track": "4.15",
+      "line": 4,
+      "sentence": 1,
+      "text": "Kommen Sie am Donnerstag bitte zur Kontrolle.",
+      "zh": "请星期四来检查",
+      "en": "Please come to check on Thursday.",
+      "audio": "audio/62ac434fa50b47e7.mp3"
+    },
+    {
+      "id": "4.15-5-0",
+      "track": "4.15",
+      "line": 5,
+      "sentence": 0,
+      "text": "Am Vormittag oder am Nachmittag?",
+      "zh": "上午还是下午?",
+      "en": "In the morning or in the afternoon?",
+      "audio": "audio/5674332893a25165.mp3"
+    },
+    {
+      "id": "4.15-6-0",
+      "track": "4.15",
+      "line": 6,
+      "sentence": 0,
+      "text": "Wie Sie wollen.",
+      "zh": "随你便",
+      "en": "Suit yourself.",
+      "audio": "audio/c2f8c0a0379b69cf.mp3"
+    },
+    {
+      "id": "4.15-6-1",
+      "track": "4.15",
+      "line": 6,
+      "sentence": 1,
+      "text": "Machen Sie bitte einen Termin mit Frau Košir.",
+      "zh": "安排和科赫希尔夫人见面",
+      "en": "Please make an appointment with Mrs. Košir.",
+      "audio": "audio/ec19f0dffac2258d.mp3"
+    },
+    {
+      "id": "4.18-0-1",
+      "track": "4.18",
+      "line": 0,
+      "sentence": 1,
+      "text": "Bitte?",
+      "zh": "求你了?",
+      "en": "Please?",
+      "audio": "audio/1df0d3ab294b931a.mp3"
+    },
+    {
+      "id": "4.18-2-2",
+      "track": "4.18",
+      "line": 2,
+      "sentence": 2,
+      "text": "So, hier ist der Hustensaft.",
+      "zh": "咳嗽药来了",
+      "en": "So, here's the cough juice.",
+      "audio": "audio/178e24e89f0bb391.mp3"
+    },
+    {
+      "id": "4.18-2-3",
+      "track": "4.18",
+      "line": 2,
+      "sentence": 3,
+      "text": "Nehmen Sie bitte zweimal täglich einen Löffel.",
+      "zh": "请每天吃两次汤匙",
+      "en": "Please take a spoon twice a day.",
+      "audio": "audio/5bc363032c09a3bc.mp3"
+    },
+    {
+      "id": "4.18-3-0",
       "track": "4.18",
       "line": 3,
+      "sentence": 0,
       "text": "Einen Löffel voll?",
-      "en": "A spoonful?",
       "zh": "汤匙装满?",
+      "en": "A spoonful?",
       "audio": "audio/56fde540d5597f1b.mp3"
     },
     {
-      "id": "4.18-4",
+      "id": "4.18-4-0",
       "track": "4.18",
       "line": 4,
-      "text": "Ja, genau, zweimal täglich einen Löffel. Und das hier sind die Tabletten. Nehmen Sie nur eine Tablette pro Tag, immer morgens nach dem Frühstück.",
-      "en": "Yeah, that's right, a spoon twice a day. And these are the pills. Take only one tablet a day, always in the morning after breakfast.",
-      "zh": "对,一天两次,每勺两次这些是药丸每天只吃一粒,每天早餐后都吃",
-      "audio": "audio/ed3bdbd03a170c99.mp3"
+      "sentence": 0,
+      "text": "Ja, genau, zweimal täglich einen Löffel.",
+      "zh": "对,一天两次,每勺两次",
+      "en": "Yeah, that's right, a spoon twice a day.",
+      "audio": "audio/649ea7d44d351955.mp3"
     },
     {
-      "id": "4.18-5",
+      "id": "4.18-4-1",
+      "track": "4.18",
+      "line": 4,
+      "sentence": 1,
+      "text": "Und das hier sind die Tabletten.",
+      "zh": "这些是药丸",
+      "en": "And these are the pills.",
+      "audio": "audio/c10e5daa4a0b40a5.mp3"
+    },
+    {
+      "id": "4.18-4-2",
+      "track": "4.18",
+      "line": 4,
+      "sentence": 2,
+      "text": "Nehmen Sie nur eine Tablette pro Tag, immer morgens nach dem Frühstück.",
+      "zh": "每天只吃一粒,每天早餐后都吃",
+      "en": "Take only one tablet a day, always in the morning after breakfast.",
+      "audio": "audio/42d4351b26365448.mp3"
+    },
+    {
+      "id": "4.18-5-0",
       "track": "4.18",
       "line": 5,
+      "sentence": 0,
       "text": "Nur eine Tablette?",
-      "en": "Just a pill?",
       "zh": "就吃一片药?",
+      "en": "Just a pill?",
       "audio": "audio/bf872338cfe39afe.mp3"
     },
     {
-      "id": "4.18-6",
+      "id": "4.18-6-0",
       "track": "4.18",
       "line": 6,
+      "sentence": 0,
       "text": "Ja, ich schreibe es auf die Packung.",
-      "en": "Yeah, I'll put it on the box.",
       "zh": "是的,我会把它写在盒子上.",
+      "en": "Yeah, I'll put it on the box.",
       "audio": "audio/c36da1d044224986.mp3"
     },
     {
-      "id": "4.18-7",
+      "id": "4.18-7-0",
       "track": "4.18",
       "line": 7,
+      "sentence": 0,
       "text": "Und ich möchte noch ein Nasenspray gegen den Schnupfen.",
-      "en": "And I want another nose spray against the sniff.",
       "zh": "还有,我想再来一剂鼻涕喷雾剂",
+      "en": "And I want another nose spray against the sniff.",
       "audio": "audio/d2633192c4871530.mp3"
     },
     {
-      "id": "4.18-8",
+      "id": "4.18-8-0",
       "track": "4.18",
       "line": 8,
-      "text": "Hier ist das Nasenspray. Dreimal pro Tag, nicht öfter. Ist das alles?",
-      "en": "Here's the nasal spray. Three times a day, not more. Is that all?",
-      "zh": "这是鼻涕喷雾器一天三次一次也没有就这些?",
-      "audio": "audio/f9b0a96b5d9b7363.mp3"
+      "sentence": 0,
+      "text": "Hier ist das Nasenspray.",
+      "zh": "这是鼻涕喷雾器",
+      "en": "Here's the nasal spray.",
+      "audio": "audio/7867367fa71fec6e.mp3"
     },
     {
-      "id": "4.18-9",
+      "id": "4.18-8-1",
       "track": "4.18",
-      "line": 9,
-      "text": "Ja, danke.",
-      "en": "Yes, thank you.",
-      "zh": "是的,谢谢.",
-      "audio": "audio/82bd765d6249453a.mp3"
+      "line": 8,
+      "sentence": 1,
+      "text": "Dreimal pro Tag, nicht öfter.",
+      "zh": "一天三次一次也没有",
+      "en": "Three times a day, not more.",
+      "audio": "audio/4125c17b098e03c4.mp3"
     },
     {
-      "id": "4.19-0",
+      "id": "4.18-8-2",
+      "track": "4.18",
+      "line": 8,
+      "sentence": 2,
+      "text": "Ist das alles?",
+      "zh": "就这些?",
+      "en": "Is that all?",
+      "audio": "audio/84e51367aea86ce6.mp3"
+    },
+    {
+      "id": "4.19-0-0",
       "track": "4.19",
       "line": 0,
-      "text": "1 ● Mein Arzt sagt, ich soll mehr Sport machen. Machen wir was zusammen?",
-      "zh": "我的医生说我应该多做运动一起干点什么吧?",
-      "en": "1 ● My doctor says I should do more exercise. Shall we do something together?",
-      "audio": "audio/1368e41f7aa1e395.mp3"
+      "sentence": 0,
+      "text": "1 ● Mein Arzt sagt, ich soll mehr Sport machen.",
+      "zh": "我的医生说我应该多练练运动",
+      "en": "1 ● My doctor says I should do more exercise.",
+      "audio": "audio/0854729f9bebb5f6.mp3"
     },
     {
-      "id": "4.19-1",
+      "id": "4.19-0-1",
+      "track": "4.19",
+      "line": 0,
+      "sentence": 1,
+      "text": "Machen wir was zusammen?",
+      "zh": "一起干点什么吧?",
+      "en": "Shall we do something together?",
+      "audio": "audio/c8bb87fe6b4f8777.mp3"
+    },
+    {
+      "id": "4.19-1-0",
       "track": "4.19",
       "line": 1,
-      "text": "Komm doch mit ins Fitnessstudio, Lisa. Dort kannst du so viel machen. Auch am Wochenende gibt es viele Kurse.",
-      "en": "Why don't you come to the gym, Lisa? There's so much you can do. There are also many courses on weekends.",
-      "zh": "丽萨,跟我去健身房吧你可以在那里做很多事周末也有很多课",
-      "audio": "audio/2a940cec407fb5b4.mp3"
+      "sentence": 0,
+      "text": "Komm doch mit ins Fitnessstudio, Lisa.",
+      "zh": "丽萨,跟我去健身房吧",
+      "en": "Why don't you come to the gym, Lisa?",
+      "audio": "audio/eb06de16c3e3b72c.mp3"
     },
     {
-      "id": "4.19-2",
+      "id": "4.19-1-1",
+      "track": "4.19",
+      "line": 1,
+      "sentence": 1,
+      "text": "Dort kannst du so viel machen.",
+      "zh": "你可以在那里做很多事",
+      "en": "There's so much you can do.",
+      "audio": "audio/1bbbdf7d6a6fc654.mp3"
+    },
+    {
+      "id": "4.19-1-2",
+      "track": "4.19",
+      "line": 1,
+      "sentence": 2,
+      "text": "Auch am Wochenende gibt es viele Kurse.",
+      "zh": "周末也有很多课",
+      "en": "There are also many courses on weekends.",
+      "audio": "audio/6fef14e036dcaff6.mp3"
+    },
+    {
+      "id": "4.19-2-0",
       "track": "4.19",
       "line": 2,
-      "text": "Nein, das Fitnessstudio mag ich nicht. Ich möchte lieber schwimmen.",
-      "en": "No, I don't like the gym. I'd rather swim.",
-      "zh": "不,我不喜欢健身房我想游泳",
-      "audio": "audio/501d5c308eb0bf15.mp3"
+      "sentence": 0,
+      "text": "Nein, das Fitnessstudio mag ich nicht.",
+      "zh": "不,我不喜欢健身房",
+      "en": "No, I don't like the gym.",
+      "audio": "audio/ef691888767d14ba.mp3"
     },
     {
-      "id": "4.19-3",
+      "id": "4.19-2-1",
+      "track": "4.19",
+      "line": 2,
+      "sentence": 1,
+      "text": "Ich möchte lieber schwimmen.",
+      "zh": "我想游泳",
+      "en": "I'd rather swim.",
+      "audio": "audio/2c0d7abac0a7a214.mp3"
+    },
+    {
+      "id": "4.19-3-0",
       "track": "4.19",
       "line": 3,
-      "text": "Ach, im Schwimmbad sind immer so viele Leute. Wir können im Park joggen gehen.",
-      "en": "Oh, there's always so many people in the pool. We can go jogging in the park.",
-      "zh": "泳池里总是有很多人我们可以去公园跑步",
-      "audio": "audio/464fa4b26bd3f95d.mp3"
+      "sentence": 0,
+      "text": "Ach, im Schwimmbad sind immer so viele Leute.",
+      "zh": "泳池里总是有很多人",
+      "en": "Oh, there's always so many people in the pool.",
+      "audio": "audio/313a9566a3bcb0b6.mp3"
     },
     {
-      "id": "4.19-4",
+      "id": "4.19-3-1",
+      "track": "4.19",
+      "line": 3,
+      "sentence": 1,
+      "text": "Wir können im Park joggen gehen.",
+      "zh": "我们可以去公园跑步",
+      "en": "We can go jogging in the park.",
+      "audio": "audio/c2f8cf87f348c0e2.mp3"
+    },
+    {
+      "id": "4.19-4-0",
       "track": "4.19",
       "line": 4,
-      "text": "Ich jogge nicht gerne. Aber wir können spazieren gehen. Und dann gehst du trainieren und ich ins Schwimmbad.",
-      "en": "I don't like jogging. But we can go for a walk. And then you go to practice and I go to the pool.",
-      "zh": "我不喜欢慢跑但我们可以去散步然后你去训练,我去游泳",
-      "audio": "audio/f0033e94f4ed4b71.mp3"
+      "sentence": 0,
+      "text": "Ich jogge nicht gerne.",
+      "zh": "我不喜欢慢跑",
+      "en": "I don't like jogging.",
+      "audio": "audio/1692db5dd6247651.mp3"
     },
     {
-      "id": "4.19-5",
+      "id": "4.19-4-1",
+      "track": "4.19",
+      "line": 4,
+      "sentence": 1,
+      "text": "Aber wir können spazieren gehen.",
+      "zh": "但我们可以去散步",
+      "en": "But we can go for a walk.",
+      "audio": "audio/e91bef5ad47b6134.mp3"
+    },
+    {
+      "id": "4.19-4-2",
+      "track": "4.19",
+      "line": 4,
+      "sentence": 2,
+      "text": "Und dann gehst du trainieren und ich ins Schwimmbad.",
+      "zh": "然后你去训练,我去游泳",
+      "en": "And then you go to practice and I go to the pool.",
+      "audio": "audio/834722c2f240bfaf.mp3"
+    },
+    {
+      "id": "4.19-5-0",
       "track": "4.19",
       "line": 5,
+      "sentence": 0,
       "text": "Das ist gut.",
-      "en": "That's good.",
       "zh": "很好 That's good.",
+      "en": "That's good.",
       "audio": "audio/e75c4d23a2de9b9a.mp3"
     },
     {
-      "id": "4.20-0",
+      "id": "4.20-0-0",
       "track": "4.20",
       "line": 0,
+      "sentence": 0,
       "text": "Entschuldigung, ich möchte gerne wissen, wie Ihre Öffnungszeiten am Wochenende sind.",
       "zh": "抱歉我想知道你周末的开放时间",
       "en": "Excuse me, I'd like to know what your weekend opening hours are like.",
       "audio": "audio/995708aa3cdd2035.mp3"
     },
     {
-      "id": "4.20-1",
+      "id": "4.20-1-0",
       "track": "4.20",
       "line": 1,
-      "text": "Am Samstag und Sonntag öffnen wir um acht Uhr morgens. Am Samstag sind wir bis 24 Uhr für Sie da, am Sonntag bis",
-      "en": "On Saturday and Sunday we open at eight o'clock in the morning. On Saturday we will be there for you until 24 o'clock, on Sunday until",
-      "zh": "周六和周日早上8点开门周六下午我们到下午五点周日到下午五点",
-      "audio": "audio/81ca6123dea2fe74.mp3"
+      "sentence": 0,
+      "text": "Am Samstag und Sonntag öffnen wir um acht Uhr morgens.",
+      "zh": "周六和周日早上8点开门",
+      "en": "On Saturday and Sunday we open at eight o'clock in the morning.",
+      "audio": "audio/6d72b49c7c546f0d.mp3"
     },
     {
-      "id": "4.20-2",
+      "id": "4.20-1-1",
+      "track": "4.20",
+      "line": 1,
+      "sentence": 1,
+      "text": "Am Samstag sind wir bis 24 Uhr für Sie da, am Sonntag bis",
+      "zh": "周六下午我们到下午五点周日到下午五点",
+      "en": "On Saturday we will be there for you until 24 o'clock, on Sunday until",
+      "audio": "audio/2d4c0dcd452c9aab.mp3"
+    },
+    {
+      "id": "4.20-2-0",
       "track": "4.20",
       "line": 2,
-      "text": "Uhr.",
-      "en": "Clock.",
-      "zh": "表.",
-      "audio": "audio/427fe5c7a493b066.mp3"
+      "sentence": 0,
+      "text": "20 Uhr.",
+      "zh": "读作：8: 00.",
+      "en": "Eight o'clock.",
+      "audio": "audio/b025c91e608bfdbe.mp3"
     },
     {
-      "id": "4.20-3",
+      "id": "4.20-3-0",
       "track": "4.20",
       "line": 3,
+      "sentence": 0,
       "text": "Nur bis 20 Uhr?",
-      "en": "Just till 8:00?",
       "zh": "就到8点?",
+      "en": "Just till 8:00?",
       "audio": "audio/6ac672b24a22022f.mp3"
     },
     {
-      "id": "4.20-4",
+      "id": "4.20-4-0",
       "track": "4.20",
       "line": 4,
-      "text": "Ja, am Sonntag schließen wir früher. Montag bis Freitag haben wir bis 22 Uhr geöffnet, am Sonntag leider nicht.",
-      "en": "Yeah, we'll close early on Sunday. Monday to Friday we are open until 10 p.m., on Sunday unfortunately not.",
-      "zh": "是的,我们星期天提早关门周一到周五早上十点才开门",
-      "audio": "audio/b6febb57a934fa3e.mp3"
+      "sentence": 0,
+      "text": "Ja, am Sonntag schließen wir früher.",
+      "zh": "是的,我们星期天提早关门",
+      "en": "Yeah, we'll close early on Sunday.",
+      "audio": "audio/8f12397c3cc2afca.mp3"
     },
     {
-      "id": "4.20-5",
+      "id": "4.20-4-1",
       "track": "4.20",
-      "line": 5,
-      "text": "Vielen Dank.",
-      "en": "Thank you.",
-      "zh": "谢谢",
-      "audio": "audio/16c48d3be01c19bf.mp3"
+      "line": 4,
+      "sentence": 1,
+      "text": "Montag bis Freitag haben wir bis 22 Uhr geöffnet, am Sonntag leider nicht.",
+      "zh": "周一到周五早上十点才开门",
+      "en": "Monday to Friday we are open until 10 p.m., on Sunday unfortunately not.",
+      "audio": "audio/8644f96dea706077.mp3"
     },
     {
-      "id": "4.20-6",
+      "id": "4.20-6-0",
       "track": "4.20",
       "line": 6,
+      "sentence": 0,
       "text": "Gerne.",
-      "en": "Sure.",
       "zh": "乐意之至",
+      "en": "Sure.",
       "audio": "audio/ea48b822332ca80e.mp3"
     },
     {
-      "id": "4.21-0",
+      "id": "4.21-0-0",
       "track": "4.21",
       "line": 0,
+      "sentence": 0,
       "text": "Heidegger, bitte?",
-      "en": "Heidegger, please?",
       "zh": "海德格尔,请.",
+      "en": "Heidegger, please?",
       "audio": "audio/cce82dc552b6e581.mp3"
     },
     {
-      "id": "4.21-1",
+      "id": "4.21-1-0",
       "track": "4.21",
       "line": 1,
-      "text": "Doktor Heidegger? Das ist ganz einfach. Da sehen Sie den Bahnhof und die Bahnhofsstraße. Gehen Sie die Bahnhofsstraße geradeaus bis zum Rathaus. Da beginnt links die Marktstraße und Sie sind gleich beim Marktplatz. Die Praxis ist rechts, Marktplatz 3.",
-      "en": "Doctor Heidegger? It's very simple. There you see the station and the Bahnhofsstraße. Go straight on to the Bahnhofsstraße to the town hall. There starts the Marktstraße on the left and you are right at the market square. The practice is right, Marketplace 3.",
-      "zh": "海德格尔博士? 很简单看到火车站和火车站沿着火车站直走走到市政厅市场道路从左边开始,你就在广场附近右边是实践室,3号市场",
-      "audio": "audio/dace036e14fe9908.mp3"
+      "sentence": 0,
+      "text": "Doktor Heidegger?",
+      "zh": "海德格尔博士?",
+      "en": "Doctor Heidegger?",
+      "audio": "audio/7c84fe7f45d4a743.mp3"
     },
     {
-      "id": "4.21-2",
+      "id": "4.21-1-1",
+      "track": "4.21",
+      "line": 1,
+      "sentence": 1,
+      "text": "Das ist ganz einfach.",
+      "zh": "很简单",
+      "en": "It's very simple.",
+      "audio": "audio/c6162da5c9cbeb4b.mp3"
+    },
+    {
+      "id": "4.21-1-2",
+      "track": "4.21",
+      "line": 1,
+      "sentence": 2,
+      "text": "Da sehen Sie den Bahnhof und die Bahnhofsstraße.",
+      "zh": "看到火车站和火车站",
+      "en": "There you see the station and the Bahnhofsstraße.",
+      "audio": "audio/1a0dea98131a8851.mp3"
+    },
+    {
+      "id": "4.21-1-3",
+      "track": "4.21",
+      "line": 1,
+      "sentence": 3,
+      "text": "Gehen Sie die Bahnhofsstraße geradeaus bis zum Rathaus.",
+      "zh": "沿着火车站直走走到市政厅",
+      "en": "Go straight on to the Bahnhofsstraße to the town hall.",
+      "audio": "audio/2923eec1b0def599.mp3"
+    },
+    {
+      "id": "4.21-1-4",
+      "track": "4.21",
+      "line": 1,
+      "sentence": 4,
+      "text": "Da beginnt links die Marktstraße und Sie sind gleich beim Marktplatz.",
+      "zh": "市场道路从左边开始,你就在广场附近",
+      "en": "There starts the Marktstraße on the left and you are right at the market square.",
+      "audio": "audio/c393cab8dfa900cc.mp3"
+    },
+    {
+      "id": "4.21-1-5",
+      "track": "4.21",
+      "line": 1,
+      "sentence": 5,
+      "text": "Die Praxis ist rechts, Marktplatz 3.",
+      "zh": "右边是实践室,3号市场",
+      "en": "The practice is right, Marketplace 3.",
+      "audio": "audio/32e5d6a9827e9289.mp3"
+    },
+    {
+      "id": "4.21-2-0",
       "track": "4.21",
       "line": 2,
+      "sentence": 0,
       "text": "Am Marktplatz 3?",
       "zh": "3号广场?",
       "en": "At Marketplace 3?",
       "audio": "audio/5194d25d6f923638.mp3"
     },
     {
-      "id": "4.21-3",
-      "track": "4.21",
-      "line": 3,
-      "text": "Ja, genau.",
-      "en": "Yeah, that's right.",
-      "zh": "对,没错",
-      "audio": "audio/7a2050b4b776c5a6.mp3"
-    },
-    {
-      "id": "4.21-5",
+      "id": "4.21-5-0",
       "track": "4.21",
       "line": 5,
+      "sentence": 0,
       "text": "Bitte gern.",
-      "en": "I'd love to.",
       "zh": "- 谢谢 - 不客气",
+      "en": "I'd love to.",
       "audio": "audio/a832adf150948035.mp3"
     },
     {
-      "id": "4.22-0",
+      "id": "4.22-0-0",
       "track": "4.22",
       "line": 0,
+      "sentence": 0,
       "text": "Doppelkonsonanten a das Hobby – der Oktober – schaffen – schlafen das Telefon – der Teller – die Dame – sammeln die Sonne – der Sohn – lesen – essen die Tablette – der Meter",
-      "en": "Double consonants a hobby – October – create – sleep telephone – plate – lady – collect sun – son – read – eat tablet – meters",
       "zh": "双重人A的爱好,10月的爱好,以及睡觉的时候,把盘子里的手机放在了桌上,夫人收集着太阳,然后孩子就读了这些药丸,吃着几米的药丸.",
+      "en": "Double consonants a hobby – October – create – sleep telephone – plate – lady – collect sun – son – read – eat tablet – meters",
       "audio": "audio/0ecd0d59d6c03897.mp3"
     },
     {
-      "id": "4.23-0",
+      "id": "4.23-0-0",
       "track": "4.23",
       "line": 0,
+      "sentence": 0,
       "text": "jobben – das Hobby – die Kartoffel – das Schiff – treffen – toll – wollen – kommen – der Sommer – der Sonntag – beginnen – die Sonne – das Wasser – das Messer – der Sessel – das Bett – kaputt – das Wetter",
-      "en": "workben – hobby – potato – a ship – meet – great – want – come – summer – Sunday – start – sun – water – knife – chair – bed – broken – weather",
       "zh": "做你的爱好,把马铃薯砸到船上,然后把船撞成碎片夏天来的时候,周日来,太阳从天而降",
+      "en": "workben – hobby – potato – a ship – meet – great – want – come – summer – Sunday – start – sun – water – knife – chair – bed – broken – weather",
       "audio": "audio/c357a7ecacf1315c.mp3"
     }
   ]

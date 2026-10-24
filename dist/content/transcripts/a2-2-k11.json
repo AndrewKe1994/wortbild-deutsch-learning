@@ -35,508 +35,1464 @@
   ],
   "speakingQuests": [
     {
-      "id": "3.42-1",
+      "id": "3.42-1-0",
       "track": "3.42",
       "line": 1,
-      "text": "Radio Ehrenfeld, schönen Nachmittag bei unserer Sendung „Nachgefragt“. Unser Thema heute: Wie wichtig sind Medien für Sie? Welche Medien nutzen Sie? Wir haben ein paar Stimmen für Sie gesammelt.",
-      "en": "Radio Ehrenfeld, nice afternoon on our show \"Inquiries\". Our topic today: How important are media for you? What media do you use? We've collected a few votes for you.",
-      "zh": "礼仪电台,下午好,我们节目的节目要点今天的主题是: 媒体对你有多重要? 你用哪一种媒体? 我们为你收集了一些选票",
-      "audio": "audio/5b400f53eef4cb09.mp3"
+      "sentence": 0,
+      "text": "Radio Ehrenfeld, schönen Nachmittag bei unserer Sendung „Nachgefragt“.",
+      "zh": "礼仪电台,下午好,我们节目的节目要点",
+      "en": "Radio Ehrenfeld, nice afternoon on our show \"Inquiries\".",
+      "audio": "audio/0094e30dc126ecaa.mp3"
     },
     {
-      "id": "3.42-2",
+      "id": "3.42-1-1",
+      "track": "3.42",
+      "line": 1,
+      "sentence": 1,
+      "text": "Unser Thema heute: Wie wichtig sind Medien für Sie?",
+      "zh": "今天的主题是: 媒体对你有多重要?",
+      "en": "Our topic today: How important are media for you?",
+      "audio": "audio/3d2cfda92a129c59.mp3"
+    },
+    {
+      "id": "3.42-1-2",
+      "track": "3.42",
+      "line": 1,
+      "sentence": 2,
+      "text": "Welche Medien nutzen Sie?",
+      "zh": "你用哪一种媒体?",
+      "en": "What media do you use?",
+      "audio": "audio/2087b9e9430a8393.mp3"
+    },
+    {
+      "id": "3.42-1-3",
+      "track": "3.42",
+      "line": 1,
+      "sentence": 3,
+      "text": "Wir haben ein paar Stimmen für Sie gesammelt.",
+      "zh": "我们为你收集了一些选票",
+      "en": "We've collected a few votes for you.",
+      "audio": "audio/73385f714ce746e6.mp3"
+    },
+    {
+      "id": "3.42-2-0",
       "track": "3.42",
       "line": 2,
-      "text": "Herr Keser, eine Frage: Welche Medien benutzen Sie oft? Wie viele Geräte haben Sie zu Hause?",
-      "en": "Mr Keser, one question: Which media do you use often? How many devices do you have at home?",
-      "zh": "Keser先生,我問你,你經常用哪種媒體? 你家里有多少台设备?",
-      "audio": "audio/fee51dd6e0a90da6.mp3"
+      "sentence": 0,
+      "text": "Herr Keser, eine Frage: Welche Medien benutzen Sie oft?",
+      "zh": "Keser先生,我問你,你經常用哪種媒體?",
+      "en": "Mr Keser, one question: Which media do you use often?",
+      "audio": "audio/14beb0bc908812da.mp3"
     },
     {
-      "id": "3.42-3",
+      "id": "3.42-2-1",
+      "track": "3.42",
+      "line": 2,
+      "sentence": 1,
+      "text": "Wie viele Geräte haben Sie zu Hause?",
+      "zh": "你家里有多少台设备?",
+      "en": "How many devices do you have at home?",
+      "audio": "audio/78889f3708a0d1a3.mp3"
+    },
+    {
+      "id": "3.42-3-0",
       "track": "3.42",
       "line": 3,
-      "text": "Hm. Das weiß ich nicht. Ich habe sie nie gezählt, und ich habe auch noch nie darüber nachgedacht. Aber wenn ich an meine Familie denke, dann sind es schon sehr viele.",
-      "en": "Hmm. I don't know. I've never counted them, and I've never thought about them. But when I think about my family, there are already a lot of them.",
-      "zh": "嗯. 我不知道我从没数过,也从未想过但当我想到我的家人时,他们已经很多了",
-      "audio": "audio/9d65e23e2b639e85.mp3"
+      "sentence": 0,
+      "text": "Hm.",
+      "zh": "嗯.",
+      "en": "Hmm.",
+      "audio": "audio/02208f3bc1577565.mp3"
     },
     {
-      "id": "3.42-4",
+      "id": "3.42-3-1",
+      "track": "3.42",
+      "line": 3,
+      "sentence": 1,
+      "text": "Das weiß ich nicht.",
+      "zh": "我不知道",
+      "en": "I don't know.",
+      "audio": "audio/8f3ddea7f4d74b76.mp3"
+    },
+    {
+      "id": "3.42-3-2",
+      "track": "3.42",
+      "line": 3,
+      "sentence": 2,
+      "text": "Ich habe sie nie gezählt, und ich habe auch noch nie darüber nachgedacht.",
+      "zh": "我从没数过,也从未想过",
+      "en": "I've never counted them, and I've never thought about them.",
+      "audio": "audio/1d302807516a85ad.mp3"
+    },
+    {
+      "id": "3.42-3-3",
+      "track": "3.42",
+      "line": 3,
+      "sentence": 3,
+      "text": "Aber wenn ich an meine Familie denke, dann sind es schon sehr viele.",
+      "zh": "但当我想到我的家人时,他们已经很多了",
+      "en": "But when I think about my family, there are already a lot of them.",
+      "audio": "audio/c7dda9b5a2dfb477.mp3"
+    },
+    {
+      "id": "3.42-4-0",
       "track": "3.42",
       "line": 4,
-      "text": "Welche zwei Geräte benutzen Sie denn am meisten? Ich nehme an, das Mobiltelefon ist dabei?",
-      "zh": "您最常使用哪两种设备？我猜手机肯定是其中之一吧？",
-      "en": "Which two devices do you use most? I assume the mobile phone is one of them.",
-      "audio": "audio/7dd27d19a3fd13c0.mp3"
+      "sentence": 0,
+      "text": "Welche zwei Geräte benutzen Sie denn am meisten?",
+      "zh": "你最用哪两种设备?",
+      "en": "Which two devices do you use most?",
+      "audio": "audio/7eeb56b9ced39764.mp3"
     },
     {
-      "id": "3.42-5",
+      "id": "3.42-4-1",
+      "track": "3.42",
+      "line": 4,
+      "sentence": 1,
+      "text": "Ich nehme an, das Mobiltelefon ist dabei?",
+      "zh": "我猜手机也在里面吧?",
+      "en": "I assume the cell phone is in?",
+      "audio": "audio/52e89fe452f725e5.mp3"
+    },
+    {
+      "id": "3.42-5-0",
       "track": "3.42",
       "line": 5,
-      "text": "Na klar, das Handy brauche ich oft, das brauche ich eigentlich immer. Ich habe zwei Handys, mein privates Handy und das Handy für die Firma. Bei der Arbeit telefoniere ich viel und schreibe kurze Nachrichten. Nach der Arbeit schalte ich das Firmenhandy meistens aus. Ich finde es wichtig, dass Arbeit und Privatleben getrennt sind.",
-      "en": "Of course, I need the phone a lot, I always need it. I have two cell phones, my private cell phone and the phone for the company. At work, I make a lot of phone calls and write short messages. After work, I usually turn off the company phone. I think it's important that work and private life are separated.",
-      "zh": "当然,我经常需要手机,我总是需要我有两部手机私人手机和公司的手机我工作时常打电话短消息下班后,我通常会关掉公司电话我觉得工作和私生活都分开很重要",
-      "audio": "audio/d07bc0754f747728.mp3"
+      "sentence": 0,
+      "text": "Na klar, das Handy brauche ich oft, das brauche ich eigentlich immer.",
+      "zh": "当然,我经常需要手机,我总是需要",
+      "en": "Of course, I need the phone a lot, I always need it.",
+      "audio": "audio/c2716a56bbd894f7.mp3"
     },
     {
-      "id": "3.42-6",
+      "id": "3.42-5-1",
+      "track": "3.42",
+      "line": 5,
+      "sentence": 1,
+      "text": "Ich habe zwei Handys, mein privates Handy und das Handy für die Firma.",
+      "zh": "我有两部手机私人手机和公司的手机",
+      "en": "I have two cell phones, my private cell phone and the phone for the company.",
+      "audio": "audio/c70a7e0889a92052.mp3"
+    },
+    {
+      "id": "3.42-5-2",
+      "track": "3.42",
+      "line": 5,
+      "sentence": 2,
+      "text": "Bei der Arbeit telefoniere ich viel und schreibe kurze Nachrichten.",
+      "zh": "我工作时常打电话短消息",
+      "en": "At work, I make a lot of phone calls and write short messages.",
+      "audio": "audio/4cd028fe60ff774b.mp3"
+    },
+    {
+      "id": "3.42-5-3",
+      "track": "3.42",
+      "line": 5,
+      "sentence": 3,
+      "text": "Nach der Arbeit schalte ich das Firmenhandy meistens aus.",
+      "zh": "下班后,我通常会关掉公司电话",
+      "en": "After work, I usually turn off the company phone.",
+      "audio": "audio/fcdcd02847d23d33.mp3"
+    },
+    {
+      "id": "3.42-5-4",
+      "track": "3.42",
+      "line": 5,
+      "sentence": 4,
+      "text": "Ich finde es wichtig, dass Arbeit und Privatleben getrennt sind.",
+      "zh": "我觉得工作和私生活都分开很重要",
+      "en": "I think it's important that work and private life are separated.",
+      "audio": "audio/eb6038860d8041e4.mp3"
+    },
+    {
+      "id": "3.42-6-0",
       "track": "3.42",
       "line": 6,
+      "sentence": 0,
       "text": "Und was ist das andere wichtige Gerät, Herr Keser?",
-      "en": "And what is the other important device, Mr. Keser?",
       "zh": "另一件重要设备是什么,凯瑟先生?",
+      "en": "And what is the other important device, Mr. Keser?",
       "audio": "audio/e8a76e1fb6d3adc0.mp3"
     },
     {
-      "id": "3.42-7",
+      "id": "3.42-7-0",
       "track": "3.42",
       "line": 7,
-      "text": "Da muss ich nicht lange überlegen. Das ist die Musikanlage. Ich höre gern Musik, am liebsten meine CDs.",
-      "en": "I don't have to think about that for long. This is the music system. I like listening to music, preferably my CDs.",
-      "zh": "我不用想太多这是音乐设备我喜欢听音乐最喜欢听CD",
-      "audio": "audio/0d105fbf298e07ea.mp3"
+      "sentence": 0,
+      "text": "Da muss ich nicht lange überlegen.",
+      "zh": "我不用想太多",
+      "en": "I don't have to think about that for long.",
+      "audio": "audio/ea09560bf49a83a6.mp3"
     },
     {
-      "id": "3.42-8",
+      "id": "3.42-7-1",
+      "track": "3.42",
+      "line": 7,
+      "sentence": 1,
+      "text": "Das ist die Musikanlage.",
+      "zh": "这是音乐设备",
+      "en": "This is the music system.",
+      "audio": "audio/7ed6c570c1c12c3a.mp3"
+    },
+    {
+      "id": "3.42-7-2",
+      "track": "3.42",
+      "line": 7,
+      "sentence": 2,
+      "text": "Ich höre gern Musik, am liebsten meine CDs.",
+      "zh": "我喜欢听音乐最喜欢听CD",
+      "en": "I like listening to music, preferably my CDs.",
+      "audio": "audio/07002a255198db3b.mp3"
+    },
+    {
+      "id": "3.42-8-0",
       "track": "3.42",
       "line": 8,
-      "text": "Wirklich? Immer noch?",
-      "en": "Really? Still?",
-      "zh": "真的? 还在吗?",
-      "audio": "audio/b30b7f3de2c3583d.mp3"
+      "sentence": 0,
+      "text": "Wirklich?",
+      "zh": "真的?",
+      "en": "Really?",
+      "audio": "audio/6ad88aefc4b7fd32.mp3"
     },
     {
-      "id": "3.42-9",
+      "id": "3.42-8-1",
+      "track": "3.42",
+      "line": 8,
+      "sentence": 1,
+      "text": "Immer noch?",
+      "zh": "还在吗?",
+      "en": "Still?",
+      "audio": "audio/6704ce1a95a56003.mp3"
+    },
+    {
+      "id": "3.42-9-0",
       "track": "3.42",
       "line": 9,
-      "text": "Ja, ich habe viele CDs. Ich habe immer CDs gekauft, wenn mir eine Band oder ein Musiker gut gefallen haben, manchmal auch nach einem Konzert. Und Freunde haben mir oft auch CDs geschenkt.",
-      "en": "Yeah, I got a lot of CDs. I always bought CDs when I liked a band or a musician, sometimes even after a concert. And friends often gave me CDs.",
-      "zh": "是的,我有很多CD. 我每次喜欢乐队或音乐家的时候都会买CD 有时在音乐会后也会买朋友也送过我CD",
-      "audio": "audio/136d67e0d60532ae.mp3"
+      "sentence": 0,
+      "text": "Ja, ich habe viele CDs.",
+      "zh": "是的,我有很多CD.",
+      "en": "Yeah, I got a lot of CDs.",
+      "audio": "audio/4b31e8cd50c23f37.mp3"
     },
     {
-      "id": "3.42-10",
+      "id": "3.42-9-1",
+      "track": "3.42",
+      "line": 9,
+      "sentence": 1,
+      "text": "Ich habe immer CDs gekauft, wenn mir eine Band oder ein Musiker gut gefallen haben, manchmal auch nach einem Konzert.",
+      "zh": "我每次喜欢乐队或音乐家的时候都会买CD 有时在音乐会后也会买",
+      "en": "I always bought CDs when I liked a band or a musician, sometimes even after a concert.",
+      "audio": "audio/259d576cd19e40cf.mp3"
+    },
+    {
+      "id": "3.42-9-2",
+      "track": "3.42",
+      "line": 9,
+      "sentence": 2,
+      "text": "Und Freunde haben mir oft auch CDs geschenkt.",
+      "zh": "朋友也送过我CD",
+      "en": "And friends often gave me CDs.",
+      "audio": "audio/ef5cf1fae51fc3b0.mp3"
+    },
+    {
+      "id": "3.42-10-0",
       "track": "3.42",
       "line": 10,
+      "sentence": 0,
       "text": "Streamen Sie auch Musik?",
-      "en": "Do you also stream music?",
       "zh": "你也在流放音乐吗?",
+      "en": "Do you also stream music?",
       "audio": "audio/2d676c7cb13e6dc7.mp3"
     },
     {
-      "id": "3.42-11",
+      "id": "3.42-11-0",
       "track": "3.42",
       "line": 11,
-      "text": "Ja, manchmal, wenn ich im Auto bin. Aber am liebsten höre ich Musik, wenn ich wirklich Zeit habe. Und das ist, wenn ich nach der Arbeit zu Hause bin. Da kann ich schön entspannen.",
-      "en": "Yeah, sometimes when I'm in the car. But I like to listen to music when I really have time. And that's when I'm home after work. I can relax.",
-      "zh": "是的,有时候我在车里的时候但我最想听到的音乐当我真的有时间的时候. 下班后我会回家我可以放松一下",
-      "audio": "audio/2c81cf645af209fe.mp3"
+      "sentence": 0,
+      "text": "Ja, manchmal, wenn ich im Auto bin.",
+      "zh": "是的,有时候我在车里的时候",
+      "en": "Yeah, sometimes when I'm in the car.",
+      "audio": "audio/e82e6c355071b00c.mp3"
     },
     {
-      "id": "3.42-12",
+      "id": "3.42-11-1",
+      "track": "3.42",
+      "line": 11,
+      "sentence": 1,
+      "text": "Aber am liebsten höre ich Musik, wenn ich wirklich Zeit habe.",
+      "zh": "但我最想听到的音乐当我真的有时间的时候.",
+      "en": "But I like to listen to music when I really have time.",
+      "audio": "audio/2c1de7eac127ef2a.mp3"
+    },
+    {
+      "id": "3.42-11-2",
+      "track": "3.42",
+      "line": 11,
+      "sentence": 2,
+      "text": "Und das ist, wenn ich nach der Arbeit zu Hause bin.",
+      "zh": "下班后我会回家",
+      "en": "And that's when I'm home after work.",
+      "audio": "audio/4c72298d92ece582.mp3"
+    },
+    {
+      "id": "3.42-11-3",
+      "track": "3.42",
+      "line": 11,
+      "sentence": 3,
+      "text": "Da kann ich schön entspannen.",
+      "zh": "我可以放松一下",
+      "en": "I can relax.",
+      "audio": "audio/c4883f336940aff0.mp3"
+    },
+    {
+      "id": "3.42-12-0",
       "track": "3.42",
       "line": 12,
-      "text": "Vielen Dank, Herr Keser. … Bei mir ist auch Frau Mila Kovač. Frau Kovač, welche Medien benutzen Sie oft? Welches Gerät ist für Sie besonders wichtig?",
-      "en": "Thank you very much, Mr Keser. ... I also have Mrs. Mila Kovač. Mrs. Kovač, what media do you use often? Which device is particularly important for you?",
-      "zh": "谢谢你,凯瑟先生 ... 我家也有米拉·科瓦兹太太科瓦兹太太,你经常用哪种媒体? 什么设备对你特别重要?",
-      "audio": "audio/4371408c6d00cdf2.mp3"
+      "sentence": 0,
+      "text": "Vielen Dank, Herr Keser.",
+      "zh": "谢谢你,凯瑟先生",
+      "en": "Thank you very much, Mr Keser.",
+      "audio": "audio/872ad790cf40c3c3.mp3"
     },
     {
-      "id": "3.42-13",
+      "id": "3.42-12-2",
+      "track": "3.42",
+      "line": 12,
+      "sentence": 2,
+      "text": "Bei mir ist auch Frau Mila Kovač.",
+      "zh": "我家也有米拉·科瓦兹太太",
+      "en": "I also have Mrs. Mila Kovač.",
+      "audio": "audio/929e1f8be995593b.mp3"
+    },
+    {
+      "id": "3.42-12-3",
+      "track": "3.42",
+      "line": 12,
+      "sentence": 3,
+      "text": "Frau Kovač, welche Medien benutzen Sie oft?",
+      "zh": "科瓦兹太太,你经常用哪种媒体?",
+      "en": "Mrs. Kovač, what media do you use often?",
+      "audio": "audio/433e70c97078bfea.mp3"
+    },
+    {
+      "id": "3.42-12-4",
+      "track": "3.42",
+      "line": 12,
+      "sentence": 4,
+      "text": "Welches Gerät ist für Sie besonders wichtig?",
+      "zh": "什么设备对你特别重要?",
+      "en": "Which device is particularly important for you?",
+      "audio": "audio/72724ea0b39a2f95.mp3"
+    },
+    {
+      "id": "3.42-13-0",
       "track": "3.42",
       "line": 13,
+      "sentence": 0,
       "text": "Bei der Arbeit oder privat?",
-      "en": "At work or in private?",
       "zh": "工作上还是私人时间?",
+      "en": "At work or in private?",
       "audio": "audio/e1f632c8c40b7c69.mp3"
     },
     {
-      "id": "3.42-14",
+      "id": "3.42-14-0",
       "track": "3.42",
       "line": 14,
+      "sentence": 0,
       "text": "Bleiben wir zuerst mal bei der Arbeit.",
-      "en": "Let's stay at work first.",
       "zh": "我们先继续工作吧",
+      "en": "Let's stay at work first.",
       "audio": "audio/fbcef86a9a8e4165.mp3"
     },
     {
-      "id": "3.42-15",
+      "id": "3.42-15-0",
       "track": "3.42",
       "line": 15,
-      "text": "Das Telefon. In der Firma kommen fast alle Anrufe zuerst zu mir. Wir sind ja eine internationale Firma. Telefonieren bedeutet auch die vielen Gespräche über das Internet. Mein Gerät ist eigentlich das Headset.",
-      "en": "The phone. In the company, almost all the calls come to me first. We're an international company. Calling also means the many conversations over the Internet. My device is actually the headset.",
-      "zh": "电话公司里几乎所有电话都先找我我们是一家国际公司电话也意味着很多关于互联网的对话我的设备其实就是耳机",
-      "audio": "audio/16e5c49cf4f84f29.mp3"
+      "sentence": 0,
+      "text": "Das Telefon.",
+      "zh": "电话",
+      "en": "The phone.",
+      "audio": "audio/ccfc59f1dabdf0b6.mp3"
     },
     {
-      "id": "3.42-16",
+      "id": "3.42-15-1",
+      "track": "3.42",
+      "line": 15,
+      "sentence": 1,
+      "text": "In der Firma kommen fast alle Anrufe zuerst zu mir.",
+      "zh": "公司里几乎所有电话都先找我",
+      "en": "In the company, almost all the calls come to me first.",
+      "audio": "audio/1f6be30776c8c77a.mp3"
+    },
+    {
+      "id": "3.42-15-2",
+      "track": "3.42",
+      "line": 15,
+      "sentence": 2,
+      "text": "Wir sind ja eine internationale Firma.",
+      "zh": "我们是一家国际公司",
+      "en": "We're an international company.",
+      "audio": "audio/2594a25dda6a5c8a.mp3"
+    },
+    {
+      "id": "3.42-15-3",
+      "track": "3.42",
+      "line": 15,
+      "sentence": 3,
+      "text": "Telefonieren bedeutet auch die vielen Gespräche über das Internet.",
+      "zh": "电话也意味着很多关于互联网的对话",
+      "en": "Calling also means the many conversations over the Internet.",
+      "audio": "audio/67c53168d2f27d1d.mp3"
+    },
+    {
+      "id": "3.42-15-4",
+      "track": "3.42",
+      "line": 15,
+      "sentence": 4,
+      "text": "Mein Gerät ist eigentlich das Headset.",
+      "zh": "我的设备其实就是耳机",
+      "en": "My device is actually the headset.",
+      "audio": "audio/1df990e2ef01908a.mp3"
+    },
+    {
+      "id": "3.42-16-0",
       "track": "3.42",
       "line": 16,
-      "text": "Und was ist das andere Gerät, das für Sie sehr wichtig ist? Auch das Telefon, das mobile?",
-      "en": "And what is the other device that is very important to you? Even the phone, the mobile?",
-      "zh": "对你很重要的另一个装置是什么? 包括移动电话?",
-      "audio": "audio/a58e095be16605f1.mp3"
+      "sentence": 0,
+      "text": "Und was ist das andere Gerät, das für Sie sehr wichtig ist?",
+      "zh": "对你很重要的另一个装置是什么?",
+      "en": "And what is the other device that is very important to you?",
+      "audio": "audio/79b780bb39b8eeee.mp3"
     },
     {
-      "id": "3.42-17",
+      "id": "3.42-16-1",
+      "track": "3.42",
+      "line": 16,
+      "sentence": 1,
+      "text": "Auch das Telefon, das mobile?",
+      "zh": "包括移动电话?",
+      "en": "Even the phone, the mobile?",
+      "audio": "audio/eb235c96c701a42c.mp3"
+    },
+    {
+      "id": "3.42-17-0",
       "track": "3.42",
       "line": 17,
-      "text": "Na klar, ich habe auch ein Handy. Aber ich liebe Bücher. Ich lese gern, aber noch lieber mag ich Hörbücher. Die höre ich über das Handy bei der Hausarbeit.",
-      "en": "Sure, I have a cell phone too. But I love books. I like reading, but I prefer audiobooks. I can hear them on the phone at the housework.",
-      "zh": "当然,我也有一个手机. 但我喜欢书我喜欢阅读,但我更喜欢听书我从家务部的手机里听到的",
-      "audio": "audio/8f544c733e575386.mp3"
+      "sentence": 0,
+      "text": "Na klar, ich habe auch ein Handy.",
+      "zh": "当然,我也有一个手机.",
+      "en": "Sure, I have a cell phone too.",
+      "audio": "audio/498a54968a59f70e.mp3"
     },
     {
-      "id": "3.42-18",
+      "id": "3.42-17-1",
+      "track": "3.42",
+      "line": 17,
+      "sentence": 1,
+      "text": "Aber ich liebe Bücher.",
+      "zh": "但我喜欢书",
+      "en": "But I love books.",
+      "audio": "audio/91f843f4f0e05e2a.mp3"
+    },
+    {
+      "id": "3.42-17-2",
+      "track": "3.42",
+      "line": 17,
+      "sentence": 2,
+      "text": "Ich lese gern, aber noch lieber mag ich Hörbücher.",
+      "zh": "我喜欢阅读,但我更喜欢听书",
+      "en": "I like reading, but I prefer audiobooks.",
+      "audio": "audio/5bfbd128bf204bc5.mp3"
+    },
+    {
+      "id": "3.42-17-3",
+      "track": "3.42",
+      "line": 17,
+      "sentence": 3,
+      "text": "Die höre ich über das Handy bei der Hausarbeit.",
+      "zh": "我从家务部的手机里听到的",
+      "en": "I can hear them on the phone at the housework.",
+      "audio": "audio/d584f0b5a0cfb7c4.mp3"
+    },
+    {
+      "id": "3.42-18-0",
       "track": "3.42",
       "line": 18,
-      "text": "Vielen Dank, Frau Kovač. … Ich spreche auch noch mit Herrn Artem Melnik. Herr Melnik, welche Medien benutzen Sie oft? Welches Gerät ist für Sie wichtig? Ich nehme an, das Handy. ◊ Natürlich ist das Handy wichtig, besonders für die Kontakte mit meinen Freunden zu Hause. Wir telefonieren online. Ich schicke und bekomme Nachrichten und Fotos. Und mit Google Maps finde ich alle Orte und Straßen in der Stadt.",
-      "en": "Thank you very much, Mrs Kovač. ... I am also speaking with Mr Artem Melnik. Mr. Melnik, what media do you use often? Which device is important for you? I suppose the phone. Of course, the phone is important, especially for contacts with my friends at home. We'll make calls online. I send and get messages and photos. And with Google Maps I find all the places and streets in the city.",
-      "zh": "谢谢你,柯瓦兹太太 ... 我还和阿特姆·梅林尼克先生说过话梅尔尼克先生,你经常用哪种媒体? 什么设备对你很重要? 我想是手机吧当然手机很重要尤其是我家的联系方式我们在线上通话我会发短信和照片有了谷歌地图,我能找到城里的所有地点和街道",
-      "audio": "audio/b060b8ca233cfa68.mp3"
+      "sentence": 0,
+      "text": "Vielen Dank, Frau Kovač.",
+      "zh": "谢谢你,柯瓦兹太太",
+      "en": "Thank you very much, Mrs Kovač.",
+      "audio": "audio/cae2e7d14a6e5ad8.mp3"
     },
     {
-      "id": "3.42-19",
+      "id": "3.42-18-2",
+      "track": "3.42",
+      "line": 18,
+      "sentence": 2,
+      "text": "Ich spreche auch noch mit Herrn Artem Melnik.",
+      "zh": "我还和阿特姆·梅林尼克先生说过话",
+      "en": "I am also speaking with Mr Artem Melnik.",
+      "audio": "audio/428eb7df773155b6.mp3"
+    },
+    {
+      "id": "3.42-18-3",
+      "track": "3.42",
+      "line": 18,
+      "sentence": 3,
+      "text": "Herr Melnik, welche Medien benutzen Sie oft?",
+      "zh": "梅尔尼克先生,你经常用哪种媒体?",
+      "en": "Mr. Melnik, what media do you use often?",
+      "audio": "audio/821304c28dc4ff3a.mp3"
+    },
+    {
+      "id": "3.42-18-4",
+      "track": "3.42",
+      "line": 18,
+      "sentence": 4,
+      "text": "Welches Gerät ist für Sie wichtig?",
+      "zh": "什么设备对你很重要?",
+      "en": "Which device is important for you?",
+      "audio": "audio/eba6572a2faecf03.mp3"
+    },
+    {
+      "id": "3.42-18-5",
+      "track": "3.42",
+      "line": 18,
+      "sentence": 5,
+      "text": "Ich nehme an, das Handy.",
+      "zh": "我想是手机吧",
+      "en": "I suppose the phone.",
+      "audio": "audio/43e012ae11cd0051.mp3"
+    },
+    {
+      "id": "3.42-18-6",
+      "track": "3.42",
+      "line": 18,
+      "sentence": 6,
+      "text": "◊ Natürlich ist das Handy wichtig, besonders für die Kontakte mit meinen Freunden zu Hause.",
+      "zh": "当然手机很重要尤其是我家的联系方式",
+      "en": "Of course, the phone is important, especially for contacts with my friends at home.",
+      "audio": "audio/738a3fee6d5e37fc.mp3"
+    },
+    {
+      "id": "3.42-18-7",
+      "track": "3.42",
+      "line": 18,
+      "sentence": 7,
+      "text": "Wir telefonieren online.",
+      "zh": "我们在线上通话",
+      "en": "We'll make calls online.",
+      "audio": "audio/e1756292545cd3fd.mp3"
+    },
+    {
+      "id": "3.42-18-8",
+      "track": "3.42",
+      "line": 18,
+      "sentence": 8,
+      "text": "Ich schicke und bekomme Nachrichten und Fotos.",
+      "zh": "我会发短信和照片",
+      "en": "I send and get messages and photos.",
+      "audio": "audio/c87cdec2e0ae3194.mp3"
+    },
+    {
+      "id": "3.42-18-9",
+      "track": "3.42",
+      "line": 18,
+      "sentence": 9,
+      "text": "Und mit Google Maps finde ich alle Orte und Straßen in der Stadt.",
+      "zh": "有了谷歌地图,我能找到城里的所有地点和街道",
+      "en": "And with Google Maps I find all the places and streets in the city.",
+      "audio": "audio/259f5b52e2ef9647.mp3"
+    },
+    {
+      "id": "3.42-19-0",
       "track": "3.42",
       "line": 19,
-      "text": "Wenn Sie nicht nur an das Handy denken, was ist dann wichtig? ◊ Mein Laptop, weil ich den zum Lernen brauche.",
-      "en": "If you're not just thinking about the phone, what's important? My laptop, because I need it to learn.",
-      "zh": "如果你不只是想着手机那有什么重要? 我的笔记本电脑因为我需要它学习",
-      "audio": "audio/441936b5c8bc0bd0.mp3"
+      "sentence": 0,
+      "text": "Wenn Sie nicht nur an das Handy denken, was ist dann wichtig?",
+      "zh": "如果你不只是想着手机那有什么重要?",
+      "en": "If you're not just thinking about the phone, what's important?",
+      "audio": "audio/b7790ffbb1e91a07.mp3"
     },
     {
-      "id": "3.42-20",
+      "id": "3.42-19-1",
+      "track": "3.42",
+      "line": 19,
+      "sentence": 1,
+      "text": "◊ Mein Laptop, weil ich den zum Lernen brauche.",
+      "zh": "我的笔记本电脑因为我需要它学习",
+      "en": "My laptop, because I need it to learn.",
+      "audio": "audio/90042ba09e72bacb.mp3"
+    },
+    {
+      "id": "3.42-20-0",
       "track": "3.42",
       "line": 20,
-      "text": "Was machen Sie? ◊ Ich bin in einem Deutschkurs. Da arbeiten wir mit einem Lehrbuch. Aber wir machen alle Übungen online, auf der Lernplattform. Also, ich mache die Übungen, höre die Texte, schreibe die Hausaufgaben. Und ich verwende auch eine App für den Wortschatz.",
-      "en": "What are you doing? I am in a German course. We work with a textbook. But we do all the exercises online, on the learning platform. So, I do the exercises, I hear the lyrics, I write the homework. And I also use an app for vocabulary.",
-      "zh": "你在干什么? 我在德文课上我们在那里教书但我们会在学习平台上进行所有的练习我练习听歌词写作业我还用一个应用程序作为词汇库",
-      "audio": "audio/dcf47bcdf29111b9.mp3"
+      "sentence": 0,
+      "text": "Was machen Sie?",
+      "zh": "你在干什么?",
+      "en": "What are you doing?",
+      "audio": "audio/b1f4b10b73769b17.mp3"
     },
     {
-      "id": "3.42-21",
+      "id": "3.42-20-1",
+      "track": "3.42",
+      "line": 20,
+      "sentence": 1,
+      "text": "◊ Ich bin in einem Deutschkurs.",
+      "zh": "我在德文课上",
+      "en": "I am in a German course.",
+      "audio": "audio/b681270a40b33b4a.mp3"
+    },
+    {
+      "id": "3.42-20-2",
+      "track": "3.42",
+      "line": 20,
+      "sentence": 2,
+      "text": "Da arbeiten wir mit einem Lehrbuch.",
+      "zh": "我们在那里教书",
+      "en": "We work with a textbook.",
+      "audio": "audio/9bd70d597959537e.mp3"
+    },
+    {
+      "id": "3.42-20-3",
+      "track": "3.42",
+      "line": 20,
+      "sentence": 3,
+      "text": "Aber wir machen alle Übungen online, auf der Lernplattform.",
+      "zh": "但我们会在学习平台上进行所有的练习",
+      "en": "But we do all the exercises online, on the learning platform.",
+      "audio": "audio/72872d58455c63e9.mp3"
+    },
+    {
+      "id": "3.42-20-4",
+      "track": "3.42",
+      "line": 20,
+      "sentence": 4,
+      "text": "Also, ich mache die Übungen, höre die Texte, schreibe die Hausaufgaben.",
+      "zh": "我练习听歌词写作业",
+      "en": "So, I do the exercises, I hear the lyrics, I write the homework.",
+      "audio": "audio/fcb28136761fbad4.mp3"
+    },
+    {
+      "id": "3.42-20-5",
+      "track": "3.42",
+      "line": 20,
+      "sentence": 5,
+      "text": "Und ich verwende auch eine App für den Wortschatz.",
+      "zh": "我还用一个应用程序作为词汇库",
+      "en": "And I also use an app for vocabulary.",
+      "audio": "audio/cf8974b33c2d499d.mp3"
+    },
+    {
+      "id": "3.42-21-0",
       "track": "3.42",
       "line": 21,
-      "text": "Vielen Dank, Herr Melnik. ◊ Bitte, gern.",
-      "en": "Thank you very much, Mr Melnik. Please, please.",
-      "zh": "谢谢你,梅尼克先生 - 请便",
-      "audio": "audio/259a8d0f6ce3c10d.mp3"
+      "sentence": 0,
+      "text": "Vielen Dank, Herr Melnik.",
+      "zh": "谢谢你,梅尼克先生",
+      "en": "Thank you very much, Mr Melnik.",
+      "audio": "audio/cad1531e51300635.mp3"
     },
     {
-      "id": "3.44-0",
+      "id": "3.42-21-1",
+      "track": "3.42",
+      "line": 21,
+      "sentence": 1,
+      "text": "◊ Bitte, gern.",
+      "zh": "- 请便",
+      "en": "Please, please.",
+      "audio": "audio/52a9985ab44143b7.mp3"
+    },
+    {
+      "id": "3.44-0-0",
       "track": "3.44",
       "line": 0,
+      "sentence": 0,
       "text": "Guten Tag, was kann ich für Sie tun?",
       "zh": "你好,有何贵干?",
       "en": "Hello, what can I do for you?",
       "audio": "audio/02c689464f19c4e3.mp3"
     },
     {
-      "id": "3.44-1",
+      "id": "3.44-1-0",
       "track": "3.44",
       "line": 1,
-      "text": "Können Sie bitte mein Handy reparieren? Wenn ich es einschalte, dann funktioniert es kurz, aber dann wird es gleich dunkel.",
-      "en": "Can you fix my phone, please? If I turn it on, it'll work for a minute, but it'll get dark.",
-      "zh": "你能修好我的手机吗? 我打开它,它会很快工作,但它马上就要天黑了.",
-      "audio": "audio/b8f43174929c1891.mp3"
+      "sentence": 0,
+      "text": "Können Sie bitte mein Handy reparieren?",
+      "zh": "你能修好我的手机吗?",
+      "en": "Can you fix my phone, please?",
+      "audio": "audio/87dd1eb687142b80.mp3"
     },
     {
-      "id": "3.44-2",
+      "id": "3.44-1-1",
+      "track": "3.44",
+      "line": 1,
+      "sentence": 1,
+      "text": "Wenn ich es einschalte, dann funktioniert es kurz, aber dann wird es gleich dunkel.",
+      "zh": "我打开它,它会很快工作,但它马上就要天黑了.",
+      "en": "If I turn it on, it'll work for a minute, but it'll get dark.",
+      "audio": "audio/f80f6a6a418f3204.mp3"
+    },
+    {
+      "id": "3.44-2-0",
       "track": "3.44",
       "line": 2,
-      "text": "Kann ich mal sehen? Hm. Wann haben Sie das Gerät gekauft?",
-      "en": "Can I see? Hmm. When did you buy the device?",
-      "zh": "我能看看吗? 嗯. 你何时买到的?",
-      "audio": "audio/12efbf9771a7748a.mp3"
+      "sentence": 0,
+      "text": "Kann ich mal sehen?",
+      "zh": "我能看看吗?",
+      "en": "Can I see?",
+      "audio": "audio/ff22e837ed2a972f.mp3"
     },
     {
-      "id": "3.44-3",
+      "id": "3.44-2-2",
+      "track": "3.44",
+      "line": 2,
+      "sentence": 2,
+      "text": "Wann haben Sie das Gerät gekauft?",
+      "zh": "你何时买到的?",
+      "en": "When did you buy the device?",
+      "audio": "audio/5828cb42ab97684c.mp3"
+    },
+    {
+      "id": "3.44-3-0",
       "track": "3.44",
       "line": 3,
+      "sentence": 0,
       "text": "Vor zweieinhalb Jahren.",
-      "en": "Two and a half years ago.",
       "zh": "2年半前",
+      "en": "Two and a half years ago.",
       "audio": "audio/c6fa71f20ea07410.mp3"
     },
     {
-      "id": "3.44-4",
+      "id": "3.44-4-0",
       "track": "3.44",
       "line": 4,
-      "text": "Dann haben Sie leider keine Garantie mehr. Das Display ist kaputt und wahrscheinlich auch die Ein-/Aus-Taste. Das muss man prüfen. Ein neues Display kostet 65 Euro, plus die Reparatur, zusammen zwischen 100 und",
-      "en": "Then, unfortunately, you have no guarantee. The display is broken and probably also the on/off button. You have to check it out. A new display costs 65 euros, plus the repair, together between 100 and",
-      "zh": "那恐怕你再没有保证了显示器坏了,可能是关机或关机需要查一查新的显示器需要65欧元,再加上修理费,加起来是100到100到100元之间.",
-      "audio": "audio/fa40467c32567cb9.mp3"
+      "sentence": 0,
+      "text": "Dann haben Sie leider keine Garantie mehr.",
+      "zh": "那恐怕你再没有保证了",
+      "en": "Then, unfortunately, you have no guarantee.",
+      "audio": "audio/31e18ca871126fd4.mp3"
     },
     {
-      "id": "3.44-5",
+      "id": "3.44-4-1",
+      "track": "3.44",
+      "line": 4,
+      "sentence": 1,
+      "text": "Das Display ist kaputt und wahrscheinlich auch die Ein-/Aus-Taste.",
+      "zh": "显示器坏了,可能是关机或关机",
+      "en": "The display is broken and probably also the on/off button.",
+      "audio": "audio/aae798d56058dba3.mp3"
+    },
+    {
+      "id": "3.44-4-2",
+      "track": "3.44",
+      "line": 4,
+      "sentence": 2,
+      "text": "Das muss man prüfen.",
+      "zh": "需要查一查",
+      "en": "You have to check it out.",
+      "audio": "audio/69987c2cebe5d358.mp3"
+    },
+    {
+      "id": "3.44-4-3",
+      "track": "3.44",
+      "line": 4,
+      "sentence": 3,
+      "text": "Ein neues Display kostet 65 Euro, plus die Reparatur, zusammen zwischen 100 und",
+      "zh": "新的显示器需要65欧元,再加上修理费,加起来是100到100到100元之间.",
+      "en": "A new display costs 65 euros, plus the repair, together between 100 and",
+      "audio": "audio/c213153406820bcf.mp3"
+    },
+    {
+      "id": "3.44-5-0",
       "track": "3.44",
       "line": 5,
-      "text": "Euro.",
-      "en": "Euro.",
-      "zh": "欧元.",
-      "audio": "audio/c83c25cfc4b030df.mp3"
+      "sentence": 0,
+      "text": "130 Euro.",
+      "zh": "130欧元",
+      "en": "130 euros.",
+      "audio": "audio/2d0062098bdca3ba.mp3"
     },
     {
-      "id": "3.44-6",
+      "id": "3.44-6-0",
       "track": "3.44",
       "line": 6,
-      "text": "Oh, das ist aber teuer. Und wie lange dauert das?",
-      "en": "Oh, that's expensive. And how long does it take?",
-      "zh": "哦,这太贵了那要等多久?",
-      "audio": "audio/cbb064abfcf6063c.mp3"
+      "sentence": 0,
+      "text": "Oh, das ist aber teuer.",
+      "zh": "哦,这太贵了",
+      "en": "Oh, that's expensive.",
+      "audio": "audio/f6912b8f633486fc.mp3"
     },
     {
-      "id": "3.44-7",
+      "id": "3.44-6-1",
+      "track": "3.44",
+      "line": 6,
+      "sentence": 1,
+      "text": "Und wie lange dauert das?",
+      "zh": "那要等多久?",
+      "en": "And how long does it take?",
+      "audio": "audio/3f9dac58ea73aa3b.mp3"
+    },
+    {
+      "id": "3.44-7-0",
       "track": "3.44",
       "line": 7,
+      "sentence": 0,
       "text": "Ungefähr drei Wochen.",
-      "en": "About three weeks.",
       "zh": "大约三周",
+      "en": "About three weeks.",
       "audio": "audio/05ff9462232fa223.mp3"
     },
     {
-      "id": "3.44-8",
+      "id": "3.44-8-0",
       "track": "3.44",
       "line": 8,
-      "text": "Wie bitte? Drei Wochen?",
-      "en": "Excuse me? Three weeks?",
-      "zh": "什么? 三个星期?",
-      "audio": "audio/def1d10ab0fcc84e.mp3"
+      "sentence": 0,
+      "text": "Wie bitte?",
+      "zh": "什么?",
+      "en": "Excuse me?",
+      "audio": "audio/c2245272341c69eb.mp3"
     },
     {
-      "id": "3.44-9",
+      "id": "3.44-8-1",
+      "track": "3.44",
+      "line": 8,
+      "sentence": 1,
+      "text": "Drei Wochen?",
+      "zh": "三个星期?",
+      "en": "Three weeks?",
+      "audio": "audio/91c601b445d21083.mp3"
+    },
+    {
+      "id": "3.44-9-0",
       "track": "3.44",
       "line": 9,
-      "text": "Ja, leider. Wir müssen es in die Zentrale schicken.",
-      "en": "Yes, unfortunately. We have to send it to headquarters.",
-      "zh": "是的,恐怕是的. 我们得把它送到总部去",
-      "audio": "audio/92d81e1a3d831c1f.mp3"
+      "sentence": 0,
+      "text": "Ja, leider.",
+      "zh": "是的,恐怕是的.",
+      "en": "Yes, unfortunately.",
+      "audio": "audio/004f0b0ce4c64985.mp3"
     },
     {
-      "id": "3.44-10",
+      "id": "3.44-9-1",
+      "track": "3.44",
+      "line": 9,
+      "sentence": 1,
+      "text": "Wir müssen es in die Zentrale schicken.",
+      "zh": "我们得把它送到总部去",
+      "en": "We have to send it to headquarters.",
+      "audio": "audio/0d3fb987b753f750.mp3"
+    },
+    {
+      "id": "3.44-10-0",
       "track": "3.44",
       "line": 10,
-      "text": "So lange kann ich nicht warten. Da muss ich eine andere Lösung finden.",
-      "en": "I can't wait that long. I have to find another solution.",
-      "zh": "我不能等那么久我得另想办法",
-      "audio": "audio/b7204cd625dde3d4.mp3"
+      "sentence": 0,
+      "text": "So lange kann ich nicht warten.",
+      "zh": "我不能等那么久",
+      "en": "I can't wait that long.",
+      "audio": "audio/7f0affb5fa738f2e.mp3"
     },
     {
-      "id": "3.44-11",
+      "id": "3.44-10-1",
+      "track": "3.44",
+      "line": 10,
+      "sentence": 1,
+      "text": "Da muss ich eine andere Lösung finden.",
+      "zh": "我得另想办法",
+      "en": "I have to find another solution.",
+      "audio": "audio/4e7fb84e08742315.mp3"
+    },
+    {
+      "id": "3.44-11-0",
       "track": "3.44",
       "line": 11,
-      "text": "Wie Sie möchten. Auf Wiedersehen und einen schönen Tag noch.",
-      "en": "As you wish. Goodbye and have a nice day.",
-      "zh": "如你所愿再见祝你愉快",
-      "audio": "audio/8b98aa4842dbd088.mp3"
+      "sentence": 0,
+      "text": "Wie Sie möchten.",
+      "zh": "如你所愿",
+      "en": "As you wish.",
+      "audio": "audio/fc803a44997eeee3.mp3"
     },
     {
-      "id": "3.44-12",
+      "id": "3.44-11-1",
+      "track": "3.44",
+      "line": 11,
+      "sentence": 1,
+      "text": "Auf Wiedersehen und einen schönen Tag noch.",
+      "zh": "再见祝你愉快",
+      "en": "Goodbye and have a nice day.",
+      "audio": "audio/c1cbfde3c63ba941.mp3"
+    },
+    {
+      "id": "3.44-12-0",
       "track": "3.44",
       "line": 12,
+      "sentence": 0,
       "text": "Danke, Ihnen auch.",
-      "en": "Thank you, too.",
       "zh": "谢谢你,也谢谢你",
+      "en": "Thank you, too.",
       "audio": "audio/856b2da7e8f73e10.mp3"
     },
     {
-      "id": "3.45-1",
+      "id": "3.45-1-0",
       "track": "3.45",
       "line": 1,
-      "text": "Hallo Marie. Was ist los? Magst du mich nicht mehr?",
-      "zh": "你好,玛丽. 怎么了? 你不喜欢我了?",
-      "en": "Hello, Marie. What's going on? Don't you like me anymore?",
-      "audio": "audio/b5b5718e1c1f1b27.mp3"
+      "sentence": 0,
+      "text": "Hallo Marie.",
+      "zh": "你好,玛丽.",
+      "en": "Hello, Marie.",
+      "audio": "audio/2864574784fb1ac4.mp3"
     },
     {
-      "id": "3.45-2",
+      "id": "3.45-1-1",
+      "track": "3.45",
+      "line": 1,
+      "sentence": 1,
+      "text": "Was ist los?",
+      "zh": "怎么了?",
+      "en": "What's going on?",
+      "audio": "audio/47cb8f355f395547.mp3"
+    },
+    {
+      "id": "3.45-1-2",
+      "track": "3.45",
+      "line": 1,
+      "sentence": 2,
+      "text": "Magst du mich nicht mehr?",
+      "zh": "你不喜欢我了?",
+      "en": "Don't you like me anymore?",
+      "audio": "audio/6831ce8b076f9d82.mp3"
+    },
+    {
+      "id": "3.45-2-1",
       "track": "3.45",
       "line": 2,
-      "text": "Wie bitte? Warum fragst du?",
-      "en": "Excuse me? Why do you ask?",
-      "zh": "什么? 你为什么问这个?",
-      "audio": "audio/9bec49110d5240e6.mp3"
+      "sentence": 1,
+      "text": "Warum fragst du?",
+      "zh": "你为什么问这个?",
+      "en": "Why do you ask?",
+      "audio": "audio/9f778c35c3ca8ba7.mp3"
     },
     {
-      "id": "3.45-3",
+      "id": "3.45-3-0",
       "track": "3.45",
       "line": 3,
-      "text": "Ich wollte dich ein paar Mal anrufen und habe dir auch drei Nachrichten geschickt. Warum hast du nicht geantwortet?",
-      "en": "I wanted to call you a few times and I sent you three messages. Why didn't you answer?",
-      "zh": "我打了几次电话给你,也发了三条短信你为什么不回信?",
-      "audio": "audio/48bcdc30a4a265eb.mp3"
+      "sentence": 0,
+      "text": "Ich wollte dich ein paar Mal anrufen und habe dir auch drei Nachrichten geschickt.",
+      "zh": "我打了几次电话给你,也发了三条短信",
+      "en": "I wanted to call you a few times and I sent you three messages.",
+      "audio": "audio/9271a2a9c62619d9.mp3"
     },
     {
-      "id": "3.45-4",
+      "id": "3.45-3-1",
+      "track": "3.45",
+      "line": 3,
+      "sentence": 1,
+      "text": "Warum hast du nicht geantwortet?",
+      "zh": "你为什么不回信?",
+      "en": "Why didn't you answer?",
+      "audio": "audio/9f6ae17797fad7de.mp3"
+    },
+    {
+      "id": "3.45-4-0",
       "track": "3.45",
       "line": 4,
-      "text": "Tut mir leid. Ich hatte drei Tage lang kein Handy. Das Display war kaputt. Ich konnte nur im Büro meine E-Mails lesen.",
-      "en": "I'm sorry. I didn't have a cell phone for three days. The display was broken. I could only read my e-mails in the office.",
-      "zh": "对不起我三天没带手机了屏幕显示器坏了我只能在办公室看邮件",
-      "audio": "audio/ee99a7bcde28dbcd.mp3"
+      "sentence": 0,
+      "text": "Tut mir leid.",
+      "zh": "对不起",
+      "en": "I'm sorry.",
+      "audio": "audio/b54f4e09cb95e7dd.mp3"
     },
     {
-      "id": "3.45-5",
+      "id": "3.45-4-1",
+      "track": "3.45",
+      "line": 4,
+      "sentence": 1,
+      "text": "Ich hatte drei Tage lang kein Handy.",
+      "zh": "我三天没带手机了",
+      "en": "I didn't have a cell phone for three days.",
+      "audio": "audio/b00c349c8a000650.mp3"
+    },
+    {
+      "id": "3.45-4-2",
+      "track": "3.45",
+      "line": 4,
+      "sentence": 2,
+      "text": "Das Display war kaputt.",
+      "zh": "屏幕显示器坏了",
+      "en": "The display was broken.",
+      "audio": "audio/2827f42ed2f533b5.mp3"
+    },
+    {
+      "id": "3.45-4-3",
+      "track": "3.45",
+      "line": 4,
+      "sentence": 3,
+      "text": "Ich konnte nur im Büro meine E-Mails lesen.",
+      "zh": "我只能在办公室看邮件",
+      "en": "I could only read my e-mails in the office.",
+      "audio": "audio/f79ec6d43620210a.mp3"
+    },
+    {
+      "id": "3.45-5-0",
       "track": "3.45",
       "line": 5,
-      "text": "Das ist ja schrecklich! Warum hast du nicht sofort ein neues Handy gekauft?",
-      "en": "That's terrible! Why didn't you buy a new phone right away?",
-      "zh": "太可怕了! 你为什么不买个新手机?",
-      "audio": "audio/4286e203f0f1401b.mp3"
+      "sentence": 0,
+      "text": "Das ist ja schrecklich!",
+      "zh": "太可怕了!",
+      "en": "That's terrible!",
+      "audio": "audio/30bad631040444fa.mp3"
     },
     {
-      "id": "3.45-6",
+      "id": "3.45-5-1",
+      "track": "3.45",
+      "line": 5,
+      "sentence": 1,
+      "text": "Warum hast du nicht sofort ein neues Handy gekauft?",
+      "zh": "你为什么不买个新手机?",
+      "en": "Why didn't you buy a new phone right away?",
+      "audio": "audio/f9fc2823e9f86f40.mp3"
+    },
+    {
+      "id": "3.45-6-0",
       "track": "3.45",
       "line": 6,
-      "text": "Es waren doch nur drei Tage. Jetzt kann ich ja wieder mit dir telefonieren.",
-      "en": "It's only been three days. Now I can call you again.",
-      "zh": "就三天而已现在我可以再和你通话了",
-      "audio": "audio/3293646d106923f4.mp3"
+      "sentence": 0,
+      "text": "Es waren doch nur drei Tage.",
+      "zh": "就三天而已",
+      "en": "It's only been three days.",
+      "audio": "audio/6e8d12b7ee2f05e8.mp3"
     },
     {
-      "id": "3.45-7",
+      "id": "3.45-6-1",
+      "track": "3.45",
+      "line": 6,
+      "sentence": 1,
+      "text": "Jetzt kann ich ja wieder mit dir telefonieren.",
+      "zh": "现在我可以再和你通话了",
+      "en": "Now I can call you again.",
+      "audio": "audio/8afa36ffadb6be6b.mp3"
+    },
+    {
+      "id": "3.45-7-0",
       "track": "3.45",
       "line": 7,
-      "text": "Ohne Handy, das geht für mich gar nicht! Ich will doch immer Kontakt zu meinen Freunden haben. Ich möchte auch meine Fotos posten.",
-      "en": "I can't do that without a cell phone! I always want to be in touch with my friends. I want to post my photos, too.",
-      "zh": "手机不带,我没办法用我总想和我的朋友们保持联系我也想发照片",
-      "audio": "audio/7cefa20f5684ee0a.mp3"
+      "sentence": 0,
+      "text": "Ohne Handy, das geht für mich gar nicht!",
+      "zh": "手机不带,我没办法用",
+      "en": "I can't do that without a cell phone!",
+      "audio": "audio/42babd99055bdfae.mp3"
     },
     {
-      "id": "3.48-0",
+      "id": "3.45-7-1",
+      "track": "3.45",
+      "line": 7,
+      "sentence": 1,
+      "text": "Ich will doch immer Kontakt zu meinen Freunden haben.",
+      "zh": "我总想和我的朋友们保持联系",
+      "en": "I always want to be in touch with my friends.",
+      "audio": "audio/89f5b4740cd628d2.mp3"
+    },
+    {
+      "id": "3.45-7-2",
+      "track": "3.45",
+      "line": 7,
+      "sentence": 2,
+      "text": "Ich möchte auch meine Fotos posten.",
+      "zh": "我也想发照片",
+      "en": "I want to post my photos, too.",
+      "audio": "audio/296b01a662ac888a.mp3"
+    },
+    {
+      "id": "3.48-0-0",
       "track": "3.48",
       "line": 0,
-      "text": "In unserer Reihe „Neues aus der Region“ ist heute Frau Dinulovic unser Gast. Das hat auch einen guten Grund, denn Frau Dinulovic hat mit ihrem Team die Initiative „Gutes aus dem Garten“ gegründet. Seit diesem Montag gibt es dazu auch eine neue App. Schön, dass Sie zu uns gekommen sind.",
-      "en": "In our series \"News from the region\" Mrs. Dinulovic is our guest today. This also has a good reason, because Mrs. Dinulovic and her team founded the initiative \"Good from the garden\". Since this Monday there is also a new app. I'm glad you came to us.",
-      "zh": "今天,我们的一连串来自该地区的新成员迪努维奇女士是我们的客人理由也很好,因为迪努维奇女士和她的团队一起在花园区建立了良好倡议星期一之后,我们有了新的应用程序很高兴你能来",
-      "audio": "audio/5c310480c9e6b9d1.mp3"
+      "sentence": 0,
+      "text": "In unserer Reihe „Neues aus der Region“ ist heute Frau Dinulovic unser Gast.",
+      "zh": "今天,我们的一连串来自该地区的新成员迪努维奇女士是我们的客人",
+      "en": "In our series \"News from the region\" Mrs. Dinulovic is our guest today.",
+      "audio": "audio/f66e8f111f52634e.mp3"
     },
     {
-      "id": "3.48-1",
+      "id": "3.48-0-1",
+      "track": "3.48",
+      "line": 0,
+      "sentence": 1,
+      "text": "Das hat auch einen guten Grund, denn Frau Dinulovic hat mit ihrem Team die Initiative „Gutes aus dem Garten“ gegründet.",
+      "zh": "理由也很好,因为迪努维奇女士和她的团队一起在花园区建立了良好倡议",
+      "en": "This also has a good reason, because Mrs. Dinulovic and her team founded the initiative \"Good from the garden\".",
+      "audio": "audio/58afe159d90abf9b.mp3"
+    },
+    {
+      "id": "3.48-0-2",
+      "track": "3.48",
+      "line": 0,
+      "sentence": 2,
+      "text": "Seit diesem Montag gibt es dazu auch eine neue App.",
+      "zh": "星期一之后,我们有了新的应用程序",
+      "en": "Since this Monday there is also a new app.",
+      "audio": "audio/8054eadc32a1814f.mp3"
+    },
+    {
+      "id": "3.48-0-3",
+      "track": "3.48",
+      "line": 0,
+      "sentence": 3,
+      "text": "Schön, dass Sie zu uns gekommen sind.",
+      "zh": "很高兴你能来",
+      "en": "I'm glad you came to us.",
+      "audio": "audio/06eac104c30de7ed.mp3"
+    },
+    {
+      "id": "3.48-1-0",
       "track": "3.48",
       "line": 1,
+      "sentence": 0,
       "text": "Vielen Dank für die Einladung.",
       "zh": "谢谢你的邀请",
       "en": "Thank you for the invitation.",
       "audio": "audio/baf60f0918dc7683.mp3"
     },
     {
-      "id": "3.48-2",
+      "id": "3.48-2-0",
       "track": "3.48",
       "line": 2,
-      "text": "Unsere Hörerinnen und Hörer kennen die Initiative „Gutes aus dem Garten“ wahrscheinlich noch nicht. Was ist das Ziel? Machen Sie Werbung für Geschäfte und Restaurants mit regionalen Produkten?",
-      "en": "Our listeners probably do not yet know the initiative \"Good things from the garden\". What's the target? Do you advertise shops and restaurants with regional products?",
-      "zh": "我们的听众和听众可能还没有听到从花园的一些好地方. 目标是什么? 你为商店和餐馆做广告吗?",
-      "audio": "audio/71392297eb5c9d3f.mp3"
+      "sentence": 0,
+      "text": "Unsere Hörerinnen und Hörer kennen die Initiative „Gutes aus dem Garten“ wahrscheinlich noch nicht.",
+      "zh": "我们的听众和听众可能还没有听到从花园的一些好地方.",
+      "en": "Our listeners probably do not yet know the initiative \"Good things from the garden\".",
+      "audio": "audio/e4dd3ad172d404d8.mp3"
     },
     {
-      "id": "3.48-3",
+      "id": "3.48-2-1",
+      "track": "3.48",
+      "line": 2,
+      "sentence": 1,
+      "text": "Was ist das Ziel?",
+      "zh": "目标是什么?",
+      "en": "What's the target?",
+      "audio": "audio/b45ca846de1684b1.mp3"
+    },
+    {
+      "id": "3.48-2-2",
+      "track": "3.48",
+      "line": 2,
+      "sentence": 2,
+      "text": "Machen Sie Werbung für Geschäfte und Restaurants mit regionalen Produkten?",
+      "zh": "你为商店和餐馆做广告吗?",
+      "en": "Do you advertise shops and restaurants with regional products?",
+      "audio": "audio/552a5077dd13d387.mp3"
+    },
+    {
+      "id": "3.48-3-0",
       "track": "3.48",
       "line": 3,
-      "text": "Nein, wir machen etwas ganz Anderes. Wir leben auf dem Land. Unser Dorf Hochwald ist ziemlich weit weg von anderen Dörfern und bis zur nächsten Stadt sind es 25 Kilometer. Viele Leute haben einen Garten und Obstbäume. Die Arbeit im Garten ist für viele ein Hobby. Und jede Gärtnerin und jeder Gärtner kennt das: Plötzlich hat man im Garten viel mehr Gemüse, als man selbst essen kann. Ich habe zum Beispiel gerade viele, viele Gurken. Und mein Nachbar hat sehr viele Äpfel, viel mehr als er und seine Familie essen können.",
-      "en": "No, we're doing something completely different. We live in the countryside. Our village Hochwald is quite far away from other villages and to the nearest town it is 25 kilometers. Many people have a garden and fruit trees. Working in the garden is a hobby for many. And every gardener knows this: Suddenly you have much more vegetables in the garden than you can eat yourself. For example, I just have a lot of cucumbers. And my neighbor has a lot of apples, much more than he and his family can eat.",
-      "zh": "不,我们要做完全不同的事我们住在乡下我们的高林村离其他村莊很远距离最近的城市只有25公里很多人有花园和水果树在花园工作对很多人来说是爱好每个园丁和园丁都知道,突然间,花园里的蔬菜比自己吃的还多. 比如,我现在有很多黄瓜我的邻居有很多苹果比他和他的家人吃得还多",
-      "audio": "audio/7781c24289ae78e2.mp3"
+      "sentence": 0,
+      "text": "Nein, wir machen etwas ganz Anderes.",
+      "zh": "不,我们要做完全不同的事",
+      "en": "No, we're doing something completely different.",
+      "audio": "audio/1d86657affe74cee.mp3"
     },
     {
-      "id": "3.48-4",
+      "id": "3.48-3-1",
+      "track": "3.48",
+      "line": 3,
+      "sentence": 1,
+      "text": "Wir leben auf dem Land.",
+      "zh": "我们住在乡下",
+      "en": "We live in the countryside.",
+      "audio": "audio/8b6e9106aa45386c.mp3"
+    },
+    {
+      "id": "3.48-3-2",
+      "track": "3.48",
+      "line": 3,
+      "sentence": 2,
+      "text": "Unser Dorf Hochwald ist ziemlich weit weg von anderen Dörfern und bis zur nächsten Stadt sind es 25 Kilometer.",
+      "zh": "我们的高林村离其他村莊很远距离最近的城市只有25公里",
+      "en": "Our village Hochwald is quite far away from other villages and to the nearest town it is 25 kilometers.",
+      "audio": "audio/d443c7e58e14787a.mp3"
+    },
+    {
+      "id": "3.48-3-3",
+      "track": "3.48",
+      "line": 3,
+      "sentence": 3,
+      "text": "Viele Leute haben einen Garten und Obstbäume.",
+      "zh": "很多人有花园和水果树",
+      "en": "Many people have a garden and fruit trees.",
+      "audio": "audio/9de56c03896b1f1c.mp3"
+    },
+    {
+      "id": "3.48-3-4",
+      "track": "3.48",
+      "line": 3,
+      "sentence": 4,
+      "text": "Die Arbeit im Garten ist für viele ein Hobby.",
+      "zh": "在花园工作对很多人来说是爱好",
+      "en": "Working in the garden is a hobby for many.",
+      "audio": "audio/a2807d724af5ee46.mp3"
+    },
+    {
+      "id": "3.48-3-5",
+      "track": "3.48",
+      "line": 3,
+      "sentence": 5,
+      "text": "Und jede Gärtnerin und jeder Gärtner kennt das: Plötzlich hat man im Garten viel mehr Gemüse, als man selbst essen kann.",
+      "zh": "每个园丁和园丁都知道,突然间,花园里的蔬菜比自己吃的还多.",
+      "en": "And every gardener knows this: Suddenly you have much more vegetables in the garden than you can eat yourself.",
+      "audio": "audio/eb96af117543482a.mp3"
+    },
+    {
+      "id": "3.48-3-6",
+      "track": "3.48",
+      "line": 3,
+      "sentence": 6,
+      "text": "Ich habe zum Beispiel gerade viele, viele Gurken.",
+      "zh": "比如,我现在有很多黄瓜",
+      "en": "For example, I just have a lot of cucumbers.",
+      "audio": "audio/9468374b8edf41ba.mp3"
+    },
+    {
+      "id": "3.48-3-7",
+      "track": "3.48",
+      "line": 3,
+      "sentence": 7,
+      "text": "Und mein Nachbar hat sehr viele Äpfel, viel mehr als er und seine Familie essen können.",
+      "zh": "我的邻居有很多苹果比他和他的家人吃得还多",
+      "en": "And my neighbor has a lot of apples, much more than he and his family can eat.",
+      "audio": "audio/86b5f7eadd5a4ea5.mp3"
+    },
+    {
+      "id": "3.48-4-0",
       "track": "3.48",
       "line": 4,
+      "sentence": 0,
       "text": "Und was macht „Gutes aus dem Garten“?",
-      "en": "And what does \"good things from the garden\" do?",
       "zh": "花园的美好之处又是什么?",
+      "en": "And what does \"good things from the garden\" do?",
       "audio": "audio/ab4e3556075492d0.mp3"
     },
     {
-      "id": "3.48-5",
+      "id": "3.48-5-0",
       "track": "3.48",
       "line": 5,
-      "text": "Wer zu viel hat, informiert über die App: „Bei mir gibt es Gurken oder Äpfel.“ Man lädt ein Foto hoch und gibt ein paar Informationen. Die Produkte sind doch viel zu gut. Es ist schade, wenn man sie wegwirft.",
-      "en": "If you have too much, you can find out about the app: \"I have cucumbers or apples. The products are far too good. It's a shame to throw them away.",
-      "zh": "过多的人就会知道应用程序: 我这儿有黄瓜,苹果,还有照片,你上传一些资料产品太好吃了扔掉真可惜",
-      "audio": "audio/fb98f8ce23388a87.mp3"
+      "sentence": 0,
+      "text": "Wer zu viel hat, informiert über die App: „Bei mir gibt es Gurken oder Äpfel.“ Man lädt ein Foto hoch und gibt ein paar Informationen.",
+      "zh": "过多的人就会知道应用程序: 我这儿有黄瓜,苹果,还有照片,你上传一些资料",
+      "en": "If you have too much, you can find out about the app: \"I have cucumbers or apples.",
+      "audio": "audio/690b55b7853a01bc.mp3"
     },
     {
-      "id": "3.48-6",
+      "id": "3.48-5-1",
+      "track": "3.48",
+      "line": 5,
+      "sentence": 1,
+      "text": "Die Produkte sind doch viel zu gut.",
+      "zh": "产品太好吃了",
+      "en": "The products are far too good.",
+      "audio": "audio/9a02b553f43d2243.mp3"
+    },
+    {
+      "id": "3.48-5-2",
+      "track": "3.48",
+      "line": 5,
+      "sentence": 2,
+      "text": "Es ist schade, wenn man sie wegwirft.",
+      "zh": "扔掉真可惜",
+      "en": "It's a shame to throw them away.",
+      "audio": "audio/a747624324345aff.mp3"
+    },
+    {
+      "id": "3.48-6-0",
       "track": "3.48",
       "line": 6,
+      "sentence": 0,
       "text": "Und wenn ich Äpfel will, was mache ich dann?",
-      "en": "And if I want apples, what do I do?",
       "zh": "如果我想要苹果,那我该怎么办?",
+      "en": "And if I want apples, what do I do?",
       "audio": "audio/d7437cbcd26e433f.mp3"
     },
     {
-      "id": "3.48-7",
+      "id": "3.48-7-0",
       "track": "3.48",
       "line": 7,
-      "text": "In der App steht, wer Äpfel hat und wann man vorbeikommen kann. Man gibt auch bekannt, ob man die Äpfel kaufen kann oder ob man sie gratis bekommt.",
-      "en": "The app says who has apples and when to come by. You also announce whether you can buy the apples or whether you get them for free.",
-      "zh": "应用程序里说谁有苹果何时可来你也可以宣布是买到苹果还是免费买到苹果",
-      "audio": "audio/c71e15ac300094b1.mp3"
+      "sentence": 0,
+      "text": "In der App steht, wer Äpfel hat und wann man vorbeikommen kann.",
+      "zh": "应用程序里说谁有苹果何时可来",
+      "en": "The app says who has apples and when to come by.",
+      "audio": "audio/f3e24c58861f8b63.mp3"
     },
     {
-      "id": "3.48-8",
+      "id": "3.48-7-1",
+      "track": "3.48",
+      "line": 7,
+      "sentence": 1,
+      "text": "Man gibt auch bekannt, ob man die Äpfel kaufen kann oder ob man sie gratis bekommt.",
+      "zh": "你也可以宣布是买到苹果还是免费买到苹果",
+      "en": "You also announce whether you can buy the apples or whether you get them for free.",
+      "audio": "audio/64d7e335d4c474dc.mp3"
+    },
+    {
+      "id": "3.48-8-0",
       "track": "3.48",
       "line": 8,
+      "sentence": 0,
       "text": "Kostenlos, wirklich?",
-      "en": "Free, really?",
       "zh": "免费的,真的吗?",
+      "en": "Free, really?",
       "audio": "audio/0be37a7d372eabbd.mp3"
     },
     {
-      "id": "3.48-9",
+      "id": "3.48-9-0",
       "track": "3.48",
       "line": 9,
-      "text": "Ja, es ist doch besser, wenn man gute Lebensmittel anderen schenkt und sie nicht einfach kaputt gehen, weil es zu viele gibt. Und man schenkt nicht nur, man kann auch von anderen etwas bekommen.",
-      "en": "Yes, it is better to give good food to others and not just break it because there are too many. And you don't just give, you can get something from others.",
-      "zh": "对,给别人送好食物,不要只是破掉,因为人太多了你不仅能送礼物还可以从别人那里得到东西",
-      "audio": "audio/1a720cad022c2172.mp3"
+      "sentence": 0,
+      "text": "Ja, es ist doch besser, wenn man gute Lebensmittel anderen schenkt und sie nicht einfach kaputt gehen, weil es zu viele gibt.",
+      "zh": "对,给别人送好食物,不要只是破掉,因为人太多了",
+      "en": "Yes, it is better to give good food to others and not just break it because there are too many.",
+      "audio": "audio/58d3c3bca7061f48.mp3"
     },
     {
-      "id": "3.48-10",
+      "id": "3.48-9-1",
+      "track": "3.48",
+      "line": 9,
+      "sentence": 1,
+      "text": "Und man schenkt nicht nur, man kann auch von anderen etwas bekommen.",
+      "zh": "你不仅能送礼物还可以从别人那里得到东西",
+      "en": "And you don't just give, you can get something from others.",
+      "audio": "audio/20d27b34ad7be7ad.mp3"
+    },
+    {
+      "id": "3.48-10-0",
       "track": "3.48",
       "line": 10,
+      "sentence": 0,
       "text": "Wie finden die Leute im Ort Ihre Initiative?",
-      "en": "How do people in the village find your initiative?",
       "zh": "当地人怎么看你的倡议?",
+      "en": "How do people in the village find your initiative?",
       "audio": "audio/fea98e2c4ae7d648.mp3"
     },
     {
-      "id": "3.48-11",
+      "id": "3.48-11-0",
       "track": "3.48",
       "line": 11,
-      "text": "Es ist wie im Garten: Die Initiative wächst! Inzwischen machen schon 20 Personen mit. Erst gestern hat eine Familie bei mir Gurken geholt und mir ein halbes Kilo wunderbare Kirschen mitgebracht. Das ist doch schön.",
-      "en": "It's like in the garden: the initiative is growing! By now, 20 people have joined us. Only yesterday a family brought me cucumbers and brought me half a kilo of wonderful cherries. That's nice.",
-      "zh": "就像在花园里倡议正在发展现在已经有20个人参与了昨天,一个家庭来我家买黄瓜带给我半公斤美味的樱桃很美好",
-      "audio": "audio/950a7c09c39a951a.mp3"
+      "sentence": 0,
+      "text": "Es ist wie im Garten: Die Initiative wächst!",
+      "zh": "就像在花园里倡议正在发展",
+      "en": "It's like in the garden: the initiative is growing!",
+      "audio": "audio/7f8b635f603133f7.mp3"
     },
     {
-      "id": "3.48-12",
+      "id": "3.48-11-1",
+      "track": "3.48",
+      "line": 11,
+      "sentence": 1,
+      "text": "Inzwischen machen schon 20 Personen mit.",
+      "zh": "现在已经有20个人参与了",
+      "en": "By now, 20 people have joined us.",
+      "audio": "audio/d9a96da869ca87ac.mp3"
+    },
+    {
+      "id": "3.48-11-2",
+      "track": "3.48",
+      "line": 11,
+      "sentence": 2,
+      "text": "Erst gestern hat eine Familie bei mir Gurken geholt und mir ein halbes Kilo wunderbare Kirschen mitgebracht.",
+      "zh": "昨天,一个家庭来我家买黄瓜带给我半公斤美味的樱桃",
+      "en": "Only yesterday a family brought me cucumbers and brought me half a kilo of wonderful cherries.",
+      "audio": "audio/0a126dac4793eeaf.mp3"
+    },
+    {
+      "id": "3.48-11-3",
+      "track": "3.48",
+      "line": 11,
+      "sentence": 3,
+      "text": "Das ist doch schön.",
+      "zh": "很美好",
+      "en": "That's nice.",
+      "audio": "audio/8d7aaf180e59b0cb.mp3"
+    },
+    {
+      "id": "3.48-12-0",
       "track": "3.48",
       "line": 12,
-      "text": "Ja, das klingt wunderbar. Wer hat denn die App programmiert? Ist das nicht teuer?",
-      "en": "Yeah, that sounds wonderful. Who programmed the app? Isn't that expensive?",
-      "zh": "是啊,听起来很棒. 是谁编程的程序? 这不贵吗?",
-      "audio": "audio/f24a963bd4948953.mp3"
+      "sentence": 0,
+      "text": "Ja, das klingt wunderbar.",
+      "zh": "是啊,听起来很棒.",
+      "en": "Yeah, that sounds wonderful.",
+      "audio": "audio/441c3d392bbd7ab0.mp3"
     },
     {
-      "id": "3.48-13",
+      "id": "3.48-12-1",
+      "track": "3.48",
+      "line": 12,
+      "sentence": 1,
+      "text": "Wer hat denn die App programmiert?",
+      "zh": "是谁编程的程序?",
+      "en": "Who programmed the app?",
+      "audio": "audio/7122f31ed79bfc7f.mp3"
+    },
+    {
+      "id": "3.48-12-2",
+      "track": "3.48",
+      "line": 12,
+      "sentence": 2,
+      "text": "Ist das nicht teuer?",
+      "zh": "这不贵吗?",
+      "en": "Isn't that expensive?",
+      "audio": "audio/390010dc52742e60.mp3"
+    },
+    {
+      "id": "3.48-13-0",
       "track": "3.48",
       "line": 13,
-      "text": "Doch, eigentlich schon. Aber ein Nachbar hat das gratis gemacht, weil ihm die Initiative gefällt. Er findet die Idee einfach gut und wichtig.",
-      "en": "Yeah, actually, I do. But a neighbor did it for free because he likes the initiative. He just thinks the idea is good and important.",
-      "zh": "- 是的,事实上,是的. 但邻居免费做的因为他喜欢这个倡议他认为这主意很好,很重要",
-      "audio": "audio/86e3626aa623d29d.mp3"
+      "sentence": 0,
+      "text": "Doch, eigentlich schon.",
+      "zh": "- 是的,事实上,是的.",
+      "en": "Yeah, actually, I do.",
+      "audio": "audio/434dfb6ce0e2cc5d.mp3"
     },
     {
-      "id": "3.48-14",
+      "id": "3.48-13-1",
+      "track": "3.48",
+      "line": 13,
+      "sentence": 1,
+      "text": "Aber ein Nachbar hat das gratis gemacht, weil ihm die Initiative gefällt.",
+      "zh": "但邻居免费做的因为他喜欢这个倡议",
+      "en": "But a neighbor did it for free because he likes the initiative.",
+      "audio": "audio/2dcfbc63681419d0.mp3"
+    },
+    {
+      "id": "3.48-13-2",
+      "track": "3.48",
+      "line": 13,
+      "sentence": 2,
+      "text": "Er findet die Idee einfach gut und wichtig.",
+      "zh": "他认为这主意很好,很重要",
+      "en": "He just thinks the idea is good and important.",
+      "audio": "audio/7e16f14d66d91971.mp3"
+    },
+    {
+      "id": "3.48-14-0",
       "track": "3.48",
       "line": 14,
-      "text": "Liebe Hörerinnen und Hörer, wir spielen Musik und dann können Sie gern anrufen und Frau Dinulovic Fragen stellen. Unsere",
-      "en": "Dear listeners, we play music and then you can call and ask Mrs. Dinulovic questions. Our",
-      "zh": "亲爱的听众和听众,我们演奏音乐然后你可以打电话问丁诺维奇女士问题 ...我们的... ...",
-      "audio": "audio/2e13c91c12dd9631.mp3"
+      "sentence": 0,
+      "text": "Liebe Hörerinnen und Hörer, wir spielen Musik und dann können Sie gern anrufen und Frau Dinulovic Fragen stellen.",
+      "zh": "亲爱的听众和听众,我们演奏音乐然后你可以打电话问丁诺维奇女士问题",
+      "en": "Dear listeners, we play music and then you can call and ask Mrs. Dinulovic questions.",
+      "audio": "audio/b0816eb738ee2e85.mp3"
+    },
+    {
+      "id": "3.48-14-1",
+      "track": "3.48",
+      "line": 14,
+      "sentence": 1,
+      "text": "Unsere",
+      "zh": "...我们的... ...",
+      "en": "Our",
+      "audio": "audio/526ea4acd69fbc2c.mp3"
     }
   ]
 }

@@ -14,7 +14,8 @@ CACHE_PATH = ROOT / "scripts" / "generated-speaking-translations.json"
 
 def clean(text: str) -> str:
     text = re.sub(r"^[●○□■▪]\s*", "", text)
-    return re.sub(r"^\d+\s+(?=[A-ZÄÖÜ])", "", text).strip()
+    text = re.sub(r"^(?:Dialog|Aufgabe|Übung|Nummer)\s+\d+[a-z]?\s+(?=\S)", "", text, flags=re.I)
+    return re.sub(r"^\d+\s+(?!(?:Euro|Uhr|Grad|Meter|Kilometer)\b)(?=[A-ZÄÖÜ])", "", text).strip()
 
 
 def normalize(text: str) -> str:
@@ -24,10 +25,30 @@ def normalize(text: str) -> str:
 def suitable(text: str) -> bool:
     return bool(
         text
-        and not re.fullmatch(r"\d+", text)
+        and not re.fullmatch(r"\d+[.)]?", text)
+        and not re.fullmatch(r"[a-z]\.?", text)
         and re.search(r"[A-Za-zÄÖÜäöüß0-9]", text)
         and not re.match(r"^(Dialog|Aufgabe|Übung|Nummer|Satz|Text|Kapitel)\b", text, re.I)
     )
+
+
+def split_sentences(text: str) -> list[str]:
+    """Split German turns at real sentence endings while protecting common abbreviations."""
+    protected = text
+    token = "∯"
+    abbreviations = [
+        "z. B.", "z.B.", "d. h.", "d.h.", "u. a.", "u.a.", "u. Ä.", "u.Ä.",
+        "usw.", "bzw.", "ca.", "circa.", "Dr.", "Prof.", "Nr.", "Tel.", "Str.", "O.k.", "o.k.",
+    ]
+    for abbreviation in abbreviations:
+        protected = protected.replace(abbreviation, abbreviation.replace(".", token))
+    protected = re.sub(r"\b(\d{1,2})\.(\d{1,2})\.", lambda m: f"{m.group(1)}{token}{m.group(2)}{token}", protected)
+    ordinal_words = "Januar|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember|Geburtstag|Weltkrieg|Etage|Stock|Klasse|Jahr"
+    protected = re.sub(rf"\b(\d{{1,3}})\.(?=\s+(?:{ordinal_words})\b)", lambda m: f"{m.group(1)}{token}", protected)
+    protected = re.sub(r"([.!?…][”\"»]?)\s+", r"\1<SPLIT>", protected)
+    parts = protected.split("<SPLIT>")
+    cleaned = [re.sub(r"^[a-z]\s+(?=[A-ZÄÖÜ])", "", part.replace(token, ".").strip()) for part in parts if part.strip()]
+    return [part for part in cleaned if part]
 
 
 def translate(texts: list[str], model_name: str, prefix: str = "") -> list[str]:
@@ -47,19 +68,8 @@ def translate(texts: list[str], model_name: str, prefix: str = "") -> list[str]:
 
 
 def translate_items(texts: list[str], model_name: str) -> list[str]:
-    """Translate sentence by sentence so multi-sentence textbook lines are not truncated."""
-    segments: list[str] = []
-    owners: list[int] = []
-    for index, text in enumerate(texts):
-        parts = [part for part in re.split(r"(?<=[.!?…])\s+", text) if part]
-        for part in parts:
-            segments.append(part)
-            owners.append(index)
-    translated = translate(segments, model_name)
-    grouped: list[list[str]] = [[] for _ in texts]
-    for owner, text in zip(owners, translated, strict=True):
-        grouped[owner].append(text.strip())
-    return [" ".join(parts) for parts in grouped]
+    """Quest inputs are already sentence-segmented with abbreviations protected."""
+    return translate(texts, model_name)
 
 
 def tidy_chinese(text: str) -> str:
@@ -102,18 +112,18 @@ def main() -> None:
         quests = []
         for track in pack["tracks"]:
             for line_index, raw_line in enumerate(track["text"].splitlines()):
-                text = clean(raw_line)
-                key = normalize(text)
-                if not suitable(text) or key in used_text:
-                    continue
-                used_text.add(key)
-                item = {"id": f"{track['code']}-{line_index}", "track": track["code"], "line": line_index, "text": text}
-                if text in translation_cache:
-                    item.update(translation_cache[text])
-                elif text not in missing_seen:
-                    missing_seen.add(text)
-                    missing_texts.append(text)
-                quests.append(item)
+                for sentence_index, text in enumerate(split_sentences(clean(raw_line))):
+                    key = normalize(text)
+                    if not suitable(text) or key in used_text:
+                        continue
+                    used_text.add(key)
+                    item = {"id": f"{track['code']}-{line_index}-{sentence_index}", "track": track["code"], "line": line_index, "sentence": sentence_index, "text": text}
+                    if text in translation_cache:
+                        item.update(translation_cache[text])
+                    elif text not in missing_seen:
+                        missing_seen.add(text)
+                        missing_texts.append(text)
+                    quests.append(item)
         packs.append((path, pack, quests))
 
     print(f"Found {sum(len(q) for _, _, q in packs)} candidate lines; translating {len(missing_texts)} new unique lines.", flush=True)

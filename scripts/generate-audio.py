@@ -5,7 +5,7 @@ import edge_tts
 
 ROOT = Path(__file__).resolve().parents[1]
 VOICE = "de-DE-KatjaNeural"
-BITRATE = "32k"
+BITRATE = "24k"
 
 async def save_compact_audio(text, target):
     source = target.with_suffix('.source.mp3')

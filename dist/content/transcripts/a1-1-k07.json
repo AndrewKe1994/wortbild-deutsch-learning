@@ -90,95 +90,1129 @@
   ],
   "speakingQuests": [
     {
+      "id": "2.52-0",
       "track": "2.52",
+      "line": 0,
+      "text": "Na, was machst du?",
+      "en": "What are you doing?",
+      "zh": "你要干嘛?",
+      "audio": "audio/4a0845900ed4acc2.mp3"
+    },
+    {
+      "id": "2.52-1",
+      "track": "2.52",
+      "line": 1,
+      "text": "Ach, die Homepage.",
+      "en": "Oh, the homepage.",
+      "zh": "哦,主页.",
+      "audio": "audio/011189e33af69bb9.mp3"
+    },
+    {
+      "id": "2.52-2",
+      "track": "2.52",
+      "line": 2,
+      "text": "Und klappt’s?",
+      "en": "And does it work?",
+      "zh": "成功了吗?",
+      "audio": "audio/00b66b39cb7c1854.mp3"
+    },
+    {
+      "id": "2.52-3",
+      "track": "2.52",
+      "line": 3,
       "text": "Ja, ich habe ein superschönes Foto von meinen Geschwistern. Hier auf dem Handy. Warte … Ach hier.",
       "zh": "对，我有一张兄弟姐妹特别好看的照片，就在手机里。等等……啊，在这里。",
       "en": "Yes, I have a really beautiful photo of my siblings here on my phone. Wait … Ah, here it is.",
       "audio": "audio/8e11de2fc0291344.mp3"
     },
     {
+      "id": "2.52-4",
+      "track": "2.52",
+      "line": 4,
+      "text": "Echt gut! Sie machen Musik … – Du, ich habe ein süßes Foto von Emilia aus dem Urlaub. Weißt du noch? Der Ponyhof.",
+      "en": "Really good! They make music... – You, I have a sweet photo of Emilia from the holiday. Remember? The pony farm.",
+      "zh": "真棒! 他们制造音乐... 我收到一张度假时艾蜜莉亚的照片记得吗? 小马场",
+      "audio": "audio/3c1a95c7a8d1e370.mp3"
+    },
+    {
+      "id": "2.52-5",
+      "track": "2.52",
+      "line": 5,
+      "text": "Ja. Jeden Tag: „Mama, gehen wir heute zu den Ponys? Mama, wann gehen wir zu den Ponys?“",
+      "en": "Yeah. Every day: \"Mama, are we going to the ponies today? Mom, when are we going to the ponies?",
+      "zh": "是的妈妈,我们今天要去小马吗? 妈妈,我们什么时候去小马群?",
+      "audio": "audio/4ced4967dffad3f4.mp3"
+    },
+    {
+      "id": "2.52-6",
+      "track": "2.52",
+      "line": 6,
+      "text": "Ja, ja. Sie liebt Ponys! Und Hunde!!! Ich schicke dir das Foto sofort. … und weg!",
+      "en": "Yeah, yeah. She loves ponies! And dogs!!! I'll send you the photo right away. ... And gone!",
+      "zh": "是的,是的. 她喜欢小马! 还有狗! 我立刻把照片发给你 ... 消失!",
+      "audio": "audio/40948e85072610ce.mp3"
+    },
+    {
+      "id": "2.52-7",
+      "track": "2.52",
+      "line": 7,
+      "text": "Du, das Foto ist schon da. Und hier ist ein Foto von Manuel und Jochen. Wie findest du das?",
+      "en": "You, the photo's already here. And here's a photo of Manuel and Jochen. What do you think?",
+      "zh": "照片已经到了这是曼纽尔和约根的照片你觉得怎么样?",
+      "audio": "audio/aa66aad67dd9e6e3.mp3"
+    },
+    {
+      "id": "2.52-8",
+      "track": "2.52",
+      "line": 8,
+      "text": "Finde ich gut! Sie fotografieren so gerne zusammen. Hast du schon Fotos von deinen Eltern?",
+      "en": "I like it! They like to photograph together. Do you have any pictures of your parents yet?",
+      "zh": "我喜欢! 他们喜欢一起拍照你有你父母的照片吗?",
+      "audio": "audio/aae466293918bb06.mp3"
+    },
+    {
+      "id": "2.52-9",
+      "track": "2.52",
+      "line": 9,
+      "text": "Ja klar. Da sind sie doch. Und meine Mutter",
+      "en": "Yeah, sure. There they are. And my mother",
+      "zh": "当然. 他们在那里还有我母亲",
+      "audio": "audio/5615b84bf38c3a6b.mp3"
+    },
+    {
+      "id": "2.52-10",
+      "track": "2.52",
+      "line": 10,
+      "text": "Aha.",
+      "en": "Aha.",
+      "zh": "啊哈.",
+      "audio": "audio/f9466022aea6957e.mp3"
+    },
+    {
+      "id": "2.52-11",
+      "track": "2.52",
+      "line": 11,
+      "text": "Und hier: Tante Ruth. Natürlich auf einer Reise. Schön, nicht?",
+      "en": "And here: Aunt Ruth. Of course on a trip. Nice, isn't it?",
+      "zh": "还有,露丝阿姨当然是在旅行中很漂亮吧?",
+      "audio": "audio/d4c63ec14210cad7.mp3"
+    },
+    {
+      "id": "2.53-1",
       "track": "2.53",
+      "line": 1,
+      "text": "Sven Bach.",
+      "en": "Sven Bach.",
+      "zh": "斯文·巴赫",
+      "audio": "audio/77016a3ddcc7ef0e.mp3"
+    },
+    {
+      "id": "2.53-2",
+      "track": "2.53",
+      "line": 2,
       "text": "Hallo Sven, hier ist Jenny.",
-      "en": "Hi Sven, it's Jenny.",
       "zh": "你好,Sven,我是Jenny.",
+      "en": "Hi Sven, it's Jenny.",
       "audio": "audio/79f7b46546ed75f5.mp3"
     },
     {
+      "id": "2.53-3",
+      "track": "2.53",
+      "line": 3,
+      "text": "Hi, wie geht’s? Alles in Ordnung bei euch?",
+      "en": "Hi, how's it going? Are you guys all right?",
+      "zh": "嗨,你好吗? 你们没事吧?",
+      "audio": "audio/ce18ca4c86d5107f.mp3"
+    },
+    {
+      "id": "2.53-4",
+      "track": "2.53",
+      "line": 4,
+      "text": "Ja, alles o.k. Du, ich habe eine Frage: Deine Lieblingsfarbe ist doch grün, oder?",
+      "en": "Yeah, everything's okay. You, I have a question: Your favorite color is green, right?",
+      "zh": "是的,我沒事我问你,你最喜欢的颜色是绿色吧?",
+      "audio": "audio/82d9727c417f4b3f.mp3"
+    },
+    {
+      "id": "2.53-5",
+      "track": "2.53",
+      "line": 5,
+      "text": "Hm, nein! Meine Lieblingsfarbe ist gelb.",
+      "en": "Hm, no! My favorite color is yellow.",
+      "zh": "不,不! 我最喜欢的颜色是黄色",
+      "audio": "audio/ac3cf850bd9e2fe1.mp3"
+    },
+    {
+      "id": "2.53-6",
+      "track": "2.53",
+      "line": 6,
+      "text": "Gelb?",
+      "en": "Yellow?",
+      "zh": "黄色的?",
+      "audio": "audio/bb8b67ed4f123abd.mp3"
+    },
+    {
+      "id": "2.53-7",
+      "track": "2.53",
+      "line": 7,
+      "text": "Ja, gelb. Gelb wie die Sonne.",
+      "en": "Yeah, yellow. Yellow like the sun.",
+      "zh": "是的,黄色. 黄色像太阳一样.",
+      "audio": "audio/88b5a8ac7aed173b.mp3"
+    },
+    {
+      "id": "2.53-8",
+      "track": "2.53",
+      "line": 8,
+      "text": "Oh, o.k.",
+      "en": "Oh, okay.",
+      "zh": "哦,好的",
+      "audio": "audio/87f82819ed7f4843.mp3"
+    },
+    {
+      "id": "2.53-9",
+      "track": "2.53",
+      "line": 9,
+      "text": "Aber warum fragst du?",
+      "en": "But why do you ask?",
+      "zh": "但你为什么问这个?",
+      "audio": "audio/54056d9a6b6791ae.mp3"
+    },
+    {
+      "id": "2.53-10",
+      "track": "2.53",
+      "line": 10,
+      "text": "Ich ändere meine Homepage.",
+      "en": "I'm changing my homepage.",
+      "zh": "我改了主页",
+      "audio": "audio/c89ba3ecb8bcecd3.mp3"
+    },
+    {
+      "id": "2.53-11",
+      "track": "2.53",
+      "line": 11,
+      "text": "Na dann viel Spaß … tschüss.",
+      "en": "Well, have fun then... Bye.",
+      "zh": "玩得开心点再见",
+      "audio": "audio/6561001fe43c0d8b.mp3"
+    },
+    {
+      "id": "2.53-12",
+      "track": "2.53",
+      "line": 12,
+      "text": "Tschüss!",
+      "en": "Bye!",
+      "zh": "再见!",
+      "audio": "audio/8ef535162fd42c65.mp3"
+    },
+    {
+      "id": "2.54-0",
       "track": "2.54",
+      "line": 0,
+      "text": "Du, Emilia?",
+      "en": "You, Emilia?",
+      "zh": "你呢,艾蜜莉亚?",
+      "audio": "audio/7dc63b14d8113ae9.mp3"
+    },
+    {
+      "id": "2.54-1",
+      "track": "2.54",
+      "line": 1,
       "text": "Was ist denn, Mama?",
-      "en": "What is it, Mama?",
       "zh": "怎么了,妈妈?",
+      "en": "What is it, Mama?",
       "audio": "audio/8548903e7434eb6b.mp3"
     },
     {
+      "id": "2.54-2",
+      "track": "2.54",
+      "line": 2,
+      "text": "Deine Lieblingsfarbe ist doch rosa, oder?",
+      "en": "Your favorite color is pink, isn't it?",
+      "zh": "你最喜欢的颜色是粉红色的吧?",
+      "audio": "audio/cb956dc41a0980db.mp3"
+    },
+    {
+      "id": "2.54-3",
+      "track": "2.54",
+      "line": 3,
+      "text": "Nein, nicht mehr.",
+      "en": "No, not anymore.",
+      "zh": "不,不再是了",
+      "audio": "audio/926c1dd3b4c207e3.mp3"
+    },
+    {
+      "id": "2.54-4",
+      "track": "2.54",
+      "line": 4,
+      "text": "Welche Farbe dann?",
+      "en": "What color then?",
+      "zh": "那什么颜色?",
+      "audio": "audio/83601f0eb519ce31.mp3"
+    },
+    {
+      "id": "2.54-5",
+      "track": "2.54",
+      "line": 5,
+      "text": "Jetzt grün.",
+      "en": "Now green.",
+      "zh": "现在绿色",
+      "audio": "audio/d38d8efb7812adcb.mp3"
+    },
+    {
+      "id": "2.54-6",
+      "track": "2.54",
+      "line": 6,
+      "text": "Auch gut.",
+      "en": "Good.",
+      "zh": "也好",
+      "audio": "audio/742b470d6a244aab.mp3"
+    },
+    {
+      "id": "2.55-0",
       "track": "2.55",
+      "line": 0,
+      "text": "Hallo Mama!",
+      "en": "Hello, Mom!",
+      "zh": "你好,妈妈!",
+      "audio": "audio/0d13b30748fcd0f9.mp3"
+    },
+    {
+      "id": "2.55-1",
+      "track": "2.55",
+      "line": 1,
       "text": "Hallo Jenny. Schön, dass du anrufst!",
-      "en": "Hello, Jenny. I'm glad you called.",
       "zh": "你好 Jenny 你打来真好!",
+      "en": "Hello, Jenny. I'm glad you called.",
       "audio": "audio/0ae003a11d60c5c6.mp3"
     },
     {
+      "id": "2.55-2",
+      "track": "2.55",
+      "line": 2,
+      "text": "Du, sag mal: Was ist deine Lieblingsfarbe?",
+      "en": "What's your favorite color?",
+      "zh": "你最喜欢的颜色是什么?",
+      "audio": "audio/b1e5cb6aa5e98d4c.mp3"
+    },
+    {
+      "id": "2.55-3",
+      "track": "2.55",
+      "line": 3,
+      "text": "Meine Lieblingsfarbe … warte. Ich mag schwarz und grau nicht. Und braun auch nicht. Grün und blau sind o.k. …",
+      "en": "My favorite color... Wait. I don't like black and grey. And neither is brown. Green and blue are ok. ...",
+      "zh": "我最喜欢的颜色是... 等等我不喜欢黑色和灰色. 棕色的也没有. 绿色和蓝色没问题 ...",
+      "audio": "audio/71fca302c39e601b.mp3"
+    },
+    {
+      "id": "2.55-4",
+      "track": "2.55",
+      "line": 4,
+      "text": "Aber hast du nicht eine Lieblingsfarbe?",
+      "en": "But don't you have a favorite color?",
+      "zh": "你不是有最喜欢的颜色吗?",
+      "audio": "audio/5a09f19c62a1eee6.mp3"
+    },
+    {
+      "id": "2.55-5",
+      "track": "2.55",
+      "line": 5,
+      "text": "Moment … Ja, meine Lieblingsfarbe ist blau. Blau wie das Meer und wie deine Augen!",
+      "en": "Wait a minute... Yeah, my favorite color is blue. Blue like the sea and like your eyes!",
+      "zh": "等等... 是的,我最喜欢的颜色是蓝色蓝色像大海,你的眼睛也是!",
+      "audio": "audio/59766e0faa86525c.mp3"
+    },
+    {
+      "id": "2.55-6",
+      "track": "2.55",
+      "line": 6,
+      "text": "Ach, Mama!",
+      "en": "Oh, Mom!",
+      "zh": "哦,妈妈!",
+      "audio": "audio/33af2741d07cfbde.mp3"
+    },
+    {
+      "id": "2.58-0",
       "track": "2.58",
+      "line": 0,
+      "text": "Bach.",
+      "en": "Bach.",
+      "zh": "巴赫.",
+      "audio": "audio/4f8d44b3025d4a06.mp3"
+    },
+    {
+      "id": "2.58-1",
+      "track": "2.58",
+      "line": 1,
       "text": "Hallo Mama, ich bin’s.",
-      "en": "Hello, Mom, I'm...",
       "zh": "嗨,妈妈,是我",
+      "en": "Hello, Mom, I'm...",
       "audio": "audio/1c779019b871ff22.mp3"
     },
     {
+      "id": "2.58-2",
+      "track": "2.58",
+      "line": 2,
+      "text": "Hallo Jenny. Geht’s euch gut?",
+      "en": "Hello, Jenny. Are you all right?",
+      "zh": "你好,珍妮. 你们没事吧?",
+      "audio": "audio/a3f8f7ba2edab89d.mp3"
+    },
+    {
+      "id": "2.58-3",
+      "track": "2.58",
+      "line": 3,
+      "text": "Ja, uns geht’s gut. Mama, könnt ihr am Montagnachmittag kommen? Wir müssen lange arbeiten und Emilia kann nicht alleine bleiben. Könnt ihr sie vom Kindergarten abholen?",
+      "en": "Yeah, we're fine. Mom, can you come Monday afternoon? We have to work a long time and Emilia can't stay alone. Can you pick her up from kindergarten?",
+      "zh": "是的,我们很好. 妈妈,你们星期一下午能来吗? 我们得加班,艾蜜莉亚不能一个人你能从幼儿园接她吗?",
+      "audio": "audio/b00b5a69ea1d2ab2.mp3"
+    },
+    {
+      "id": "2.58-4",
+      "track": "2.58",
+      "line": 4,
+      "text": "Kein Problem. Ich habe Zeit. Um wie viel Uhr?",
+      "en": "No problem. I have time. What time?",
+      "zh": "没问题我有的是时间几点?",
+      "audio": "audio/06cfc59393446e30.mp3"
+    },
+    {
+      "id": "2.58-5",
+      "track": "2.58",
+      "line": 5,
+      "text": "Um fünf Uhr müsst ihr im Kindergarten sein. Ich komme um neun Uhr nach Hause.",
+      "en": "At five o'clock you have to be in kindergarten. I'll be home at 9:00.",
+      "zh": "5点要到幼儿园去我九点回家",
+      "audio": "audio/a479e8dfaea012f7.mp3"
+    },
+    {
+      "id": "2.58-6",
+      "track": "2.58",
+      "line": 6,
+      "text": "O.k. Ich kann etwas zum Abendessen machen.",
+      "en": "Okay. I can do something for dinner.",
+      "zh": "好的我可以做晚餐.",
+      "audio": "audio/be9152b913ae2c86.mp3"
+    },
+    {
+      "id": "2.58-7",
+      "track": "2.58",
+      "line": 7,
+      "text": "Oh, super, Mama! Danke! Du bist ein Schatz!",
+      "en": "Oh, great, Mama! Thank you! You're a treasure!",
+      "zh": "哦,太棒了,妈妈! 谢谢! 你真贴心!",
+      "audio": "audio/5347dc2c1cb1b9e0.mp3"
+    },
+    {
+      "id": "2.59-1",
       "track": "2.59",
+      "line": 1,
       "text": "Hallo Frau Jordan. Schön, Sie zu sehen.",
-      "en": "Hello, Mrs Jordan. Good to see you.",
       "zh": "你好乔丹夫人见到你很高兴",
+      "en": "Hello, Mrs Jordan. Good to see you.",
       "audio": "audio/41870ea5325efd46.mp3"
     },
     {
+      "id": "2.59-2",
+      "track": "2.59",
+      "line": 2,
+      "text": "Hallo Frau Richter. Das ist mein Mann. Kennen Sie sich schon?",
+      "en": "Hello, Judge. That's my husband. Have you met?",
+      "zh": "你好里克特夫人这是我丈夫你们见过面吗?",
+      "audio": "audio/883e953874fda679.mp3"
+    },
+    {
+      "id": "2.59-3",
+      "track": "2.59",
+      "line": 3,
+      "text": "Nein, noch nicht. Guten Abend, freut mich. Ich",
+      "en": "No, not yet. Good evening, nice to meet you. I'm sorry.",
+      "zh": "不,还没有. 晚上好,很高兴认识你我...",
+      "audio": "audio/78692457361641b0.mp3"
+    },
+    {
+      "id": "2.59-4",
+      "track": "2.59",
+      "line": 4,
+      "text": "Hallo Herr Jordan, freut mich auch.",
+      "en": "Hello, Mr. Jordan, nice to meet you, too.",
+      "zh": "你好,乔丹先生,也很高兴认识你",
+      "audio": "audio/77d88dd5077f8e4f.mp3"
+    },
+    {
+      "id": "2.59-5",
+      "track": "2.59",
+      "line": 5,
+      "text": "Wie geht’s Ihnen?",
+      "en": "How are you?",
+      "zh": "你好吗?",
+      "audio": "audio/d7a7abe1baaac79c.mp3"
+    },
+    {
+      "id": "2.59-6",
+      "track": "2.59",
+      "line": 6,
+      "text": "Danke, sehr gut, aber ich habe viel Arbeit. Und wie geht’s Ihnen?",
+      "en": "Thank you very much, but I have a lot of work to do. And how are you?",
+      "zh": "谢谢,很好,但我有很多工作要做 -你怎么样?",
+      "audio": "audio/44699a180d5d75f9.mp3"
+    },
+    {
+      "id": "2.59-7",
+      "track": "2.59",
+      "line": 7,
+      "text": "Auch gut, danke.",
+      "en": "Fine, thank you.",
+      "zh": "很好,谢谢",
+      "audio": "audio/d9c51f4854fb04d3.mp3"
+    },
+    {
+      "id": "2.60-0",
       "track": "2.60",
+      "line": 0,
       "text": "Möchten Sie auch einen Kaffee?",
-      "en": "Would you like some coffee?",
       "zh": "要喝咖啡吗?",
+      "en": "Would you like some coffee?",
       "audio": "audio/0e3c41166a1a35a1.mp3"
     },
     {
+      "id": "2.60-1",
+      "track": "2.60",
+      "line": 1,
+      "text": "Ja, danke. Ich bin Ewa. Können wir du sagen?",
+      "en": "Yes, thank you. I'm Ewa. Can we say that?",
+      "zh": "是的,谢谢. 我是埃娃可以说吗?",
+      "audio": "audio/e66e31406dd3ab2b.mp3"
+    },
+    {
+      "id": "2.60-2",
+      "track": "2.60",
+      "line": 2,
+      "text": "Ja, gerne. Ich bin Murat. Freut mich! Kommst du aus Russland?",
+      "en": "Yeah, I'd love to. I'm Murat. Nice to meet you. Are you from Russia?",
+      "zh": "好的,我很乐意. 我是Murat. 幸會! 你是俄罗斯人吗?",
+      "audio": "audio/d180b922ae2394df.mp3"
+    },
+    {
+      "id": "2.60-3",
+      "track": "2.60",
+      "line": 3,
+      "text": "Nein, aus Polen. Ich komme aus Warschau. Ich bin die Mutter von Daria.",
+      "en": "No, from Poland. I'm from Warsaw. I'm the mother of Daria.",
+      "zh": "不,波兰人我是华沙人我是戴莉亚的母亲",
+      "audio": "audio/5a5b15b6eccb3c80.mp3"
+    },
+    {
+      "id": "2.60-4",
+      "track": "2.60",
+      "line": 4,
+      "text": "Ah, schön. Ist deine Tochter gerne hier im Kindergarten?",
+      "en": "Ah, fine. Does your daughter like to be here in kindergarten?",
+      "zh": "啊,好. 你女儿喜欢幼儿园吗?",
+      "audio": "audio/9021ca2af03e7c9b.mp3"
+    },
+    {
+      "id": "2.60-5",
+      "track": "2.60",
+      "line": 5,
+      "text": "Ja, sehr gerne.",
+      "en": "Yeah, I'd love to.",
+      "zh": "是的,我很乐意.",
+      "audio": "audio/71bfe65bff102ff3.mp3"
+    },
+    {
+      "id": "2.61-0",
       "track": "2.61",
+      "line": 0,
       "text": "Ist der Platz noch frei?",
-      "en": "Is the seat still open?",
       "zh": "座位有人坐吗?",
+      "en": "Is the seat still open?",
       "audio": "audio/f2a716912c21802b.mp3"
     },
     {
+      "id": "2.61-1",
+      "track": "2.61",
+      "line": 1,
+      "text": "Ja, bitte, setzen Sie sich.",
+      "en": "Yes, please, sit down.",
+      "zh": "是的,请坐",
+      "audio": "audio/db0a9a7840f443b2.mp3"
+    },
+    {
+      "id": "2.61-2",
+      "track": "2.61",
+      "line": 2,
+      "text": "Danke. Ich bin Tarik Rama. Meine Tochter ist hier im Kindergarten.",
+      "en": "Thank you. I'm Tarik Rama. My daughter's here in kindergarten.",
+      "zh": "谢谢我是塔里克·拉玛我女儿在幼儿园",
+      "audio": "audio/bf4bbefde0145d02.mp3"
+    },
+    {
+      "id": "2.61-3",
+      "track": "2.61",
+      "line": 3,
+      "text": "Wie alt ist sie?",
+      "en": "How old is she?",
+      "zh": "她多大了?",
+      "audio": "audio/babfa3fb05f9af6c.mp3"
+    },
+    {
+      "id": "2.61-4",
+      "track": "2.61",
+      "line": 4,
+      "text": "Vier Jahre.",
+      "en": "Four years.",
+      "zh": "四年了",
+      "audio": "audio/b8153d5485895fe4.mp3"
+    },
+    {
+      "id": "2.61-5",
+      "track": "2.61",
+      "line": 5,
+      "text": "Und, wie heißt Ihre Tochter?",
+      "en": "So, what's your daughter's name?",
+      "zh": "你女儿叫什么名字?",
+      "audio": "audio/686c49c94b6f9652.mp3"
+    },
+    {
+      "id": "2.61-6",
+      "track": "2.61",
+      "line": 6,
+      "text": "Elea.",
+      "en": "Elea.",
+      "zh": "伊莉娅",
+      "audio": "audio/ad6de4ec1c02532c.mp3"
+    },
+    {
+      "id": "2.61-7",
+      "track": "2.61",
+      "line": 7,
+      "text": "Der Name ist schön. Ist das Türkisch?",
+      "en": "The name is beautiful. Is that Turkish?",
+      "zh": "名字很好听那是土耳其语吗?",
+      "audio": "audio/a08a0bcc77fcb8de.mp3"
+    },
+    {
+      "id": "2.61-8",
+      "track": "2.61",
+      "line": 8,
+      "text": "Nein, Albanisch. Ich bin Albaner.",
+      "en": "No, Albanian. I'm Albanian.",
+      "zh": "不,阿尔巴尼亚语我是阿尔巴尼亚人",
+      "audio": "audio/0c746987310aadf7.mp3"
+    },
+    {
+      "id": "2.62-1",
       "track": "2.62",
+      "line": 1,
       "text": "Timo, was sind deine Lieblingssachen?",
-      "en": "Timo, what are your favorite things?",
       "zh": "蒂莫,你最喜欢的东西是什么?",
+      "en": "Timo, what are your favorite things?",
       "audio": "audio/32b5a0b0423e7f41.mp3"
     },
     {
+      "id": "2.62-2",
+      "track": "2.62",
+      "line": 2,
+      "text": "Also, mein Lieblingsbuch ist „Harry Potter“.",
+      "en": "So, my favorite book is \"Harry Potter\".",
+      "zh": "我最爱的书是哈利波特的书",
+      "audio": "audio/fac54a947cefde83.mp3"
+    },
+    {
+      "id": "2.62-3",
+      "track": "2.62",
+      "line": 3,
+      "text": "Und was noch?",
+      "en": "What else?",
+      "zh": "还有呢?",
+      "audio": "audio/2ae985d8939b1827.mp3"
+    },
+    {
+      "id": "2.62-4",
+      "track": "2.62",
+      "line": 4,
+      "text": "Mein Lieblingsessen ist Reis mit Fleisch.",
+      "en": "My favorite food is rice with meat.",
+      "zh": "我最爱吃的是肉饭",
+      "audio": "audio/9488caede051d2b6.mp3"
+    },
+    {
+      "id": "2.62-5",
+      "track": "2.62",
+      "line": 5,
+      "text": "Ach ja? Nicht Currywurst?",
+      "en": "Oh, yes? Not currywurst?",
+      "zh": "是吗? 不是咖哩香肠?",
+      "audio": "audio/4eedfddaa24075d3.mp3"
+    },
+    {
+      "id": "2.62-6",
+      "track": "2.62",
+      "line": 6,
+      "text": "Nein! Mein Lieblingssport ist Tennis – aber nur im Fernsehen! Und meine Lieblingsfarbe ist grün.",
+      "en": "No! No! My favorite sport is tennis – but only on TV! And my favorite color is green.",
+      "zh": "不! 我最爱的运动是网球,但只在电视上! 我最喜欢的颜色是绿色",
+      "audio": "audio/780496c8c6e7eee5.mp3"
+    },
+    {
+      "id": "2.62-7",
+      "track": "2.62",
+      "line": 7,
+      "text": "Was magst du noch?",
+      "en": "What else do you like?",
+      "zh": "你还喜欢什么?",
+      "audio": "audio/45e3959fdeec707d.mp3"
+    },
+    {
+      "id": "2.62-8",
+      "track": "2.62",
+      "line": 8,
+      "text": "Du stellst Fragen … Meine Lieblingsfilme sind die 007-Filme. Und meine Lieblingstage sind Samstag und Sonntag.",
+      "en": "You ask questions... My favorite movies are the 007 movies. And my favorite days are Saturday and Sunday.",
+      "zh": "你问问题... 我最喜欢的电影是007电影我最爱的日日是周六和周日",
+      "audio": "audio/6402242084411762.mp3"
+    },
+    {
+      "id": "2.62-9",
+      "track": "2.62",
+      "line": 9,
+      "text": "Meine auch!",
+      "en": "Mine too!",
+      "zh": "我也是!",
+      "audio": "audio/9e13db83263962d1.mp3"
+    },
+    {
+      "id": "2.63-0",
       "track": "2.63",
+      "line": 0,
       "text": "Du, wir machen das Interview zusammen, o.k.?",
-      "en": "You, we're doing the interview together, okay?",
       "zh": "我们一起做采访,好吗?",
+      "en": "You, we're doing the interview together, okay?",
       "audio": "audio/22226a6883fea6fe.mp3"
     },
     {
+      "id": "2.63-1",
+      "track": "2.63",
+      "line": 1,
+      "text": "Klar!",
+      "en": "Sure!",
+      "zh": "安全!",
+      "audio": "audio/da36863fd1fbb007.mp3"
+    },
+    {
+      "id": "2.63-2",
+      "track": "2.63",
+      "line": 2,
+      "text": "Also: Wie heißt du?",
+      "en": "So, what's your name?",
+      "zh": "那么,你叫什么名字?",
+      "audio": "audio/ad29f65dbf98d142.mp3"
+    },
+    {
+      "id": "2.63-3",
+      "track": "2.63",
+      "line": 3,
+      "text": "Ich heiße Yousuf.",
+      "en": "My name is Yousuf.",
+      "zh": "我叫尤瑟夫",
+      "audio": "audio/ae98791fcd62c594.mp3"
+    },
+    {
+      "id": "2.63-4",
+      "track": "2.63",
+      "line": 4,
+      "text": "Ja, klar … Und wie alt bist du?",
+      "en": "Yeah, sure... And how old are you?",
+      "zh": "是的,当然. 你多大了?",
+      "audio": "audio/cdc298ccc3e79215.mp3"
+    },
+    {
+      "id": "2.63-5",
+      "track": "2.63",
+      "line": 5,
+      "text": "Ich bin 23 Jahre alt.",
+      "en": "I'm 23 years old.",
+      "zh": "我23岁了",
+      "audio": "audio/fbae6236242c04bd.mp3"
+    },
+    {
+      "id": "2.63-6",
+      "track": "2.63",
+      "line": 6,
+      "text": "Aha, dann bist du noch ledig, oder?",
+      "en": "Well, then you're still single, aren't you?",
+      "zh": "那你还是单身吧?",
+      "audio": "audio/3c7ded2157bca71f.mp3"
+    },
+    {
+      "id": "2.63-7",
+      "track": "2.63",
+      "line": 7,
+      "text": "Äh, ja …",
+      "en": "Uh, yeah...",
+      "zh": "嗯,是的...",
+      "audio": "audio/dd30c576bbd7378b.mp3"
+    },
+    {
+      "id": "2.63-8",
+      "track": "2.63",
+      "line": 8,
+      "text": "Und du hast keine Kinder …",
+      "en": "And you don't have any children...",
+      "zh": "你也没有孩子...",
+      "audio": "audio/9157041a87e1fcee.mp3"
+    },
+    {
+      "id": "2.63-9",
+      "track": "2.63",
+      "line": 9,
+      "text": "Ja … genau …",
+      "en": "Yes... Exactly...",
+      "zh": "是的... 准确的说...",
+      "audio": "audio/e0e0cc6e25ca4e16.mp3"
+    },
+    {
+      "id": "2.63-10",
+      "track": "2.63",
+      "line": 10,
+      "text": "Was bist du von Beruf? Du fährst Taxi, oder?",
+      "en": "What are you by profession? You're driving a cab, aren't you?",
+      "zh": "你是干什么的? 你开出租车,对吧?",
+      "audio": "audio/25ac39036d6f3603.mp3"
+    },
+    {
+      "id": "2.63-11",
+      "track": "2.63",
+      "line": 11,
+      "text": "Nein, ich bin Busfahrer.",
+      "en": "No, I'm a bus driver.",
+      "zh": "不,我是公交司机",
+      "audio": "audio/de6636c4792bccf2.mp3"
+    },
+    {
+      "id": "2.63-12",
+      "track": "2.63",
+      "line": 12,
+      "text": "Ah, stimmt! Und wohnst du hier in Frankfurt?",
+      "en": "Ah, that's right! And do you live here in Frankfurt?",
+      "zh": "哦,对了! 你住在法兰克福吗?",
+      "audio": "audio/be38f9ff91d6c52c.mp3"
+    },
+    {
+      "id": "2.63-13",
+      "track": "2.63",
+      "line": 13,
+      "text": "Gut. Was noch … ah ja: Was sind deine Hobbys?",
+      "en": "Good. What else... ah yes: What are your hobbies?",
+      "zh": "很好还有... 啊,你的嗜好是什么?",
+      "audio": "audio/2ab930f07afc43ae.mp3"
+    },
+    {
+      "id": "2.63-14",
+      "track": "2.63",
+      "line": 14,
+      "text": "Meine Hobbys sind Fußball spielen und reisen.",
+      "en": "My hobbies are playing football and traveling.",
+      "zh": "我的爱好是足球和旅行",
+      "audio": "audio/c259a641009fd53f.mp3"
+    },
+    {
+      "id": "2.63-15",
+      "track": "2.63",
+      "line": 15,
+      "text": "Oh, cool! Ich spiele auch Fußball. So, jetzt fragst du.",
+      "en": "Oh, cool! I play soccer, too. Now you ask.",
+      "zh": "哦,酷! 我也踢足球现在,你问.",
+      "audio": "audio/cc64a32f6b58ae0e.mp3"
+    },
+    {
+      "id": "2.63-16",
+      "track": "2.63",
+      "line": 16,
+      "text": "Ja. Also, wie heißt du?",
+      "en": "Yeah. So, what's your name?",
+      "zh": "是的你叫什么名字?",
+      "audio": "audio/87157baebaea8737.mp3"
+    },
+    {
+      "id": "2.64-0",
+      "track": "2.64",
+      "line": 0,
+      "text": "Tochter",
+      "en": "Daughter",
+      "zh": "女儿",
+      "audio": "audio/35e267017d983f41.mp3"
+    },
+    {
+      "id": "2.64-1",
+      "track": "2.64",
+      "line": 1,
+      "text": "Sohn",
+      "en": "Son",
+      "zh": "儿子",
+      "audio": "audio/dda35389a9922382.mp3"
+    },
+    {
+      "id": "2.64-2",
+      "track": "2.64",
+      "line": 2,
+      "text": "Brötchen",
+      "en": "Bread",
+      "zh": "面包卷",
+      "audio": "audio/948ec4670b91e79b.mp3"
+    },
+    {
+      "id": "2.64-3",
+      "track": "2.64",
+      "line": 3,
+      "text": "4 schon",
+      "en": "4 already",
+      "zh": "4个就成功了",
+      "audio": "audio/5901aff1d50c2fc3.mp3"
+    },
+    {
+      "id": "2.64-4",
+      "track": "2.64",
+      "line": 4,
+      "text": "Brüder",
+      "en": "Brothers",
+      "zh": "兄弟姐妹们",
+      "audio": "audio/544f18f260fc1b82.mp3"
+    },
+    {
+      "id": "2.64-5",
+      "track": "2.64",
+      "line": 5,
+      "text": "Mutter",
+      "en": "Mother",
+      "zh": "母亲",
+      "audio": "audio/72d8e13fedc117dc.mp3"
+    },
+    {
+      "id": "2.64-6",
+      "track": "2.64",
+      "line": 6,
+      "text": "7 gut",
+      "en": "7 good",
+      "zh": "7行,7行",
+      "audio": "audio/3d8cf05020e6c972.mp3"
+    },
+    {
+      "id": "2.64-7",
+      "track": "2.64",
+      "line": 7,
+      "text": "Gemüse",
+      "en": "Vegetables",
+      "zh": "蔬菜",
+      "audio": "audio/4ddd373a1cb3161a.mp3"
+    },
+    {
+      "id": "2.64-8",
+      "track": "2.64",
+      "line": 8,
+      "text": "Väter",
+      "en": "Fathers",
+      "zh": "父亲,父亲",
+      "audio": "audio/a40a1155d4fcb40a.mp3"
+    },
+    {
+      "id": "2.64-9",
+      "track": "2.64",
+      "line": 9,
+      "text": "Gast",
+      "en": "Guest",
+      "zh": "客人来了",
+      "audio": "audio/8dc48693bd23cb48.mp3"
+    },
+    {
+      "id": "2.64-10",
+      "track": "2.64",
+      "line": 10,
+      "text": "Bäcker",
+      "en": "Baker",
+      "zh": "面包师",
+      "audio": "audio/c05ca8ec805573e0.mp3"
+    },
+    {
+      "id": "2.64-11",
+      "track": "2.64",
+      "line": 11,
+      "text": "Wäsche",
+      "en": "Laundry",
+      "zh": "洗衣店",
+      "audio": "audio/3c4050aec3e7298b.mp3"
+    },
+    {
+      "id": "2.66-1",
       "track": "2.66",
+      "line": 1,
       "text": "Hallo Sabine, können wir heute shoppen gehen?",
-      "en": "Hello Sabine, can we go shopping today?",
       "zh": "你好,萨宾,我们能去逛街吗?",
+      "en": "Hello Sabine, can we go shopping today?",
       "audio": "audio/988dafc61def9aa2.mp3"
     },
     {
+      "id": "2.66-2",
+      "track": "2.66",
+      "line": 2,
+      "text": "Nein, ich kann leider nicht. Ich muss Emilia vom Kindergarten abholen.",
+      "en": "No, I can't. I have to pick Emilia up from kindergarten.",
+      "zh": "不,我不行我要去幼儿园接艾蜜莉亚",
+      "audio": "audio/2d0577f570ed2168.mp3"
+    },
+    {
+      "id": "2.66-3",
+      "track": "2.66",
+      "line": 3,
+      "text": "Kann Jenny das nicht machen?",
+      "en": "Can't Jenny do that?",
+      "zh": "珍妮不能这样做吗?",
+      "audio": "audio/427e3017f30be518.mp3"
+    },
+    {
+      "id": "2.66-4",
+      "track": "2.66",
+      "line": 4,
+      "text": "Nein. Sie muss lange arbeiten. Sie muss den Elternabend in der Kita organisieren.",
+      "en": "Nope. She has to work long. She has to organize the parents' night at the daycare center.",
+      "zh": "不她得加班她得安排在京都的家长会",
+      "audio": "audio/12df4e1de0d78517.mp3"
+    },
+    {
+      "id": "2.66-5",
+      "track": "2.66",
+      "line": 5,
+      "text": "Und du musst natürlich bei den Kindern bleiben.",
+      "en": "And of course you have to stay with the kids.",
+      "zh": "当然,你必须和孩子们在一起",
+      "audio": "audio/ee49fe563109e12e.mp3"
+    },
+    {
+      "id": "2.66-6",
+      "track": "2.66",
+      "line": 6,
+      "text": "Ja, aber das mache ich doch gerne. Du, können wir morgen telefonieren? Ich muss noch Spaghetti kaufen. Kannst du morgen um 11:00 Uhr?",
+      "en": "Yeah, but I'm happy to do that. You, can we make a phone call tomorrow? I still have to buy spaghetti. Can you go tomorrow at 11:00?",
+      "zh": "是的,但我愿意这样做. 你明天能打个电话吗? 我还得去买意大利面你明天11点可以吗?",
+      "audio": "audio/dd2ea278aeafede4.mp3"
+    },
+    {
+      "id": "2.66-7",
+      "track": "2.66",
+      "line": 7,
+      "text": "Ja, das geht gut. Bis morgen!",
+      "en": "Yeah, that's fine. See you tomorrow!",
+      "zh": "是的,很好. 明天见!",
+      "audio": "audio/03cc7efb0b719b4c.mp3"
+    },
+    {
+      "id": "2.67-1",
       "track": "2.67",
+      "line": 1,
       "text": "Und, wie geht es dir?",
-      "en": "So, how are you?",
       "zh": "你好吗?",
+      "en": "So, how are you?",
       "audio": "audio/27fb577783bac83f.mp3"
     },
     {
+      "id": "2.67-2",
+      "track": "2.67",
+      "line": 2,
+      "text": "Ach, ich habe viel Stress.",
+      "en": "Oh, I'm under a lot of stress.",
+      "zh": "我压力很大",
+      "audio": "audio/1cc880852eddb111.mp3"
+    },
+    {
+      "id": "2.67-4",
+      "track": "2.67",
+      "line": 4,
+      "text": "Kennen Sie sich?",
+      "en": "Do you know each other?",
+      "zh": "你们认识吗?",
+      "audio": "audio/b5ebf727d866e74a.mp3"
+    },
+    {
+      "id": "2.67-5",
+      "track": "2.67",
+      "line": 5,
+      "text": "Nein, noch nicht. Ich bin Pia Beck.",
+      "en": "No, not yet. I'm Pia Beck.",
+      "zh": "不,还没有. 我是皮娅·贝克",
+      "audio": "audio/6729f91d6b45f8c0.mp3"
+    },
+    {
+      "id": "2.67-7",
+      "track": "2.67",
+      "line": 7,
+      "text": "Kommen Sie aus Italien?",
+      "en": "Are you from Italy?",
+      "zh": "你是意大利人吗?",
+      "audio": "audio/827d48abe292edfc.mp3"
+    },
+    {
+      "id": "2.67-8",
+      "track": "2.67",
+      "line": 8,
+      "text": "Nein, aus Bulgarien.",
+      "en": "No, from Bulgaria.",
+      "zh": "不,保加利亚.",
+      "audio": "audio/52cd7442938967fd.mp3"
+    },
+    {
+      "id": "2.67-11",
+      "track": "2.67",
+      "line": 11,
+      "text": "Leider nein.",
+      "en": "I'm afraid not.",
+      "zh": "很不幸,没有",
+      "audio": "audio/953d89c68fd88903.mp3"
+    },
+    {
+      "id": "2.68-0",
       "track": "2.68",
+      "line": 0,
       "text": "Ich habe eine Tochter.",
-      "en": "I have a daughter.",
       "zh": "我有个女儿",
+      "en": "I have a daughter.",
       "audio": "audio/8f8aa5bae8ae23e1.mp3"
+    },
+    {
+      "id": "2.68-1",
+      "track": "2.68",
+      "line": 1,
+      "text": "Das ist schön. Ich habe zwei Töchter und einen Sohn.",
+      "en": "That's nice. I have two daughters and one son.",
+      "zh": "很好我有两个女儿和一个儿子",
+      "audio": "audio/0ee223b20fea45a4.mp3"
+    },
+    {
+      "id": "2.68-2",
+      "track": "2.68",
+      "line": 2,
+      "text": "Wo ist dein Sohn?",
+      "en": "Where's your son?",
+      "zh": "你儿子呢?",
+      "audio": "audio/bd684713eefa308f.mp3"
+    },
+    {
+      "id": "2.68-3",
+      "track": "2.68",
+      "line": 3,
+      "text": "Er ist schon hier.",
+      "en": "He's already here.",
+      "zh": "他已经到了",
+      "audio": "audio/c6163fc3cb07d420.mp3"
+    },
+    {
+      "id": "2.68-4",
+      "track": "2.68",
+      "line": 4,
+      "text": "Das Brot ist köstlich!",
+      "en": "The bread is delicious!",
+      "zh": "面包真好吃!",
+      "audio": "audio/a4bcc98e3b59f5ea.mp3"
     }
   ]
 }

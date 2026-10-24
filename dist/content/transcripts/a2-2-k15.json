@@ -70,81 +70,1345 @@
   ],
   "speakingQuests": [
     {
+      "id": "4.34-2",
       "track": "4.34",
+      "line": 2,
+      "text": "Ich habe an der Kasse die Gebühr bezahlt.",
+      "en": "I paid the cashier's fee.",
+      "zh": "我付了收银机的钱",
+      "audio": "audio/d48d92c0c428fef3.mp3"
+    },
+    {
+      "id": "4.34-3",
+      "track": "4.34",
+      "line": 3,
       "text": "Gut. Dann brauche ich hier nur noch Ihre Unterschrift.",
       "zh": "好的。现在只需要您在这里签字。",
       "en": "Good. Then I just need your signature here.",
       "audio": "audio/a68552eafafcfed2.mp3"
     },
     {
+      "id": "4.34-4",
+      "track": "4.34",
+      "line": 4,
+      "text": "Hier?",
+      "en": "Here?",
+      "zh": "这里?",
+      "audio": "audio/acd172cb83027ca8.mp3"
+    },
+    {
+      "id": "4.34-5",
+      "track": "4.34",
+      "line": 5,
+      "text": "Ja, schreiben Sie bitte hier! Danke. Und dann noch der Stempel. Das ist Ihre Anmeldebestätigung.",
+      "en": "Yes, write here. Thank you. And then the stamp. This is your registration confirmation.",
+      "zh": "是的,请在这里写. 谢谢还有印章这是你的登记表",
+      "audio": "audio/f865a55c4e338608.mp3"
+    },
+    {
+      "id": "4.34-6",
+      "track": "4.34",
+      "line": 6,
+      "text": "Vielen Dank!",
+      "en": "Thank you very much.",
+      "zh": "谢谢!",
+      "audio": "audio/b973f5ca3c1dd287.mp3"
+    },
+    {
+      "id": "4.34-7",
+      "track": "4.34",
+      "line": 7,
+      "text": "Dann auf Wiedersehen.",
+      "en": "Goodbye, then.",
+      "zh": "再见",
+      "audio": "audio/7fc6ed275d7675d5.mp3"
+    },
+    {
+      "id": "4.34-8",
+      "track": "4.34",
+      "line": 8,
+      "text": "Ich ziehe nicht so schnell wieder um. Tschüss!",
+      "en": "I'm not moving back so fast. Bye!",
+      "zh": "我不会这么快就搬回去的再见!",
+      "audio": "audio/9d2b19fe41adfb52.mp3"
+    },
+    {
+      "id": "4.35-0",
       "track": "4.35",
+      "line": 0,
       "text": "Bitte kommen Sie doch herein.",
-      "en": "Please come in.",
       "zh": "请进",
+      "en": "Please come in.",
       "audio": "audio/25e8c956924fa26e.mp3"
     },
     {
+      "id": "4.35-1",
+      "track": "4.35",
+      "line": 1,
+      "text": "Guten Morgen. Ich möchte mein Baby anmelden.",
+      "en": "Good morning. I want to register my baby.",
+      "zh": "早上好我想登记我的宝宝.",
+      "audio": "audio/052f36422194f82d.mp3"
+    },
+    {
+      "id": "4.35-2",
+      "track": "4.35",
+      "line": 2,
+      "text": "Guten Tag. Schmitke. Bitte setzen Sie sich doch. Wie ist denn der Name?",
+      "en": "Hello. Schmitke. Please sit down. What's the name?",
+      "zh": "你好舒米克请坐叫什么来着?",
+      "audio": "audio/b04bca7eaa57952f.mp3"
+    },
+    {
+      "id": "4.35-3",
+      "track": "4.35",
+      "line": 3,
+      "text": "Singh. Unsere Tochter ist vor vier Tagen geboren.",
+      "en": "Singh. Our daughter was born four days ago.",
+      "zh": "辛格我们的女儿四天前出生了",
+      "audio": "audio/c49a95d159483879.mp3"
+    },
+    {
+      "id": "4.35-4",
+      "track": "4.35",
+      "line": 4,
+      "text": "Dann gratuliere ich erst einmal ganz herzlich! Haben Sie Ihren Ausweis dabei? Und die Geburtsbescheinigung?",
+      "en": "Then I congratulate you very warmly! Do you have your ID? And the birth certificate?",
+      "zh": "那么,我祝贺你,首先. 你带身份证了吗? 出生证明呢?",
+      "audio": "audio/ef413febe2a4a193.mp3"
+    },
+    {
+      "id": "4.35-5",
+      "track": "4.35",
+      "line": 5,
+      "text": "Ja, natürlich. Hier bitte.",
+      "en": "Yes, of course. Here you go.",
+      "zh": "是的,当然. 给你 Here you go.",
+      "audio": "audio/93a11af3fa61bdf1.mp3"
+    },
+    {
+      "id": "4.35-6",
+      "track": "4.35",
+      "line": 6,
+      "text": "Ah ja. Und wie soll die Kleine heißen?",
+      "en": "Ah, yes. What's the name of the girl?",
+      "zh": "哦,是的. 那小女孩叫什么名字?",
+      "audio": "audio/66b947eb9ba2226b.mp3"
+    },
+    {
+      "id": "4.36-0",
       "track": "4.36",
+      "line": 0,
       "text": "Guten Morgen! Können Sie mir helfen?",
-      "en": "Good morning! Can you help me?",
       "zh": "早上好! 你能帮帮我吗?",
+      "en": "Good morning! Can you help me?",
       "audio": "audio/860b7b4a5f2d0959.mp3"
     },
     {
+      "id": "4.36-1",
+      "track": "4.36",
+      "line": 1,
+      "text": "Das kommt darauf an. Was kann ich für Sie tun?",
+      "en": "That depends. What can I do for you?",
+      "zh": "那要看情况了有什么事吗?",
+      "audio": "audio/9c868f216638d765.mp3"
+    },
+    {
+      "id": "4.36-2",
+      "track": "4.36",
+      "line": 2,
+      "text": "Ich möchte in einem Imbiss arbeiten. Aber der Chef sagt, ich muss erst eine Fortbildung machen.",
+      "en": "I want to work in a snack bar. But the boss says I have to do some training first.",
+      "zh": "我想在一家餐馆工作但是老板说我得先训练一下",
+      "audio": "audio/56fc814d60d46240.mp3"
+    },
+    {
+      "id": "4.36-3",
+      "track": "4.36",
+      "line": 3,
+      "text": "Da hat er recht. Ja, Sie müssen eine Hygieneschulung machen.",
+      "en": "He's right. Yeah, you need to do hygiene training.",
+      "zh": "他说得对是的,你需要做卫生训练",
+      "audio": "audio/c5135cfbd87403ef.mp3"
+    },
+    {
+      "id": "4.36-4",
+      "track": "4.36",
+      "line": 4,
+      "text": "Was ist das?",
+      "en": "What's that?",
+      "zh": "那是什么?",
+      "audio": "audio/d28f8478929fef07.mp3"
+    },
+    {
+      "id": "4.36-5",
+      "track": "4.36",
+      "line": 5,
+      "text": "Wenn Sie mit Lebensmitteln arbeiten, müssen Sie viel über Hygiene wissen. Und das erklären wir Ihnen.",
+      "en": "When you work with food, you need to know a lot about hygiene. And we'll explain that to you.",
+      "zh": "处理食品需要知道很多卫生问题我们一定会解释给你听的",
+      "audio": "audio/ac0e7b68a73e57c5.mp3"
+    },
+    {
+      "id": "4.36-6",
+      "track": "4.36",
+      "line": 6,
+      "text": "Dauert diese Schulung lange?",
+      "en": "Does this training last long?",
+      "zh": "这项训练要花很长时间吗?",
+      "audio": "audio/6f18417fdf75cfe9.mp3"
+    },
+    {
+      "id": "4.36-7",
+      "track": "4.36",
+      "line": 7,
+      "text": "Nein, etwa zwei Stunden.",
+      "en": "No, about two hours.",
+      "zh": "不,大概两小时",
+      "audio": "audio/a68cf94626be9fdf.mp3"
+    },
+    {
+      "id": "4.36-8",
+      "track": "4.36",
+      "line": 8,
+      "text": "Was kostet das?",
+      "en": "How much is that?",
+      "zh": "这个多少钱?",
+      "audio": "audio/ee126e1450853edb.mp3"
+    },
+    {
+      "id": "4.36-9",
+      "track": "4.36",
+      "line": 9,
+      "text": "Euro.",
+      "en": "Euro.",
+      "zh": "欧元.",
+      "audio": "audio/c83c25cfc4b030df.mp3"
+    },
+    {
+      "id": "4.36-10",
+      "track": "4.36",
+      "line": 10,
+      "text": "O.k. Wann findet die Schulung statt? Ich will nämlich in zwei Wochen im Imbiss anfangen.",
+      "en": "Okay. When will the training take place? Because I want to start at the snack in two weeks.",
+      "zh": "好的训练什么时候开始? 因为我两周后就要开始在餐厅工作了",
+      "audio": "audio/5b5e9938ef2d83e4.mp3"
+    },
+    {
+      "id": "4.36-11",
+      "track": "4.36",
+      "line": 11,
+      "text": "Der nächste Termin ist in zehn Tagen und zwar am …",
+      "en": "The next appointment will be in ten days, on ...",
+      "zh": "十天后,下一个会面就是...",
+      "audio": "audio/8875b7c9eaf318c4.mp3"
+    },
+    {
+      "id": "4.37-0",
       "track": "4.37",
+      "line": 0,
       "text": "Guten Abend, allgemeine Verkehrskontrolle.",
-      "en": "Good evening, general traffic control.",
       "zh": "晚上好交通总管",
+      "en": "Good evening, general traffic control.",
       "audio": "audio/3ebc1136e60c95bd.mp3"
     },
     {
+      "id": "4.37-1",
+      "track": "4.37",
+      "line": 1,
+      "text": "Guten Abend.",
+      "en": "Good evening.",
+      "zh": "晚上好.",
+      "audio": "audio/3424a45c048ccdec.mp3"
+    },
+    {
+      "id": "4.37-2",
+      "track": "4.37",
+      "line": 2,
+      "text": "Zeigen Sie mir bitte Ihre Papiere.",
+      "en": "Show me your papers, please.",
+      "zh": "请出示证件",
+      "audio": "audio/4a1fa9c2c47fce93.mp3"
+    },
+    {
+      "id": "4.37-3",
+      "track": "4.37",
+      "line": 3,
+      "text": "Entschuldigung, welche Papiere denn?",
+      "en": "Excuse me, what papers?",
+      "zh": "对不起,什么证件?",
+      "audio": "audio/548fbed9f01b1a63.mp3"
+    },
+    {
+      "id": "4.37-4",
+      "track": "4.37",
+      "line": 4,
+      "text": "Den Fahrzeugschein und Ihren Führerschein, bitte. Haben Sie etwas getrunken?",
+      "en": "The license and your license, please. Have you had a drink?",
+      "zh": "请出示车牌和驾照你喝了酒吗?",
+      "audio": "audio/0fe41e6dfb4e9a5c.mp3"
+    },
+    {
+      "id": "4.37-5",
+      "track": "4.37",
+      "line": 5,
+      "text": "Nein, gar nichts. Hier sind meine Papiere.",
+      "en": "No, nothing. Here are my papers.",
+      "zh": "不,没什么这是我的证件",
+      "audio": "audio/426a06303146e895.mp3"
+    },
+    {
+      "id": "4.37-6",
+      "track": "4.37",
+      "line": 6,
+      "text": "Danke. Also, Herr Silva Torres, an Ihrem Auto funktioniert rechts hinten das Licht nicht.",
+      "en": "Thank you. So, Mr. Silva Torres, your car doesn't work on the right back of the light.",
+      "zh": "谢谢席尔瓦·托勒斯先生你的车里的灯打不通",
+      "audio": "audio/7892c8b38005d920.mp3"
+    },
+    {
+      "id": "4.37-7",
+      "track": "4.37",
+      "line": 7,
+      "text": "Entschuldigung, welches Licht funktioniert nicht?",
+      "en": "Excuse me, which light isn't working?",
+      "zh": "抱歉,哪一道灯坏了?",
+      "audio": "audio/7ed94d851fb45688.mp3"
+    },
+    {
+      "id": "4.37-8",
+      "track": "4.37",
+      "line": 8,
+      "text": "Das rechte Bremslicht hinten funktioniert nicht.",
+      "en": "The right brake light at the rear does not work.",
+      "zh": "右后座的刹车灯坏了",
+      "audio": "audio/defac42d52f2f0fc.mp3"
+    },
+    {
+      "id": "4.37-9",
+      "track": "4.37",
+      "line": 9,
+      "text": "Wirklich? Das habe ich nicht gewusst. Dann muss ich in die Werkstatt.",
+      "en": "Really? I didn't know that. Then I have to go to the workshop.",
+      "zh": "真的? 我不知道然后我要去修车厂",
+      "audio": "audio/f14a79a272e594ea.mp3"
+    },
+    {
+      "id": "4.37-10",
+      "track": "4.37",
+      "line": 10,
+      "text": "Ja, bitte lassen Sie das in den nächsten Tagen reparieren.",
+      "en": "Yes, please have this fixed in the next few days.",
+      "zh": "是的,请在接下来的几天内修好它",
+      "audio": "audio/4d280d1d7e29ad2e.mp3"
+    },
+    {
+      "id": "4.37-11",
+      "track": "4.37",
+      "line": 11,
+      "text": "Natürlich, gleich morgen.",
+      "en": "Of course, tomorrow.",
+      "zh": "当然明天一早",
+      "audio": "audio/0a97866f5a434ab7.mp3"
+    },
+    {
+      "id": "4.37-12",
+      "track": "4.37",
+      "line": 12,
+      "text": "Wohnen Sie schon länger in Deutschland?",
+      "en": "Have you lived in Germany for a while?",
+      "zh": "你在德国住多久了?",
+      "audio": "audio/e9c1dcc951d2b325.mp3"
+    },
+    {
+      "id": "4.37-13",
+      "track": "4.37",
+      "line": 13,
+      "text": "Ja, seit fünf Monaten und ich bleibe auch hier.",
+      "en": "Yeah, for five months, and I'm staying here, too.",
+      "zh": "是的,我在这里住了五个月了",
+      "audio": "audio/af5526ad6f48e0fe.mp3"
+    },
+    {
+      "id": "4.37-14",
+      "track": "4.37",
+      "line": 14,
+      "text": "Dann müssen Sie den deutschen Führerschein machen.",
+      "en": "Then you have to take the German driver's license.",
+      "zh": "那你得考到德国驾照",
+      "audio": "audio/29fdc688aecf9d61.mp3"
+    },
+    {
+      "id": "4.37-15",
+      "track": "4.37",
+      "line": 15,
+      "text": "Warum denn?",
+      "en": "Why?",
+      "zh": "为什么?",
+      "audio": "audio/0e5e4a103979e13b.mp3"
+    },
+    {
+      "id": "4.37-16",
+      "track": "4.37",
+      "line": 16,
+      "text": "Sie dürfen in Deutschland nur ein halbes Jahr mit einem chilenischen Führerschein fahren, wenn Sie hier wohnen. Dann brauchen Sie einen deutschen Führerschein.",
+      "en": "You can only drive a Chilean driver's license in Germany for half a year if you live here. Then you need a German driver's license.",
+      "zh": "如果你住在这里,你只能在德国开半年的驾照那你需要德意志驾照",
+      "audio": "audio/19f99776fb8ce8c7.mp3"
+    },
+    {
+      "id": "4.37-17",
+      "track": "4.37",
+      "line": 17,
+      "text": "Oh, das habe ich nicht gewusst. Was kostet der Führerschein?",
+      "en": "Oh, I didn't know that. How much does the license cost?",
+      "zh": "哦,我不知道. 驾照多少钱?",
+      "audio": "audio/4a99d7e5b68c78d0.mp3"
+    },
+    {
+      "id": "4.37-18",
+      "track": "4.37",
+      "line": 18,
+      "text": "Das kann ich Ihnen leider nicht sagen. Fragen Sie doch einfach in einer Fahrschule nach, da bekommen Sie alle Informationen.",
+      "en": "I'm afraid I can't tell you. Why don't you just ask in a driving school, and you'll get all the information.",
+      "zh": "抱歉,我不能告诉你何不去驾驶学校查查看? 这样你就能得到所有资料",
+      "audio": "audio/227819ad1af064b0.mp3"
+    },
+    {
+      "id": "4.37-19",
+      "track": "4.37",
+      "line": 19,
+      "text": "Danke, das mache ich.",
+      "en": "Thank you, I will.",
+      "zh": "谢谢,我会的",
+      "audio": "audio/ad663284f55dc826.mp3"
+    },
+    {
+      "id": "4.37-20",
+      "track": "4.37",
+      "line": 20,
+      "text": "Dann können Sie jetzt weiterfahren. Auf Wiedersehen.",
+      "en": "Then you can go on now. Goodbye.",
+      "zh": "那现在你可以上路了再见",
+      "audio": "audio/dde067a521febd06.mp3"
+    },
+    {
+      "id": "4.37-21",
+      "track": "4.37",
+      "line": 21,
+      "text": "Auf Wiedersehen.",
+      "en": "Goodbye.",
+      "zh": "再见",
+      "audio": "audio/bea2e9a5dcf0b88a.mp3"
+    },
+    {
+      "id": "4.38-0",
       "track": "4.38",
+      "line": 0,
       "text": "Guten Tag, mein Name ist Tomás Silva Torres.",
-      "en": "Hello, my name is Tomás Silva Torres.",
       "zh": "下午好,我是汤玛斯·席尔瓦·托勒斯",
+      "en": "Hello, my name is Tomás Silva Torres.",
       "audio": "audio/00ac0a0318cc7f81.mp3"
     },
     {
+      "id": "4.38-1",
+      "track": "4.38",
+      "line": 1,
+      "text": "Guten Tag, Herr Silva Torres, und herzlich willkommen in der Fahrschule Eick. Was kann ich für Sie tun?",
+      "en": "Hello, Mr. Silva Torres, and welcome to the Eick driving school. What can I do for you?",
+      "zh": "你好,席尔瓦托勒斯先生,欢迎来到艾克驾驶学校有什么事吗?",
+      "audio": "audio/62205f2d8daee7a5.mp3"
+    },
+    {
+      "id": "4.38-2",
+      "track": "4.38",
+      "line": 2,
+      "text": "Also, ich habe einen ausländischen Führerschein. Aber jetzt wohne ich länger in Deutschland …",
+      "en": "Well, I have a foreign license. But now I live longer in Germany ...",
+      "zh": "我有外国驾照但现在我住在德国久一点",
+      "audio": "audio/c90b10cb602ff207.mp3"
+    },
+    {
+      "id": "4.38-3",
+      "track": "4.38",
+      "line": 3,
+      "text": "Wo haben Sie Ihren Führerschein gemacht?",
+      "en": "Where did you get your license?",
+      "zh": "你在哪里考驾照的?",
+      "audio": "audio/c9d0ed2f6257f8a1.mp3"
+    },
+    {
+      "id": "4.38-4",
+      "track": "4.38",
+      "line": 4,
+      "text": "In Chile.",
+      "en": "In Chile.",
+      "zh": "在智利",
+      "audio": "audio/416d73c1190067b1.mp3"
+    },
+    {
+      "id": "4.38-5",
+      "track": "4.38",
+      "line": 5,
+      "text": "Das heißt: Sie müssen Ihren Führerschein umschreiben lassen und eine theoretische und praktische Prüfung machen.",
+      "en": "This means that you must have your driver's license rewritten and take a theoretical and practical exam.",
+      "zh": "也就是说,你必须改写驾照进行理论和实用测试",
+      "audio": "audio/069e50eb69efa03b.mp3"
+    },
+    {
+      "id": "4.38-6",
+      "track": "4.38",
+      "line": 6,
+      "text": "Ist das wirklich nötig?",
+      "en": "Is that really necessary?",
+      "zh": "有必要这样吗?",
+      "audio": "audio/99e81e401f09fad0.mp3"
+    },
+    {
+      "id": "4.38-7",
+      "track": "4.38",
+      "line": 7,
+      "text": "Ja, das ist leider so. Ich gebe Ihnen erst einmal ein paar allgemeine Informationen.",
+      "en": "Yes, I'm afraid so. I'll give you some general information first.",
+      "zh": "是的,恐怕是的. 我给你们一些一般信息",
+      "audio": "audio/5576a82ae7aac73e.mp3"
+    },
+    {
+      "id": "4.38-8",
+      "track": "4.38",
+      "line": 8,
+      "text": "Gern.",
+      "en": "Sure.",
+      "zh": "乐意之至",
+      "audio": "audio/c380c4c7501e5ac9.mp3"
+    },
+    {
+      "id": "4.38-9",
+      "track": "4.38",
+      "line": 9,
+      "text": "Also: Eine Fahrstunde dauert 45 Minuten. Es gibt auch noch Sonderfahrten, wie zum Beispiel Nachtfahrten, Autobahnfahrten und Überlandfahrten.",
+      "en": "So one hour's drive takes 45 minutes. There are also special trips, such as night trips, motorway trips and cross-country trips.",
+      "zh": "所以说开车要45分钟还有一些特别的旅行,例如夜间旅行,公路旅行和渡假",
+      "audio": "audio/bc1a025f397288e4.mp3"
+    },
+    {
+      "id": "4.38-10",
+      "track": "4.38",
+      "line": 10,
+      "text": "Aha. Wie teuer sind die Fahrstunden?",
+      "en": "Aha. How much is driving hours?",
+      "zh": "啊哈. 车程多少钱?",
+      "audio": "audio/f820dda1399ffdfa.mp3"
+    },
+    {
+      "id": "4.38-11",
+      "track": "4.38",
+      "line": 11,
+      "text": "Für eine normale Fahrstunde zahlen Sie",
+      "en": "For a normal driving lesson you pay",
+      "zh": "正常的驾驶时间,你付钱请客",
+      "audio": "audio/cd6d83adc466bc64.mp3"
+    },
+    {
+      "id": "4.38-12",
+      "track": "4.38",
+      "line": 12,
+      "text": "Euro, die zwölf Sonderfahrten kosten",
+      "en": "Euro costing 12 special journeys",
+      "zh": "花费12次特别旅行的欧元",
+      "audio": "audio/999f9b2baeb7f686.mp3"
+    },
+    {
+      "id": "4.38-13",
+      "track": "4.38",
+      "line": 13,
+      "text": "Euro pro Fahrt.",
+      "en": "Euro per trip.",
+      "zh": "欧元每车.",
+      "audio": "audio/9327b39119ecf820.mp3"
+    },
+    {
+      "id": "4.38-14",
+      "track": "4.38",
+      "line": 14,
+      "text": "Uff. Wie viele Fahrstunden muss ich denn machen?",
+      "en": "Uff. How many hours do I have to do?",
+      "zh": "啊! 需要开多久车?",
+      "audio": "audio/acc0c2d13d6dd6c4.mp3"
+    },
+    {
+      "id": "4.38-15",
+      "track": "4.38",
+      "line": 15,
+      "text": "Das besprechen Sie am besten mit Ihrem Fahrlehrer. Es gibt da keine Vorschrift.",
+      "en": "You'd better discuss this with your instructor. There's no rule.",
+      "zh": "你最好跟你的驾驶老师谈谈根本没有规定",
+      "audio": "audio/528408f489365a9b.mp3"
+    },
+    {
+      "id": "4.38-16",
+      "track": "4.38",
+      "line": 16,
+      "text": "Vielleicht brauche ich ja nicht so viele Stunden.",
+      "en": "Maybe I don't need so many hours.",
+      "zh": "也许我不用花那么多时间",
+      "audio": "audio/f993fd255ef411aa.mp3"
+    },
+    {
+      "id": "4.38-17",
+      "track": "4.38",
+      "line": 17,
+      "text": "Ja, das kann sein. Sie müssen auf alle Fälle noch eine theoretische Prüfung machen.",
+      "en": "Yeah, that can be. You'll definitely have to do a theoretical exam.",
+      "zh": "是的,有可能. 理论上来说,你还是得做一个理论测试",
+      "audio": "audio/e539fdecc093550c.mp3"
+    },
+    {
+      "id": "4.38-18",
+      "track": "4.38",
+      "line": 18,
+      "text": "Wie kann ich mich da vorbereiten?",
+      "en": "How can I prepare?",
+      "zh": "我该怎么准备呢?",
+      "audio": "audio/7b093664fe8ada20.mp3"
+    },
+    {
+      "id": "4.38-19",
+      "track": "4.38",
+      "line": 19,
+      "text": "Also, wir bieten einen Theorie-Kurs an und Sie können zu Hause Aufgaben machen, zum Beispiel im Internet oder mit Büchern.",
+      "en": "So, we offer a theory course and you can do tasks at home, for example on the Internet or with books.",
+      "zh": "我们提供一个理论课程你可以在家做作业比如在网上或书本上",
+      "audio": "audio/a6589cb2910c27b9.mp3"
+    },
+    {
+      "id": "4.38-20",
+      "track": "4.38",
+      "line": 20,
+      "text": "Wann kann ich die Prüfung machen?",
+      "en": "When can I take the exam?",
+      "zh": "我什么时候能参加考试?",
+      "audio": "audio/f0b877aea9b72359.mp3"
+    },
+    {
+      "id": "4.38-21",
+      "track": "4.38",
+      "line": 21,
+      "text": "Wir haben alle zwei Wochen Prüfungstermine. Sie können beide Prüfungen an einem Tag machen oder an zwei verschiedenen Terminen.",
+      "en": "We have exam dates every two weeks. You can take both exams in one day or on two different dates.",
+      "zh": "我们每两周有期末考试一天内考试,或两次不同的约会",
+      "audio": "audio/9b942ff87fbd3a1f.mp3"
+    },
+    {
+      "id": "4.38-22",
+      "track": "4.38",
+      "line": 22,
+      "text": "Wie schnell bekomme ich nach der Prüfung dann den Führerschein?",
+      "en": "How quickly do I get my driver's license after the exam?",
+      "zh": "考试结束后,我多久才能拿到驾照?",
+      "audio": "audio/8c1b851ffb3af9c4.mp3"
+    },
+    {
+      "id": "4.38-23",
+      "track": "4.38",
+      "line": 23,
+      "text": "Wenn Sie bestehen, bekommen Sie gleich eine Bestätigung. Dann können Sie sofort fahren.",
+      "en": "If you pass, you will receive a confirmation. Then you can drive right away.",
+      "zh": "如果你通过了,我马上给你确认. 立即开走",
+      "audio": "audio/2ac1561a7e192c2b.mp3"
+    },
+    {
+      "id": "4.38-24",
+      "track": "4.38",
+      "line": 24,
+      "text": "Das klingt gut. Dann würde ich das gern bei Ihnen machen.",
+      "en": "That sounds good. Then I'd like to do that with you.",
+      "zh": "听起来不错. 那我想在你那里做",
+      "audio": "audio/da1ece55f67e32ec.mp3"
+    },
+    {
+      "id": "4.38-25",
+      "track": "4.38",
+      "line": 25,
+      "text": "Natürlich, gern, Herr Silva Torres. Dann …",
+      "en": "Of course, Mr. Silva Torres. Then...",
+      "zh": "当然,席尔瓦托勒斯先生那...",
+      "audio": "audio/eb64320b15a7cd0f.mp3"
+    },
+    {
+      "id": "4.39-0",
       "track": "4.39",
+      "line": 0,
       "text": "Tomás, schau mal, was ich gefunden habe.",
-      "en": "Tomás, look what I found.",
       "zh": "汤玛斯,看我找到了什么",
+      "en": "Tomás, look what I found.",
       "audio": "audio/bf5481836f349aa4.mp3"
     },
     {
+      "id": "4.39-1",
+      "track": "4.39",
+      "line": 1,
+      "text": "Was denn?",
+      "en": "What?",
+      "zh": "什么?",
+      "audio": "audio/c215c4148a571216.mp3"
+    },
+    {
+      "id": "4.39-2",
+      "track": "4.39",
+      "line": 2,
+      "text": "Hier, schau! Eine total schöne Kette. So eine hat Mama auch.",
+      "en": "Here, look! It's a beautiful necklace. Mom has one of those.",
+      "zh": "看这里! 这条项链真漂亮妈妈也有一个",
+      "audio": "audio/be7537863070beaa.mp3"
+    },
+    {
+      "id": "4.39-3",
+      "track": "4.39",
+      "line": 3,
+      "text": "Ja, das ist eine schöne Kette! Wo hast du die gefunden?",
+      "en": "Yeah, that's a nice necklace! Where did you find them?",
+      "zh": "项链真漂亮! 你在哪里找到的?",
+      "audio": "audio/2d55974b3cb3216d.mp3"
+    },
+    {
+      "id": "4.39-4",
+      "track": "4.39",
+      "line": 4,
+      "text": "Vor dem Supermarkt, bei den Einkaufswagen.",
+      "en": "In front of the supermarket, by the shopping cart.",
+      "zh": "在超市外面,在购物车里",
+      "audio": "audio/1da5f980d205c902.mp3"
+    },
+    {
+      "id": "4.39-5",
+      "track": "4.39",
+      "line": 5,
+      "text": "Sie ist sicher teuer, schau, sie ist aus Gold … Aber das Schloss ist ein bisschen kaputt.",
+      "en": "She must be expensive, look, she's made of gold... But the lock's a little broken.",
+      "zh": "一定很贵,看,是黄金做的... 但锁有点坏",
+      "audio": "audio/0a57ddd9f13bfc32.mp3"
+    },
+    {
+      "id": "4.39-6",
+      "track": "4.39",
+      "line": 6,
+      "text": "Ich bringe sie ins Fundbüro.",
+      "en": "I'll take her to the find office.",
+      "zh": "我带她去失物招领处",
+      "audio": "audio/74b1f7b9294fe86c.mp3"
+    },
+    {
+      "id": "4.39-7",
+      "track": "4.39",
+      "line": 7,
+      "text": "Ja, mach das. Das ist eine so schöne Kette. Jemand vermisst sie bestimmt. Und fragt vielleicht im Fundbüro nach und freut sich dann, wenn …",
+      "en": "Yeah, do it. It's such a beautiful necklace. Somebody's gonna miss her. And maybe ask in the find office and then be happy when ...",
+      "zh": "是的,是的,是的. 这条项链真漂亮肯定有人想念她也许去失物招领处看看然后高兴地看到...",
+      "audio": "audio/00c7626c56f61b4e.mp3"
+    },
+    {
+      "id": "4.40-0",
       "track": "4.40",
+      "line": 0,
       "text": "Guten Tag. Bin ich hier richtig im Fundbüro?",
-      "en": "Hello. Am I right here at the find office?",
       "zh": "午安我是真的在失物招领处吗?",
+      "en": "Hello. Am I right here at the find office?",
       "audio": "audio/2356743bd277e84b.mp3"
     },
     {
+      "id": "4.40-1",
+      "track": "4.40",
+      "line": 1,
+      "text": "Ja, kommen Sie herein. Setzen Sie sich bitte. Mein Name ist Schneider. Haben Sie etwas verloren?",
+      "en": "Yeah, come in. Sit down, please. My name is Schneider. Have you lost something?",
+      "zh": "是的,请进请坐我叫施耐德你掉了什么东西吗?",
+      "audio": "audio/646ae14c5f88da3c.mp3"
+    },
+    {
+      "id": "4.40-2",
+      "track": "4.40",
+      "line": 2,
+      "text": "Nein, ich habe eine Kette gefunden. Sie sieht teuer aus. Hier, schauen Sie mal.",
+      "en": "No, I found a necklace. She looks expensive. Here, look.",
+      "zh": "不,我找到一条项链看起来很贵看这里",
+      "audio": "audio/1edd8104a6a95611.mp3"
+    },
+    {
+      "id": "4.40-3",
+      "track": "4.40",
+      "line": 3,
+      "text": "Ja, nicht ganz billig. Na, dann nehmen wir die Kette mal auf. Ich brauche erst einmal Ihren Namen.",
+      "en": "Yeah, not quite cheap. Well, let's record the chain. I need your name first.",
+      "zh": "是的,不便宜让我们把链子记录下来. 首先,我需要你的名字.",
+      "audio": "audio/457023bd90ef62ae.mp3"
+    },
+    {
+      "id": "4.40-4",
+      "track": "4.40",
+      "line": 4,
+      "text": "Josefa Flores Soto. Josefa mit f.",
+      "en": "Josefa Flores Soto. ==References==",
+      "zh": "约瑟芬·弗洛雷斯·索托约瑟芬加F",
+      "audio": "audio/7c67b219eb55b8c5.mp3"
+    },
+    {
+      "id": "4.40-5",
+      "track": "4.40",
+      "line": 5,
+      "text": "Josefa Flores Soto. Und Ihre Anschrift?",
+      "en": "Josefa Flores Soto. And your address?",
+      "zh": "约瑟芬·弗洛雷斯·索托你的地址呢?",
+      "audio": "audio/0d68b60d1ccd9f07.mp3"
+    },
+    {
+      "id": "4.40-6",
+      "track": "4.40",
+      "line": 6,
+      "text": "Meine Adresse? Brunnenstraße 8.",
+      "en": "My address? Brunnenstrasse 8.",
+      "zh": "我的地址? 国道8号",
+      "audio": "audio/65b54fb46a0b2943.mp3"
+    },
+    {
+      "id": "4.40-7",
+      "track": "4.40",
+      "line": 7,
+      "text": "Können Sie mir sagen, wann und wo Sie die Kette gefunden haben?",
+      "en": "Can you tell me when and where you found the necklace?",
+      "zh": "你何时和在哪里找到项链的?",
+      "audio": "audio/1e8cbb23518daad3.mp3"
+    },
+    {
+      "id": "4.40-8",
+      "track": "4.40",
+      "line": 8,
+      "text": "Heute Morgen um 9 Uhr oder so. Sie lag auf dem Boden bei den Einkaufswagen im Supermarkt.",
+      "en": "This morning at 9:00 or so. She was lying on the floor by the shopping carts in the supermarket.",
+      "zh": "今天早上九点左右她躺在超市的购物车里",
+      "audio": "audio/95d22b8ba4eda252.mp3"
+    },
+    {
+      "id": "4.40-9",
+      "track": "4.40",
+      "line": 9,
+      "text": "Welcher Supermarkt war das?",
+      "en": "What supermarket was that?",
+      "zh": "是哪家超市干的?",
+      "audio": "audio/c672e99ff750154b.mp3"
+    },
+    {
+      "id": "4.40-10",
+      "track": "4.40",
+      "line": 10,
+      "text": "Der am Bahnhof.",
+      "en": "The one at the station.",
+      "zh": "火车站那个",
+      "audio": "audio/8f79db19202c7c91.mp3"
+    },
+    {
+      "id": "4.40-11",
+      "track": "4.40",
+      "line": 11,
+      "text": "O.k., ich nehme das mal auf.",
+      "en": "Okay, I'll take this.",
+      "zh": "好,我录下来",
+      "audio": "audio/9ce78b8c2a63166c.mp3"
+    },
+    {
+      "id": "4.40-12",
+      "track": "4.40",
+      "line": 12,
+      "text": "Was passiert jetzt?",
+      "en": "What happens now?",
+      "zh": "现在怎么办?",
+      "audio": "audio/267a953372859c79.mp3"
+    },
+    {
+      "id": "4.40-13",
+      "track": "4.40",
+      "line": 13,
+      "text": "Wir bewahren die Kette auf. Wir fragen auch bei der Polizei, ob sie vielleicht gestohlen ist.",
+      "en": "We're keeping the chain. We also ask the police if she might have been stolen.",
+      "zh": "我们把铁链保存起来我们还在问警察是不是偷来的",
+      "audio": "audio/1554112863078b96.mp3"
+    },
+    {
+      "id": "4.40-14",
+      "track": "4.40",
+      "line": 14,
+      "text": "Aha.",
+      "en": "Aha.",
+      "zh": "啊哈.",
+      "audio": "audio/f9466022aea6957e.mp3"
+    },
+    {
+      "id": "4.40-15",
+      "track": "4.40",
+      "line": 15,
+      "text": "Wenn sich die Besitzerin von der Kette meldet, bekommen Sie einen Finderlohn.",
+      "en": "If the owner of the chain reports, you'll get a finder's wage.",
+      "zh": "如果店主从链子上打电话,你会得到报酬.",
+      "audio": "audio/d32ffb75373c5bc2.mp3"
+    },
+    {
+      "id": "4.40-16",
+      "track": "4.40",
+      "line": 16,
+      "text": "Entschuldigung, das habe ich nicht verstanden.",
+      "en": "Sorry, I didn't understand.",
+      "zh": "抱歉,我不明白",
+      "audio": "audio/6c36f90801e53960.mp3"
+    },
+    {
+      "id": "4.40-17",
+      "track": "4.40",
+      "line": 17,
+      "text": "Sie haben die Kette gefunden und hier abgegeben. Dafür bekommen Sie etwas Geld.",
+      "en": "They found the chain and left it here. You'll get some money for that.",
+      "zh": "他们找到项链,放在这里了你会得到一些钱.",
+      "audio": "audio/7100b66a34795578.mp3"
+    },
+    {
+      "id": "4.40-18",
+      "track": "4.40",
+      "line": 18,
+      "text": "Aber wenn niemand die Kette will?",
+      "en": "But if no one wants the necklace?",
+      "zh": "但如果没人想要项链呢?",
+      "audio": "audio/68a4b4ade73d472b.mp3"
+    },
+    {
+      "id": "4.40-19",
+      "track": "4.40",
+      "line": 19,
+      "text": "Wenn in den nächsten sechs Monaten niemand die Kette abholt, dürfen Sie die Kette behalten.",
+      "en": "If no one picks up the necklace in the next six months, you may keep the necklace.",
+      "zh": "如果六个月内没人来取链子,你就可以留着链子",
+      "audio": "audio/5c023ceaa86b1941.mp3"
+    },
+    {
+      "id": "4.40-20",
+      "track": "4.40",
+      "line": 20,
+      "text": "Sie sagen mir dann Bescheid?",
+      "en": "You'll let me know then?",
+      "zh": "- 你会告诉我吗?",
+      "audio": "audio/9a03c2216da48743.mp3"
+    },
+    {
+      "id": "4.40-21",
+      "track": "4.40",
+      "line": 21,
+      "text": "Natürlich. Bitte rufen Sie uns nicht an. Wir melden uns. Sie erhalten von uns eine Kopie von der Fundanzeige. Haben Sie noch eine Frage?",
+      "en": "Of course. Please don't call us. We'll be in touch. You will receive a copy of the find notice from us. Do you have another question?",
+      "zh": "当然 Of course. 请不要打电话给我们. 我们会联系你的我们收到一份遗失物报告的复印件你还有什么要问的吗?",
+      "audio": "audio/dbb5b80fc67b5352.mp3"
+    },
+    {
+      "id": "4.40-22",
+      "track": "4.40",
+      "line": 22,
+      "text": "Nein, vielen Dank.",
+      "en": "No, thank you.",
+      "zh": "不用了,谢谢",
+      "audio": "audio/86581e9b178e2f7e.mp3"
+    },
+    {
+      "id": "4.41-0",
       "track": "4.41",
+      "line": 0,
       "text": "Guten Tag, Fundbüro, Schneider. Was kann ich für Sie tun?",
-      "en": "Good afternoon, find office, tailor. What can I do for you?",
       "zh": "你好失物招领处施耐德有什么事吗?",
+      "en": "Good afternoon, find office, tailor. What can I do for you?",
       "audio": "audio/09a3289c400a56c2.mp3"
     },
     {
+      "id": "4.41-1",
+      "track": "4.41",
+      "line": 1,
+      "text": "Guten Morgen, Lohmann. Ich habe meine Goldkette verloren. Vielleicht hat sie jemand abgegeben?",
+      "en": "Good morning, Lohmann. I lost my gold chain. Maybe someone gave it up?",
+      "zh": "早安,洛曼我的金链子不见了也许有人把信给别人了?",
+      "audio": "audio/2e382545dde9ca31.mp3"
+    },
+    {
+      "id": "4.41-2",
+      "track": "4.41",
+      "line": 2,
+      "text": "Können Sie Ihre Kette genauer beschreiben?",
+      "en": "Can you describe your chain more precisely?",
+      "zh": "你能描述一下你的项链吗?",
+      "audio": "audio/4c9e91549868e30f.mp3"
+    },
+    {
+      "id": "4.41-3",
+      "track": "4.41",
+      "line": 3,
+      "text": "Ja, es ist eine alte Goldkette. An einer Stelle ist sie ein bisschen kaputt. Ich finde sie nirgends!",
+      "en": "Yeah, it's an old gold chain. At one point, it's a little broken. I can't find her anywhere!",
+      "zh": "对,是一条旧金链子有一处坏了我哪里都找不到她!",
+      "audio": "audio/59a4f41dce8005c2.mp3"
+    },
+    {
+      "id": "4.41-4",
+      "track": "4.41",
+      "line": 4,
+      "text": "Heute Morgen hat jemand eine Kette abgegeben. Wo haben Sie denn die Kette verloren?",
+      "en": "Someone left a necklace this morning. Where did you lose the necklace?",
+      "zh": "今天早上有人留下了一条项链你哪里弄丢了项链?",
+      "audio": "audio/d0790f416127f7b5.mp3"
+    },
+    {
+      "id": "4.41-5",
+      "track": "4.41",
+      "line": 5,
+      "text": "Ich weiß nicht. Ich war im Supermarkt und zu Hause war sie nicht mehr da.",
+      "en": "I don't know. I was at the supermarket and at home she wasn't there anymore.",
+      "zh": "我不知道我去了超市,她不在家",
+      "audio": "audio/c96aad9d80c738c3.mp3"
+    },
+    {
+      "id": "4.41-6",
+      "track": "4.41",
+      "line": 6,
+      "text": "Gut. Kommen Sie am besten hier im Fundbüro vorbei.",
+      "en": "Good. I'd like you to come over here at the find office.",
+      "zh": "很好你最好到失物招领处来一趟",
+      "audio": "audio/59f1dfd1d5db7ba4.mp3"
+    },
+    {
+      "id": "4.42-0",
       "track": "4.42",
+      "line": 0,
       "text": "Was bedeutet das?",
-      "en": "What does that mean?",
       "zh": "那是什么意思?",
+      "en": "What does that mean?",
       "audio": "audio/bb44a7dc19d88e23.mp3"
     },
     {
+      "id": "4.42-1",
+      "track": "4.42",
+      "line": 1,
+      "text": "Kann ich einen Termin haben?",
+      "en": "Can I have an appointment?",
+      "zh": "我能预约吗?",
+      "audio": "audio/b5856c7c099d7049.mp3"
+    },
+    {
+      "id": "4.42-2",
+      "track": "4.42",
+      "line": 2,
+      "text": "Wo ist das genau?",
+      "en": "Where is that, exactly?",
+      "zh": "具体在哪?",
+      "audio": "audio/09950e691cc8c910.mp3"
+    },
+    {
+      "id": "4.42-3",
+      "track": "4.42",
+      "line": 3,
+      "text": "Um wie viel Uhr muss ich da sein?",
+      "en": "What time do I have to be there?",
+      "zh": "我几点得到?",
+      "audio": "audio/ddd5f83f14e82085.mp3"
+    },
+    {
+      "id": "4.42-4",
+      "track": "4.42",
+      "line": 4,
+      "text": "Wie lange dauert es noch?",
+      "en": "How long will it take?",
+      "zh": "还要多久?",
+      "audio": "audio/5176bf8287d31bdf.mp3"
+    },
+    {
+      "id": "4.42-5",
+      "track": "4.42",
+      "line": 5,
+      "text": "Können Sie mir bitte helfen?",
+      "en": "Can you help me, please?",
+      "zh": "你能帮帮我吗?",
+      "audio": "audio/bd024939e5aa4405.mp3"
+    },
+    {
+      "id": "4.42-6",
+      "track": "4.42",
+      "line": 6,
+      "text": "Können Sie mir das erklären?",
+      "en": "Can you explain that to me?",
+      "zh": "你能解释一下吗?",
+      "audio": "audio/f43eca9839a4dfd8.mp3"
+    },
+    {
+      "id": "4.42-7",
+      "track": "4.42",
+      "line": 7,
+      "text": "Können Sie das bitte wiederholen?",
+      "en": "Can you repeat that, please?",
+      "zh": "你能再说一遍吗?",
+      "audio": "audio/7a797eabce120575.mp3"
+    },
+    {
+      "id": "4.42-9",
+      "track": "4.42",
+      "line": 9,
+      "text": "Möchten Sie das Schreiben sehen?",
+      "en": "Would you like to see the writing?",
+      "zh": "你想看那封信吗?",
+      "audio": "audio/456709d5703f6150.mp3"
+    },
+    {
+      "id": "4.43-1",
       "track": "4.43",
+      "line": 1,
       "text": "Tomás, hast du schon mit Dalius gesprochen? Also, ich finde 50 Euro ziemlich viel für ein Bußgeld.",
-      "en": "Tomás, have you spoken to Dalius yet? Well, I find 50 euros pretty much for a fine.",
       "zh": "托马斯,你和达利乌斯谈过了吗? 罚款的话,我发现50欧元.",
+      "en": "Tomás, have you spoken to Dalius yet? Well, I find 50 euros pretty much for a fine.",
       "audio": "audio/a59361ef96704eea.mp3"
     },
     {
+      "id": "4.43-2",
+      "track": "4.43",
+      "line": 2,
+      "text": "Ich habe ihm nur kurz geschrieben, dass ich einen Bußgeldbescheid bekommen habe. Es sind nur 48,50. Aber auch das ist genug.",
+      "en": "I just told him I got a fine. It's only 48.50. But that's enough, too.",
+      "zh": "我只给他发短信说我被罚款了只有48.50美元但这也足够了",
+      "audio": "audio/31f1868df788d270.mp3"
+    },
+    {
+      "id": "4.43-3",
+      "track": "4.43",
+      "line": 3,
+      "text": "Und was hat er gesagt?",
+      "en": "And what did he say?",
+      "zh": "他怎么说?",
+      "audio": "audio/6d1640a2cc08185c.mp3"
+    },
+    {
+      "id": "4.43-4",
+      "track": "4.43",
+      "line": 4,
+      "text": "Er sagt, da kann man nichts machen. Ich bin ja selbst gefahren und die haben ein Blitzer- Foto von mir.",
+      "en": "He says there's nothing you can do. I drove myself and they got a camera photo of me.",
+      "zh": "他说这没什么可做的我自己开车的,他们有我的照片",
+      "audio": "audio/3c1d6b74a4fc7583.mp3"
+    },
+    {
+      "id": "4.43-5",
+      "track": "4.43",
+      "line": 5,
+      "text": "Bist du sehr schnell gefahren?",
+      "en": "Did you drive very fast?",
+      "zh": "你开得很快吗?",
+      "audio": "audio/a0f64f7f3bcb5686.mp3"
+    },
+    {
+      "id": "4.43-6",
+      "track": "4.43",
+      "line": 6,
+      "text": "Überhaupt nicht schnell! Nur 8 km/h schneller als erlaubt.",
+      "en": "Not fast at all! Only 8 km/h faster than allowed.",
+      "zh": "一点都不快! 时速只有8公里",
+      "audio": "audio/06a04a5efb1e412f.mp3"
+    },
+    {
+      "id": "4.43-7",
+      "track": "4.43",
+      "line": 7,
+      "text": "In der Stadt darf man nur 50 fahren, oder?",
+      "en": "You can only drive 50 in town, can't you?",
+      "zh": "城里只有50辆,对吧?",
+      "audio": "audio/c68091bc2f7c234d.mp3"
+    },
+    {
+      "id": "4.43-8",
+      "track": "4.43",
+      "line": 8,
+      "text": "Aber das war gar nicht in der Stadt! Aber da war eine Kreuzung und man durfte nur 70 fahren.",
+      "en": "But that wasn't in town! But there was a junction and you were only allowed to drive 70.",
+      "zh": "但那不是在城里! 但有一个十字路口只有70号路可开",
+      "audio": "audio/20a5fd589b8087b3.mp3"
+    },
+    {
+      "id": "4.43-9",
+      "track": "4.43",
+      "line": 9,
+      "text": "Und hast du den Blitzer gesehen?",
+      "en": "And did you see the speed camera?",
+      "zh": "你看到闪电侠了吗?",
+      "audio": "audio/5f8f40282c9bb6f5.mp3"
+    },
+    {
+      "id": "4.43-10",
+      "track": "4.43",
+      "line": 10,
+      "text": "Nein, es war dunkel.",
+      "en": "No, it was dark.",
+      "zh": "不,当时很黑",
+      "audio": "audio/17e7bfa7adc557a0.mp3"
+    },
+    {
+      "id": "4.43-11",
+      "track": "4.43",
+      "line": 11,
+      "text": "Willst du Einspruch einlegen?",
+      "en": "Do you want to object?",
+      "zh": "你想反对吗?",
+      "audio": "audio/87693d94c1bc1cf6.mp3"
+    },
+    {
+      "id": "4.43-12",
+      "track": "4.43",
+      "line": 12,
+      "text": "Nein, Dalius sagt, das bringt nichts. Ich soll einfach zahlen. Sag mal, Schatz, willst du nicht auch den Führerschein machen? Es ist doch besser, …",
+      "en": "No, Dalius says it's no use. I'm supposed to just pay. Tell me, honey, don't you want to get your license? It's better to...",
+      "zh": "不,达利乌斯说没有用 -我只要付钱就行了亲爱的,你要不要也考一下驾照? 最好不要...",
+      "audio": "audio/d61b70712ae2612d.mp3"
+    },
+    {
+      "id": "4.44-1",
       "track": "4.44",
+      "line": 1,
       "text": "Ja. Was kann ich für Sie tun? Haben Sie etwas gefunden oder verloren?",
-      "en": "Yeah. What can I do for you? Did you find or lose anything?",
       "zh": "是的有什么事吗? 你找到什么了吗? 丢了什么?",
+      "en": "Yeah. What can I do for you? Did you find or lose anything?",
       "audio": "audio/5eedeb9397156c80.mp3"
+    },
+    {
+      "id": "4.44-2",
+      "track": "4.44",
+      "line": 2,
+      "text": "Ich habe meinen Autoschlüssel verloren. Zum Glück habe ich einen zweiten und konnte hierherfahren.",
+      "en": "I lost my car keys. Luckily, I got a second one and could drive here.",
+      "zh": "我的车钥匙丢了幸好我有了第二辆,而且可以开车过来",
+      "audio": "audio/649604e0a35ce6e7.mp3"
+    },
+    {
+      "id": "4.44-3",
+      "track": "4.44",
+      "line": 3,
+      "text": "Erst einmal: Seit wann vermissen Sie den Autoschlüssel?",
+      "en": "First of all, since when do you miss the car keys?",
+      "zh": "首先,你什么时候丢了车钥匙的?",
+      "audio": "audio/e857fe14c6e14312.mp3"
+    },
+    {
+      "id": "4.44-4",
+      "track": "4.44",
+      "line": 4,
+      "text": "Seit gestern Nacht.",
+      "en": "Since last night.",
+      "zh": "从昨晚开始",
+      "audio": "audio/b385a4d092800ed6.mp3"
+    },
+    {
+      "id": "4.44-5",
+      "track": "4.44",
+      "line": 5,
+      "text": "Und wo haben Sie Ihren Autoschlüssel verloren?",
+      "en": "And where did you lose your car keys?",
+      "zh": "你的车钥匙在哪?",
+      "audio": "audio/3619ad529e1cedbb.mp3"
+    },
+    {
+      "id": "4.44-6",
+      "track": "4.44",
+      "line": 6,
+      "text": "Ich habe keine Ahnung. Vielleicht am Hähnchengrill in der Gustavstraße. Da habe ich schon gefragt, aber niemand hat ihn gefunden.",
+      "en": "I have no idea. Maybe at the chicken grill in Gustavstraße. I've already asked, but no one found him.",
+      "zh": "我不知道也许在古斯塔夫街的烤鸡店我问过了,但没人找到他",
+      "audio": "audio/aee5b668410924f7.mp3"
+    },
+    {
+      "id": "4.44-7",
+      "track": "4.44",
+      "line": 7,
+      "text": "Autoschlüssel haben wir ein paar hier. Mal sehen. Vielleicht ist Ihrer dabei. Wie sieht Ihr Autoschlüssel denn aus?",
+      "en": "We got a couple of car keys here. Let's see. Maybe yours is in. What's your car keys look like?",
+      "zh": "车钥匙在这里来看看也许你的也随身带着你的车钥匙长什么样?",
+      "audio": "audio/52553b52c28eb9da.mp3"
+    },
+    {
+      "id": "4.44-8",
+      "track": "4.44",
+      "line": 8,
+      "text": "Ganz normal. Er ist in einer kleinen Tasche aus Leder.",
+      "en": "It's normal. He's in a small leather bag.",
+      "zh": "很正常在一个小小的皮革袋里",
+      "audio": "audio/542f41e6b2244ff5.mp3"
+    },
+    {
+      "id": "4.44-9",
+      "track": "4.44",
+      "line": 9,
+      "text": "Welche Farbe?",
+      "en": "What color?",
+      "zh": "什么颜色?",
+      "audio": "audio/896ca93325b48480.mp3"
+    },
+    {
+      "id": "4.44-10",
+      "track": "4.44",
+      "line": 10,
+      "text": "Hellrot.",
+      "en": "Light red.",
+      "zh": "浅红",
+      "audio": "audio/b4355fe1c43130d7.mp3"
+    },
+    {
+      "id": "4.44-11",
+      "track": "4.44",
+      "line": 11,
+      "text": "Ist noch etwas in der Tasche?",
+      "en": "Is there anything else in the bag?",
+      "zh": "口袋里还有什么?",
+      "audio": "audio/7c7d7d2a35c65825.mp3"
+    },
+    {
+      "id": "4.44-12",
+      "track": "4.44",
+      "line": 12,
+      "text": "Nichts Besonderes. Nur ein paar Münzen und ein 10-Euro-Schein. Und der Autoschlüssel gehört zu meinem VW. Da ist das VW-Zeichen drauf.",
+      "en": "Nothing special. Just a few coins and a 10-euro note. And the car key belongs to my VW. There's the VW sign on it.",
+      "zh": "没什么特别的几个硬币和一个10欧币币车钥匙也是我的VW的上面有VW标记",
+      "audio": "audio/2ef369996016e6e8.mp3"
+    },
+    {
+      "id": "4.44-13",
+      "track": "4.44",
+      "line": 13,
+      "text": "Augenblick mal. … Ihren Autoschlüssel haben wir leider nicht hier.",
+      "en": "Wait a minute. ... I'm afraid we don't have your car keys here.",
+      "zh": "等一下 ... 抱歉,车钥匙不在我们这儿",
+      "audio": "audio/eb4325d94afc1e7d.mp3"
+    },
+    {
+      "id": "4.44-14",
+      "track": "4.44",
+      "line": 14,
+      "text": "Niemand hat ihn abgegeben? So ein Pech.",
+      "en": "No one gave it up? It's bad luck.",
+      "zh": "没人交出来? 真不幸",
+      "audio": "audio/50b96e2678a29c8b.mp3"
+    },
+    {
+      "id": "4.44-15",
+      "track": "4.44",
+      "line": 15,
+      "text": "Tut mir leid. Vielleicht kommt er ja noch rein. Können wir Sie anrufen?",
+      "en": "I'm sorry. Maybe he'll come in. Can we call you?",
+      "zh": "对不起也许他会进来我们可以打电话给你吗?",
+      "audio": "audio/e6e6df195957429c.mp3"
+    },
+    {
+      "id": "4.44-16",
+      "track": "4.44",
+      "line": 16,
+      "text": "Ja. Ich gebe Ihnen mal meine Nummer: 0163 …",
+      "en": "Yeah. I'll give you my number: 0163...",
+      "zh": "是的我给你我的电话号码 0163...",
+      "audio": "audio/876cc97198b4b6c2.mp3"
     }
   ]
 }

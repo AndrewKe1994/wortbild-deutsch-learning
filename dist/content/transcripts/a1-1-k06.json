@@ -140,144 +140,1309 @@
   ],
   "speakingQuests": [
     {
+      "id": "2.21-0",
       "track": "2.21",
+      "line": 0,
       "text": "Tim, bist du noch auf dem Markt?",
       "zh": "Tim，你还在市场吗？",
       "en": "Tim, are you still in the market?",
       "audio": "audio/51dd6d4421d344fd.mp3"
     },
     {
+      "id": "2.21-1",
+      "track": "2.21",
+      "line": 1,
+      "text": "Ja, warum?",
+      "en": "Yeah, why?",
+      "zh": "是的,为什么?",
+      "audio": "audio/d477c5a8d1bf3b5e.mp3"
+    },
+    {
+      "id": "2.21-2",
+      "track": "2.21",
+      "line": 2,
+      "text": "Wir brauchen noch Obst.",
+      "en": "We need some more fruit.",
+      "zh": "还需要些水果",
+      "audio": "audio/c24afa529c298bad.mp3"
+    },
+    {
+      "id": "2.21-3",
+      "track": "2.21",
+      "line": 3,
+      "text": "Ah ja, o.k. Was brauchen wir?",
+      "en": "Oh, yeah, okay. What do we need?",
+      "zh": "好,好我们需要什么?",
+      "audio": "audio/4a326f93055d29b7.mp3"
+    },
+    {
+      "id": "2.21-4",
+      "track": "2.21",
+      "line": 4,
+      "text": "Ähm, Bananen und Orangen. Und … schau einfach, was gut aussieht.",
+      "en": "Uh, bananas and oranges. And... Just look what looks good.",
+      "zh": "香蕉和橘子还有... 看看有什么好看的",
+      "audio": "audio/3bb4cfa5af798b37.mp3"
+    },
+    {
+      "id": "2.21-5",
+      "track": "2.21",
+      "line": 5,
+      "text": "O.k. Celia, ich kaufe Bananen und Orangen. Und noch etwas: Die Pilze sind hier nicht gut.",
+      "en": "Okay. Celia, I'll buy bananas and oranges. And one more thing: the mushrooms are not good here.",
+      "zh": "好的西莉亚,我要买香蕉和橘子还有一件事蘑菇在这里不好吃",
+      "audio": "audio/9029e3ee0255b19d.mp3"
+    },
+    {
+      "id": "2.21-6",
+      "track": "2.21",
+      "line": 6,
+      "text": "O.k., ich kaufe die Pilze im Supermarkt.",
+      "en": "Okay, I'll buy the mushrooms at the supermarket.",
+      "zh": "好吧,我在超市买蘑菇",
+      "audio": "audio/bf158ebe5478e375.mp3"
+    },
+    {
+      "id": "2.22-0",
       "track": "2.22",
+      "line": 0,
       "text": "Und was kochen wir am Samstag?",
-      "en": "And what do we cook on Saturday?",
       "zh": "星期六我们做什麽?",
+      "en": "And what do we cook on Saturday?",
       "audio": "audio/88851f671ecd62a2.mp3"
     },
     {
+      "id": "2.22-1",
+      "track": "2.22",
+      "line": 1,
+      "text": "Warum?",
+      "en": "Why?",
+      "zh": "为什么?",
+      "audio": "audio/2a60dd5d93a4a251.mp3"
+    },
+    {
+      "id": "2.22-2",
+      "track": "2.22",
+      "line": 2,
+      "text": "Da kommen Bülent und Marie zum Essen.",
+      "en": "Here comes Bülent and Marie for dinner.",
+      "zh": "比伦特和玛丽要来吃晚饭了",
+      "audio": "audio/e729c68cfb4f7a55.mp3"
+    },
+    {
+      "id": "2.22-3",
+      "track": "2.22",
+      "line": 3,
+      "text": "Schnitzel mit Kartoffelsalat.",
+      "en": "Schnitzel with potato salad.",
+      "zh": "土豆色拉炸肉排",
+      "audio": "audio/956fbf5ebc0399bd.mp3"
+    },
+    {
+      "id": "2.22-4",
+      "track": "2.22",
+      "line": 4,
+      "text": "Das geht nicht. Sie essen doch kein Fleisch.",
+      "en": "I can't do that. You don't eat meat.",
+      "zh": "不可以他们不吃肉",
+      "audio": "audio/7186ef9dd405c12e.mp3"
+    },
+    {
+      "id": "2.22-5",
+      "track": "2.22",
+      "line": 5,
+      "text": "Dann machen wir Spaghetti mit Tomatensoße.",
+      "en": "Then we make spaghetti with tomato sauce.",
+      "zh": "然后我们做意大利面和番茄酱",
+      "audio": "audio/ed61cfa2a203b3d5.mp3"
+    },
+    {
+      "id": "2.22-6",
+      "track": "2.22",
+      "line": 6,
+      "text": "Ach, das isst man doch so oft.",
+      "en": "Oh, you eat that so often.",
+      "zh": "吃得太多了",
+      "audio": "audio/7af144d27f4d8d04.mp3"
+    },
+    {
+      "id": "2.22-7",
+      "track": "2.22",
+      "line": 7,
+      "text": "Vielleicht eine Kartoffelsuppe?",
+      "en": "Maybe a potato soup?",
+      "zh": "土豆汤怎么样?",
+      "audio": "audio/37bbd18440c9d77b.mp3"
+    },
+    {
+      "id": "2.22-8",
+      "track": "2.22",
+      "line": 8,
+      "text": "Kartoffelsuppe?? Na ja …",
+      "en": "Potato soup? Well...",
+      "zh": "土豆汤? 嗯... ...",
+      "audio": "audio/42ea7117c989bc0c.mp3"
+    },
+    {
+      "id": "2.22-9",
+      "track": "2.22",
+      "line": 9,
+      "text": "Gemüsereis mit Pilzen.",
+      "en": "Vegetable rice with mushrooms.",
+      "zh": "蔬菜和蘑菇.",
+      "audio": "audio/d916f0f7193463f8.mp3"
+    },
+    {
+      "id": "2.22-10",
+      "track": "2.22",
+      "line": 10,
+      "text": "Gute Idee!",
+      "en": "Good idea!",
+      "zh": "好主意!",
+      "audio": "audio/025b4e228d1ee249.mp3"
+    },
+    {
+      "id": "2.22-11",
+      "track": "2.22",
+      "line": 11,
+      "text": "Haben wir alles?",
+      "en": "Do we have everything?",
+      "zh": "东西都拿齐了吗?",
+      "audio": "audio/eb6d670d2c6d02bf.mp3"
+    },
+    {
+      "id": "2.22-12",
+      "track": "2.22",
+      "line": 12,
+      "text": "Reis haben wir.",
+      "en": "We've got rice.",
+      "zh": "有米饭了",
+      "audio": "audio/d4131c26fd69d95e.mp3"
+    },
+    {
+      "id": "2.22-13",
+      "track": "2.22",
+      "line": 13,
+      "text": "Tomaten und Paprika kaufe ich gleich.",
+      "en": "I'll buy tomatoes and peppers.",
+      "zh": "我准备去买番茄和红辣椒",
+      "audio": "audio/ada73da2382dfbb8.mp3"
+    },
+    {
+      "id": "2.22-14",
+      "track": "2.22",
+      "line": 14,
+      "text": "Zwiebeln?",
+      "en": "Onions?",
+      "zh": "洋葱?",
+      "audio": "audio/7d79ea6d7d674687.mp3"
+    },
+    {
+      "id": "2.22-15",
+      "track": "2.22",
+      "line": 15,
+      "text": "O.k., Zwiebeln kaufe ich auch.",
+      "en": "Okay, I'll buy onions, too.",
+      "zh": "好吧,我也买洋葱",
+      "audio": "audio/fa2d368fcb59cc66.mp3"
+    },
+    {
+      "id": "2.22-16",
+      "track": "2.22",
+      "line": 16,
+      "text": "Und ich hole dann hier die Pilze.",
+      "en": "And I'll get the mushrooms here.",
+      "zh": "我到这边拿蘑菇来",
+      "audio": "audio/64301a5da63e557d.mp3"
+    },
+    {
+      "id": "2.22-17",
+      "track": "2.22",
+      "line": 17,
+      "text": "O.k. Wann bist du zu Hause?",
+      "en": "Okay. When are you home?",
+      "zh": "好的你什么时候回家?",
+      "audio": "audio/7acad3f9298b578b.mp3"
+    },
+    {
+      "id": "2.22-18",
+      "track": "2.22",
+      "line": 18,
+      "text": "In 30 Minuten, denke ich.",
+      "en": "In 30 minutes, I think.",
+      "zh": "大概30分钟后吧",
+      "audio": "audio/fa2cdc72571c3310.mp3"
+    },
+    {
+      "id": "2.22-19",
+      "track": "2.22",
+      "line": 19,
+      "text": "Ich bin gegen 12 zu Hause, bis dann.",
+      "en": "I'll be home around 12, see you.",
+      "zh": "我12点左右回家,再见",
+      "audio": "audio/d058b953ae6cc13a.mp3"
+    },
+    {
+      "id": "2.22-20",
+      "track": "2.22",
+      "line": 20,
+      "text": "Ciao.",
+      "en": "Ciao.",
+      "zh": "再见",
+      "audio": "audio/cd376ce74ea98b70.mp3"
+    },
+    {
+      "id": "2.22-21",
+      "track": "2.22",
+      "line": 21,
+      "text": "Bis gleich.",
+      "en": "See you soon.",
+      "zh": "一会儿见",
+      "audio": "audio/d9cecb3898758691.mp3"
+    },
+    {
+      "id": "2.23-0",
       "track": "2.23",
+      "line": 0,
+      "text": "Guten Tag.",
+      "en": "Hello.",
+      "zh": "你好",
+      "audio": "audio/631a435cac6254ed.mp3"
+    },
+    {
+      "id": "2.23-1",
+      "track": "2.23",
+      "line": 1,
       "text": "Guten Tag. Was hätten Sie gern?",
-      "en": "Hello. What would you like?",
       "zh": "午安你要喝什么?",
+      "en": "Hello. What would you like?",
       "audio": "audio/95664afba0953a76.mp3"
     },
     {
+      "id": "2.23-2",
+      "track": "2.23",
+      "line": 2,
+      "text": "Ich brauche Tomaten. Was kosten die?",
+      "en": "I need tomatoes. How much do they cost?",
+      "zh": "我需要番茄多少钱?",
+      "audio": "audio/425ea15efff3d92a.mp3"
+    },
+    {
+      "id": "2.23-3",
+      "track": "2.23",
+      "line": 3,
+      "text": "Die Tomaten kosten heute 5 Euro 80.",
+      "en": "The tomatoes cost now 5 euros 80.",
+      "zh": "今天的番茄要5欧元.",
+      "audio": "audio/8403acf1e3b92dd0.mp3"
+    },
+    {
+      "id": "2.23-4",
+      "track": "2.23",
+      "line": 4,
+      "text": "Gut. Geben Sie mir bitte vier Tomaten. Ich brauche auch noch zwei Paprika und zwei Zwiebeln.",
+      "en": "Good. Give me four tomatoes, please. I also need two peppers and two onions.",
+      "zh": "很好给我四片番茄我还要两片红辣椒和两片洋葱",
+      "audio": "audio/7278684abea79f2c.mp3"
+    },
+    {
+      "id": "2.23-5",
+      "track": "2.23",
+      "line": 5,
+      "text": "Zwei Paprika und zwei Zwiebeln. Noch etwas?",
+      "en": "Two peppers and two onions. Anything else?",
+      "zh": "两片红辣椒和两片洋葱还有别的吗?",
+      "audio": "audio/8e80f25f738100a7.mp3"
+    },
+    {
+      "id": "2.23-6",
+      "track": "2.23",
+      "line": 6,
+      "text": "Ja, ich hätte gern noch 500 Gramm Karotten.",
+      "en": "Yeah, I'd like another 500 grams of carrots.",
+      "zh": "是的,我想再吃500克胡萝卜",
+      "audio": "audio/e8dca652d5831daa.mp3"
+    },
+    {
+      "id": "2.23-7",
+      "track": "2.23",
+      "line": 7,
+      "text": "Gramm Karotten. Ist das alles?",
+      "en": "Grams of carrots. Is that all?",
+      "zh": "胡萝卜,胡萝卜,胡萝卜,胡萝卜,胡萝卜,胡萝卜,胡萝卜,胡萝卜,胡萝卜,胡萝卜,胡萝卜,胡萝卜,胡萝卜,胡萝卜,胡萝卜,胡萝卜,胡萝卜,胡萝卜,胡萝卜,胡萝卜,胡萝卜,胡萝卜,胡萝卜,胡萝卜,胡萝卜,胡萝卜,胡萝卜,胡萝卜,胡萝卜就这些?",
+      "audio": "audio/92b3a7ae9df430a0.mp3"
+    },
+    {
+      "id": "2.23-8",
+      "track": "2.23",
+      "line": 8,
+      "text": "Ja, danke.",
+      "en": "Yes, thank you.",
+      "zh": "是的,谢谢.",
+      "audio": "audio/82bd765d6249453a.mp3"
+    },
+    {
+      "id": "2.23-9",
+      "track": "2.23",
+      "line": 9,
+      "text": "Das macht 9 Euro 70.",
+      "en": "That's 9 euros 70.",
+      "zh": "9欧70元",
+      "audio": "audio/33faea21444bc52a.mp3"
+    },
+    {
+      "id": "2.23-10",
+      "track": "2.23",
+      "line": 10,
+      "text": "Hier, bitte. Auf Wiedersehen!",
+      "en": "Here you go. Goodbye!",
+      "zh": "给你 Here you go. 再见!",
+      "audio": "audio/dca5a7a56171c90b.mp3"
+    },
+    {
+      "id": "2.23-11",
+      "track": "2.23",
+      "line": 11,
+      "text": "Auf Wiedersehen!",
+      "en": "Goodbye!",
+      "zh": "再见!",
+      "audio": "audio/7558c247bbe17e17.mp3"
+    },
+    {
+      "id": "2.25-0",
       "track": "2.25",
+      "line": 0,
       "text": "Was hätten Sie gern?",
-      "en": "What would you like?",
       "zh": "你要喝什么?",
+      "en": "What would you like?",
       "audio": "audio/711df5d4db94b010.mp3"
     },
     {
+      "id": "2.25-1",
+      "track": "2.25",
+      "line": 1,
+      "text": "Karotten. Ich hätte gern Karotten.",
+      "en": "Carrots. I'd like carrots.",
+      "zh": "胡萝卜我想要胡萝卜",
+      "audio": "audio/3f87915118b54892.mp3"
+    },
+    {
+      "id": "2.25-3",
+      "track": "2.25",
+      "line": 3,
+      "text": "Tomaten. Ich hätte gern Tomaten.",
+      "en": "Tomatoes. I'd like some tomatoes.",
+      "zh": "番茄酱我想吃番茄",
+      "audio": "audio/29499ef599b1d5f3.mp3"
+    },
+    {
+      "id": "2.25-4",
+      "track": "2.25",
+      "line": 4,
+      "text": "Was kosten die Karotten?",
+      "en": "How much do the carrots cost?",
+      "zh": "胡萝卜多少钱?",
+      "audio": "audio/1284a4bf11083f38.mp3"
+    },
+    {
+      "id": "2.25-5",
+      "track": "2.25",
+      "line": 5,
+      "text": "Euro 50. Die Karotten kosten 2 Euro 50.",
+      "en": "Euro 50. The carrots cost 2 Euro 50.",
+      "zh": "欧元50欧元. 胡萝卜要2欧元50元",
+      "audio": "audio/aa5411bd06a1914d.mp3"
+    },
+    {
+      "id": "2.25-6",
+      "track": "2.25",
+      "line": 6,
+      "text": "Was kosten die Paprika?",
+      "en": "How much do the peppers cost?",
+      "zh": "胡椒粉多少钱?",
+      "audio": "audio/d776672d42acba4a.mp3"
+    },
+    {
+      "id": "2.26-1",
       "track": "2.26",
+      "line": 1,
       "text": "Der Schinken sieht lecker aus. Was kostet der?",
-      "en": "The ham looks delicious. How much is it?",
       "zh": "火腿看起来很好吃多少钱?",
+      "en": "The ham looks delicious. How much is it?",
       "audio": "audio/88a0a5ef8b64572f.mp3"
     },
     {
+      "id": "2.26-2",
+      "track": "2.26",
+      "line": 2,
+      "text": "100 g kosten 2 Euro 99.",
+      "en": "100 g cost 2 Euro 99.",
+      "zh": "100克是2欧元99.",
+      "audio": "audio/ecfbe8ef1edef1d4.mp3"
+    },
+    {
+      "id": "2.26-3",
+      "track": "2.26",
+      "line": 3,
+      "text": "Ich nehme 200 g, bitte.",
+      "en": "I'll take 200 g, please.",
+      "zh": "我要200克",
+      "audio": "audio/ca3456285e873db9.mp3"
+    },
+    {
+      "id": "2.26-4",
+      "track": "2.26",
+      "line": 4,
+      "text": "Noch etwas?",
+      "en": "Anything else?",
+      "zh": "还有别的吗?",
+      "audio": "audio/483e7f20407de9ac.mp3"
+    },
+    {
+      "id": "2.26-5",
+      "track": "2.26",
+      "line": 5,
+      "text": "Ja, 250 g Käse.",
+      "en": "Yeah, 250 grams of cheese.",
+      "zh": "对,250克起司",
+      "audio": "audio/515d652f23350a6a.mp3"
+    },
+    {
+      "id": "2.26-6",
+      "track": "2.26",
+      "line": 6,
+      "text": "Der ist im Angebot. 100 g kosten 1 Euro 69.",
+      "en": "He's on offer. 100 g cost 1 Euro 69.",
+      "zh": "出价了 100克的欧元是69.",
+      "audio": "audio/526aced9f555d35d.mp3"
+    },
+    {
+      "id": "2.26-7",
+      "track": "2.26",
+      "line": 7,
+      "text": "Gramm, bitte. Und haben Sie auch Quark?",
+      "en": "Grams, please. And do you have Quark?",
+      "zh": "请给我克你有库克吗?",
+      "audio": "audio/63b873ce857076c5.mp3"
+    },
+    {
+      "id": "2.26-8",
+      "track": "2.26",
+      "line": 8,
+      "text": "Nein, heute leider nicht. Ist das alles?",
+      "en": "No, I'm afraid not today. Is that all?",
+      "zh": "今天不行就这些?",
+      "audio": "audio/96fee198fe200e80.mp3"
+    },
+    {
+      "id": "2.30-1",
       "track": "2.30",
+      "line": 1,
       "text": "Möchtest du noch Reis?",
-      "en": "Would you like some more rice?",
       "zh": "要来点米饭吗?",
+      "en": "Would you like some more rice?",
       "audio": "audio/13e7726b29133344.mp3"
     },
     {
+      "id": "2.30-2",
+      "track": "2.30",
+      "line": 2,
+      "text": "Ja bitte, gern. Er schmeckt so lecker.",
+      "en": "Yes, please. It tastes so good.",
+      "zh": "好的,谢谢. 味道真好吃",
+      "audio": "audio/5f9c354108d64c4b.mp3"
+    },
+    {
+      "id": "2.30-3",
+      "track": "2.30",
+      "line": 3,
+      "text": "Salat auch noch?",
+      "en": "Salad, too?",
+      "zh": "沙拉也吃了吗?",
+      "audio": "audio/29c471a4343fc9f7.mp3"
+    },
+    {
+      "id": "2.30-4",
+      "track": "2.30",
+      "line": 4,
+      "text": "Sehr gerne, der Salat ist toll. Aber nur ganz wenig, bitte. Ich bin satt.",
+      "en": "I'd love to, the salad's great. But very little, please. I'm tired.",
+      "zh": "- 沙拉很好吃但请少一点我饱了",
+      "audio": "audio/c8400f7cc4c54e56.mp3"
+    },
+    {
+      "id": "2.31-0",
       "track": "2.31",
+      "line": 0,
       "text": "Wie schmeckt dir der Obstsalat?",
-      "en": "How do you like the fruit salad?",
       "zh": "你喜欢水果沙拉吗?",
+      "en": "How do you like the fruit salad?",
       "audio": "audio/2cda4e9f1752fbd6.mp3"
     },
     {
+      "id": "2.31-1",
+      "track": "2.31",
+      "line": 1,
+      "text": "Ganz gut, aber er ist sehr süß!",
+      "en": "All right, but he's very cute!",
+      "zh": "还不错,但他很可爱",
+      "audio": "audio/ff9c977df9370ea7.mp3"
+    },
+    {
+      "id": "2.32-0",
       "track": "2.32",
+      "line": 0,
       "text": "Der Kaffee schmeckt gut.",
-      "en": "The coffee tastes good.",
       "zh": "咖啡很好喝",
+      "en": "The coffee tastes good.",
       "audio": "audio/5a97b8b6e341f3fb.mp3"
     },
     {
+      "id": "2.32-1",
+      "track": "2.32",
+      "line": 1,
+      "text": "Danke.",
+      "en": "Thank you.",
+      "zh": "谢谢",
+      "audio": "audio/d1b9146e204a1483.mp3"
+    },
+    {
+      "id": "2.32-2",
+      "track": "2.32",
+      "line": 2,
+      "text": "Und der Kuchen ist fantastisch. Wie machst du den?",
+      "en": "And the cake is fantastic. How do you do it?",
+      "zh": "蛋糕也很棒你怎么做到的?",
+      "audio": "audio/41e93c77de343a1e.mp3"
+    },
+    {
+      "id": "2.32-3",
+      "track": "2.32",
+      "line": 3,
+      "text": "Ach, das ist ganz einfach …",
+      "en": "Oh, that's very simple...",
+      "zh": "哦,这很简单...",
+      "audio": "audio/efe802537e4cd0ca.mp3"
+    },
+    {
+      "id": "2.34-1",
       "track": "2.34",
+      "line": 1,
       "text": "Isst du gern Gemüse, Abbas?",
-      "en": "Do you like to eat vegetables, Abbas?",
       "zh": "阿巴斯,你喜欢蔬菜吗?",
+      "en": "Do you like to eat vegetables, Abbas?",
       "audio": "audio/6474d9e4e6eb5e17.mp3"
     },
     {
+      "id": "2.34-2",
+      "track": "2.34",
+      "line": 2,
+      "text": "Hm, ich mag Salat, aber ich esse keine Tomaten. Kartoffeln mag ich auch nicht.",
+      "en": "Hmm, I like salad, but I don't eat tomatoes. I don't like potatoes either.",
+      "zh": "嗯,我喜欢沙拉,但我不吃番茄我也不喜欢马铃薯",
+      "audio": "audio/aa198dc48821d50e.mp3"
+    },
+    {
+      "id": "2.34-3",
+      "track": "2.34",
+      "line": 3,
+      "text": "Isst du gern Obst?",
+      "en": "Do you like to eat fruit?",
+      "zh": "你喜欢水果吗?",
+      "audio": "audio/67eec44ed4e410e9.mp3"
+    },
+    {
+      "id": "2.34-4",
+      "track": "2.34",
+      "line": 4,
+      "text": "Ja, ich mag Äpfel. Aber Bananen finde ich furchtbar!",
+      "en": "Yeah, I like apples. But I think bananas are terrible!",
+      "zh": "是啊,我喜欢苹果. 但我讨厌香蕉!",
+      "audio": "audio/84731c2728a6c568.mp3"
+    },
+    {
+      "id": "2.35-0",
       "track": "2.35",
+      "line": 0,
       "text": "Ourania, du trinkst oft Orangensaft. Was trinkst du noch gern?",
-      "en": "Ourania, you often drink orange juice. What else do you like to drink?",
       "zh": "你经常喝橙汁你还要喝什么?",
+      "en": "Ourania, you often drink orange juice. What else do you like to drink?",
       "audio": "audio/6ce7f9337feecba2.mp3"
     },
     {
+      "id": "2.35-1",
+      "track": "2.35",
+      "line": 1,
+      "text": "Ich mag Tee, Mineralwasser … eigentlich alles.",
+      "en": "I like tea, mineral water... Everything, actually.",
+      "zh": "我喜欢茶,矿泉水... 实际上,一切.",
+      "audio": "audio/664ab16e908011da.mp3"
+    },
+    {
+      "id": "2.35-2",
+      "track": "2.35",
+      "line": 2,
+      "text": "Isst du auch alles?",
+      "en": "Are you eating everything?",
+      "zh": "你什么都吃吗?",
+      "audio": "audio/8a92f1336a52725d.mp3"
+    },
+    {
+      "id": "2.35-3",
+      "track": "2.35",
+      "line": 3,
+      "text": "Nein. Fleisch esse ich nicht gern. Und Salat mag ich auch nicht.",
+      "en": "Nope. I don't like to eat meat. And I don't like salad either.",
+      "zh": "不我不喜欢吃肉我也不喜欢沙拉",
+      "audio": "audio/8867fa03bed14cab.mp3"
+    },
+    {
+      "id": "2.36-0",
       "track": "2.36",
+      "line": 0,
       "text": "Und du, Adita, was magst du?",
-      "en": "And you, Adita, what do you like?",
       "zh": "你呢阿迪塔你喜欢什么",
+      "en": "And you, Adita, what do you like?",
       "audio": "audio/7f5efe2ce398104d.mp3"
     },
     {
+      "id": "2.36-1",
+      "track": "2.36",
+      "line": 1,
+      "text": "Ich esse gern gesund. Ich mag Obst, also Äpfel, Bananen, Orangen … Käse mag ich nicht so sehr, aber ich esse gerne Kuchen und Schokolade. Das ist vielleicht nicht so gesund, schmeckt aber so gut!",
+      "en": "I like to eat healthy. I like fruit, so apples, bananas, oranges... I don't like cheese that much, but I like to eat cakes and chocolate. This may not be so healthy, but it tastes so good!",
+      "zh": "我喜欢吃健康的食物我喜欢水果,苹果,香蕉,橘子... 我不喜欢奶酪但我喜欢蛋糕和巧克力这可能不太健康,但味道很好",
+      "audio": "audio/58c82b5f590fb385.mp3"
+    },
+    {
+      "id": "2.39-1",
       "track": "2.39",
+      "line": 1,
       "text": "Ein Kilo Kartoffeln, bitte.",
-      "en": "A kilo of potatoes, please.",
       "zh": "请给我一公斤马铃薯",
+      "en": "A kilo of potatoes, please.",
       "audio": "audio/f251cc1ab7350067.mp3"
     },
     {
+      "id": "2.39-2",
+      "track": "2.39",
+      "line": 2,
+      "text": "O.k., ein Kilo Kartoffeln. Noch etwas?",
+      "en": "Okay, a kilo of potatoes. Anything else?",
+      "zh": "好吧,一公斤马铃薯还有别的吗?",
+      "audio": "audio/9aeb11f1bc974a44.mp3"
+    },
+    {
+      "id": "2.39-3",
+      "track": "2.39",
+      "line": 3,
+      "text": "Ja, was kosten die Tomaten?",
+      "en": "Yeah, how much are the tomatoes?",
+      "zh": "番茄要多少钱?",
+      "audio": "audio/661ecdbeec0ef8b9.mp3"
+    },
+    {
+      "id": "2.39-4",
+      "track": "2.39",
+      "line": 4,
+      "text": "Euro 99 das Kilo.",
+      "en": "Euro 99 the kilo.",
+      "zh": "99欧元一公斤.",
+      "audio": "audio/b653f69a849e3d27.mp3"
+    },
+    {
+      "id": "2.39-5",
+      "track": "2.39",
+      "line": 5,
+      "text": "Gut, ich hätte gern 500 Gramm.",
+      "en": "All right, I'd like 500 grams.",
+      "zh": "好,我要500克",
+      "audio": "audio/550cafc04a39c52e.mp3"
+    },
+    {
+      "id": "2.39-6",
+      "track": "2.39",
+      "line": 6,
+      "text": "Ist das alles?",
+      "en": "Is that all?",
+      "zh": "就这些?",
+      "audio": "audio/84e51367aea86ce6.mp3"
+    },
+    {
+      "id": "2.39-8",
+      "track": "2.39",
+      "line": 8,
+      "text": "Das macht 3 Euro 40, bitte.",
+      "en": "That's three euros 40, please.",
+      "zh": "3欧元40,谢谢",
+      "audio": "audio/2411f55a843a9c6a.mp3"
+    },
+    {
+      "id": "2.40-0",
       "track": "2.40",
+      "line": 0,
       "text": "Heute bei uns im Angebot: Bio-Eier: 10 Stück",
-      "en": "Today we offer: organic eggs: 10 pieces",
       "zh": "今天的出价是10块有机蛋",
+      "en": "Today we offer: organic eggs: 10 pieces",
       "audio": "audio/fc38b4bd2a70e412.mp3"
     },
     {
+      "id": "2.40-1",
+      "track": "2.40",
+      "line": 1,
+      "text": "2,50 €.",
+      "en": "Read as: € 2.50.",
+      "zh": "2.50欧元",
+      "audio": "audio/e5d68dcb2a9cad9d.mp3"
+    },
+    {
+      "id": "2.40-2",
+      "track": "2.40",
+      "line": 2,
+      "text": "Frisch auf den Tisch. Fleisch zum Grillen. 100 g heute nur 1,15 €.",
+      "en": "Fresh on the table. Meat for grilling. 100 g today only 1,15 €.",
+      "zh": "新鲜的放在桌上烤肉今天只有100克 1.15欧元",
+      "audio": "audio/e9ec16f2eb08ff6f.mp3"
+    },
+    {
+      "id": "2.40-3",
+      "track": "2.40",
+      "line": 3,
+      "text": "Sonnengereifte Tomaten aus Spanien. Das Kilo nur 3,50 €.",
+      "en": "Sun-ripened tomatoes from Spain. The kilo only 3,50 €.",
+      "zh": "西班牙的日产西红柿只有3.50欧元.",
+      "audio": "audio/dd69c407a03a4784.mp3"
+    },
+    {
+      "id": "2.40-4",
+      "track": "2.40",
+      "line": 4,
+      "text": "Diese Woche im Angebot: Spaghetti, 500g-Packung nur 1,44 €.",
+      "en": "This week on offer: Spaghetti, 500g pack only 1.44 €.",
+      "zh": "本周出价的意大利面,500克包,只有1.44欧元",
+      "audio": "audio/e65098d6b8f54351.mp3"
+    },
+    {
+      "id": "2.40-5",
+      "track": "2.40",
+      "line": 5,
+      "text": "Zitronen aus ökologischem Landbau – heute nur 43 Cent das Stück. Greifen Sie zu!",
+      "en": "Lemons from organic farming – today only 43 cents the piece. Grab it!",
+      "zh": "生态农场柠檬今天只收43美分吃啊!",
+      "audio": "audio/e5836a1cb6d3e177.mp3"
+    },
+    {
+      "id": "2.41-0",
       "track": "2.41",
+      "line": 0,
       "text": "Hallo Nele. Hier ist Lea.",
-      "en": "Hello, Nele. This is Lea.",
       "zh": "你好,奈勒我是莉亚",
+      "en": "Hello, Nele. This is Lea.",
       "audio": "audio/eea767b5b0b70541.mp3"
     },
     {
+      "id": "2.41-1",
+      "track": "2.41",
+      "line": 1,
+      "text": "Hallo Lea.",
+      "en": "Hello, Lea.",
+      "zh": "你好莉亚",
+      "audio": "audio/af67830e008ea1f1.mp3"
+    },
+    {
+      "id": "2.41-2",
+      "track": "2.41",
+      "line": 2,
+      "text": "Du, wir machen am Wochenende ein Frühstück. Kommst du?",
+      "en": "You, we'll make breakfast this weekend. Are you coming?",
+      "zh": "我们周末做早餐你来吗?",
+      "audio": "audio/ce6477b5dfc0be68.mp3"
+    },
+    {
+      "id": "2.41-3",
+      "track": "2.41",
+      "line": 3,
+      "text": "Am Wochenende? Ja, gern. Wann denn?",
+      "en": "The weekend? Yeah, I'd love to. When?",
+      "zh": "周末? 好的,我很乐意. 什麼時候?",
+      "audio": "audio/6e200a8c01f7816c.mp3"
+    },
+    {
+      "id": "2.41-4",
+      "track": "2.41",
+      "line": 4,
+      "text": "Am Sonntag um 11 Uhr.",
+      "en": "Sunday at 11 a.m.",
+      "zh": "星期天11点",
+      "audio": "audio/f228b308cda216aa.mp3"
+    },
+    {
+      "id": "2.41-5",
+      "track": "2.41",
+      "line": 5,
+      "text": "Ja, super.",
+      "en": "Yeah, great.",
+      "zh": "是的,很好.",
+      "audio": "audio/8c77f6eee06cd86b.mp3"
+    },
+    {
+      "id": "2.41-6",
+      "track": "2.41",
+      "line": 6,
+      "text": "Also bis Sonntag, Nele.",
+      "en": "See you Sunday, Nele.",
+      "zh": "星期天见,奈勒",
+      "audio": "audio/dcab1839394eb73c.mp3"
+    },
+    {
+      "id": "2.41-7",
+      "track": "2.41",
+      "line": 7,
+      "text": "Bis dann, tschüss! Und danke für die Einladung!",
+      "en": "See you later. And thank you for the invitation!",
+      "zh": "再见! 再见! 谢谢你的邀请",
+      "audio": "audio/581ca6f8cba37bb2.mp3"
+    },
+    {
+      "id": "2.42-0",
       "track": "2.42",
+      "line": 0,
       "text": "1 ● Trinkst du auch noch einen Kaffee?",
-      "en": "1 ● Do you still drink coffee?",
       "zh": "你还要喝咖啡吗?",
+      "en": "1 ● Do you still drink coffee?",
       "audio": "audio/834063d75338124e.mp3"
     },
     {
+      "id": "2.42-1",
+      "track": "2.42",
+      "line": 1,
+      "text": "Ja, der Kaffee ist sehr lecker!",
+      "en": "Yes, the coffee is delicious!",
+      "zh": "咖啡真好喝!",
+      "audio": "audio/69d519f71a18cee5.mp3"
+    },
+    {
+      "id": "2.42-2",
+      "track": "2.42",
+      "line": 2,
+      "text": "2 ● Möchtest du noch einen Teller Suppe?",
+      "en": "2 ● Would you like another plate of soup?",
+      "zh": "两杯汤,你还要吗?",
+      "audio": "audio/11f06809fb91b987.mp3"
+    },
+    {
+      "id": "2.42-3",
+      "track": "2.42",
+      "line": 3,
+      "text": "Ja! Du kochst fantastisch!",
+      "en": "Yes! You're cooking fantastic!",
+      "zh": "耶! 你做的菜很棒!",
+      "audio": "audio/d360d32c790b8b23.mp3"
+    },
+    {
+      "id": "2.42-4",
+      "track": "2.42",
+      "line": 4,
+      "text": "3 ● Wie findest du die Musik?",
+      "en": "3 ● How do you feel about the music?",
+      "zh": "3*3,你觉得音乐怎么样?",
+      "audio": "audio/b24bc6f0b07b672e.mp3"
+    },
+    {
+      "id": "2.42-5",
+      "track": "2.42",
+      "line": 5,
+      "text": "Die Musik ist spitze!",
+      "en": "The music is great!",
+      "zh": "音乐太棒了!",
+      "audio": "audio/6ddeb712f03d4960.mp3"
+    },
+    {
+      "id": "2.42-6",
+      "track": "2.42",
+      "line": 6,
+      "text": "Das finde ich auch.",
+      "en": "I think so, too.",
+      "zh": "我也这么想",
+      "audio": "audio/ce11e8555e62dd28.mp3"
+    },
+    {
+      "id": "2.42-7",
+      "track": "2.42",
+      "line": 7,
+      "text": "4 ● Wie findest du mein neues Handy?",
+      "en": "4 ● What do you think of my new phone?",
+      "zh": "4: 你觉得我的新手机怎么样?",
+      "audio": "audio/384ba2a10e58bab2.mp3"
+    },
+    {
+      "id": "2.42-8",
+      "track": "2.42",
+      "line": 8,
+      "text": "Ich finde es super!",
+      "en": "I think it's great!",
+      "zh": "我觉得很棒!",
+      "audio": "audio/38a9fc86da23a13e.mp3"
+    },
+    {
+      "id": "2.43-0",
+      "track": "2.43",
+      "line": 0,
+      "text": "A Das Frühstück ist wichtig. Ich arbeite den ganzen Tag. Morgens frühstücke ich zu Hause, mit viel Zeit. – Frühstück, das ist für mich ein großer Kaffee, Brot oder Brötchen mit Butter, Käse und Wurst. B Von Montag bis Freitag habe ich nicht viel Zeit für das Frühstück. Natürlich ist Frühstücken wichtig, aber meine Arbeit beginnt um 7:30 Uhr, ich stehe um 6:30 Uhr auf und trinke nur schnell einen Kaffee. – Ich Kolleginnen und Kollegen in der Pause, so um",
+      "en": "A Breakfast is important. I work all day. I'll have breakfast at home in the morning, with a lot of time. – Breakfast, for me it is a big coffee, bread or rolls with butter, cheese and sausage. B From Monday to Friday I don't have much time for breakfast. Of course, breakfast is important, but my work starts at 7:30 a.m., I get up at 6:30 a.m. and just drink a quick coffee. – I have colleagues in the break, so that",
+      "zh": "早餐A很重要我整天工作我早上回家吃早饭有很多时间早餐对我来说是一大杯咖啡面包和面包黄油,奶酪和香肠从星期一到周五我吃早饭的时间不多当然早餐很重要,但7: 30开始工作我6: 30起床,只喝咖啡我请同事和同事休息",
+      "audio": "audio/ab8f297f6d7aaa43.mp3"
+    },
+    {
+      "id": "2.43-1",
+      "track": "2.43",
+      "line": 1,
+      "text": "Uhr. C Meine Mutter macht mir ein Brötchen mit Wurst oder Käse. Das nehme ich mit in die Schule. Und ich nehme auch einen Apfel mit. Aber ich frühstücke auch zu Hause. Ich esse Müsli und trinke ein Glas Milch. Mama sagt: Frühstücken ist wichtig.",
+      "en": "Clock. C My mother makes me a bun with sausage or cheese. I'll take that to school. And I'll take an apple with me. But I also have breakfast at home. I eat cereal and drink a glass of milk. Mom says breakfast is important.",
+      "zh": "表. 我母亲给我做了一个香肠或奶酪的面包我要带这个去学校我也要带苹果但我在家也吃早饭我吃麦片喝牛奶妈妈说早餐很重要",
+      "audio": "audio/8572f0858d221088.mp3"
+    },
+    {
+      "id": "2.44-0",
+      "track": "2.44",
+      "line": 0,
+      "text": "Ich frühstücke morgens im Büro. Bülent isst sehr gern Gemüse. Am Mittwoch früh isst sie ein Müsli. Zum Frühstück trinken wir Kaffee mit Milch. Findest du den Nachtisch auch so fantastisch? Das Kilo Fisch kostet fünfzehn Euro.",
+      "en": "I'll have breakfast at the office in the morning. Bülent likes to eat vegetables. On Wednesday morning she eats a cereal. For breakfast we drink coffee with milk. Do you think dessert is so fantastic? The kilo of fish costs fifteen euros.",
+      "zh": "我早上在办公室吃早餐比伦特喜欢蔬菜星期三早上她吃麦片早餐我们喝牛奶咖啡甜品也这么好吃吗? 这条鱼要15欧元",
+      "audio": "audio/13fbe4ae983def0c.mp3"
+    },
+    {
+      "id": "2.45-1",
       "track": "2.45",
+      "line": 1,
       "text": "Was möchten Sie bitte?",
-      "en": "What do you want?",
       "zh": "你要什么?",
+      "en": "What do you want?",
       "audio": "audio/68e3a98911b71cd1.mp3"
     },
     {
+      "id": "2.45-2",
+      "track": "2.45",
+      "line": 2,
+      "text": "Ich hätte gerne einen Käsekuchen. Er kostet",
+      "en": "I'd like a cheesecake. It costs",
+      "zh": "我要一份芝士蛋糕花掉的",
+      "audio": "audio/aaa6b16c7bef555e.mp3"
+    },
+    {
+      "id": "2.45-3",
+      "track": "2.45",
+      "line": 3,
+      "text": "Euro, richtig?",
+      "en": "Euro, right?",
+      "zh": "欧元,对吗?",
+      "audio": "audio/45648e00c55f01ac.mp3"
+    },
+    {
+      "id": "2.45-4",
+      "track": "2.45",
+      "line": 4,
+      "text": "Moment, … Entschuldigung, ich bin neu hier …",
+      "en": "Wait, wait, wait, wait. Excuse me, I'm new here...",
+      "zh": "等等,等等... 抱歉,我是新来的...",
+      "audio": "audio/36ad9e90c4adb230.mp3"
+    },
+    {
+      "id": "2.45-5",
+      "track": "2.45",
+      "line": 5,
+      "text": "Kein Problem!",
+      "en": "No problem!",
+      "zh": "没问题!",
+      "audio": "audio/3ca6ed466d4eee70.mp3"
+    },
+    {
+      "id": "2.45-6",
+      "track": "2.45",
+      "line": 6,
+      "text": "Also … der Apfelkuchen kostet 2 Euro, und der Käsekuchen kostet 2 Euro 20 … 2 Euro 20.",
+      "en": "So... the apple cake costs 2 euros, and the cheese cake costs 2 euros 20 euros ... Two euros 20.",
+      "zh": "所以... 苹果派要2欧元奶酪蛋糕要2欧元... 2欧元 20欧元",
+      "audio": "audio/51c6c2145a6b965d.mp3"
+    },
+    {
+      "id": "2.45-7",
+      "track": "2.45",
+      "line": 7,
+      "text": "Aber hier steht: Käsekuchen 2 Euro.",
+      "en": "But here it says: cheesecake 2 euros.",
+      "zh": "但上面写着\"芝士蛋糕2欧元\"",
+      "audio": "audio/2e85afc223b34cf3.mp3"
+    },
+    {
+      "id": "2.45-8",
+      "track": "2.45",
+      "line": 8,
+      "text": "Ach, stimmt, ja. Entschuldigung. Heute kostet er nur 2 Euro.",
+      "en": "Oh, right, yeah. Excuse me. Today it costs only 2 euros.",
+      "zh": "哦,对,对抱歉今天只收两欧元",
+      "audio": "audio/43460818a112c9fc.mp3"
+    },
+    {
+      "id": "2.46-0",
       "track": "2.46",
+      "line": 0,
       "text": "Hallo Timo! Hast du morgen Zeit? Kochen wir zusammen?",
-      "en": "Hello Timo! Do you have time tomorrow? Shall we cook together?",
       "zh": "你好,蒂莫! 你明天有空吗? 一起做饭吗?",
+      "en": "Hello Timo! Do you have time tomorrow? Shall we cook together?",
       "audio": "audio/861afc6c95145148.mp3"
     },
     {
+      "id": "2.46-1",
+      "track": "2.46",
+      "line": 1,
+      "text": "Ja, gerne!",
+      "en": "Yes, I'm happy to.",
+      "zh": "好啊!",
+      "audio": "audio/8ea383eef49f7e08.mp3"
+    },
+    {
+      "id": "2.46-2",
+      "track": "2.46",
+      "line": 2,
+      "text": "Wir können Gemüse mit Zucchini, Paprika und Tomaten machen.",
+      "en": "We can make vegetables with zucchini, peppers and tomatoes.",
+      "zh": "我们可以做青椒,红辣椒和番茄",
+      "audio": "audio/eb0043901b6019f7.mp3"
+    },
+    {
+      "id": "2.46-3",
+      "track": "2.46",
+      "line": 3,
+      "text": "Äh, Gemüse mag ich nicht so gerne.",
+      "en": "I don't like vegetables so much.",
+      "zh": "我不喜欢蔬菜",
+      "audio": "audio/790e23a8798d41b8.mp3"
+    },
+    {
+      "id": "2.46-4",
+      "track": "2.46",
+      "line": 4,
+      "text": "Okay, dann machen wir Fisch!",
+      "en": "Okay, let's make fish!",
+      "zh": "好吧,我们做鱼!",
+      "audio": "audio/c3de0095a31ec04c.mp3"
+    },
+    {
+      "id": "2.46-5",
+      "track": "2.46",
+      "line": 5,
+      "text": "Tut mir leid, aber Fisch mag ich auch nicht.",
+      "en": "I'm sorry, but I don't like fish either.",
+      "zh": "抱歉,我也不喜欢鱼",
+      "audio": "audio/a2a838b2cc6c118d.mp3"
+    },
+    {
+      "id": "2.46-6",
+      "track": "2.46",
+      "line": 6,
+      "text": "Hm … Dann machen wir Fleisch mit Reis und Salat. Magst du das?",
+      "en": "Hmm... Then we make meat with rice and salad. Do you like that?",
+      "zh": "嗯... 然后我们做肉配米饭和沙拉你喜欢吗?",
+      "audio": "audio/feb510881f0e895a.mp3"
+    },
+    {
+      "id": "2.46-7",
+      "track": "2.46",
+      "line": 7,
+      "text": "Ja, sehr gerne!",
+      "en": "Yeah, I'd love to.",
+      "zh": "乐意之至!",
+      "audio": "audio/9fa834b4d72c579a.mp3"
+    },
+    {
+      "id": "2.47-0",
       "track": "2.47",
+      "line": 0,
       "text": "Gehst du heute einkaufen?",
-      "en": "Are you going shopping today?",
       "zh": "你今天去买东西吗?",
+      "en": "Are you going shopping today?",
       "audio": "audio/4a75a61cbf38d1bb.mp3"
     },
     {
+      "id": "2.47-1",
+      "track": "2.47",
+      "line": 1,
+      "text": "Ja, wieso?",
+      "en": "Yeah, why?",
+      "zh": "是的,为什么?",
+      "audio": "audio/f57e126ec9117821.mp3"
+    },
+    {
+      "id": "2.47-2",
+      "track": "2.47",
+      "line": 2,
+      "text": "Wir brauchen Milch und Wurst. Dennis trinkt immer so viel Milch zum Frühstück.",
+      "en": "We need milk and sausage. Dennis always drinks so much milk for breakfast.",
+      "zh": "我们需要牛奶和香肠丹尼斯早餐喝太多牛奶了",
+      "audio": "audio/533552d9af2d6d0f.mp3"
+    },
+    {
+      "id": "2.47-3",
+      "track": "2.47",
+      "line": 3,
+      "text": "Wir haben noch zwei Liter, das ist o.k. und hier ist auch noch eine Wurst. Aber wir brauchen Käse.",
+      "en": "We got two liters left, that's okay. And here's a sausage. But we need cheese.",
+      "zh": "还剩两加仑,没问题还有一根香肠但我们需要奶酪",
+      "audio": "audio/83c184e9be026ae2.mp3"
+    },
+    {
+      "id": "2.47-4",
+      "track": "2.47",
+      "line": 4,
+      "text": "Ja, stimmt. Wir essen viel Käse.",
+      "en": "Yeah, that's right. We eat a lot of cheese.",
+      "zh": "对,没错我们吃很多奶酪.",
+      "audio": "audio/3d8e30d1fc9b8bf1.mp3"
+    },
+    {
+      "id": "2.47-5",
+      "track": "2.47",
+      "line": 5,
+      "text": "Genau.",
+      "en": "Exactly.",
+      "zh": "没错",
+      "audio": "audio/92a8977fec0be0ea.mp3"
+    },
+    {
+      "id": "2.48-0",
       "track": "2.48",
+      "line": 0,
       "text": "Tag Leonie! Na, wie geht’s?",
-      "en": "Day Leonie! How's it going?",
       "zh": "里昂日! 你好吗?",
+      "en": "Day Leonie! How's it going?",
       "audio": "audio/4643db5ce72afc89.mp3"
     },
     {
+      "id": "2.48-1",
+      "track": "2.48",
+      "line": 1,
+      "text": "Gut, und dir, Emilia?",
+      "en": "Good, and you, Emilia?",
+      "zh": "艾蜜莉亚,你好吗?",
+      "audio": "audio/7d8fe49c5affcccf.mp3"
+    },
+    {
+      "id": "2.48-2",
+      "track": "2.48",
+      "line": 2,
+      "text": "Auch gut. Du, machen wir mal wieder zusammen Sport?",
+      "en": "Good. You, are we going to do some sports together again?",
+      "zh": "也好我们是不是该一起运动一下?",
+      "audio": "audio/7ec8562562cc6ce9.mp3"
+    },
+    {
+      "id": "2.48-3",
+      "track": "2.48",
+      "line": 3,
+      "text": "Am Donnerstag habe ich keine Zeit, da habe ich Russischkurs. Aber Samstagvormittag ist gut.",
+      "en": "I don't have time for Russian classes on Thursday. But Saturday morning is good.",
+      "zh": "周四我没时间,我上俄语课但周六早上很好",
+      "audio": "audio/90c53f5f5a0ea8ae.mp3"
+    },
+    {
+      "id": "2.48-4",
+      "track": "2.48",
+      "line": 4,
+      "text": "Das geht nicht, da bin ich beim Friseur. Dann am Freitagnachmittag?",
+      "en": "I can't. I'm at the barber's. Then on Friday afternoon?",
+      "zh": "不行,我在理发店那周五下午呢?",
+      "audio": "audio/fc0fc50f2f3a172c.mp3"
+    },
+    {
+      "id": "2.48-5",
+      "track": "2.48",
+      "line": 5,
+      "text": "O.k. Um fünf?",
+      "en": "Okay. Five?",
+      "zh": "好的 5点?",
+      "audio": "audio/c43733c02d81f7ed.mp3"
+    },
+    {
+      "id": "2.49-0",
       "track": "2.49",
+      "line": 0,
+      "text": "Tag Carmen!",
+      "en": "Day Carmen!",
+      "zh": "卡门!",
+      "audio": "audio/fb873bd0fafd2875.mp3"
+    },
+    {
+      "id": "2.49-1",
+      "track": "2.49",
+      "line": 1,
       "text": "Hi Rebecca! Lernen wir am Samstag zusammen?",
-      "en": "Hi Rebecca! Are we going to study together on Saturday?",
       "zh": "嗨,丽贝卡! 周六我们一起学习好吗?",
+      "en": "Hi Rebecca! Are we going to study together on Saturday?",
       "audio": "audio/29f617f515845f6b.mp3"
+    },
+    {
+      "id": "2.49-2",
+      "track": "2.49",
+      "line": 2,
+      "text": "Ja, gerne! Wann hast du Zeit? Um fünf?",
+      "en": "Yes, I'm happy to. When do you have time? Five?",
+      "zh": "好啊! 你什么时候有空? 5点?",
+      "audio": "audio/87660f56e0780f4e.mp3"
+    },
+    {
+      "id": "2.49-3",
+      "track": "2.49",
+      "line": 3,
+      "text": "Fünf Uhr? Das ist schlecht, wir laden am Samstag Freunde ein, ich koche …",
+      "en": "Five o'clock? That's bad, we invite friends on Saturday, I cook...",
+      "zh": "5点? 这不好,我们周六请朋友来,我煮...",
+      "audio": "audio/b6f2b10e72dcf579.mp3"
+    },
+    {
+      "id": "2.49-4",
+      "track": "2.49",
+      "line": 4,
+      "text": "Dann um drei?",
+      "en": "Then at three?",
+      "zh": "那3点怎么样?",
+      "audio": "audio/cb65ae2e28bcf70e.mp3"
+    },
+    {
+      "id": "2.49-5",
+      "track": "2.49",
+      "line": 5,
+      "text": "Hm, das geht auch nicht. Mein Sohn Ben hat von eins bis drei ein Fußballspiel.",
+      "en": "Well, you can't. My son Ben has a football game from one to three.",
+      "zh": "也不能这样我儿子班从一到三都有足球赛",
+      "audio": "audio/2c1970e5d16b5d0f.mp3"
+    },
+    {
+      "id": "2.49-6",
+      "track": "2.49",
+      "line": 6,
+      "text": "Dann um vier Uhr?",
+      "en": "Then at four o'clock?",
+      "zh": "那四点钟呢?",
+      "audio": "audio/662d38205b2e6e4f.mp3"
+    },
+    {
+      "id": "2.49-7",
+      "track": "2.49",
+      "line": 7,
+      "text": "Ja, das geht.",
+      "en": "Yeah, I can do that.",
+      "zh": "可以的",
+      "audio": "audio/969a94844ac1d0fa.mp3"
+    },
+    {
+      "id": "2.50-0",
+      "track": "2.50",
+      "line": 0,
+      "text": "Mein Name ist Marietta Grassi. Ich bin 33 Jahre alt. Ich komme aus Italien. Jetzt wohne ich in Dresden. Ich spreche Italienisch, Englisch und ein bisschen Deutsch. Ich bin Schauspielerin von Beruf. Meine Hobbys sind Fahrrad fahren und tanzen.",
+      "en": "My name is Marietta Grassi. I'm 33 years old. I'm from Italy. Now I live in Dresden. I speak Italian, English and a little German. I'm a professional actress. My hobbies are cycling and dancing.",
+      "zh": "我叫玛丽塔·格西我33岁了我是意大利人现在我住在德累斯顿我会说意大利语,英语和一点德语我是个职业演员我的爱好是骑单车跳舞",
+      "audio": "audio/eedd89b89cb38c6d.mp3"
     }
   ]
 }

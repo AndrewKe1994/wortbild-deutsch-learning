@@ -100,109 +100,1498 @@
   ],
   "speakingQuests": [
     {
+      "id": "3.49-1",
       "track": "3.49",
+      "line": 1,
+      "text": "Ja, hallo.",
+      "en": "Yeah, hello.",
+      "zh": "是的,你好.",
+      "audio": "audio/dd0e31df19460224.mp3"
+    },
+    {
+      "id": "3.49-2",
+      "track": "3.49",
+      "line": 2,
+      "text": "Hallo Artem, hier ist Adita. Wie geht´s?",
+      "en": "Hello Artem, this is Adita. How are you?",
+      "zh": "你好,阿特姆,我是阿迪塔. 还好吗?",
+      "audio": "audio/1b060c9c696e209c.mp3"
+    },
+    {
+      "id": "3.49-3",
+      "track": "3.49",
+      "line": 3,
+      "text": "Danke, gut! Und selbst?",
+      "en": "Thank you. And yourself?",
+      "zh": "谢谢,很好! 你呢?",
+      "audio": "audio/3355221e2aa9c354.mp3"
+    },
+    {
+      "id": "3.49-4",
+      "track": "3.49",
+      "line": 4,
       "text": "Sehr gut, danke. Artem, warst du schon mal auf einem Flohmarkt?",
       "zh": "非常好，谢谢。Artem，你以前去过跳蚤市场吗？",
       "en": "Very good, thanks. Artem, have you ever been to a flea market?",
       "audio": "audio/4ce586626357ac83.mp3"
     },
     {
+      "id": "3.49-5",
+      "track": "3.49",
+      "line": 5,
+      "text": "Auf einem Flohmarkt? Ja klar, in meinem Viertel ist manchmal samstags ein Flohmarkt. Ich habe da auch schon mal etwas gekauft.",
+      "en": "At a flea market? Yeah, well, sometimes in my neighborhood, on Saturdays, there's a flea market. I've bought something there before.",
+      "zh": "跳蚤市场? 当然,我这附近有时周六有跳蚤市场我以前也在那里买过东西",
+      "audio": "audio/3b6c23fb32fad912.mp3"
+    },
+    {
+      "id": "3.49-6",
+      "track": "3.49",
+      "line": 6,
+      "text": "O.k., super. Ich habe nämlich eine Idee: Ich ziehe bald um, und ich habe so viele Sachen, die ich nicht mehr brauche. Die möchte ich verkaufen. Und ich dachte, ein Flohmarkt ist vielleicht eine gute Idee. Ich habe das noch nie gemacht, aber ich glaube, das macht Spaß!",
+      "en": "Okay, great. Because I have an idea: I'm moving soon, and I have so many things I don't need anymore. I'd like to sell them. And I thought a flea market might be a good idea. I've never done this before, but I think it's fun!",
+      "zh": "好,太好了我有个主意,我要搬家了我有很多不需要的东西我想卖掉这个我想跳蚤市场是个好主意我以前没做过,但很有趣",
+      "audio": "audio/7213ff21f28878d9.mp3"
+    },
+    {
+      "id": "3.49-7",
+      "track": "3.49",
+      "line": 7,
+      "text": "Hm, was willst du denn verkaufen?",
+      "en": "Well, what are you going to sell?",
+      "zh": "你想卖什么?",
+      "audio": "audio/41b57b894b03e865.mp3"
+    },
+    {
+      "id": "3.49-8",
+      "track": "3.49",
+      "line": 8,
+      "text": "Ach, alles Mögliche: ein paar alte Teller, Vasen von meiner Großmutter, die mir nicht gefallen, ein Kleid, das zu klein ist, … Ja, und ich dachte, vielleicht haben Abbas und du ja auch Lust und wir können zusammen unsere Sachen verkaufen.",
+      "en": "Oh, all sorts of things: some old plates, vases from my grandmother, which I don't like, a dress that's too small, ... Yeah, and I thought maybe Abbas and you might want to, and we can sell our things together.",
+      "zh": "哦,各种各样的. 一些旧盘子,我奶奶的花瓶,我不喜欢. 一件太小的裙子... 是啊,我想也许Abbas和你一样想玩, 我们可以一起卖东西.",
+      "audio": "audio/89d1ca3eb0e421e6.mp3"
+    },
+    {
+      "id": "3.49-9",
+      "track": "3.49",
+      "line": 9,
+      "text": "Na ja, ich glaube, ich habe nicht viel, was ich verkaufen kann oder will. Und ich glaube, Abbas findet Flohmärkte nicht so interessant. Er kauft nicht so viel und er kauft die Dinge lieber neu als gebraucht.",
+      "en": "Well, I don't think I have much to sell or want. And I don't think Abbas finds flea markets so interesting. He doesn't buy that much and he prefers to buy things new than needed.",
+      "zh": "我想我没东西可以卖或想卖我觉得阿巴斯不会对跳蚤市场这么感兴趣他买不起那么多他喜欢买新东西,也不愿买新东西",
+      "audio": "audio/ae405e40943b4ac3.mp3"
+    },
+    {
+      "id": "3.49-10",
+      "track": "3.49",
+      "line": 10,
+      "text": "Schade! Ich dachte, das ist zusammen lustiger!",
+      "en": "Too bad! I thought it was funnier together!",
+      "zh": "真可惜! 我以为这样更好玩呢",
+      "audio": "audio/cd603416186b17ca.mp3"
+    },
+    {
+      "id": "3.49-11",
+      "track": "3.49",
+      "line": 11,
+      "text": "Aber, Adita, wir können dir ja helfen! Und ich habe noch eine Idee: Abbas und ich machen ein bisschen Musik auf dem Markt. Ich bringe mein Saxofon mit und Abbas kann Keyboard spielen. Dann kommen sicher mehr Leute und kaufen deine Sachen!",
+      "en": "But, Adita, we can help you! And I have another idea: Abbas and I make some music on the market. I bring my saxophone and Abbas can play keyboard. Then I'm sure more people will come and buy your things!",
+      "zh": "但是,阿迪塔,我们可以帮助你! 我有个主意艾巴斯和我要去市场放点音乐我带萨克斯风手来,阿巴斯可以玩键盘会有更多人来买你的东西",
+      "audio": "audio/3cadacb1dca97b92.mp3"
+    },
+    {
+      "id": "3.49-12",
+      "track": "3.49",
+      "line": 12,
+      "text": "Au ja, das ist eine super Idee! Dann informiere ich mich mal, wie das funktioniert, und sage euch Bescheid. Ich glaube, man muss sich anmelden, wenn man auf dem Flohmarkt etwas verkaufen oder Musik machen will.",
+      "en": "Oh, yeah, that's a great idea! I'll tell you how this works and let you know. I think you have to sign up if you want to sell something at the flea market or make music.",
+      "zh": "哦,是的,这是个好主意! 那我先弄清楚这是怎么回事然后告诉你们我想如果你想在跳蚤市场卖东西或做音乐的话就必须登记",
+      "audio": "audio/26c74bf33d591645.mp3"
+    },
+    {
+      "id": "3.49-13",
+      "track": "3.49",
+      "line": 13,
+      "text": "O.k., so machen wir das. Ciao Adita.",
+      "en": "Okay, that's how we do it. Ciao Adita.",
+      "zh": "好吧,我们就这么办再见,Adita.",
+      "audio": "audio/223f0a4035c4876c.mp3"
+    },
+    {
+      "id": "3.49-14",
+      "track": "3.49",
+      "line": 14,
+      "text": "Tschüss Artem.",
+      "en": "Bye, Artem.",
+      "zh": "再见,阿特姆.",
+      "audio": "audio/f47e88519a3e61a5.mp3"
+    },
+    {
+      "id": "3.50-1",
       "track": "3.50",
+      "line": 1,
       "text": "Guten Tag, was kostet der schwarze Hut hier?",
-      "en": "Hello, how much does this black hat cost here?",
       "zh": "你好,这顶黑帽子多少钱?",
+      "en": "Hello, how much does this black hat cost here?",
       "audio": "audio/4aefce9a588458f5.mp3"
     },
     {
+      "id": "3.50-2",
+      "track": "3.50",
+      "line": 2,
+      "text": "Der schwarze Hut hier? 20 Euro.",
+      "en": "The black hat here? 20 euros.",
+      "zh": "黑帽子在这里? 20欧元.",
+      "audio": "audio/b72557291220f2e2.mp3"
+    },
+    {
+      "id": "3.50-3",
+      "track": "3.50",
+      "line": 3,
+      "text": "Euro? Oh, das ist teuer!",
+      "en": "Euro? Oh, that's expensive!",
+      "zh": "欧元? 哦,这太贵了!",
+      "audio": "audio/d3a44c1ac9cbd4bf.mp3"
+    },
+    {
+      "id": "3.50-4",
+      "track": "3.50",
+      "line": 4,
+      "text": "Probieren Sie ihn doch mal an! Fantastisch! Der Hut steht Ihnen wirklich.",
+      "en": "Why don't you try it on? Fantastic! That hat really suits you.",
+      "zh": "试穿看看太棒了! 帽子很适合你",
+      "audio": "audio/e7d6c69aa549da5a.mp3"
+    },
+    {
+      "id": "3.50-5",
+      "track": "3.50",
+      "line": 5,
+      "text": "Aber 20 Euro? Das ist zu teuer!",
+      "en": "But 20 euros? It's too expensive!",
+      "zh": "但20欧元? 太贵了!",
+      "audio": "audio/f6e6baee9b1201a4.mp3"
+    },
+    {
+      "id": "3.50-6",
+      "track": "3.50",
+      "line": 6,
+      "text": "Er ist fast neu. Ich habe ihn nur zweimal getragen. Mit dem schwarzen Hut sehen Sie wirklich gut aus! Also, ich mache Ihnen ein Angebot: 18 Euro.",
+      "en": "He's almost new. I only wore it twice. With the black hat you look really good! Well, I'll make you an offer: 18 euros.",
+      "zh": "几乎是新的了我只戴了两次你戴那顶黑帽子很好看我给你一个18欧元的交易.",
+      "audio": "audio/6bf05e3042af3845.mp3"
+    },
+    {
+      "id": "3.50-7",
+      "track": "3.50",
+      "line": 7,
+      "text": "Hm, ich weiß nicht … Ich komme vielleicht später wieder. Danke.",
+      "en": "Hmm, I don't know... I may be back later. Thank you.",
+      "zh": "嗯,我不知道... 我晚些时候再来谢谢",
+      "audio": "audio/d1fb7463d1e1de79.mp3"
+    },
+    {
+      "id": "3.51-0",
       "track": "3.51",
+      "line": 0,
       "text": "Entschuldigung, was kostet denn der Schmuck hier?",
-      "en": "Excuse me, what's the price of this jewelry?",
       "zh": "对不起,这首饰多少钱?",
+      "en": "Excuse me, what's the price of this jewelry?",
       "audio": "audio/b2c12293453172ed.mp3"
     },
     {
+      "id": "3.51-1",
+      "track": "3.51",
+      "line": 1,
+      "text": "Die Kette? 25 Euro.",
+      "en": "The necklace? 25 euros.",
+      "zh": "项链? 25欧元",
+      "audio": "audio/bb5395aae01b2576.mp3"
+    },
+    {
+      "id": "3.51-2",
+      "track": "3.51",
+      "line": 2,
+      "text": "Hm, 25 Euro sind mir zu viel. 15 Euro finde ich in Ordnung.",
+      "en": "Well, 25 euros is too much for me. I think 15 euros is fine.",
+      "zh": "25欧元对我来说太贵了十五欧元没问题",
+      "audio": "audio/d24d93f721349856.mp3"
+    },
+    {
+      "id": "3.51-3",
+      "track": "3.51",
+      "line": 3,
+      "text": "Ich verkaufe Ihnen die Kette für 20 Euro.",
+      "en": "I'll sell you the chain for 20 euros.",
+      "zh": "我卖你20欧元的项链",
+      "audio": "audio/b283e0451bad3954.mp3"
+    },
+    {
+      "id": "3.51-4",
+      "track": "3.51",
+      "line": 4,
+      "text": "Danke, ich überleg‘s mir noch mal.",
+      "en": "Thanks, I'll think about it again.",
+      "zh": "谢谢,我会再考虑的",
+      "audio": "audio/d8fee6d874267a84.mp3"
+    },
+    {
+      "id": "3.51-5",
+      "track": "3.51",
+      "line": 5,
+      "text": "Aber die Kette steht dir wirklich gut, Schatz! Und sie passt super zu deinem blauen Kleid!",
+      "en": "But the necklace looks really good on you, honey! And it fits perfectly with your blue dress!",
+      "zh": "但项链很适合你,亲爱的! 和你的蓝色裙子很配!",
+      "audio": "audio/325380f756e5b9eb.mp3"
+    },
+    {
+      "id": "3.52-0",
       "track": "3.52",
+      "line": 0,
       "text": "Hallo, was kostet die Kanne, bitte?",
-      "en": "Hello, how much is the pot, please?",
       "zh": "咖啡壶多少钱?",
+      "en": "Hello, how much is the pot, please?",
       "audio": "audio/d9cd35026a0dbd46.mp3"
     },
     {
+      "id": "3.52-1",
+      "track": "3.52",
+      "line": 1,
+      "text": "Diese Teekanne aus Glas? 10 Euro.",
+      "en": "This glass teapot? 10 euros.",
+      "zh": "这些玻璃茶壶? 10欧元.",
+      "audio": "audio/ee857d636e2267a8.mp3"
+    },
+    {
+      "id": "3.52-2",
+      "track": "3.52",
+      "line": 2,
+      "text": "Euro? Kann ich die Kanne für 6 Euro haben?",
+      "en": "Euro? Can I have the pot for 6 euros?",
+      "zh": "欧元? 我能用6欧元买个壶吗?",
+      "audio": "audio/0514643d12f3ec7b.mp3"
+    },
+    {
+      "id": "3.52-3",
+      "track": "3.52",
+      "line": 3,
+      "text": "Nein, das ist zu wenig! Aber für 8 Euro können Sie die Kanne haben.",
+      "en": "No, that's not enough! But for 8 euros you can have the pot.",
+      "zh": "不,那太少了! 但8欧元,你就可以拿走水壶",
+      "audio": "audio/ff9457c469c12e78.mp3"
+    },
+    {
+      "id": "3.52-4",
+      "track": "3.52",
+      "line": 4,
+      "text": "Alles klar! Für 8 Euro nehme ich die Teekanne. Hier bitte.",
+      "en": "All right! I'll take the teapot for 8 euros. Here you go.",
+      "zh": "安全! 8欧元,我用茶壶给你 Here you go.",
+      "audio": "audio/d635824cd75baf07.mp3"
+    },
+    {
+      "id": "3.52-5",
+      "track": "3.52",
+      "line": 5,
+      "text": "Danke, und 2 Euro zurück.",
+      "en": "Thank you, and two euros back.",
+      "zh": "谢谢,还有两欧元",
+      "audio": "audio/587a3b7c23de674d.mp3"
+    },
+    {
+      "id": "3.52-6",
+      "track": "3.52",
+      "line": 6,
+      "text": "Wie schön! Diese Teekanne passt perfekt zu meinen neuen Tassen.",
+      "en": "How beautiful! This teapot fits perfectly with my new cups.",
+      "zh": "真漂亮! 这茶壶跟我的新杯子很配",
+      "audio": "audio/34470207080d2c4d.mp3"
+    },
+    {
+      "id": "3.53-0",
       "track": "3.53",
+      "line": 0,
+      "text": "Super, ich habe viel verkauft. Das hat Spaß gemacht, aber es war auch anstrengend. Wollen wir noch ein bisschen über den Markt gehen?",
+      "en": "Great, I sold a lot. It was fun, but it was exhausting. Do you want to go over the market a little bit?",
+      "zh": "太好了,我卖了很多东西很有趣,但也很辛苦想不想再逛逛市场?",
+      "audio": "audio/23c881f1d9e2f370.mp3"
+    },
+    {
+      "id": "3.53-1",
+      "track": "3.53",
+      "line": 1,
       "text": "Ja, klar! Und vielleicht irgendwo etwas essen. Ich habe da einen Stand mit Waffeln gesehen.",
-      "en": "Yeah, sure! And maybe something to eat somewhere. I saw a stand with waffles.",
       "zh": "是的,当然! 找个地方吃点东西吧我看到那边有个华夫饼摊",
+      "en": "Yeah, sure! And maybe something to eat somewhere. I saw a stand with waffles.",
       "audio": "audio/284e1d42a2b02809.mp3"
     },
     {
+      "id": "3.53-2",
+      "track": "3.53",
+      "line": 2,
+      "text": "Gute Idee! Wartet mal, die Bilder hier sind schön! Ich möchte sie kurz ansehen.",
+      "en": "Good idea! Wait a minute, these pictures are beautiful! I'd like to take a look at her.",
+      "zh": "好主意! 等等,这些画很漂亮! 我想看看",
+      "audio": "audio/7fc8e3ef338e8bab.mp3"
+    },
+    {
+      "id": "3.53-3",
+      "track": "3.53",
+      "line": 3,
+      "text": "Ja, in Ordnung. Mir gefallen die Bilder auch.",
+      "en": "Yeah, all right. I like the pictures, too.",
+      "zh": "好,好我也喜欢这些画",
+      "audio": "audio/f9bb74944b288cbc.mp3"
+    },
+    {
+      "id": "3.53-4",
+      "track": "3.53",
+      "line": 4,
+      "text": "Welches Bild gefällt dir denn am besten, Adita?",
+      "en": "Which picture do you like best, Adita?",
+      "zh": "你最喜欢哪幅画,阿迪塔?",
+      "audio": "audio/2b01fe3e6281d041.mp3"
+    },
+    {
+      "id": "3.53-5",
+      "track": "3.53",
+      "line": 5,
+      "text": "Mir? Ihr könnt ja mal raten.",
+      "en": "Me? Guess what.",
+      "zh": "我? 猜猜看",
+      "audio": "audio/fc7513adad98977b.mp3"
+    },
+    {
+      "id": "3.53-6",
+      "track": "3.53",
+      "line": 6,
+      "text": "Sicher das Bild in der Mitte.",
+      "en": "Sure the picture in the middle.",
+      "zh": "中间那幅画",
+      "audio": "audio/da0275caae296fa2.mp3"
+    },
+    {
+      "id": "3.53-7",
+      "track": "3.53",
+      "line": 7,
+      "text": "Welches Bild meinst du?",
+      "en": "What image do you mean?",
+      "zh": "什么照片?",
+      "audio": "audio/c3d461094110b156.mp3"
+    },
+    {
+      "id": "3.53-8",
+      "track": "3.53",
+      "line": 8,
+      "text": "Auf dem Bild ist ein Mann, der aufs Meer schaut. Im Hintergrund ist ein kleines Segelboot. Und der Mann trägt einen Hut aus Papier.",
+      "en": "There's a man in the picture looking at the sea. In the background is a small sailboat. And the man wears a paper hat.",
+      "zh": "照片上有个男人在看大海后面有艘小帆船那个人戴着纸帽子",
+      "audio": "audio/0a710b86393680c5.mp3"
+    },
+    {
+      "id": "3.53-9",
+      "track": "3.53",
+      "line": 9,
+      "text": "Nee, nee. Ich meine ein anderes Bild: Auf meinem Lieblingsbild sind zwei Leute, die auf einer Bank sitzen. Man sieht sie nur von hinten. Beide sehen in eine andere Richtung und doch sind sie ganz nah zusammen. Ich glaube, das macht die Farbe.",
+      "en": "No, no, no. I mean another picture: on my favorite picture there are two people sitting on a bench. You can only see them from behind. Both look in a different direction and yet they are very close together. I think that's the color.",
+      "zh": "不,不. 我最喜欢的画上有两个人坐在长椅上只能从后面看他俩看的不是同一个方向但他们很亲密我想这颜色就是这个颜色",
+      "audio": "audio/1f3fc393bf20029a.mp3"
+    },
+    {
+      "id": "3.53-10",
+      "track": "3.53",
+      "line": 10,
+      "text": "Ja, es ist schön. Aber ratet mal, welches Bild ich am schönsten finde.",
+      "en": "Yeah, it's nice. But guess what picture I find most beautiful.",
+      "zh": "是的,很漂亮. 猜猜我最喜欢哪幅画",
+      "audio": "audio/b2e75eb4916c8eae.mp3"
+    },
+    {
+      "id": "3.53-11",
+      "track": "3.53",
+      "line": 11,
+      "text": "Keine Ahnung, Artem!",
+      "en": "I don't know, Artem!",
+      "zh": "我不知道,阿特姆!",
+      "audio": "audio/c6e931f30a6e3d05.mp3"
+    },
+    {
+      "id": "3.53-12",
+      "track": "3.53",
+      "line": 12,
+      "text": "Doch, Artem, du magst sicher dieses Bild da unten links. Das mit dem kleinen Segelboot. Und im Vordergrund gibt es eine Frau, die einen Fisch in der Hand hält. Du angelst doch selbst, deshalb glaube ich, dass es dir gefällt!",
+      "en": "Yes, Artem, I'm sure you like that picture down there on the left. About the little sailboat. And in the foreground there is a woman holding a fish in her hand. You're fishing yourself, so I think you like it!",
+      "zh": "不,阿特姆,你肯定喜欢左边那幅画帆船那艘在最前面,有个女人拿着一条鱼你自找的,所以我觉得你会喜欢",
+      "audio": "audio/89f0194ab5de1379.mp3"
+    },
+    {
+      "id": "3.53-13",
+      "track": "3.53",
+      "line": 13,
+      "text": "Ja, das Bild ist schön, aber ich mag das abstrakte Bild hier lieber. Das kann alles sein: Das ist vielleicht ein Auto, das ganz schnell fährt, oder ein rotes Flugzeug, das gerade gestartet ist …",
+      "en": "Yes, the picture is beautiful, but I prefer the abstract picture here. That can be all: this is perhaps a car that drives very fast, or a red plane that just started ...",
+      "zh": "是的,这幅画不错但我更喜欢这幅抽象画这可能是一辆开得很快的车或是一架飞机刚起飞",
+      "audio": "audio/b386243674085168.mp3"
+    },
+    {
+      "id": "3.53-14",
+      "track": "3.53",
+      "line": 14,
+      "text": "Du hast Fantasie, Artem! Oder es ist einfach eine rote Linie auf einem weißen Hintergrund. Ich finde das Bild ein bisschen langweilig.",
+      "en": "You have imagination, Artem! Or it's just a red line on a white background. I find the picture a bit boring.",
+      "zh": "你有想象力,阿特姆! 或是白色背景上的一条红线我觉得那幅画有点无聊",
+      "audio": "audio/ac7a5b854335bb44.mp3"
+    },
+    {
+      "id": "3.53-15",
+      "track": "3.53",
+      "line": 15,
+      "text": "Welches Bild magst du denn am liebsten, Abbas?",
+      "en": "Which picture do you like best, Abbas?",
+      "zh": "艾巴斯,你喜欢哪幅画?",
+      "audio": "audio/d74293f60b0b1e78.mp3"
+    },
+    {
+      "id": "3.53-16",
+      "track": "3.53",
+      "line": 16,
+      "text": "Mir gefällt das Bild mit dem Mann und der Frau, die spazieren gehen. Es ist Herbst. Es regnet ein bisschen und die Bäume haben bunte Blätter. Ich mag das.",
+      "en": "I like the picture of the man and the woman walking. It's autumn. It rains a bit and the trees have colorful leaves. I like it.",
+      "zh": "我喜欢那幅男人和女人散步的照片现在是秋天雨一吹,树就长成彩色的叶子我喜欢",
+      "audio": "audio/2ddb1fd5eac941f6.mp3"
+    },
+    {
+      "id": "3.53-17",
+      "track": "3.53",
+      "line": 17,
+      "text": "Na, dann haben wir ja alle unser Lieblingsbild!",
+      "en": "Well, then we all have our favorite picture!",
+      "zh": "啊,那我们都有我们最喜欢的画了",
+      "audio": "audio/6f482b328e608672.mp3"
+    },
+    {
+      "id": "3.55-0",
+      "track": "3.55",
+      "line": 0,
+      "text": "1 freuen",
+      "en": "1 Happy",
+      "zh": "一是高兴的",
+      "audio": "audio/2fad4aa97e02d22c.mp3"
+    },
+    {
+      "id": "3.55-1",
+      "track": "3.55",
+      "line": 1,
+      "text": "Frauen",
+      "en": "Women",
+      "zh": "女人",
+      "audio": "audio/9666541b9f418256.mp3"
+    },
+    {
+      "id": "3.55-2",
+      "track": "3.55",
+      "line": 2,
+      "text": "3 auch",
+      "en": "3 also",
+      "zh": "3个也是",
+      "audio": "audio/92ff207fc00ef56d.mp3"
+    },
+    {
+      "id": "3.55-3",
+      "track": "3.55",
+      "line": 3,
+      "text": "4 euch",
+      "en": "4 you",
+      "zh": "4个人",
+      "audio": "audio/efe7f1eaac298a1a.mp3"
+    },
+    {
+      "id": "3.55-4",
+      "track": "3.55",
+      "line": 4,
+      "text": "Traum",
+      "en": "Dream",
+      "zh": "梦境",
+      "audio": "audio/6a2e4a604ff1ca52.mp3"
+    },
+    {
+      "id": "3.55-5",
+      "track": "3.55",
+      "line": 5,
+      "text": "Träume",
+      "en": "Dreams",
+      "zh": "梦境",
+      "audio": "audio/06fe7eeb6ed40b63.mp3"
+    },
+    {
+      "id": "3.55-6",
+      "track": "3.55",
+      "line": 6,
+      "text": "Verkäufer",
+      "en": "Salesman",
+      "zh": "推销员",
+      "audio": "audio/8a2e42c4b4138ca4.mp3"
+    },
+    {
+      "id": "3.55-7",
+      "track": "3.55",
+      "line": 7,
+      "text": "8 verkaufen",
+      "en": "8 sell",
+      "zh": "卖出8个",
+      "audio": "audio/b5e8eaa8d90dce44.mp3"
+    },
+    {
+      "id": "3.57-0",
       "track": "3.57",
+      "line": 0,
       "text": "Hallo Sandro, guten Abend!",
-      "en": "Hello Sandro, good evening!",
       "zh": "你好,桑德罗,晚上好",
+      "en": "Hello Sandro, good evening!",
       "audio": "audio/2d9f6be6f4a3c552.mp3"
     },
     {
+      "id": "3.57-1",
+      "track": "3.57",
+      "line": 1,
+      "text": "Hallo Adita! Danke, dass du vorbeikommst. Komm doch rein!",
+      "en": "Hello, Adita! Thanks for coming by. Come on in!",
+      "zh": "你好,Adita! 谢谢你过来進來吧!",
+      "audio": "audio/b7f958604bb9d532.mp3"
+    },
+    {
+      "id": "3.57-2",
+      "track": "3.57",
+      "line": 2,
+      "text": "Alles gut, das mache ich doch gern! Du hast gesagt, dass du ein Problem mit dem Computer hast?",
+      "en": "It's all right, I'm happy to do it! You said you had a problem with the computer?",
+      "zh": "挺好的,我很乐意你说你电脑有问题?",
+      "audio": "audio/537f1cac1337527f.mp3"
+    },
+    {
+      "id": "3.57-3",
+      "track": "3.57",
+      "line": 3,
+      "text": "Ja, genau. Ich möchte Konzertkarten für meine Nichte kaufen. Sie hat bald Geburtstag und ich möchte ihr die Tickets schenken.",
+      "en": "Yeah, that's right. I want to buy concert tickets for my niece. It's her birthday soon, and I'd like to give her the tickets.",
+      "zh": "对,没错我想为我侄女买音乐会的门票她快过生日了我想送她机票",
+      "audio": "audio/f9d30c9c613a1938.mp3"
+    },
+    {
+      "id": "3.57-4",
+      "track": "3.57",
+      "line": 4,
+      "text": "Und wie kann ich dir da helfen?",
+      "en": "And how can I help you?",
+      "zh": "我能帮上什么忙?",
+      "audio": "audio/2189f46b4de40b9f.mp3"
+    },
+    {
+      "id": "3.57-5",
+      "track": "3.57",
+      "line": 5,
+      "text": "Ich will die Tickets online buchen, aber das habe ich noch nie gemacht. Und du weißt sicher, wie das geht.",
+      "en": "I want to book the tickets online, but I've never done that before. And I'm sure you know how to do that.",
+      "zh": "我想在网上订票但我从没订过票你当然知道怎么做",
+      "audio": "audio/d24e61da995d28bd.mp3"
+    },
+    {
+      "id": "3.57-6",
+      "track": "3.57",
+      "line": 6,
+      "text": "Klar. Für welches Konzert willst du die Tickets denn kaufen?",
+      "en": "Sure. Which concert do you want to buy the tickets for?",
+      "zh": "当然. 你准备买哪张演唱会的票?",
+      "audio": "audio/92699c491f50188c.mp3"
+    },
+    {
+      "id": "3.57-7",
+      "track": "3.57",
+      "line": 7,
+      "text": "Für ein Konzert von Mike Singer. Meine Nichte findet den ganz toll.",
+      "en": "For a concert by Mike Singer. My niece likes it.",
+      "zh": "为麦克·辛格演唱会我侄女很喜欢他",
+      "audio": "audio/1fb0bec22dc24909.mp3"
+    },
+    {
+      "id": "3.57-8",
+      "track": "3.57",
+      "line": 8,
+      "text": "Weißt du schon das Datum?",
+      "en": "Do you know the date?",
+      "zh": "你知道日期吗?",
+      "audio": "audio/17e36c5e7f101b7e.mp3"
+    },
+    {
+      "id": "3.57-9",
+      "track": "3.57",
+      "line": 9,
+      "text": "Nein, noch nicht genau. Ich glaube, meine Nichte hat gesagt, er kommt bald nach Bonn. Und sie möchte so gern mit einer Freundin da hingehen.",
+      "en": "No, not exactly. I think my niece said he's coming to Bonn soon. And she wants to go there with a friend.",
+      "zh": "不,还没有. 我想我侄女说他快到波恩了她很想和朋友一起去",
+      "audio": "audio/627bdbf95e43afb9.mp3"
+    },
+    {
+      "id": "3.57-10",
+      "track": "3.57",
+      "line": 10,
+      "text": "O.k., dann schauen wir mal.",
+      "en": "Okay, let's see.",
+      "zh": "好吧,我们来看看",
+      "audio": "audio/c27d1d529f5660cd.mp3"
+    },
+    {
+      "id": "3.58-0",
       "track": "3.58",
+      "line": 0,
       "text": "Also, zuerst einmal gehst du auf die Seite für den Ticketverkauf, hier zum Beispiel: Ticket.de.",
-      "en": "So, first of all, you go to the ticket sales page, here for example: Ticket.de.",
       "zh": "首先,你到售票站的一页,例如票价. de.",
+      "en": "So, first of all, you go to the ticket sales page, here for example: Ticket.de.",
       "audio": "audio/b9a8d7d5a1d61864.mp3"
     },
     {
+      "id": "3.58-1",
+      "track": "3.58",
+      "line": 1,
+      "text": "Ah, super, und dann suche ich nach dem Konzert, oder?",
+      "en": "Ah, great, and then I'm looking for the concert, right?",
+      "zh": "哦,太好了,然后我去找音乐会,是吗?",
+      "audio": "audio/7e0498e031fda6d3.mp3"
+    },
+    {
+      "id": "3.58-2",
+      "track": "3.58",
+      "line": 2,
+      "text": "Genau, dann gibst du hier die Veranstaltung – also den Sänger oder die Gruppe – ein und wählst die Stadt.",
+      "en": "Exactly, then you enter the event here – the singer or the group – and choose the city.",
+      "zh": "对,然后你在这里为歌手或团体输入活动,然后选择城市.",
+      "audio": "audio/d31bd97b768e7056.mp3"
+    },
+    {
+      "id": "3.58-3",
+      "track": "3.58",
+      "line": 3,
+      "text": "O.k. … Fulda, Osnabrück, Dresden … ah, hier, da gibt es ein Konzert in Bonn am 17. Juni.",
+      "en": "Okay. ... Fulda, Osnabrück, Dresden ... Ah, here, there's a concert in Bonn on 17th May. ==References==",
+      "zh": "好的 ... Fulda Osnabrück Dresden... 17日波恩有一场音乐会六月",
+      "audio": "audio/e12ad8cf22f6bbb1.mp3"
+    },
+    {
+      "id": "3.58-4",
+      "track": "3.58",
+      "line": 4,
+      "text": "Würde das Datum denn passen?",
+      "en": "Would the date fit?",
+      "zh": "日期合适吗?",
+      "audio": "audio/ef491d81902f23a6.mp3"
+    },
+    {
+      "id": "3.58-5",
+      "track": "3.58",
+      "line": 5,
+      "text": "Ja, das ist gut und das ist auch ein Samstag.",
+      "en": "Yeah, that's good, and that's a Saturday.",
+      "zh": "是的,这很好,而且这也是星期六.",
+      "audio": "audio/d60d37d4b461ca89.mp3"
+    },
+    {
+      "id": "3.58-6",
+      "track": "3.58",
+      "line": 6,
+      "text": "Gut, dann klickst du das Datum hier an. Jetzt musst du nur noch auswählen, wie viele Tickets du kaufen möchtest. Manchmal kann man die Plätze auch wählen. Aber hier ist alles ein Preis.",
+      "en": "Well, then you click on the date here. Now you just have to choose how many tickets you want to buy. Sometimes you can also choose the seats. But here it's all a price.",
+      "zh": "好,然后点击这里日期现在,你只需要选择你想买多少票有时候你也可以选择位置但这里的一切都是代价",
+      "audio": "audio/da839dcbe7fb82d4.mp3"
+    },
+    {
+      "id": "3.58-7",
+      "track": "3.58",
+      "line": 7,
+      "text": "O.k., also dann zwei Karten.",
+      "en": "Okay, two cards.",
+      "zh": "好吧,那两张牌",
+      "audio": "audio/16472e1fda471d1e.mp3"
+    },
+    {
+      "id": "3.58-8",
+      "track": "3.58",
+      "line": 8,
+      "text": "Gut. Dann legst du die Karten in den Warenkorb. Hier.",
+      "en": "Good. Then you put the cards in the shopping cart. Here.",
+      "zh": "很好然后把牌放在货篮里给 Here.",
+      "audio": "audio/351366025124d60c.mp3"
+    },
+    {
+      "id": "3.58-9",
+      "track": "3.58",
+      "line": 9,
+      "text": "Aha, und wie bekomme ich jetzt die Karten?",
+      "en": "Aha, and how do I get the cards now?",
+      "zh": "啊哈,我怎么弄到票?",
+      "audio": "audio/f1b74e6f86d9d0d6.mp3"
+    },
+    {
+      "id": "3.58-10",
+      "track": "3.58",
+      "line": 10,
+      "text": "Du musst jetzt noch deine Daten eingeben, also Name, Adresse, E-Mail-Adresse …",
+      "en": "You have to enter your data now, so name, address, e-mail address ...",
+      "zh": "你现在必须输入数据,姓名,地址,电子邮件地址...",
+      "audio": "audio/787a6d10b9392701.mp3"
+    },
+    {
+      "id": "3.58-11",
+      "track": "3.58",
+      "line": 11,
+      "text": "O.k. Habe ich gemacht, also klicke ich auf „weiter“.",
+      "en": "Okay. I made it, so I click on \"Continue.",
+      "zh": "好的做了所以我点击了其他区域",
+      "audio": "audio/e362defcf7fcc310.mp3"
+    },
+    {
+      "id": "3.58-12",
+      "track": "3.58",
+      "line": 12,
+      "text": "Genau. Und jetzt musst du noch bezahlen. Wie willst du denn zahlen? Mit Kreditkarte, per Überweisung oder mit Paypal?",
+      "en": "Exactly. And now you have to pay. How are you gonna pay? By credit card, by bank transfer or Paypal?",
+      "zh": "没错现在你还要还钱你打算怎么付? 信用卡,汇款还是佩帕尔?",
+      "audio": "audio/45d97d3451815412.mp3"
+    },
+    {
+      "id": "3.58-13",
+      "track": "3.58",
+      "line": 13,
+      "text": "Am liebsten mit Kreditkarte.",
+      "en": "Mostly with a credit card.",
+      "zh": "我最喜欢用信用卡",
+      "audio": "audio/12723be56b63d0d0.mp3"
+    },
+    {
+      "id": "3.58-14",
+      "track": "3.58",
+      "line": 14,
+      "text": "Gut, das gibst du dann hier ein. Und im nächsten Schritt kannst du deine Karten dann herunterladen und ausdrucken, oder du gibst an, dass du sie per Post bekommen möchtest.",
+      "en": "Well, you'll enter that here. And in the next step, you can download and print your cards, or you indicate that you want to receive them by mail.",
+      "zh": "好,你在这里输入下一步,你可以下载和打印你的卡片或者承认你想通过邮局收到",
+      "audio": "audio/5c42ce3ee40e6c36.mp3"
+    },
+    {
+      "id": "3.58-15",
+      "track": "3.58",
+      "line": 15,
+      "text": "Super, vielen Dank. Das ist ja wirklich gar nicht so schwer! Und spart viel Zeit!",
+      "en": "Great, thank you. That's really not so hard! And save a lot of time!",
+      "zh": "太好了,谢谢没那么难吧! 省时间!",
+      "audio": "audio/56d4ab2caed6570f.mp3"
+    },
+    {
+      "id": "3.59-0",
+      "track": "3.59",
+      "line": 0,
+      "text": "Ich möchte euch meinen Lieblingssänger vorstellen. Er heißt Peter Fox und kommt aus Berlin. Und er wohnt auch heute noch dort. Peter Fox ist 1971 geboren und ist seit 1991 Sänger bei der Band „Seeed“. 2008 hat er sein erstes Soloalbum veröffentlicht. Es heißt „Stadtaffe“ und Fox kam damit ganz schnell auf Platz 1 in den deutschen Charts. Alle Lieder in diesem Album sind auf Deutsch. Ich habe die Musik von Peter Fox zum ersten Mal auf einer Party von Freunden gehört und sie hat mir sofort sehr gut gefallen. Wir haben den ganzen Abend auf die Musik getanzt. Ich mag den Rhythmus und die Melodie von seinen Liedern. Aber auch die Stimme von Peter Fox finde ich super. Nach 15 Jahren hat Peter Fox 2023 ein weiteres Soloalbum veröffentlicht. Es heißt „Love Songs“ und ist auch super. Den Titel „Toscana Fanboys“ finde ich ganz toll. Das ist ein Liebeslied an die Toscana, eine Region in Norditalien. Mein Lieblingslied von Peter Fox ist aber schon älter. Es heißt „Haus am See“. In dem Lied geht es um das Leben in der Stadt und den Traum von einem guten Leben. Das Haus am See steht für diesen Traum. Da wachsen Orangenbäume und das Leben ist schön. Wenn ich das Lied höre, bekomme ich sofort gute Laune. Aber hört es euch selbst an!",
+      "en": "I'd like you to meet my favorite singer. His name is Peter Fox and he's from Berlin. And he still lives there today. Peter Fox was born in 1971 and has been a singer with the band Seeed. In 2008 he released his first solo album. It's called \"Stadtaffe\" and Fox quickly came to number one in the German charts. All songs in this album are in German. I heard the music of Peter Fox for the first time at a party of friends and I immediately liked it very much. We've been dancing on the music all night. I like the rhythm and the melody of his songs. But I also like the voice of Peter Fox. After 15 years Peter Fox released another solo album in 2023. It's called \"Love Songs\" and it's also great. I love the title \"Toscana Fanboys\". This is a love song to the Toscana, a region in northern Italy. But my favorite song by Peter Fox is older. It's called \"House by the Lake.\" The song is about life in the city and the dream of a good life. The lakeside house stands for this dream. There grow orange trees and life is beautiful. When I hear the song, I get in a good mood right away. But listen to it yourself!",
+      "zh": "介绍我最爱的歌手他叫彼得·福克斯,柏林人他今天也住在那里彼得·福克斯1971年出生,自1991年以来一直为乐队唱诗班他于2008年出版了首张独唱专辑他们说\"城市咖啡店\" 福克斯很快就登上了德国排行榜的首位这张专辑的所有歌都是用德语写的我第一次听到彼得福克斯的音乐是在朋友的派对上,我很喜欢我们整晚都在听音乐我喜欢他歌声中的节奏和旋律但我也喜欢彼得福克斯的声音 15年后,彼得·福克斯在2023年出版了另一张自传歌名是\"情歌\" 也很棒我喜欢\"Toscana Fanboys\"的标题这是给托斯卡萨的情歌意大利北部的一个地区我最喜欢的\"彼得・福克斯\"已经大很多了湖畔小屋那首歌是关于城市生活和美梦湖畔小屋就是这个梦那里种着橘子树生活很美好我听这首歌的时候心情就很好但你们听清楚!",
+      "audio": "audio/aa6a4c2b79fc9572.mp3"
+    },
+    {
+      "id": "3.60-1",
       "track": "3.60",
+      "line": 1,
       "text": "Hallo Anton, wie war es denn auf dem Flohmarkt?",
-      "en": "Hello, Anton, how was it at the flea market?",
       "zh": "嗨,安东,跳蚤市场怎么样?",
+      "en": "Hello, Anton, how was it at the flea market?",
       "audio": "audio/c298f698aae550bd.mp3"
     },
     {
+      "id": "3.60-2",
+      "track": "3.60",
+      "line": 2,
+      "text": "Hallo Sofia. Du, das war super, wir haben alle etwas gekauft. Am glücklichsten war Mara, sie hat ein tolles Bild gekauft.",
+      "en": "Hello Sofia. You, that was great, we all bought something. The happiest thing was Mara, she bought a great picture.",
+      "zh": "你好,索菲亚. 你做的很好我们都买了东西最快乐的是玛拉她买了一幅很棒的画",
+      "audio": "audio/c047ab78dad9ec2d.mp3"
+    },
+    {
+      "id": "3.60-3",
+      "track": "3.60",
+      "line": 3,
+      "text": "Ah, schön! Und was ist mit Carolin? Sie hat doch Ohrringe gesucht.",
+      "en": "Ah, fine! What about Carolin? She was looking for earrings.",
+      "zh": "啊,好! 那卡洛琳呢? 她在找耳环",
+      "audio": "audio/f3320722d6269163.mp3"
+    },
+    {
+      "id": "3.60-4",
+      "track": "3.60",
+      "line": 4,
+      "text": "Das stimmt, aber die Ohrringe haben ihr nicht gefallen. Aber eine Kette schon! Die hat sie dann gekauft.",
+      "en": "That's right, but she didn't like the earrings. But a chain does! Then she bought it.",
+      "zh": "没错,但她不喜欢耳环但一条链子是可以的! 她买了这个",
+      "audio": "audio/9d91156bc399d78d.mp3"
+    },
+    {
+      "id": "3.60-5",
+      "track": "3.60",
+      "line": 5,
+      "text": "Wahrscheinlich hat Max sie beraten, oder?",
+      "en": "Max probably advised her, didn't he?",
+      "zh": "麦克斯可能建议过她,对吧?",
+      "audio": "audio/e2bd508ed2cc5e3a.mp3"
+    },
+    {
+      "id": "3.60-6",
+      "track": "3.60",
+      "line": 6,
+      "text": "Er hat sie beraten und auch gleich selbst etwas gekauft. Er hat ein Geschenk für seine Mutter gesucht. Zuerst wollte er ihr ein Buch schenken, aber dann hat Luisa ihm eine schöne Tasche gezeigt, die hat er dann genommen.",
+      "en": "He advised her and bought something himself. He was looking for a gift for his mother. At first he wanted to give her a book, but then Luisa showed him a nice bag, which he then took.",
+      "zh": "他给她提供咨询意见自己也买了东西他想给他妈妈一个礼物一开始他想给她一本书但后来露易莎给他看了一袋好书",
+      "audio": "audio/917ac8e7c9b345da.mp3"
+    },
+    {
+      "id": "3.60-7",
+      "track": "3.60",
+      "line": 7,
+      "text": "Und Luisa?",
+      "en": "And Luisa?",
+      "zh": "Luisa呢?",
+      "audio": "audio/7032ecb661e4bb6a.mp3"
+    },
+    {
+      "id": "3.60-8",
+      "track": "3.60",
+      "line": 8,
+      "text": "Luisa hat sich ein Upcycling-Produkt gekauft. Sie hat für 7 Euro eine coole Lampe bekommen.",
+      "en": "Luisa has bought an upcycling product. She got a cool lamp for seven euros.",
+      "zh": "Luisa买了一个回收产品. 7欧元,她得到了一个很酷的灯.",
+      "audio": "audio/498c8516f881ff6a.mp3"
+    },
+    {
+      "id": "3.60-9",
+      "track": "3.60",
+      "line": 9,
+      "text": "Wow! Und was ist mit Ahmed, unserem Musikfan?",
+      "en": "Wow! And what about Ahmed, our music fan?",
+      "zh": "哇! 那音乐迷艾哈迈德呢?",
+      "audio": "audio/c83855616db0b14f.mp3"
+    },
+    {
+      "id": "3.60-10",
+      "track": "3.60",
+      "line": 10,
+      "text": "Er hat eine Stunde lang CDs angeschaut, aber zum Schluss hat er eine Uhr für seine Freundin gekauft. Und dann Nina!",
+      "en": "He watched CDs for an hour, but at the end he bought a watch for his girlfriend. And then Nina!",
+      "zh": "他看了一个小时的CD 但最后他为他女朋友买了表然后是尼娜!",
+      "audio": "audio/33c58ac93ee6a35a.mp3"
+    },
+    {
+      "id": "3.60-11",
+      "track": "3.60",
+      "line": 11,
+      "text": "Was war los?",
+      "en": "What happened?",
+      "zh": "怎么了?",
+      "audio": "audio/bff2b284b70e28cc.mp3"
+    },
+    {
+      "id": "3.60-12",
+      "track": "3.60",
+      "line": 12,
+      "text": "Die ganze Zeit hat sie gesagt, dass alles zu alt und zu teuer ist: der Schmuck, die Bücher … Und dann hat sie zum Schluss für 50 Euro so komische Tassen gekauft!",
+      "en": "All the time she said that everything is too old and too expensive: the jewelry, the books ... And then at the end she bought so funny cups for 50 euros!",
+      "zh": "她一直在说,一切都太老了太贵了,珠宝,书... 最后她为了50欧元买了这么奇怪的杯子!",
+      "audio": "audio/566349228964c6e3.mp3"
+    },
+    {
+      "id": "3.60-13",
+      "track": "3.60",
+      "line": 13,
+      "text": "Oh, da bin ich ja gespannt!",
+      "en": "Oh, that's what I'm looking forward to!",
+      "zh": "哦,我等不及了!",
+      "audio": "audio/f6687ad4332eb259.mp3"
+    },
+    {
+      "id": "3.64-0",
       "track": "3.64",
+      "line": 0,
       "text": "Vielen Dank für Ihr Geschenk. Die Lieder höre ich mir gerne an.",
-      "en": "Thank you for your gift. I like to listen to the songs.",
       "zh": "谢谢你的礼物我喜欢听这些歌",
+      "en": "Thank you for your gift. I like to listen to the songs.",
       "audio": "audio/b4cc66bfa0ac8914.mp3"
     },
     {
+      "id": "3.64-1",
+      "track": "3.64",
+      "line": 1,
+      "text": "Ich finde die Dinge hier toll. Sie sind billig.",
+      "en": "I love things here. They're cheap.",
+      "zh": "我喜欢这里的一切. 便宜货",
+      "audio": "audio/80ef82093b5b0547.mp3"
+    },
+    {
+      "id": "3.64-2",
+      "track": "3.64",
+      "line": 2,
+      "text": "Sie hat am Mittwoch einen Tisch für ihr Arbeitszimmer gekauft.",
+      "en": "She bought a table for her study on Wednesday.",
+      "zh": "她星期三买了张桌子给她的书房",
+      "audio": "audio/51f740f71816493a.mp3"
+    },
+    {
+      "id": "3.65-1",
       "track": "3.65",
+      "line": 1,
+      "text": "Kirchenglocken",
+      "en": "Church bells",
+      "zh": "教堂的钟声",
+      "audio": "audio/9045ee4f80d39f52.mp3"
+    },
+    {
+      "id": "3.65-2",
+      "track": "3.65",
+      "line": 2,
+      "text": "Fischerboot, Möwen",
+      "en": "Fishing boat, seagulls",
+      "zh": "渔船,海鸥",
+      "audio": "audio/1389f8f1c7cab34d.mp3"
+    },
+    {
+      "id": "3.65-3",
+      "track": "3.65",
+      "line": 3,
+      "text": "Blasmusik",
+      "en": "Blow music",
+      "zh": "音乐响起",
+      "audio": "audio/ca708cbece5113b5.mp3"
+    },
+    {
+      "id": "3.65-4",
+      "track": "3.65",
+      "line": 4,
+      "text": "Biene, Vögel",
+      "en": "Bee, birds",
+      "zh": "蜜蜂,鸟儿,鸟儿",
+      "audio": "audio/4cfaae1e9c671005.mp3"
+    },
+    {
+      "id": "3.65-5",
+      "track": "3.65",
+      "line": 5,
       "text": "Wellen, junger Seehund",
-      "en": "Waves, young seal",
       "zh": "海浪,年轻的海狗",
+      "en": "Waves, young seal",
       "audio": "audio/7f3b25d504daf4fa.mp3"
     },
     {
+      "id": "3.65-6",
+      "track": "3.65",
+      "line": 6,
+      "text": "U-Bahn",
+      "en": "Subway",
+      "zh": "地铁站",
+      "audio": "audio/b1abc3b9900df32e.mp3"
+    },
+    {
+      "id": "3.66-1",
       "track": "3.66",
+      "line": 1,
+      "text": "Hallo Beate!",
+      "en": "Hello Beate!",
+      "zh": "你好,比厄!",
+      "audio": "audio/fcb00473a8b809f6.mp3"
+    },
+    {
+      "id": "3.66-2",
+      "track": "3.66",
+      "line": 2,
       "text": "Grüß dich Carola!",
-      "en": "Say hello to Carola!",
       "zh": "你好 Carola!",
+      "en": "Say hello to Carola!",
       "audio": "audio/d81cc2a84ab1df8b.mp3"
     },
     {
+      "id": "3.66-3",
+      "track": "3.66",
+      "line": 3,
+      "text": "Super Wetter heute, was?",
+      "en": "Great weather today, huh?",
+      "zh": "今天天气不错吧?",
+      "audio": "audio/b7f252ac799d713a.mp3"
+    },
+    {
+      "id": "3.66-4",
+      "track": "3.66",
+      "line": 4,
+      "text": "Ja, jetzt wird es schön, und ich fahre morgen weg!",
+      "en": "Yeah, it's gonna be nice now, and I'm leaving tomorrow!",
+      "zh": "是的,现在会很棒,我明天就要走了",
+      "audio": "audio/43ce0393200819d9.mp3"
+    },
+    {
+      "id": "3.66-5",
+      "track": "3.66",
+      "line": 5,
+      "text": "Wohin geht’s denn?",
+      "en": "Where's it going?",
+      "zh": "去哪里?",
+      "audio": "audio/61dc1591515ee24e.mp3"
+    },
+    {
+      "id": "3.66-6",
+      "track": "3.66",
+      "line": 6,
+      "text": "Nach Spanien.",
+      "en": "To Spain.",
+      "zh": "西班牙",
+      "audio": "audio/361975197ecbb034.mp3"
+    },
+    {
+      "id": "3.66-7",
+      "track": "3.66",
+      "line": 7,
+      "text": "Toll! Fliegst du?",
+      "en": "Great! Are you flying?",
+      "zh": "太好了! 你要飞吗?",
+      "audio": "audio/88124dbdf5ad4ff4.mp3"
+    },
+    {
+      "id": "3.66-8",
+      "track": "3.66",
+      "line": 8,
+      "text": "Ja, genau. Das Flugzeug geht schon morgen früh um sechs, aber mein Sohn bringt mich zum Flughafen.",
+      "en": "Yeah, that's right. The plane leaves at six in the morning, but my son will take me to the airport.",
+      "zh": "对,没错飞机明早六点起飞但我儿子会送我去机场",
+      "audio": "audio/043f638bb8c962b7.mp3"
+    },
+    {
+      "id": "3.66-9",
+      "track": "3.66",
+      "line": 9,
+      "text": "Das ist ja nett.",
+      "en": "That's nice.",
+      "zh": "你真好",
+      "audio": "audio/9e915efee5b7f8bd.mp3"
+    },
+    {
+      "id": "3.66-10",
+      "track": "3.66",
+      "line": 10,
+      "text": "Ja, das finde ich auch. Aber Carola, ich habe auch eine Bitte an dich: Kannst du meinen Blumen ab und zu etwas Wasser geben?",
+      "en": "Yeah, I think so, too. But Carola, I also have a request for you: Can you give my flowers some water from time to time?",
+      "zh": "是的,我也这么认为. 但是,卡洛拉,我有个请求,你可以偶尔给我的花喂水吗?",
+      "audio": "audio/4b5563634984b044.mp3"
+    },
+    {
+      "id": "3.66-11",
+      "track": "3.66",
+      "line": 11,
+      "text": "Ja klar, gerne. Dein Balkon ist ja gleich neben meinem, das geht schnell. Und was ist mit deinem Vogel, braucht der auch was?",
+      "en": "Sure, I'd love to. Your balcony's right next to mine, that's quick. And what about your bird, does it need anything?",
+      "zh": "当然,当然. 你的阳台就在我旁边,很快的那你的鸟呢? 他也需要什么吗?",
+      "audio": "audio/0f91d14dd8ad8814.mp3"
+    },
+    {
+      "id": "3.66-12",
+      "track": "3.66",
+      "line": 12,
+      "text": "Ja, aber das macht schon Leonie, die Tochter von unseren neuen Nachbarn. Sie liebt Tiere!",
+      "en": "Yeah, but that's Leonie, the daughter of our new neighbors. She loves animals!",
+      "zh": "是的,但莱昂妮是新邻居的女儿她喜欢动物!",
+      "audio": "audio/9be8d07feb0f26f8.mp3"
+    },
+    {
+      "id": "3.66-13",
+      "track": "3.66",
+      "line": 13,
+      "text": "Alles klar. Dann schönen Urlaub!",
+      "en": "All right. Then have a nice holiday!",
+      "zh": "好吧假期愉快!",
+      "audio": "audio/ef61c45bf216a423.mp3"
+    },
+    {
+      "id": "3.66-14",
+      "track": "3.66",
+      "line": 14,
+      "text": "Danke!",
+      "en": "Thank you!",
+      "zh": "谢谢!",
+      "audio": "audio/917b4c92f2319297.mp3"
+    },
+    {
+      "id": "3.67-0",
       "track": "3.67",
+      "line": 0,
+      "text": "Hallo Kai!",
+      "en": "Hello Kai!",
+      "zh": "喂,凯!",
+      "audio": "audio/f72e320305750d64.mp3"
+    },
+    {
+      "id": "3.67-1",
+      "track": "3.67",
+      "line": 1,
       "text": "Tag Miriam, lange nichts gehört!",
-      "en": "Day Miriam, long time no hear!",
       "zh": "米里亚姆好久没有消息了",
+      "en": "Day Miriam, long time no hear!",
       "audio": "audio/7f8da11f96a739fe.mp3"
     },
     {
+      "id": "3.67-2",
+      "track": "3.67",
+      "line": 2,
+      "text": "Ja, ich habe zurzeit so viel Arbeit!",
+      "en": "Yeah, I've got so much work to do right now!",
+      "zh": "是的,我现在有很多工作要做!",
+      "audio": "audio/09d1e67f3489b4db.mp3"
+    },
+    {
+      "id": "3.67-3",
+      "track": "3.67",
+      "line": 3,
+      "text": "Mein Job in der neuen Firma ist auch sehr anstrengend. Aber deshalb rufst du nicht an, oder?",
+      "en": "My job in the new company is also very exhausting. But that's not why you're calling, is it?",
+      "zh": "我在新公司的工作也很辛苦但这不是你打电话的原因,对吗?",
+      "audio": "audio/2cd574c6ca90146e.mp3"
+    },
+    {
+      "id": "3.67-4",
+      "track": "3.67",
+      "line": 4,
+      "text": "Ne … du, Kai, ich habe eine Bitte …",
+      "en": "No... You, Kai, I have a request...",
+      "zh": "不... 凯,我有个请求...",
+      "audio": "audio/3fe0b42fba45f1e5.mp3"
+    },
+    {
+      "id": "3.67-5",
+      "track": "3.67",
+      "line": 5,
+      "text": "Ja, was denn?",
+      "en": "Yeah, what?",
+      "zh": "- 什么事?",
+      "audio": "audio/2f604a8e44c24360.mp3"
+    },
+    {
+      "id": "3.67-6",
+      "track": "3.67",
+      "line": 6,
+      "text": "Du kennst dich doch gut mit Laptops aus. Meiner macht zurzeit Probleme, aber ich möchte ihn nicht ins Geschäft zur Reparatur bringen, das ist mir einfach zu teuer.",
+      "en": "You know how to handle laptops. Mine's in trouble right now, but I don't want to get him into the business to repair it, it's just too expensive for me.",
+      "zh": "你对笔记本电脑很在行我家现在有点麻烦我不想让他去店里修理,太贵了",
+      "audio": "audio/60d9146f53a9f926.mp3"
+    },
+    {
+      "id": "3.67-7",
+      "track": "3.67",
+      "line": 7,
+      "text": "O.k. Was ist denn das Problem?",
+      "en": "Okay. What's the problem?",
+      "zh": "好的有什么问题吗?",
+      "audio": "audio/5cdd0ad2151636b5.mp3"
+    },
+    {
+      "id": "3.67-8",
+      "track": "3.67",
+      "line": 8,
+      "text": "Er stürzt dauernd ab.",
+      "en": "He keeps crashing.",
+      "zh": "他老是坠机",
+      "audio": "audio/8622266c43834102.mp3"
+    },
+    {
+      "id": "3.67-9",
+      "track": "3.67",
+      "line": 9,
+      "text": "Gut, ich schaue ihn mir am Samstag mal an, o.k.? Soll ich zu dir kommen?",
+      "en": "All right, I'll take a look at him on Saturday, okay? Do you want me to come to you?",
+      "zh": "好吧,我星期六去看要我过去吗?",
+      "audio": "audio/dff8240a294d4738.mp3"
+    },
+    {
+      "id": "3.67-10",
+      "track": "3.67",
+      "line": 10,
+      "text": "Ja, sehr gerne. Super, dann reparierst du den Laptop und ich backe uns einen Kuchen.",
+      "en": "Yeah, I'd love to. Great, then you fix the laptop, and I'll bake us a cake.",
+      "zh": "是的,我很乐意. 太好了,你修好电脑,我做蛋糕",
+      "audio": "audio/d9c6b7702c89c379.mp3"
+    },
+    {
+      "id": "3.67-11",
+      "track": "3.67",
+      "line": 11,
+      "text": "Nee nee, du musst schon dabeibleiben, sonst lernst du das ja nie. Und dann zeigst du mir, wie man Kuchen backt!",
+      "en": "Nah, you're gonna have to stick with it, or you'll never learn. And then you show me how to bake cake!",
+      "zh": "不,你一定要坚持下去否则你永远学不会的然后教我怎么烤蛋糕",
+      "audio": "audio/36952dd0b6d015b7.mp3"
+    },
+    {
+      "id": "3.67-12",
+      "track": "3.67",
+      "line": 12,
+      "text": "Gut, so machen wir das!",
+      "en": "All right, that's how we do it!",
+      "zh": "好,我们就这么办!",
+      "audio": "audio/28f04ba76b7d87c3.mp3"
+    },
+    {
+      "id": "3.68-0",
       "track": "3.68",
+      "line": 0,
       "text": "Pension Seeblick, Greiner, was kann ich für Sie tun?",
-      "en": "Pension Seeblick, Greiner, what can I do for you?",
       "zh": "退休金望远镜 Greiner 我能为你做什么?",
+      "en": "Pension Seeblick, Greiner, what can I do for you?",
       "audio": "audio/d9a80ede2e1b1ff7.mp3"
     },
     {
+      "id": "3.68-1",
+      "track": "3.68",
+      "line": 1,
+      "text": "Schönen guten Tag, Frau Greiner, hier Münzer.",
+      "en": "Have a good day, Mrs Greiner, this is Münzer.",
+      "zh": "午安,葛太太,我是平格",
+      "audio": "audio/cb29fa61353c1d8c.mp3"
+    },
+    {
+      "id": "3.68-2",
+      "track": "3.68",
+      "line": 2,
+      "text": "Ah, Herr Münzer! Wie geht es Ihnen, sind Sie gut nach Hause gekommen?",
+      "en": "Ah, Mr. Münzer! How are you? Did you get home well?",
+      "zh": "啊,皮诺先生! 你好吗? 安全回家吗?",
+      "audio": "audio/d84f00866dec531b.mp3"
+    },
+    {
+      "id": "3.68-3",
+      "track": "3.68",
+      "line": 3,
+      "text": "Ja, besten Dank, es hat alles gut geklappt. Ihr Tipp für die Fahrt war super, auf der Strecke gab es gar keinen Stau.",
+      "en": "Yes, thank you very much, everything worked out fine. Your tip for the ride was great, there was no traffic jam on the track.",
+      "zh": "是的,谢谢你,一切都很顺利路上没有堵车",
+      "audio": "audio/0dda19d8f3d9821a.mp3"
+    },
+    {
+      "id": "3.68-4",
+      "track": "3.68",
+      "line": 4,
+      "text": "Das freut mich.",
+      "en": "I'm glad.",
+      "zh": "我很高兴.",
+      "audio": "audio/3e54f3612498dc34.mp3"
+    },
+    {
+      "id": "3.68-5",
+      "track": "3.68",
+      "line": 5,
+      "text": "Frau Greiner, ich rufe Sie an, weil mein Handy weg ist. Habe ich das vielleicht bei Ihnen vergessen?",
+      "en": "Mrs Greiner, I'll call you because my phone's gone. Did I forget about you?",
+      "zh": "Greiner女士,我打电话给你是因为我的手机丢了我有没有忘了这个?",
+      "audio": "audio/3b58f45796398771.mp3"
+    },
+    {
+      "id": "3.68-6",
+      "track": "3.68",
+      "line": 6,
+      "text": "Ach, das ist von Ihnen! Ja, ich habe gestern ein Handy im Frühstücksraum gefunden.",
+      "en": "Oh, that's from you! Yeah, I found a cell phone in the breakfast room yesterday.",
+      "zh": "啊,是你! 是的,我昨天在早餐室里发现了一部手机",
+      "audio": "audio/645c52d071b2d16f.mp3"
+    },
+    {
+      "id": "3.68-7",
+      "track": "3.68",
+      "line": 7,
+      "text": "Könnten Sie das vielleicht noch heute zur Post bringen? Dann habe ich es hoffentlich morgen.",
+      "en": "Could you take this to the post office today? Then I hope I have it tomorrow.",
+      "zh": "你能把这个送到邮局吗? 那我明天会拿到的",
+      "audio": "audio/234f51e4a7a64ed3.mp3"
+    },
+    {
+      "id": "3.68-8",
+      "track": "3.68",
+      "line": 8,
+      "text": "Ja natürlich, das mache ich.",
+      "en": "Yes, of course, I will.",
+      "zh": "当然,我会的",
+      "audio": "audio/e2ce308b7ded577c.mp3"
+    },
+    {
+      "id": "3.68-9",
+      "track": "3.68",
+      "line": 9,
+      "text": "Das ist nett.",
+      "en": "That's nice.",
+      "zh": "真是太好了",
+      "audio": "audio/294225afb1b1dbca.mp3"
+    },
+    {
+      "id": "3.68-10",
+      "track": "3.68",
+      "line": 10,
+      "text": "Alles klar, Herr Münzer!",
+      "en": "All right, Mr. Münzer!",
+      "zh": "好的,皮纳先生!",
+      "audio": "audio/87251034eeea6dcc.mp3"
+    },
+    {
+      "id": "3.68-11",
+      "track": "3.68",
+      "line": 11,
+      "text": "Besten Dank, Frau Greiner!",
+      "en": "Thank you very much, Mrs Greiner.",
+      "zh": "谢谢你,格林纳夫人!",
+      "audio": "audio/a2de0d916a74e912.mp3"
+    },
+    {
+      "id": "3.69-0",
       "track": "3.69",
+      "line": 0,
+      "text": "Hi Sophie!",
+      "en": "Hi Sophie!",
+      "zh": "嗨,苏菲!",
+      "audio": "audio/daea2be4ba896058.mp3"
+    },
+    {
+      "id": "3.69-1",
+      "track": "3.69",
+      "line": 1,
+      "text": "Tag Malte! Du, ich freu mich schon so auf das Konzert am Samstag! Und ich finde es super, dass du unsere Tickets so günstig bekommen hast!",
+      "en": "Day Malte! You, I'm so looking forward to the concert on Saturday! And I think it's great that you got our tickets so cheap!",
+      "zh": "一天,麦特! 我等不及要参加周六的演唱会了你买到这么便宜的机票,我很喜欢!",
+      "audio": "audio/f4bc95fb46af1450.mp3"
+    },
+    {
+      "id": "3.69-2",
+      "track": "3.69",
+      "line": 2,
+      "text": "Du, sag mal: Wie kommst du denn am Samstag zu dem Konzert? Soll ich dich abholen? Dann können wir danach noch zusammen was trinken gehen und ich bringe dich dann nach Hause.",
+      "en": "You, tell me, how did you get to the concert on Saturday? You want me to pick you up? Then we can have a drink together and I'll take you home.",
+      "zh": "周六你怎么参加音乐会的? 要我去接你吗? 之后我们可以一起出去喝一杯然后我送你回家",
+      "audio": "audio/7e227ee9292cc63e.mp3"
+    },
+    {
+      "id": "3.69-3",
+      "track": "3.69",
+      "line": 3,
+      "text": "Nein danke, ich fahre lieber mit dem Rad. Vielleicht gehe ich nach dem Konzert noch zu einem Fest. Ein Freund feiert Geburtstag.",
+      "en": "No, thank you. I'd rather ride a bike. Maybe I'll go to a party after the concert. A friend's birthday.",
+      "zh": "不了,我骑自行车就好音乐会结束后,我可能会去参加派对一个朋友的生日派对.",
+      "audio": "audio/37daed7b66bc3001.mp3"
+    },
+    {
+      "id": "3.69-4",
+      "track": "3.69",
+      "line": 4,
       "text": "Ach so, na ja, alles klar.",
-      "en": "Oh, well, all right.",
       "zh": "哦,好吧,好吧.",
+      "en": "Oh, well, all right.",
       "audio": "audio/745712250f4cff2f.mp3"
     },
     {
+      "id": "3.69-5",
+      "track": "3.69",
+      "line": 5,
+      "text": "Aber weißt du was: Das ist eine Riesenparty, und ich kann da sicher noch jemanden mitbringen. Hast du Lust?",
+      "en": "But you know what, this is a big party, and I'm sure I can bring someone else. Do you want to?",
+      "zh": "不过你知道吗这是个大派对我可以带个人去想去吗?",
+      "audio": "audio/35ab3bef7753e951.mp3"
+    },
+    {
+      "id": "3.69-6",
+      "track": "3.69",
+      "line": 6,
+      "text": "Das ist ja nett! Ja, ich komme gerne!",
+      "en": "That's nice! Yeah, I'd love to come.",
+      "zh": "真是太贴心了! 是的,我很乐意.",
+      "audio": "audio/3212e9b2197fddf7.mp3"
+    },
+    {
+      "id": "3.70-0",
       "track": "3.70",
+      "line": 0,
       "text": "Hallo Leo! Und, wie weit bist du mit deiner neuen Wohnung?",
-      "en": "Hello Leo! So, how far are you with your new apartment?",
       "zh": "你好,里欧! 你的新公寓怎么样了?",
+      "en": "Hello Leo! So, how far are you with your new apartment?",
       "audio": "audio/a69d851c596ef3cf.mp3"
+    },
+    {
+      "id": "3.70-1",
+      "track": "3.70",
+      "line": 1,
+      "text": "Hallo Marina! Stimmt, du hast meine Wohnung ja noch nicht gesehen. Ja, es ist schon alles sehr schön! Und weißt du was? Ich finde, dass meine alten Stühle gut in die neue Küche passen.",
+      "en": "Hello Marina! Right, you haven't seen my apartment yet. Yeah, it's all very nice! And you know what? I think my old chairs fit well into the new kitchen.",
+      "zh": "你好,玛丽娜! 你还没有看过我的公寓是的,一切都很美好! 你知道吗? 我的旧椅子很适合新的厨房",
+      "audio": "audio/b5d801f45704ac65.mp3"
+    },
+    {
+      "id": "3.70-2",
+      "track": "3.70",
+      "line": 2,
+      "text": "Das klingt super, ich bin schon wirklich neugierig auf deine Wohnung!",
+      "en": "That sounds great, I'm really curious about your apartment!",
+      "zh": "听起来很棒,我真的很想知道你的公寓",
+      "audio": "audio/353970757e7dd463.mp3"
+    },
+    {
+      "id": "3.70-3",
+      "track": "3.70",
+      "line": 3,
+      "text": "Du musst mich bald mal besuchen, dann können wir zusammen kochen und ich zeige dir alles.",
+      "en": "You'll have to visit me soon, and then we can cook together and I'll show you everything.",
+      "zh": "你很快就能来看我了这样我们就可以一起做饭了",
+      "audio": "audio/9f82d0dfd17bc186.mp3"
+    },
+    {
+      "id": "3.70-4",
+      "track": "3.70",
+      "line": 4,
+      "text": "Sehr gerne!",
+      "en": "I'd love to.",
+      "zh": "乐意之至!",
+      "audio": "audio/a07057fae0c6aa4c.mp3"
+    },
+    {
+      "id": "3.70-5",
+      "track": "3.70",
+      "line": 5,
+      "text": "Die Wohnung gefällt dir sicher! Eigentlich ist auch alles fertig, es fehlt nur noch ein Licht am Bett.",
+      "en": "I'm sure you like the apartment. Actually, everything is ready, there is only one light left on the bed.",
+      "zh": "你会喜欢这个地方的床头的灯就差一盏了",
+      "audio": "audio/cec8e6dfa672eab5.mp3"
+    },
+    {
+      "id": "3.70-6",
+      "track": "3.70",
+      "line": 6,
+      "text": "Ah ja. Und dein Arbeitszimmer? Kannst du schon wieder zu Hause arbeiten?",
+      "en": "Ah, yes. What about your study? Can you work at home again?",
+      "zh": "哦,是的. 那你的书房呢? 你能回家工作吗?",
+      "audio": "audio/08cf3c39db24ad82.mp3"
+    },
+    {
+      "id": "3.70-7",
+      "track": "3.70",
+      "line": 7,
+      "text": "Ja, ich habe einen ganz schönen neuen Tisch, den habe ich günstig gebraucht bekommen. Er ist sehr groß, da hat endlich alles Platz!",
+      "en": "Yes, I have a nice new table, which I needed cheaply. It's very big, it's all got room!",
+      "zh": "是的,我买了张新桌子,需要便宜点他很高,终于有空间了!",
+      "audio": "audio/cc2934a078315226.mp3"
+    },
+    {
+      "id": "3.70-8",
+      "track": "3.70",
+      "line": 8,
+      "text": "Ich besuch dich bald mal, ja?",
+      "en": "I'll come see you soon, okay?",
+      "zh": "我一会儿来看你,好吗?",
+      "audio": "audio/c3f395ce7538464d.mp3"
+    },
+    {
+      "id": "3.70-9",
+      "track": "3.70",
+      "line": 9,
+      "text": "Gerne!",
+      "en": "Sure!",
+      "zh": "乐意之至!",
+      "audio": "audio/8600e0f3e8f193e9.mp3"
     }
   ]
 }

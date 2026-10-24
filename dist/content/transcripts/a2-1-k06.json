@@ -105,116 +105,832 @@
   ],
   "speakingQuests": [
     {
+      "id": "2.20-1",
       "track": "2.20",
+      "line": 1,
       "text": "Schau mal, Schatz, mein Bruder hat ein neues Foto gepostet.",
       "zh": "你看，亲爱的，我哥哥发了一张新照片。",
       "en": "Look, honey, my brother posted a new photo.",
       "audio": "audio/6c97eb0cfa037ecd.mp3"
     },
     {
+      "id": "2.20-2",
+      "track": "2.20",
+      "line": 2,
+      "text": "Zeig mal. Wo ist Loan da?",
+      "en": "Show me. Where's Loan?",
+      "zh": "让我看看 Loan在哪?",
+      "audio": "audio/ead6a3f059c3ff7a.mp3"
+    },
+    {
+      "id": "2.20-3",
+      "track": "2.20",
+      "line": 3,
+      "text": "Du weißt doch, dass er jetzt in Kanada eine Arbeit gefunden hat. Dort gibt es wunderbare Natur und am Wochenende wandert er oft in den Bergen.",
+      "en": "You know he's found a job in Canada now. There is wonderful nature and on the weekends he often wanders in the mountains.",
+      "zh": "你知道他在加拿大找到了工作那里的大自然很奇妙周末他经常在山上漫步",
+      "audio": "audio/b483a7a6ac9f8e70.mp3"
+    },
+    {
+      "id": "2.20-4",
+      "track": "2.20",
+      "line": 4,
+      "text": "Stimmt! Sehr schön. … Guck mal. Sebastian hat auch was gepostet. Natürlich zusammen mit Fernanda.",
+      "en": "That's right! Very nice. ... Look. Sebastian posted something, too. With Fernanda, of course.",
+      "zh": "对! 很漂亮 ... 你看 Sebastian也發了一份当然还有Fernanda",
+      "audio": "audio/7324332849c1d3db.mp3"
+    },
+    {
+      "id": "2.20-5",
+      "track": "2.20",
+      "line": 5,
+      "text": "Ah, und natürlich sind sie wieder an einem Strand in Brasilien. Sag mal, hast du ihn schon gefragt, ob er dein Trauzeuge sein kann?",
+      "en": "Ah, and of course they're back on a beach in Brazil. Did you ask him if he could be your best man?",
+      "zh": "当然,他们回到巴西的海滩了你问过他能不能当你的伴郎吗?",
+      "audio": "audio/cc00ecbef34efeba.mp3"
+    },
+    {
+      "id": "2.20-6",
+      "track": "2.20",
+      "line": 6,
+      "text": "Ja, natürlich. Er freut sich schon.",
+      "en": "Yes, of course. He's happy.",
+      "zh": "是的,当然. 他很高兴.",
+      "audio": "audio/fb5944daacda03b3.mp3"
+    },
+    {
+      "id": "2.20-7",
+      "track": "2.20",
+      "line": 7,
+      "text": "Wir müssen auch noch über den Termin für die Hochzeit sprechen. Wir hatten ja drei Termine zur Auswahl, im Juni, Juli und August.",
+      "en": "We have to talk about the wedding date. We had three dates to choose from, in June, July and August.",
+      "zh": "我们还得谈谈婚礼的日期我们有三个选择日期 6月,7月和8月",
+      "audio": "audio/d26b172ff6625b77.mp3"
+    },
+    {
+      "id": "2.20-8",
+      "track": "2.20",
+      "line": 8,
+      "text": "Sebastian kann erst im August, also müssen wir die Hochzeit im August machen.",
+      "en": "Sebastian can't be here until August, so we have to do the wedding in August.",
+      "zh": "塞巴斯蒂安不能在八月结婚所以我们得在八月举行婚礼",
+      "audio": "audio/b38c00ccbc67317b.mp3"
+    },
+    {
+      "id": "2.20-9",
+      "track": "2.20",
+      "line": 9,
+      "text": "Können dann auch deine Großeltern aus Kroatien kommen?",
+      "en": "Can your grandparents come from Croatia?",
+      "zh": "你祖父母也从克罗地亚来?",
+      "audio": "audio/f558f55f4efb5ef4.mp3"
+    },
+    {
+      "id": "2.20-10",
+      "track": "2.20",
+      "line": 10,
+      "text": "Ja, natürlich, sie haben viel Zeit und reisen sehr gerne.",
+      "en": "Yes, of course, they have a lot of time and they like to travel.",
+      "zh": "当然,他们有很多时间而且非常喜欢旅行",
+      "audio": "audio/fbbe29b7370d25a8.mp3"
+    },
+    {
+      "id": "2.20-11",
+      "track": "2.20",
+      "line": 11,
+      "text": "Meine Großeltern können ja leider nicht kommen. Oma ist krank und der Flug von Vietnam nach Deutschland ist zu anstrengend für sie.",
+      "en": "I'm afraid my grandparents can't come. Grandma is sick and the flight from Vietnam to Germany is too exhausting for her.",
+      "zh": "我祖父母不能来奶奶病了从越南到德国的航班对她来说太累了",
+      "audio": "audio/791891dbf1beb2d8.mp3"
+    },
+    {
+      "id": "2.20-12",
+      "track": "2.20",
+      "line": 12,
+      "text": "Schade, vielleicht können wir sie nächstes Jahr mal in Vietnam besuchen.",
+      "en": "Too bad, maybe we can visit her in Vietnam next year.",
+      "zh": "可惜了,明年我们可以去越南看她",
+      "audio": "audio/6752c05cbdc1385b.mp3"
+    },
+    {
+      "id": "2.20-13",
+      "track": "2.20",
+      "line": 13,
+      "text": "Ja, das wäre wunderbar. Ich war schon so lange nicht mehr da.",
+      "en": "Yes, that would be wonderful. I haven't been here in so long.",
+      "zh": "是的,那太好了. 我好久没来了",
+      "audio": "audio/b66b7abf7958aef2.mp3"
+    },
+    {
+      "id": "2.20-14",
+      "track": "2.20",
+      "line": 14,
+      "text": "Lass uns mal eine Liste von den Hochzeitsgästen machen …",
+      "en": "Let's make a list of the wedding guests...",
+      "zh": "我们列张婚礼宾客名单",
+      "audio": "audio/d19642ed9a03a9ea.mp3"
+    },
+    {
+      "id": "2.20-15",
+      "track": "2.20",
+      "line": 15,
+      "text": "Ja, gute Idee.",
+      "en": "Yeah, good idea.",
+      "zh": "对,好主意",
+      "audio": "audio/7e13d479b2997b5c.mp3"
+    },
+    {
+      "id": "2.21-0",
       "track": "2.21",
+      "line": 0,
       "text": "Hallo Sebastian, wie geht es dir?",
-      "en": "Hello Sebastian, how are you?",
       "zh": "嗨,塞巴斯安,你好吗?",
+      "en": "Hello Sebastian, how are you?",
       "audio": "audio/90e5b13cfa95f46b.mp3"
     },
     {
+      "id": "2.21-1",
+      "track": "2.21",
+      "line": 1,
+      "text": "Danke, gut. Und dir?",
+      "en": "Thank you. How are you?",
+      "zh": "谢谢,很好你呢?",
+      "audio": "audio/1694af236843746a.mp3"
+    },
+    {
+      "id": "2.21-2",
+      "track": "2.21",
+      "line": 2,
+      "text": "Auch alles gut.",
+      "en": "Everything's fine, too.",
+      "zh": "一切都好",
+      "audio": "audio/acadcdb51220a0c1.mp3"
+    },
+    {
+      "id": "2.21-3",
+      "track": "2.21",
+      "line": 3,
+      "text": "Dann lass uns mal über die Hochzeit sprechen. Hast du schon eine Idee, was wir auf der Hochzeit machen können? Vielleicht ein paar Spiele oder was schlägst du vor?",
+      "en": "Let's talk about the wedding. Do you have any idea what we can do at the wedding? Maybe some games or what do you suggest?",
+      "zh": "我们谈谈婚礼吧你知道在婚礼上我们可以做什么吗? 几个游戏,你有什么建议?",
+      "audio": "audio/0cc7d16a96580576.mp3"
+    },
+    {
+      "id": "2.21-4",
+      "track": "2.21",
+      "line": 4,
+      "text": "Ich kann ein Lied über Kim schreiben und singen. Kim und ich haben früher oft zusammen Ausflüge gemacht. Und da hatte ich immer meine Gitarre dabei und wir haben abends oft zusammen gesungen.",
+      "en": "I can write and sing a song about Kim. Kim and I used to go out together a lot. And I always had my guitar with me and we sang together often in the evenings.",
+      "zh": "我可以写首关于金正恩的歌金正恩和我以前常一起出游我常带着吉他,我们经常一起唱歌",
+      "audio": "audio/6a60068f86efd861.mp3"
+    },
+    {
+      "id": "2.21-5",
+      "track": "2.21",
+      "line": 5,
+      "text": "Das hört sich gut an. Hast du schon Ideen für das Lied?",
+      "en": "That sounds good. Do you have any ideas for the song yet?",
+      "zh": "听起来不错. 这首歌有什么想法吗?",
+      "audio": "audio/42059fe7cf6d176f.mp3"
+    },
+    {
+      "id": "2.21-6",
+      "track": "2.21",
+      "line": 6,
+      "text": "Ja, natürlich, zum Beispiel singe ich über ihre Liebe zu Tieren. Schon als Kind hat sie Tiere geliebt. Sie wollte unbedingt einen Hund haben, aber sie durfte nicht. Einmal haben wir sie lange gesucht. Und dann haben wir sie bei den Nachbarn gefunden. Die hatten einen Hund und Kim wollte mit dem Hund in der Hundehütte schlafen.",
+      "en": "Yes, of course, for example, I sing about her love for animals. She loved animals even as a child. She wanted to have a dog, but she was not allowed to. Once we've been looking for her. And then we found her at the neighbors'. They had a dog and Kim wanted to sleep with the dog in the dog cabin.",
+      "zh": "是的,当然,例如我唱她对动物的爱. 她从小就喜欢动物她很想养条狗,但是她不能养狗有一次我们找了他们好久然后我们在邻居家找到了她他们养了狗金要和狗睡狗小屋",
+      "audio": "audio/3fff0d18d98fbd99.mp3"
+    },
+    {
+      "id": "2.21-7",
+      "track": "2.21",
+      "line": 7,
+      "text": "Sehr lustig. Hat sie eigentlich jetzt einen Hund?",
+      "en": "Very funny. Does she have a dog now?",
+      "zh": "很好笑她现在有狗吗?",
+      "audio": "audio/250c30a8ad461d97.mp3"
+    },
+    {
+      "id": "2.21-8",
+      "track": "2.21",
+      "line": 8,
+      "text": "Nein, aber zwei Katzen. Sag mal, hast du auch schon eine Idee, was du bei der Hochzeit machen möchtest?",
+      "en": "No, but two cats. Do you have any idea what you want to do at the wedding?",
+      "zh": "不,但有两只猫你知道在婚礼上你想做什么吗?",
+      "audio": "audio/d8aaa39b41c5705a.mp3"
+    },
+    {
+      "id": "2.21-9",
+      "track": "2.21",
+      "line": 9,
+      "text": "Ich habe gedacht, ich mache eine Diashow mit lustigen Fotos von früher.",
+      "en": "I thought I was doing a slide show with funny pictures from the past.",
+      "zh": "我想做一场幻灯片和以前有趣的照片",
+      "audio": "audio/e9f18e989095683e.mp3"
+    },
+    {
+      "id": "2.21-10",
+      "track": "2.21",
+      "line": 10,
+      "text": "Das ist eine gute Idee. Hast du noch Fotos aus eurer Schulzeit?",
+      "en": "That's a good idea. Do you have any pictures from your school days?",
+      "zh": "好主意你有上学时的照片吗?",
+      "audio": "audio/a9d390c5bf758d4e.mp3"
+    },
+    {
+      "id": "2.21-11",
+      "track": "2.21",
+      "line": 11,
+      "text": "Ja, natürlich. Und ich habe auch noch viele Fotos von unseren Wanderungen. Einmal mussten wir draußen schlafen, weil wir nicht mehr den Weg zurückgefunden haben. Das vergesse ich nie. Ich frage auch mal Philipps Eltern. Die haben bestimmt noch Fotos aus seiner Kindheit. Vielleicht haben sie auch noch Bilder, die er selbst gemalt hat. Er konnte nicht besonders gut malen, aber er hat oft sehr lustige Sachen gemalt.",
+      "en": "Yes, of course. And I also have many photos of our hikes. Once we had to sleep outside because we couldn't find our way back. I'll never forget that. I'll ask Philipp's parents. I'm sure they still have pictures from his childhood. Maybe they still have pictures that he himself painted. He couldn't paint very well, but he often painted very funny things.",
+      "zh": "是的,当然. 我还有很多我们迁徙的照片有一次我们不得不睡在外头因为我们找不到回去的路我不会忘记的我也可以问问菲利浦的父母他们一定还有他小时候的照片或许他们还有他自己画的画画得不好,但画的很有趣",
+      "audio": "audio/777703e307cfa922.mp3"
+    },
+    {
+      "id": "2.21-12",
+      "track": "2.21",
+      "line": 12,
+      "text": "Das ist eine super Idee. Ich frage auch mal Kims Eltern nach alten Fotos.",
+      "en": "That's a great idea. I'm gonna ask Kim's parents for old pictures.",
+      "zh": "这主意不错我也去问问金正恩的父母想知道他以前的照片",
+      "audio": "audio/bbd51bc2687b9509.mp3"
+    },
+    {
+      "id": "2.21-13",
+      "track": "2.21",
+      "line": 13,
+      "text": "Super, dann machen wir zusammen eine Diashow bei der Hochzeit und du singst am Ende ein Lied für die zwei.",
+      "en": "Great, then we'll do a slideshow together at the wedding and you'll end up singing a song for the two.",
+      "zh": "太好了,然后我们一起在婚礼上做一个幻灯片你最后唱首歌给他们听",
+      "audio": "audio/796329d717c86fca.mp3"
+    },
+    {
+      "id": "2.21-14",
+      "track": "2.21",
+      "line": 14,
+      "text": "Sehr schön, das machen wir. Tschüss Sebastian.",
+      "en": "Very well, we will. Goodbye, Sebastian.",
+      "zh": "很好,我们正在做. 拜,塞巴斯蒂安.",
+      "audio": "audio/c752a183a77df937.mp3"
+    },
+    {
+      "id": "2.21-15",
+      "track": "2.21",
+      "line": 15,
+      "text": "Tschüss Juliane.",
+      "en": "Bye Juliane.",
+      "zh": "再见朱利安",
+      "audio": "audio/b8f85ef5fb42ae96.mp3"
+    },
+    {
+      "id": "2.23-0",
       "track": "2.23",
+      "line": 0,
       "text": "Eine tolle Hochzeit. Und Kim und Philipp sind das perfekte Paar.",
-      "en": "It's a great wedding. And Kim and Philipp are the perfect couple.",
       "zh": "很棒的婚礼而金正恩和菲利浦是最完美的一对",
+      "en": "It's a great wedding. And Kim and Philipp are the perfect couple.",
       "audio": "audio/b223da3efc1d0ee6.mp3"
     },
     {
+      "id": "2.23-1",
+      "track": "2.23",
+      "line": 1,
+      "text": "Stimmt. Sie passen gut zusammen. Sag mal, Fernanda, wo hast du eigentlich deinen Mann Sebastian kennengelernt?",
+      "en": "Right. They're good together. Tell me, Fernanda, where did you meet your husband Sebastian?",
+      "zh": "没错他们很般配 Fernanda,你在哪里遇到你丈夫Sebastian的?",
+      "audio": "audio/5779cc382a15476a.mp3"
+    },
+    {
+      "id": "2.23-2",
+      "track": "2.23",
+      "line": 2,
+      "text": "In einem Restaurant hier in Deutschland. Da hat er als Kellner gearbeitet.",
+      "en": "In a restaurant here in Germany. He worked as a waiter.",
+      "zh": "在德国的一家餐馆里他在那里当过服务生",
+      "audio": "audio/0e654db5ab4b4019.mp3"
+    },
+    {
+      "id": "2.23-3",
+      "track": "2.23",
+      "line": 3,
+      "text": "Konntest du schon Deutsch, als du nach Deutschland gekommen bist?",
+      "en": "Did you know German when you came to Germany?",
+      "zh": "你到德国时会说德语吗?",
+      "audio": "audio/cfbb42de6c6ff0ce.mp3"
+    },
+    {
+      "id": "2.23-4",
+      "track": "2.23",
+      "line": 4,
+      "text": "Nein, ich konnte nur „Hallo“ und „Tschüss“ sagen, das war alles.",
+      "en": "No, I could only say \"Hello and \"Kiss, that's all.",
+      "zh": "不,我只可以打招呼和道别,就这样",
+      "audio": "audio/7b4c7a22d85cbdf4.mp3"
+    },
+    {
+      "id": "2.23-5",
+      "track": "2.23",
+      "line": 5,
+      "text": "Und wie hast du Deutsch gelernt? Hast du sofort einen Deutschkurs besucht?",
+      "en": "And how did you learn German? Did you attend a German course immediately?",
+      "zh": "你怎么学会德文的? 你上过德语课吗?",
+      "audio": "audio/a7e666a650b7d5fb.mp3"
+    },
+    {
+      "id": "2.23-6",
+      "track": "2.23",
+      "line": 6,
+      "text": "Nicht sofort, nach drei Monaten habe ich mit einem Deutschkurs begonnen.",
+      "en": "Not immediately, after three months I started with a German course.",
+      "zh": "不是现在,三个月后我开始讲德语",
+      "audio": "audio/9f36877793f000f1.mp3"
+    },
+    {
+      "id": "2.23-7",
+      "track": "2.23",
+      "line": 7,
+      "text": "Und wie war Deutsch am Anfang für dich?",
+      "en": "And how was German at the beginning for you?",
+      "zh": "一开始你认为德文怎么样?",
+      "audio": "audio/265c9606b6859745.mp3"
+    },
+    {
+      "id": "2.23-8",
+      "track": "2.23",
+      "line": 8,
+      "text": "Am Anfang sehr schwierig. Wenn ich etwas in der Klasse sagen musste, war ich sehr nervös. Aber dann ging es.",
+      "en": "Very difficult in the beginning. When I had to say something in class, I was very nervous. But then it went.",
+      "zh": "一开始很难. 上课的时候,我非常紧张. 但后来我们成功了",
+      "audio": "audio/7281ba76edf4dd7d.mp3"
+    },
+    {
+      "id": "2.23-9",
+      "track": "2.23",
+      "line": 9,
+      "text": "Und was hat dir beim Deutschlernen am meisten geholfen?",
+      "en": "And what helped you most in learning German?",
+      "zh": "你学德文最有帮助的是什么吗?",
+      "audio": "audio/15db56385b590eeb.mp3"
+    },
+    {
+      "id": "2.23-10",
+      "track": "2.23",
+      "line": 10,
+      "text": "Ich habe mit Sebastian fast immer Deutsch gesprochen. Und wenn wir seine Familie besucht haben, haben wir auch nur Deutsch gesprochen.",
+      "en": "I have spoken German almost always with Sebastian. And when we visited his family, we only spoke German.",
+      "zh": "我跟塞巴斯蒂安都讲德文探访过他的家人后,我们只会说德语",
+      "audio": "audio/e96fd19582a0ce66.mp3"
+    },
+    {
+      "id": "2.23-11",
+      "track": "2.23",
+      "line": 11,
+      "text": "Und hattest du damals manchmal Heimweh?",
+      "en": "And did you ever feel homesick?",
+      "zh": "那时候你想念家吗?",
+      "audio": "audio/8395073e790bdd10.mp3"
+    },
+    {
+      "id": "2.23-12",
+      "track": "2.23",
+      "line": 12,
+      "text": "Ja, oft. Dann habe ich mit meiner Mutter telefoniert und es ging mir gleich besser. Sie hat mir viel über die Verwandten und das Wetter und so weiter erzählt …",
+      "en": "Yes, often. Then I talked to my mother on the phone and I felt better. She told me a lot about the relatives and the weather and so on...",
+      "zh": "是的,很多次. 然后我和我妈通过电话,我感觉好多了她告诉我很多关于亲戚和天气的事",
+      "audio": "audio/1bc89a99dad8e05d.mp3"
+    },
+    {
+      "id": "2.24-1",
       "track": "2.24",
+      "line": 1,
       "text": "Seit wann leben Sie in Deutschland?",
-      "en": "Since when do you live in Germany?",
       "zh": "你在德国住多久了?",
+      "en": "Since when do you live in Germany?",
       "audio": "audio/6d1590d575675944.mp3"
     },
     {
+      "id": "2.24-2",
+      "track": "2.24",
+      "line": 2,
+      "text": "Seit drei Jahren.",
+      "en": "Three years.",
+      "zh": "三年了",
+      "audio": "audio/eee47c12eb065eeb.mp3"
+    },
+    {
+      "id": "2.25-0",
       "track": "2.25",
+      "line": 0,
       "text": "Von wann bis wann hat dein Bruder in den USA gelebt?",
-      "en": "When to when did your brother live in the U.S.?",
       "zh": "从什么时候起,你哥哥住在美国?",
+      "en": "When to when did your brother live in the U.S.?",
       "audio": "audio/0d6bb0f32b015226.mp3"
     },
     {
+      "id": "2.25-1",
+      "track": "2.25",
+      "line": 1,
+      "text": "Von 2018 bis 2021.",
+      "en": "From 2018 to 2021.",
+      "zh": "从2018年到2021年",
+      "audio": "audio/8e8a2cb314e7921a.mp3"
+    },
+    {
+      "id": "2.26-0",
       "track": "2.26",
+      "line": 0,
       "text": "Wann sind Sie nach Deutschland gekommen?",
-      "en": "When did you come to Germany?",
       "zh": "你何时到德国的?",
+      "en": "When did you come to Germany?",
       "audio": "audio/c7a31c58f550bd07.mp3"
     },
     {
+      "id": "2.26-1",
+      "track": "2.26",
+      "line": 1,
+      "text": "Vor fünf Monaten.",
+      "en": "Five months ago.",
+      "zh": "五个月前",
+      "audio": "audio/fa228e8a8d11d579.mp3"
+    },
+    {
+      "id": "2.27-0",
       "track": "2.27",
+      "line": 0,
       "text": "Wo hast du studiert?",
-      "en": "Where did you study?",
       "zh": "你在哪里念书的?",
+      "en": "Where did you study?",
       "audio": "audio/427840564ba7f4de.mp3"
     },
     {
+      "id": "2.27-1",
+      "track": "2.27",
+      "line": 1,
+      "text": "In London.",
+      "en": "London.",
+      "zh": "在伦敦",
+      "audio": "audio/b564fcde6d2f1b0a.mp3"
+    },
+    {
+      "id": "2.28-0",
       "track": "2.28",
+      "line": 0,
       "text": "Hast du manchmal Heimweh?",
-      "en": "Do you ever feel homesick?",
       "zh": "你曾经想家吗?",
+      "en": "Do you ever feel homesick?",
       "audio": "audio/7074616360cd8b1d.mp3"
     },
     {
+      "id": "2.28-1",
+      "track": "2.28",
+      "line": 1,
+      "text": "Ja, sehr oft.",
+      "en": "Yes, very often.",
+      "zh": "是的,很多次.",
+      "audio": "audio/ccaf3ea202bebc1b.mp3"
+    },
+    {
+      "id": "2.29-0",
       "track": "2.29",
+      "line": 0,
       "text": "Gefällt es Ihren Eltern in Deutschland?",
-      "en": "Do your parents like it in Germany?",
       "zh": "你父母喜欢德国吗?",
+      "en": "Do your parents like it in Germany?",
       "audio": "audio/97d1257acc9bb04f.mp3"
     },
     {
+      "id": "2.29-1",
+      "track": "2.29",
+      "line": 1,
+      "text": "Ja, sie leben gerne hier.",
+      "en": "Yeah, they like to live here.",
+      "zh": "是的,他们喜欢住在这里",
+      "audio": "audio/d3c60d9aebc30336.mp3"
+    },
+    {
+      "id": "2.30-0",
       "track": "2.30",
+      "line": 0,
       "text": "Wie alt ist Ihr Sohn?",
-      "en": "How old is your son?",
       "zh": "你儿子多大了?",
+      "en": "How old is your son?",
       "audio": "audio/4515103e60780336.mp3"
     },
     {
+      "id": "2.30-1",
+      "track": "2.30",
+      "line": 1,
+      "text": "Er ist 23.",
+      "en": "He's 23.",
+      "zh": "他23岁了",
+      "audio": "audio/4668e5749f09c2c4.mp3"
+    },
+    {
+      "id": "2.31-0",
       "track": "2.31",
+      "line": 0,
       "text": "Wie lange kennen Sie Philipp schon?",
-      "en": "How long have you known Philip?",
       "zh": "你认识Philipp多久了?",
+      "en": "How long have you known Philip?",
       "audio": "audio/5c32188796fe134a.mp3"
     },
     {
+      "id": "2.31-1",
+      "track": "2.31",
+      "line": 1,
+      "text": "Ich kenne ihn schon zehn Jahre.",
+      "en": "I've known him for ten years.",
+      "zh": "我认识他十年了",
+      "audio": "audio/fc496e15ffe4d673.mp3"
+    },
+    {
+      "id": "2.32-0",
       "track": "2.32",
+      "line": 0,
       "text": "Bist du schon lange in Deutschland?",
-      "en": "Have you been in Germany for a long time?",
       "zh": "你来德国多久了?",
+      "en": "Have you been in Germany for a long time?",
       "audio": "audio/ffe23620beaedc5c.mp3"
     },
     {
+      "id": "2.32-1",
+      "track": "2.32",
+      "line": 1,
+      "text": "Nein, erst fünf Monate.",
+      "en": "No, it's only been five months.",
+      "zh": "不,才五个月",
+      "audio": "audio/3c33b250d9409542.mp3"
+    },
+    {
+      "id": "2.33-2",
       "track": "2.33",
+      "line": 2,
       "text": "Sag mal, Tina, wie hast du eigentlich deinen Mann kennengelernt?",
-      "en": "Tell me, Tina, how did you meet your husband?",
       "zh": "蒂娜,你怎么认识你丈夫的?",
+      "en": "Tell me, Tina, how did you meet your husband?",
       "audio": "audio/b1420f807b10ca8b.mp3"
     },
     {
+      "id": "2.33-3",
+      "track": "2.33",
+      "line": 3,
+      "text": "Vor fünf Jahren, als ich studiert habe, habe ich in einem Café gearbeitet. Und da kam jeden Samstag ein netter Mann zum Frühstück.",
+      "en": "Five years ago, when I was studying, I worked in a café. And every Saturday a nice man came for breakfast.",
+      "zh": "五年前,我念大学时,在一家咖啡馆工作每周六,一个好人来吃早餐",
+      "audio": "audio/a1d69ccd99236aa3.mp3"
+    },
+    {
+      "id": "2.33-4",
+      "track": "2.33",
+      "line": 4,
+      "text": "Ah, und der hat dir seine Telefonnummer gegeben?",
+      "en": "Ah, and he gave you his phone number?",
+      "zh": "他给了你他的电话号码?",
+      "audio": "audio/61fe8e64a8af0d76.mp3"
+    },
+    {
+      "id": "2.33-5",
+      "track": "2.33",
+      "line": 5,
+      "text": "Nein, erst nach drei Monaten hat er mich angesprochen.",
+      "en": "No, it wasn't until after three months that he approached me.",
+      "zh": "不,他三个月后才跟我讲话",
+      "audio": "audio/18520c7d7a36ee2d.mp3"
+    },
+    {
+      "id": "2.33-6",
+      "track": "2.33",
+      "line": 6,
+      "text": "Und dann …",
+      "en": "And then...",
+      "zh": "然后...",
+      "audio": "audio/e1acb2f7a8e3b3a9.mp3"
+    },
+    {
+      "id": "2.33-7",
+      "track": "2.33",
+      "line": 7,
+      "text": "Das erzähl ich euch nächste Woche, wenn wir uns wieder hier im Café treffen. Ich muss jetzt gehen, mein Mann wartet …",
+      "en": "I'll tell you this next week when we meet back here at the cafe. I have to go now, my husband is waiting...",
+      "zh": "下星期在咖啡馆见面时我再告诉你们我得走了我丈夫在等...",
+      "audio": "audio/7668066cd9d03680.mp3"
+    },
+    {
+      "id": "2.33-8",
+      "track": "2.33",
+      "line": 8,
+      "text": "Nein, das kannst du nicht machen.",
+      "en": "No, you can't do that.",
+      "zh": "不,你不能这样做.",
+      "audio": "audio/cf9270ccd739b961.mp3"
+    },
+    {
+      "id": "2.33-9",
+      "track": "2.33",
+      "line": 9,
+      "text": "Wir sind so gespannt.",
+      "en": "We're so excited.",
+      "zh": "我们好兴奋",
+      "audio": "audio/b9415b52a0f11b03.mp3"
+    },
+    {
+      "id": "2.33-10",
+      "track": "2.33",
+      "line": 10,
+      "text": "Seid nicht so neugierig. Bis nächste Woche, Mädels. Tschüss.",
+      "en": "Don't be so curious. See you next week, girls. Bye.",
+      "zh": "别太好奇了下星期见,姑娘们再见",
+      "audio": "audio/83f834db52aeefc4.mp3"
+    },
+    {
+      "id": "2.34-0",
       "track": "2.34",
+      "line": 0,
       "text": "Als was hast du in Spanien gearbeitet?",
-      "en": "What did you work as in Spain?",
       "zh": "你在西班牙做什么工作?",
+      "en": "What did you work as in Spain?",
       "audio": "audio/d69895d22946c4b9.mp3"
     },
     {
+      "id": "2.34-1",
+      "track": "2.34",
+      "line": 1,
+      "text": "Dort habe ich als Rezeptionistin in einem Hotel gearbeitet.",
+      "en": "There I worked as a receptionist in a hotel.",
+      "zh": "我在酒店当接待员",
+      "audio": "audio/9b05fd4009f46f83.mp3"
+    },
+    {
+      "id": "2.34-2",
+      "track": "2.34",
+      "line": 2,
+      "text": "Und arbeitest du jetzt auch wieder als Rezeptionistin?",
+      "en": "And now you're back as a receptionist?",
+      "zh": "你现在又做接待员了?",
+      "audio": "audio/c619d980fdde180f.mp3"
+    },
+    {
+      "id": "2.34-3",
+      "track": "2.34",
+      "line": 3,
+      "text": "Ich will wieder als Rezeptionistin arbeiten, aber im Moment arbeite ich in der Küche von einem Hotel als Küchenhilfe. Aber bald will ich mir wieder einen Job als Rezeptionistin suchen.",
+      "en": "I want to work as a receptionist again, but right now I'm working in the kitchen of a hotel as a kitchen aid. But soon I want to find another job as a receptionist.",
+      "zh": "我想回去当接待员但现在我在厨房做厨房的服务员但很快我就会再担任接待员了",
+      "audio": "audio/694d436670010de0.mp3"
+    },
+    {
+      "id": "2.34-4",
+      "track": "2.34",
+      "line": 4,
+      "text": "Dann wünsche ich dir viel Erfolg.",
+      "en": "Then I wish you every success.",
+      "zh": "祝你成功",
+      "audio": "audio/a24edc2992da48d0.mp3"
+    },
+    {
+      "id": "2.35-0",
       "track": "2.35",
+      "line": 0,
       "text": "Tom, wer ist eigentlich dein bester Freund?",
-      "en": "Tom, who's your best friend anyway?",
       "zh": "汤姆,你最要好的朋友是谁?",
+      "en": "Tom, who's your best friend anyway?",
       "audio": "audio/3737bcef9e7ea394.mp3"
     },
     {
+      "id": "2.35-1",
+      "track": "2.35",
+      "line": 1,
+      "text": "Ich habe drei wirklich sehr gute Freunde. Den einen habe ich mit 8 Jahren in der Schule kennengelernt, einen habe ich im Verein kennengelernt und einen, als ich studiert habe.",
+      "en": "I have three really good friends. I met one at school when I was 8 years old, I met one at the club and one when I was studying.",
+      "zh": "我有三个好朋友我八岁就认识一个,在校园认识一个,在校园认识一个大学时认识一个",
+      "audio": "audio/0cec07c166b2ae45.mp3"
+    },
+    {
+      "id": "2.35-2",
+      "track": "2.35",
+      "line": 2,
+      "text": "Und wer von diesen drei ist dein bester Freund?",
+      "en": "And which of these three is your best friend?",
+      "zh": "那这三个谁是你最好的朋友?",
+      "audio": "audio/4beb7ae4ff81f3ac.mp3"
+    },
+    {
+      "id": "2.35-3",
+      "track": "2.35",
+      "line": 3,
+      "text": "Das ist wirklich sehr schwer zu sagen. Aber ich glaube, das ist John. Ich habe ihn an der Uni in London kennengelernt.",
+      "en": "That's really very hard to say. But I think this is John. I met him at college in London.",
+      "zh": "很难说但我相信那是约翰我在伦敦大学遇到他",
+      "audio": "audio/9a432ad7f7b50130.mp3"
+    },
+    {
+      "id": "2.35-4",
+      "track": "2.35",
+      "line": 4,
+      "text": "Und wie oft triffst du ihn?",
+      "en": "And how often do you meet him?",
+      "zh": "你多久见他一次?",
+      "audio": "audio/b29cec42ef67798d.mp3"
+    },
+    {
+      "id": "2.35-5",
+      "track": "2.35",
+      "line": 5,
+      "text": "Leider nicht so oft, weil wir beide so beschäftigt sind …",
+      "en": "Unfortunately not so often, because we are both so busy ...",
+      "zh": "很不幸,我们都很忙...",
+      "audio": "audio/14e6f29cea96b6bd.mp3"
+    },
+    {
+      "id": "2.36-0",
       "track": "2.36",
+      "line": 0,
       "text": "Anil, wo hast du eigentlich so gut Deutsch gelernt?",
-      "en": "Anil, where did you learn German so well?",
       "zh": "阿尼,你在哪里学的德语这么精致?",
+      "en": "Anil, where did you learn German so well?",
       "audio": "audio/abf548a29b52212a.mp3"
+    },
+    {
+      "id": "2.36-1",
+      "track": "2.36",
+      "line": 1,
+      "text": "Ich habe direkt einen Deutschkurs gemacht, als ich nach Deutschland gekommen bin. Da habe ich sehr viel gelernt. Aber ich habe auch auf der Straße und im Alltag viele neue Wörter gelernt.",
+      "en": "I took a German course directly when I came to Germany. I've learned a lot. But I also learned many new words on the streets and in everyday life.",
+      "zh": "我到德国时直接上了德语课我在那里学到了很多但我在街头和日常生活中也学会了很多新词",
+      "audio": "audio/35410dd727ae30c7.mp3"
+    },
+    {
+      "id": "2.36-2",
+      "track": "2.36",
+      "line": 2,
+      "text": "Zum Beispiel?",
+      "en": "Like what?",
+      "zh": "比如呢?",
+      "audio": "audio/53d6f4f1a16caa0f.mp3"
+    },
+    {
+      "id": "2.36-3",
+      "track": "2.36",
+      "line": 3,
+      "text": "Wir waren mal mit der Klasse in einem türkischen Imbiss und da haben viele Leute gesagt: „Ich kriege einen Döner.“ Das habe ich nicht verstanden. Ein Mitschüler hat mir dann erklärt, dass „kriegen“ „bekommen“ bedeutet. Im Kurs haben wir immer gesagt. „Ich bekomme …“ oder „Ich möchte …“ Aber im Alltag sagen die Leute oft „kriegen“ und nicht „bekommen“.",
+      "en": "We used to go to a Turkish snack with the class and many people said, \"I get a doner. I don't understand. A classmate then explained to me that \"to get\" means \"get\". We used to say in class. \"I get...\" or \"I want...\" But in everyday life people often say \"get\" and not \"get.\"",
+      "zh": "我们以前在土耳其餐馆念过书,很多人说: \"我吃到蛋了.\" 后来同学解释说战争就是生活课堂上我们常说 ...或者想... ...但是,在日常生活中,人们常说,\"我得不到东西\"",
+      "audio": "audio/36b80b82928a9d4f.mp3"
+    },
+    {
+      "id": "2.36-4",
+      "track": "2.36",
+      "line": 4,
+      "text": "Hast du noch ein anderes Beispiel?",
+      "en": "Do you have another example?",
+      "zh": "你还有别的例子吗?",
+      "audio": "audio/82ef4a786f03aff3.mp3"
+    },
+    {
+      "id": "2.36-5",
+      "track": "2.36",
+      "line": 5,
+      "text": "Ein anderes gutes Beispiel ist das Wort „gucken“, das ist mir auch schon sehr oft …",
+      "en": "Another good example is the word \"look,\" which is already very often to me ...",
+      "zh": "另一个好例子是\"观察\"这个词我也常听...",
+      "audio": "audio/04b74bbd3643aa56.mp3"
+    },
+    {
+      "id": "2.38-0",
+      "track": "2.38",
+      "line": 0,
+      "text": "Unser Thema heute im Hörerforum: Wie haben Migrantinnen und Migranten Deutschland verändert? Dazu einige Meinungen und Erfahrungen. Beispiel Ich finde es gut, dass ich in Restaurants mit asiatischer, afrikanischer oder südamerikanischer Küche Gerichte genießen kann, die ich noch nicht kenne. Anders als noch vor fünfzig Jahren gibt es heute ganz unterschiedliche Restaurants in den Städten. In den Restaurants können auch viele Migrantinnen und Migranten Arbeit finden.",
+      "en": "Our topic today in the Hearing Forum: How have migrants changed Germany? Some opinions and experiences. Example I think it's good that I can enjoy dishes that I don't know yet in restaurants with Asian, African or South American cuisine. Unlike fifty years ago, there are very different restaurants in the cities today. Many migrants can also find work in the restaurants.",
+      "zh": "今天的听众论坛主题是: 移民和移民如何改变了德国? 有一些观点和经验我乐于在亚洲,非洲或南美洲的厨房里吃顿我从未见过的菜与50年前不同城市现在的餐厅不同餐馆里有很多移徙妇女和移徙者可以工作",
+      "audio": "audio/4e6874ae1f679874.mp3"
+    },
+    {
+      "id": "2.38-1",
+      "track": "2.38",
+      "line": 1,
+      "text": "Es ist gut, dass Deutschland offen für Menschen aus anderen Kulturen und Ländern ist. In unserer Stadt leben sehr viele Migrantinnen und Migranten. Auch in meinem Haus wohnen viele Menschen aus anderen Ländern. Viele von ihnen können noch kein Deutsch. Manchmal verstehen sie deshalb die Hausregeln nicht. Das kann schwierig sein.",
+      "en": "It is good that Germany is open to people from other cultures and countries. There are a lot of migrants living in our city. Many people from other countries also live in my house. Many of them can't speak German yet. Sometimes they don't understand the house rules. That can be difficult.",
+      "zh": "德国对来自其他文化和国家的人民开放是好事我们的城市里住着很多移民和移民我家里也住着很多别国人他们中许多人还不能说德语有时候他们就是不明白家规这很困难",
+      "audio": "audio/9ab699ef36d0152f.mp3"
+    },
+    {
+      "id": "2.38-2",
+      "track": "2.38",
+      "line": 2,
+      "text": "Ich lebe in einem Stadtteil, wo viele Migrantinnen und Migranten leben. Diese Menschen bringen ihre Traditionen, ihre Gewohnheiten, ihre Musik und so weiter mit und das macht das Leben bei uns bunter und interessanter. Ich verstehe die Leute nicht, die sagen, dass es zu viele Ausländerinnen und Ausländer bei uns gibt.",
+      "en": "I live in a neighborhood where many migrants live. These people bring their traditions, their habits, their music and so on and that makes life more colorful and interesting for us. I don't understand the people who say there are too many foreigners with us.",
+      "zh": "我住在一个城市里有很多移居妇女和移民住在那里这些人带来了他们的传统,习惯,音乐等等, 这使得我们的生活更加美好和有趣. 我不明白人们说我们这里有太多外国人和外国人",
+      "audio": "audio/41e7b0ffade0e753.mp3"
+    },
+    {
+      "id": "2.38-3",
+      "track": "2.38",
+      "line": 3,
+      "text": "Ich bin Lehrerin und bei uns an der Schule gibt es viele Kinder von Migrantinnen und Migranten. Leider können viele Eltern nicht so gut Deutsch. Da ist es besonders wichtig, dass die Kinder in der Schule Hilfe bekommen und schnell die deutsche Sprache lernen. Das ist nicht nur gut für die Kinder, sondern auch für unsere Gesellschaft.",
+      "en": "I am a teacher and there are many children of migrants at school. Unfortunately, many parents are not so good at German. It is particularly important that the children get help at school and learn the German language quickly. This is not only good for the children, but also for our society.",
+      "zh": "我是老师在学校有很多移民和移民的孩子遗憾的是,许多家长不太会德语学校里的孩子要得到帮助, 尽快学习德语. 这不仅对孩子们有好处,对社会也有好处",
+      "audio": "audio/8a7a4ba0b0f8c033.mp3"
     }
   ]
 }

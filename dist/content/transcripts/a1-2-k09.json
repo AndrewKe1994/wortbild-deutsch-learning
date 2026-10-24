@@ -50,53 +50,643 @@
   ],
   "speakingQuests": [
     {
+      "id": "3.02-1",
       "track": "3.02",
+      "line": 1,
       "text": "Freizeit? Ich brauche keine Aktivitäten: nichts tun, chillen, ausruhen …",
-      "en": "Leisure time? I don't need any activities: do nothing, chill, rest ...",
       "zh": "休闲时间? 我不需要活动,什么都不做,坐着,休息...",
+      "en": "Leisure time? I don't need any activities: do nothing, chill, rest ...",
       "audio": "audio/6270232fcfc2d90c.mp3"
     },
     {
+      "id": "3.02-2",
+      "track": "3.02",
+      "line": 2,
+      "text": "Meine Tochter ist in ihrer Freizeit immer in ihrem Zimmer und spielt am Computer. Das finde ich nicht so gut.",
+      "en": "My daughter is always in her room in her spare time playing on the computer. I don't think that's so good.",
+      "zh": "我女儿在休闲时间总是在房间里玩电脑不太喜欢",
+      "audio": "audio/1981a600bbb5d4a6.mp3"
+    },
+    {
+      "id": "3.02-3",
+      "track": "3.02",
+      "line": 3,
+      "text": "Meine Familie schaut gerne zusammen Fußball. Sie sitzen den ganzen Abend vor dem Fernseher mit Getränken und Chips. Ich finde Fußball langweilig, und Fernsehen auch.",
+      "en": "My family likes to watch football together. They sit in front of the TV with drinks and chips all night long. I find football boring, and television, too.",
+      "zh": "我的家人喜欢一起看足球你整晚都坐在电视机前装着饮料和薯片我觉得足球很无聊,电视也无聊",
+      "audio": "audio/12f3ac7f16149157.mp3"
+    },
+    {
+      "id": "3.02-4",
+      "track": "3.02",
+      "line": 4,
+      "text": "Meine Nachbarn und ich sind jeden Tag hier im Park und gehen eine Stunde oder zwei spazieren. Das ist so schön.",
+      "en": "My neighbors and I are here in the park every day and go for an hour or two. That's so nice.",
+      "zh": "我和我的邻居们每天在公园里散步一两个小时太漂亮了",
+      "audio": "audio/98f0a5981e2e3ee4.mp3"
+    },
+    {
+      "id": "3.02-5",
+      "track": "3.02",
+      "line": 5,
+      "text": "Ich mag mein Auto. Da ist immer viel zu tun: waschen, reparieren und natürlich fahren. Und mein Sohn ist fast immer dabei.",
+      "en": "I like my car. There is always a lot to do: wash, repair and drive naturally. And my son is almost always there.",
+      "zh": "我喜欢我的车洗洗,修补,自然地开车总是很忙的我的儿子几乎永远参与其中",
+      "audio": "audio/861d2c98be8e5b25.mp3"
+    },
+    {
+      "id": "3.02-6",
+      "track": "3.02",
+      "line": 6,
+      "text": "Freizeit – ha? Wir shoppen total gerne. Das macht Spaß. Und dann gehen wir ins Café.",
+      "en": "Leisure – ha? We love shopping. It's fun. And then we go to the café.",
+      "zh": "闲暇时间? 我们超喜欢购物的这很有趣. 然后我们去咖啡馆",
+      "audio": "audio/77080b984f985db9.mp3"
+    },
+    {
+      "id": "3.02-7",
+      "track": "3.02",
+      "line": 7,
+      "text": "Ich arbeite sehr viel und muss Sport machen. Sport ist gut gegen Stress! Aber ich mag keine Fitnessstudios. Am Wochenende treffe ich Freunde im Park und wir laufen zusammen.",
+      "en": "I work a lot and I have to do sports. Sport is good against stress! But I don't like gyms. I meet friends in the park this weekend and we walk together.",
+      "zh": "我有很多工作要做,而且我不得不做运动. 体育是用来缓解压力的但我不喜欢健身房周末我在公园见朋友我们一起跑步",
+      "audio": "audio/fbdb17386ed67700.mp3"
+    },
+    {
+      "id": "3.02-8",
+      "track": "3.02",
+      "line": 8,
+      "text": "Freizeit, das ist Zeit für die Familie. Mein Mann und meine Kinder sind sehr wichtig für mich. Ich habe drei Kinder. Wir gehen oft schwimmen. Das Schwimmbad ist in der Nähe. Ein Glück.",
+      "en": "Leisure time, that's family time. My husband and children are very important to me. I have three children. We often go swimming. The swimming pool is nearby. Lucky.",
+      "zh": "休闲时间到,家人该回家了我的丈夫和孩子对我很重要我有三个孩子我们经常去游泳游泳池就在附近运气好.",
+      "audio": "audio/86d344820d9d4f07.mp3"
+    },
+    {
+      "id": "3.02-9",
+      "track": "3.02",
+      "line": 9,
+      "text": "Von Montag bis Freitag muss ich morgens immer schnell aus dem Haus: aufstehen, duschen, und raus. Aber am Wochenende: lange schlafen, lange frühstücken, lange Zeitung lesen. So geht’s mir gut!",
+      "en": "From Monday to Friday, I always have to get out of the house quickly: get up, take a shower, and get out. But on weekends: long sleep, long breakfast, long newspaper reading. That's how I feel!",
+      "zh": "从星期一到周五,早上我都要离开家起床,洗澡,出门但周末睡觉,吃早饭,看报纸我还好!",
+      "audio": "audio/f0ea944e1fca95b6.mp3"
+    },
+    {
+      "id": "3.03-0",
       "track": "3.03",
+      "line": 0,
+      "text": "Hallo Olga.",
+      "en": "Hello, Olga.",
+      "zh": "你好,欧嘉",
+      "audio": "audio/79883ce3bfeec696.mp3"
+    },
+    {
+      "id": "3.03-1",
+      "track": "3.03",
+      "line": 1,
       "text": "Hallo Kai, was machst du hier?",
       "zh": "你好，Kai，你在这里做什么？",
       "en": "Hello Kai, what are you doing here?",
       "audio": "audio/5c6f3f5822db59fe.mp3"
     },
     {
+      "id": "3.03-2",
+      "track": "3.03",
+      "line": 2,
+      "text": "Ich mache gerade Pause und chille ein bisschen.",
+      "en": "I'm on a break and I'm chilling a little bit.",
+      "zh": "我休息一会, 吃一点",
+      "audio": "audio/2bf2ebb4dc1a42f7.mp3"
+    },
+    {
+      "id": "3.03-3",
+      "track": "3.03",
+      "line": 3,
+      "text": "Bist du oft hier im Park?",
+      "en": "Are you often here in the park?",
+      "zh": "你经常来这里吗?",
+      "audio": "audio/66b202a3c5ef1c95.mp3"
+    },
+    {
+      "id": "3.03-4",
+      "track": "3.03",
+      "line": 4,
+      "text": "Manchmal. Heute ist das Wetter so schön.",
+      "en": "Sometimes. Today the weather is so nice.",
+      "zh": "有时候. 今天天气真好",
+      "audio": "audio/77a3d9c44f5fc6f0.mp3"
+    },
+    {
+      "id": "3.03-5",
+      "track": "3.03",
+      "line": 5,
+      "text": "Ich treffe dich nie hier.",
+      "en": "I'll never meet you here.",
+      "zh": "我从来不会在这里见到你",
+      "audio": "audio/83862f9ba207bf68.mp3"
+    },
+    {
+      "id": "3.03-6",
+      "track": "3.03",
+      "line": 6,
+      "text": "Ich bin auch wirklich nur manchmal hier. Bist du denn oft hier?",
+      "en": "I'm just here sometimes. Are you here a lot?",
+      "zh": "我有时候也会来这里你经常来这里吗?",
+      "audio": "audio/9156b936f1586f3f.mp3"
+    },
+    {
+      "id": "3.03-7",
+      "track": "3.03",
+      "line": 7,
+      "text": "Ja, ich bin oft hier. Meine Tochter will immer die Enten sehen.",
+      "en": "Yeah, I'm here a lot. My daughter always wants to see the ducks.",
+      "zh": "是的,我经常来这里我女儿总是想见见鸭子们",
+      "audio": "audio/1379b506f07e81f4.mp3"
+    },
+    {
+      "id": "3.03-8",
+      "track": "3.03",
+      "line": 8,
+      "text": "Und kommt dein Mann auch mit?",
+      "en": "And is your husband coming too?",
+      "zh": "你丈夫也去吗?",
+      "audio": "audio/a1359bce85ece050.mp3"
+    },
+    {
+      "id": "3.03-9",
+      "track": "3.03",
+      "line": 9,
+      "text": "Nur selten. Er arbeitet sehr viel. Und mein Sohn …",
+      "en": "Rarely. He works a lot. And my son...",
+      "zh": "很少见他工作繁忙而我的儿子...",
+      "audio": "audio/72c201a916aa682f.mp3"
+    },
+    {
+      "id": "3.03-10",
+      "track": "3.03",
+      "line": 10,
+      "text": "Ach, ja … dein Sohn. Wie alt ist er jetzt? Elf? Spielt er oft hier im Park?",
+      "en": "Oh, yes... Your son. How old is he now? Eleven? Does he play here in the park often?",
+      "zh": "哦,对了... 你的儿子他现在多大了? 11个? 他经常在公园里玩吗?",
+      "audio": "audio/f73883f5203cd504.mp3"
+    },
+    {
+      "id": "3.03-11",
+      "track": "3.03",
+      "line": 11,
+      "text": "Er ist schon 15. Und er kommt nie mit! Er sitzt immer am Computer …",
+      "en": "He's already 15. And he's never coming! He's always sitting on the computer...",
+      "zh": "他已经15岁了他从不来! 他老是坐在电脑前...",
+      "audio": "audio/e6411c63295e5c25.mp3"
+    },
+    {
+      "id": "3.04-1",
       "track": "3.04",
+      "line": 1,
       "text": "Du, hast du am Samstag Zeit?",
-      "en": "You, do you have time on Saturday?",
       "zh": "星期六有空吗?",
+      "en": "You, do you have time on Saturday?",
       "audio": "audio/b9bb225dde210369.mp3"
     },
     {
+      "id": "3.04-2",
+      "track": "3.04",
+      "line": 2,
+      "text": "Ja, klar. Wieso?",
+      "en": "Yeah, sure. Why?",
+      "zh": "当然,当然. 为什么?",
+      "audio": "audio/60dd954f6ad4d8bc.mp3"
+    },
+    {
+      "id": "3.04-3",
+      "track": "3.04",
+      "line": 3,
+      "text": "Ich habe hier das Freizeitprogramm. Gehen wir ins Kino? Das „Kino in der Fabrik“ ist doch ganz in der Nähe.",
+      "en": "I have the leisure program here. Shall we go to the movies? The \"cinema in the factory\" is very close.",
+      "zh": "我这里有个娱乐节目想去看电影吗? 工厂那边的奥基诺就在不远处",
+      "audio": "audio/08b8c84ca9834556.mp3"
+    },
+    {
+      "id": "3.04-4",
+      "track": "3.04",
+      "line": 4,
+      "text": "Oh ja, Mama, gehen wir ins Kino?",
+      "en": "Oh, yeah, Mom, are we going to the movies?",
+      "zh": "哦,是的,妈妈,我们去看场电影吧?",
+      "audio": "audio/476ff994655aa6ca.mp3"
+    },
+    {
+      "id": "3.04-5",
+      "track": "3.04",
+      "line": 5,
+      "text": "Hmm, wir waren letzte Woche schon im Kino.",
+      "en": "Hmm, we were at the movies last week.",
+      "zh": "我们上周去过电影院了",
+      "audio": "audio/6c813115220e408b.mp3"
+    },
+    {
+      "id": "3.04-6",
+      "track": "3.04",
+      "line": 6,
+      "text": "Was möchtest du denn machen?",
+      "en": "What do you want to do?",
+      "zh": "你想做什么?",
+      "audio": "audio/8104485bc2c869e7.mp3"
+    },
+    {
+      "id": "3.04-7",
+      "track": "3.04",
+      "line": 7,
+      "text": "Wir können schwimmen gehen. Das „Schwimmbad in der Südstadt“ ist ganz toll.",
+      "en": "We can go swimming. The \"swimming pool in the south town\" is great.",
+      "zh": "我们可以去游泳南城区那泡澡很棒",
+      "audio": "audio/e050fdc74c36ca8e.mp3"
+    },
+    {
+      "id": "3.04-8",
+      "track": "3.04",
+      "line": 8,
+      "text": "Aber ich habe keine Lust auf Schwimmen.",
+      "en": "But I don't feel like swimming.",
+      "zh": "但我不想游泳",
+      "audio": "audio/eea5cf565121a7e6.mp3"
+    },
+    {
+      "id": "3.04-9",
+      "track": "3.04",
+      "line": 9,
+      "text": "Wisst ihr was? Wir können das Fußballspiel sehen. In der Sportkneipe ist es immer sehr lustig!",
+      "en": "You know what? We can see the football game. In the sports bar it is always very funny!",
+      "zh": "你知道吗? 我们可以看足球赛了体育馆总是很有趣的",
+      "audio": "audio/3e8373c8f239087a.mp3"
+    },
+    {
+      "id": "3.04-10",
+      "track": "3.04",
+      "line": 10,
+      "text": "Ja, sag ja, Mama! Fußball ist cool.",
+      "en": "Yeah, say yes, Mama! Football is cool.",
+      "zh": "答应吧,妈妈! 足球很酷",
+      "audio": "audio/d3b164d63103a098.mp3"
+    },
+    {
+      "id": "3.04-11",
+      "track": "3.04",
+      "line": 11,
+      "text": "Na gut, Mats! Das ist eine gute Idee! Wo ist die Sportkneipe? Und wann ist das Spiel?",
+      "en": "All right, Mats! That's a good idea! Where's the gym? And when's the game?",
+      "zh": "好吧,马特斯! 好主意! 体育馆在哪? 游戏什么时候开始?",
+      "audio": "audio/4bd8f7836cc931b6.mp3"
+    },
+    {
+      "id": "3.04-12",
+      "track": "3.04",
+      "line": 12,
+      "text": "Die Sportkneipe ist in der Gartenstraße, und das Spiel ist um drei Uhr.",
+      "en": "The sports pub is in the garden street, and the game is at three o'clock.",
+      "zh": "体育馆在花园大道上比赛3点开始",
+      "audio": "audio/60c8c99f98f9696b.mp3"
+    },
+    {
+      "id": "3.04-13",
+      "track": "3.04",
+      "line": 13,
+      "text": "O.k., drei Uhr ist super.",
+      "en": "Okay, three o'clock is great.",
+      "zh": "3点很好",
+      "audio": "audio/e7268d682b7ccc2a.mp3"
+    },
+    {
+      "id": "3.05-0",
       "track": "3.05",
+      "line": 0,
       "text": "Was machen wir am Samstag?",
-      "en": "What do we do on Saturday?",
       "zh": "星期六我们做什么?",
+      "en": "What do we do on Saturday?",
       "audio": "audio/87f5fcd6adfd9a19.mp3"
     },
     {
+      "id": "3.05-1",
+      "track": "3.05",
+      "line": 1,
+      "text": "Vielleicht Sport?",
+      "en": "Maybe sports?",
+      "zh": "体育课怎么样?",
+      "audio": "audio/e42e36ba426f2013.mp3"
+    },
+    {
+      "id": "3.05-2",
+      "track": "3.05",
+      "line": 2,
+      "text": "Sport ist eine gute Idee! Ich schau mal im Internet. Ah, hier ist das Programm: Am Samstag um 16 Uhr ist der Lauftreff im Park.",
+      "en": "Sport is a good idea! I'll check the Internet. Ah, here's the program: Saturday at 4:00 p.m. is the running meeting in the park.",
+      "zh": "体育是个好主意! 我上网看看啊,这是程序,周六下午四点在公园跑步",
+      "audio": "audio/590282a537de9ec7.mp3"
+    },
+    {
+      "id": "3.05-3",
+      "track": "3.05",
+      "line": 3,
+      "text": "Lauftreff? Was ist das?",
+      "en": "Run-Meeting? What's that?",
+      "zh": "跑啊? 那是什么?",
+      "audio": "audio/30f03bdffc88f38c.mp3"
+    },
+    {
+      "id": "3.05-4",
+      "track": "3.05",
+      "line": 4,
+      "text": "Man joggt zusammen. Na, hast du Lust?",
+      "en": "You jog together. You want to?",
+      "zh": "一起慢跑想去吗?",
+      "audio": "audio/713f2a9a5b1300ad.mp3"
+    },
+    {
+      "id": "3.05-5",
+      "track": "3.05",
+      "line": 5,
+      "text": "Joggen? Ich weiß nicht …",
+      "en": "Jogging? I don't know...",
+      "zh": "慢跑? 我不知道...",
+      "audio": "audio/7cfb90da75205297.mp3"
+    },
+    {
+      "id": "3.05-6",
+      "track": "3.05",
+      "line": 6,
+      "text": "Hm … Aber hier – eine Fahrradtour in Köln, das ist doch interessant!",
+      "en": "Hmm... But here – a bike tour in Cologne, that's interesting!",
+      "zh": "嗯... 但这次在科隆骑车旅行很有趣",
+      "audio": "audio/1fdf05eb8f7d0f47.mp3"
+    },
+    {
+      "id": "3.05-7",
+      "track": "3.05",
+      "line": 7,
+      "text": "Ja, ich fahre gerne Fahrrad. Wie lange dauert das?",
+      "en": "Yeah, I like to ride a bike. How long does it take?",
+      "zh": "是的,我喜欢骑自行车需要多久?",
+      "audio": "audio/02643d022a55f50c.mp3"
+    },
+    {
+      "id": "3.05-8",
+      "track": "3.05",
+      "line": 8,
+      "text": "Zwei Stunden. Und danach gehen wir noch ein Bier trinken.",
+      "en": "Two hours. And then we'll have another beer.",
+      "zh": "两小时然后我们再去喝杯啤酒",
+      "audio": "audio/b9e63ee5b561145a.mp3"
+    },
+    {
+      "id": "3.05-9",
+      "track": "3.05",
+      "line": 9,
+      "text": "Oder wir gehen ins Konzert von Dota Kehr …",
+      "en": "Or we can go to the concert of Dota Kehr ...",
+      "zh": "或者我们可以去 Dotarull音乐会...",
+      "audio": "audio/5be3f8efb8b058d8.mp3"
+    },
+    {
+      "id": "3.06-0",
       "track": "3.06",
+      "line": 0,
       "text": "Hallo Kai, herzlich willkommen! Komm rein!",
-      "en": "Hello Kai, welcome! Come on in!",
       "zh": "你好,凯,欢迎! 進來吧!",
+      "en": "Hello Kai, welcome! Come on in!",
       "audio": "audio/de9410960ff1aa8b.mp3"
     },
     {
+      "id": "3.06-1",
+      "track": "3.06",
+      "line": 1,
+      "text": "Hallo Lucia! Ah, und da ist ja auch Mats.",
+      "en": "Hello Lucia! Ah, and there's Mats.",
+      "zh": "Lucia! 啊,还有马蒂斯",
+      "audio": "audio/24302ad109b4cdf0.mp3"
+    },
+    {
+      "id": "3.06-2",
+      "track": "3.06",
+      "line": 2,
+      "text": "Hallo Kai. Hast du dein Skateboard mit?",
+      "en": "Hi, Kai. Did you bring your skateboard?",
+      "zh": "你好 Kai 你带滑板了吗?",
+      "audio": "audio/18607cc78ff17785.mp3"
+    },
+    {
+      "id": "3.06-3",
+      "track": "3.06",
+      "line": 3,
+      "text": "Na schau mal. Hier.",
+      "en": "Well, look. Here.",
+      "zh": "你看给 Here.",
+      "audio": "audio/892b9b7696db2b54.mp3"
+    },
+    {
+      "id": "3.06-4",
+      "track": "3.06",
+      "line": 4,
+      "text": "Da sind ja zwei! Hast du noch eins gekauft?",
+      "en": "There's two of them! Did you buy another one?",
+      "zh": "来了两个! 你买了另一个吗?",
+      "audio": "audio/1dd44de43f133f8b.mp3"
+    },
+    {
+      "id": "3.06-5",
+      "track": "3.06",
+      "line": 5,
+      "text": "Ja, für dich. Du willst es doch lernen, oder?",
+      "en": "Yeah, for you. You want to learn, don't you?",
+      "zh": "是的,你. 你想学,对吧?",
+      "audio": "audio/457a242df3b4299f.mp3"
+    },
+    {
+      "id": "3.06-6",
+      "track": "3.06",
+      "line": 6,
+      "text": "Wow. Gehen wir gleich raus? Wir können auch noch Fußball spielen.",
+      "en": "Wow. Shall we go out in a minute? We can also play football.",
+      "zh": "哇. 我们现在就出去吗? 我们可以踢足球",
+      "audio": "audio/ea1d86d437ae2d72.mp3"
+    },
+    {
+      "id": "3.06-7",
+      "track": "3.06",
+      "line": 7,
+      "text": "Später, Mats. Na Kai, wie geht’s?",
+      "en": "Later, Mats. Kai, how's it going?",
+      "zh": "待会见,麦特斯凯,你好吗?",
+      "audio": "audio/da4f16de805b9f75.mp3"
+    },
+    {
+      "id": "3.06-8",
+      "track": "3.06",
+      "line": 8,
+      "text": "Na ja, ich bin ein bisschen müde.",
+      "en": "Well, I'm a little tired.",
+      "zh": "我有点累了",
+      "audio": "audio/9df554cac7dcc782.mp3"
+    },
+    {
+      "id": "3.06-9",
+      "track": "3.06",
+      "line": 9,
+      "text": "Hast du gestern gearbeitet?",
+      "en": "Did you work yesterday?",
+      "zh": "你昨晚有工作吗?",
+      "audio": "audio/d39887b05684d35b.mp3"
+    },
+    {
+      "id": "3.06-10",
+      "track": "3.06",
+      "line": 10,
+      "text": "Nein, ich hatte frei, aber mein Freund Ronny war da. Wir haben nachmittags eine Fahrradtour gemacht. Und abends haben wir ganz lange Karten gespielt. Du, der ist echt gut. Und was habt ihr gemacht?",
+      "en": "No, I was off, but my friend Ronny was there. We did a bike tour in the afternoon. And in the evening we played very long cards. You, that's really good. And what did you do?",
+      "zh": "不,我下班了,但我朋友罗尼也在场我们下午去骑车了晚上我们玩了很多牌你,他真的很厉害你们做了什么?",
+      "audio": "audio/1573b437d2784e6c.mp3"
+    },
+    {
+      "id": "3.06-11",
+      "track": "3.06",
+      "line": 11,
+      "text": "Ich habe die Wohnung geputzt.",
+      "en": "I cleaned the apartment.",
+      "zh": "我打扫了公寓",
+      "audio": "audio/36b975d8f3a3c29c.mp3"
+    },
+    {
+      "id": "3.06-12",
+      "track": "3.06",
+      "line": 12,
+      "text": "Mama putzt immer.",
+      "en": "Mom always cleans.",
+      "zh": "妈妈总是打扫卫生",
+      "audio": "audio/4f6288269739677d.mp3"
+    },
+    {
+      "id": "3.06-13",
+      "track": "3.06",
+      "line": 13,
+      "text": "Mats, das stimmt doch nicht! Und wir waren gestern mit Oli in der Sportkneipe und haben das Fußballspiel gesehen.",
+      "en": "Mats, that's not true! And we were at the gym yesterday with Oli and saw the football game.",
+      "zh": "Mats,这不是真的! 昨天我们和奥利去体育馆看足球赛",
+      "audio": "audio/33c9310825775311.mp3"
+    },
+    {
+      "id": "3.06-14",
+      "track": "3.06",
+      "line": 14,
+      "text": "Das war cool.",
+      "en": "That was cool.",
+      "zh": "很酷啊",
+      "audio": "audio/54321c684586b1f0.mp3"
+    },
+    {
+      "id": "3.06-15",
+      "track": "3.06",
+      "line": 15,
+      "text": "Heute haben wir schön gefrühstückt. Später haben wir Musik gehört und ein bisschen getanzt.",
+      "en": "We had a nice breakfast today. Later we heard music and danced a bit.",
+      "zh": "今天早餐吃得很好后来我们听了音乐,跳舞了",
+      "audio": "audio/e604a1bcef089b1e.mp3"
+    },
+    {
+      "id": "3.06-16",
+      "track": "3.06",
+      "line": 16,
+      "text": "Und mittags haben wir noch Spaghetti gekocht. Mit Bolognese-Soße, mhh.",
+      "en": "And at noon we cooked spaghetti. With bolognese sauce, uh.",
+      "zh": "中午我们煮了意大利面肉酱酱,嗯.",
+      "audio": "audio/dc179edde4bc1832.mp3"
+    },
+    {
+      "id": "3.06-17",
+      "track": "3.06",
+      "line": 17,
+      "text": "Oh, Spaghetti, lecker …",
+      "en": "Oh, spaghetti, delicious...",
+      "zh": "意大利面,很好吃",
+      "audio": "audio/3d9fe6594f42d1ec.mp3"
+    },
+    {
+      "id": "3.08-1",
       "track": "3.08",
+      "line": 1,
       "text": "Igor, was machst du oft am Wochenende?",
-      "en": "Igor, what do you do on the weekends?",
       "zh": "伊果,你周末常做什么?",
+      "en": "Igor, what do you do on the weekends?",
       "audio": "audio/1084cd018f4701e6.mp3"
     },
     {
+      "id": "3.08-2",
+      "track": "3.08",
+      "line": 2,
+      "text": "Samstags rufe ich immer meine Mutter und meinen Vater in den USA an. Manchmal koche ich am Samstagabend mit Freunden oder wir gehen zusammen essen. Und du, Lilly?",
+      "en": "On Saturdays, I always call my mother and father in the United States. Sometimes I cook with friends on Saturday night or we go out to dinner. And you, Lilly?",
+      "zh": "周六,我给美国的父母打电话有时候周六晚上我和朋友一起做饭或者我们一起吃饭你呢,莉莉?",
+      "audio": "audio/27f9c4f57aaeb0e0.mp3"
+    },
+    {
+      "id": "3.08-3",
+      "track": "3.08",
+      "line": 3,
+      "text": "Am Wochenende schlafe ich oft lange. Das mache ich so gerne! Mein Mann steht dann auf und spielt mit den Kindern. Manchmal gehen wir spazieren. Ins Kino gehen wir nur noch selten.",
+      "en": "I sleep a lot on weekends. I'm so happy to do that! My husband gets up and plays with the children. Sometimes we go for a walk. We rarely go to the movies.",
+      "zh": "周末我经常睡很久我喜欢这样做! 我丈夫会站起来和孩子们玩有时候我们出去走走我们很少看电影了",
+      "audio": "audio/01801c47dab652c2.mp3"
+    },
+    {
+      "id": "3.08-4",
+      "track": "3.08",
+      "line": 4,
+      "text": "Selma, und du?",
+      "en": "Selma, and you?",
+      "zh": "塞尔玛你呢",
+      "audio": "audio/35eb2556e3f510ca.mp3"
+    },
+    {
+      "id": "3.08-5",
+      "track": "3.08",
+      "line": 5,
+      "text": "Ich muss am Samstag und Sonntag oft arbeiten. Aber natürlich nicht immer. Ich sehe sehr selten fern. Manchmal fahre ich mit Freunden Fahrrad.",
+      "en": "I have to work on Saturday and Sunday a lot. But of course not always. I rarely watch TV. Sometimes I ride with friends.",
+      "zh": "我星期六和周日要工作当然,不是总是这样我很少看电视有时候我和朋友一起骑自行车",
+      "audio": "audio/a57db01a9f865dfe.mp3"
+    },
+    {
+      "id": "3.10-0",
       "track": "3.10",
+      "line": 0,
       "text": "Hallo Inga, wie geht’s? Wie war dein Tag heute?",
-      "en": "Hello Inga, how are you? How was your day today?",
       "zh": "嗨,英嘉,你好吗? 今天过得怎么样?",
+      "en": "Hello Inga, how are you? How was your day today?",
       "audio": "audio/55dfb65affbef148.mp3"
+    },
+    {
+      "id": "3.10-1",
+      "track": "3.10",
+      "line": 1,
+      "text": "Hallo Attila. Ich liebe Sonntage! Am Sonntag geht’s mir immer gut. Da habe ich immer frei. Ich habe diese Woche von Montag bis Freitag gearbeitet und hatte auch am Samstag frei. Aber wir hatten richtig viel Stress im Laden. Gestern habe ich dann mit meiner Freundin eine Fahrradtour gemacht. Das Wetter war so schön. Und du?",
+      "en": "Hello, Attila. I love Sundays! I'm always fine on Sunday. I'm always free. I worked from Monday to Friday this week and I also had my Saturday off. But we had a lot of stress in the store. Yesterday I went on a bike tour with my girlfriend. The weather was so nice. And you?",
+      "zh": "你好阿提拉我爱星期天! 星期天我总是很好. 在那儿我总是有空闲的我这周从星期一到周五都工作过周六也休息但我们在店里压力很大昨天我和女朋友去骑自行车了天气真好你呢?",
+      "audio": "audio/1b1f80b593389cb5.mp3"
+    },
+    {
+      "id": "3.10-2",
+      "track": "3.10",
+      "line": 2,
+      "text": "Alles gut! Mein Job als Tanzlehrer ist einfach super! Ich hatte von Montag bis Freitag frei, und am Wochenende habe ich dann gearbeitet. Ich habe einen Kurs mit Kindern gemacht. Es waren zehn Kinder. Sie waren so fünf, sechs Jahre alt und echt süß! Jetzt bin ich total müde und bleibe zu Hause. Aber morgen habe ich erst am Nachmittag einen Termin und kann lange schlafen. Musst du morgen wieder früh aufstehen?",
+      "en": "It's all right! My job as a dance teacher is just great! I was off Monday to Friday, and then I worked on the weekend. I took a class with kids. There were ten children. You were so five, six years old and really cute! Now I'm really tired and I'm staying home. But tomorrow I have an appointment only in the afternoon and can sleep for a long time. Do you have to get up early tomorrow?",
+      "zh": "一切都好! 我作为舞蹈老师的职业实在是太棒了! 周一到周五我下班了周末又工作我教过儿童课有十个孩子你那时五六岁很可爱现在我累得要死,待在家里但明天下午我有个约会,而且可以睡很久你明天还要早起吗?",
+      "audio": "audio/5ccf5032fa13996d.mp3"
+    },
+    {
+      "id": "3.10-3",
+      "track": "3.10",
+      "line": 3,
+      "text": "Ja, wie immer um halb sieben. Der Laden öffnet um halb zehn. Komm doch mal wieder vorbei. Wir haben …",
+      "en": "Yeah, as usual at 6:30. The store opens at half past 10. Why don't you come over? We've...",
+      "zh": "是的,跟以前一样,六点半商店9: 30开门有空再来玩吧我们...",
+      "audio": "audio/c5f623b21fc133a2.mp3"
     }
   ]
 }

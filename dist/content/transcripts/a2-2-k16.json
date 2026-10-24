@@ -100,116 +100,1363 @@
   ],
   "speakingQuests": [
     {
+      "id": "4.47-2",
       "track": "4.47",
+      "line": 2,
       "text": "Hallo Anna, schön, dass du da bist!",
       "zh": "嗨，Anna，很高兴你来了！",
       "en": "Hello Anna, it's great that you're here!",
       "audio": "audio/17d62e7f8418b6b4.mp3"
     },
     {
+      "id": "4.47-3",
+      "track": "4.47",
+      "line": 3,
+      "text": "Wow, das sieht ja gut aus hier bei euch, Emilio! So viel Platz!",
+      "en": "Wow, that looks good here with you, Emilio! So much space!",
+      "zh": "哇,你们这里真是美极了,艾米里奥! 这么多地方!",
+      "audio": "audio/95ce3773234a606d.mp3"
+    },
+    {
+      "id": "4.47-4",
+      "track": "4.47",
+      "line": 4,
+      "text": "Ja, Maik und ich finden die Wohnung auch wunderschön. Jetzt müssen wir nur noch alles einrichten. Aber das hat Zeit. Wir sind ja erst seit einem Tag hier.",
+      "en": "Yes, Maik and I find the apartment beautiful too. All we have to do now is set up everything. But it's got time. We've only been here a day.",
+      "zh": "对,我和麦克也觉得这公寓很漂亮现在,我们只需要做一切. 但时间不等人我们才来一天",
+      "audio": "audio/74fa49cb5227991d.mp3"
+    },
+    {
+      "id": "4.47-5",
+      "track": "4.47",
+      "line": 5,
+      "text": "Und war der Umzug anstrengend? Ich konnte euch ja leider nicht helfen.",
+      "en": "And was the move exhausting? I couldn't help you.",
+      "zh": "搬家很辛苦吗? 我帮不了你们",
+      "audio": "audio/1b998cfc12e3cbe3.mp3"
+    },
+    {
+      "id": "4.47-6",
+      "track": "4.47",
+      "line": 6,
+      "text": "Na ja, es waren schon viele Kartons und wir hatten einen großen Möbelwagen. Aber viele Freunde haben uns geholfen. Dann ging es eigentlich ganz schnell. Aber jetzt lass uns feiern, Anna. Die anderen sind schon alle im Wohnzimmer. Was möchtest du trinken?",
+      "en": "Well, it's been a lot of boxes and we had a big furniture truck. But a lot of friends helped us. Then it actually happened very quickly. But now let's celebrate, Anna. The others are all in the living room. What do you want to drink?",
+      "zh": "有很多箱子而且我们有个大家具车但很多朋友都帮了我们然后事情就变得非常迅速但让我们庆祝一下安娜其他人都到客厅去了你要喝什么?",
+      "audio": "audio/a4fdcae49f7a2ded.mp3"
+    },
+    {
+      "id": "4.48-0",
       "track": "4.48",
+      "line": 0,
       "text": "Vasil, bist du eigentlich am Jahresende hier oder fährst du zurück nach Bulgarien?",
-      "en": "Vasil, are you here at the end of the year or are you going back to Bulgaria?",
       "zh": "瓦西尔,你今年晚些时候是来这里还是回保加利亚?",
+      "en": "Vasil, are you here at the end of the year or are you going back to Bulgaria?",
       "audio": "audio/c5ed3210ccff992d.mp3"
     },
     {
+      "id": "4.48-1",
+      "track": "4.48",
+      "line": 1,
+      "text": "Alex, das ist nett, dass du fragst. Ich wollte zuerst über Weihnachten nach Hause fahren, aber der Chef hat gesagt, dass er mich zwischen Weihnachten und Neujahr braucht. Und am 2. Januar soll ich auch arbeiten.",
+      "en": "Alex, that's nice of you to ask. I wanted to go home for Christmas first, but the boss said he needed me between Christmas and New Year. ==References== I'm supposed to be working on January.",
+      "zh": "亚历克斯,你问得真好. 我本来想先回家过圣诞节的但老板说圣诞节到新年前需要我帮忙 2号呢? 一月也要工作",
+      "audio": "audio/2d988248abf98f62.mp3"
+    },
+    {
+      "id": "4.48-2",
+      "track": "4.48",
+      "line": 2,
+      "text": "Gut, dann bist du also hier! Dann lade ich dich zu unserer kleinen Silvesterparty ein. Feierst du das erste Mal in Deutschland?",
+      "en": "Well, then you're here! Then I'll invite you to our little New Year's Eve party. Are you celebrating the first time in Germany?",
+      "zh": "好,你来了那我邀请你参加我们的新年派对这是你第一次在德国庆祝吗?",
+      "audio": "audio/c67a96cc9fbf8eaf.mp3"
+    },
+    {
+      "id": "4.48-3",
+      "track": "4.48",
+      "line": 3,
+      "text": "Ja, das ist mein erstes Silvester in Deutschland. Vielen Dank für die Einladung! Ich freue mich und ich bin sehr neugierig, wie ihr ins neue Jahr feiert. Bei uns in Bulgarien …",
+      "en": "Yes, this is my first New Year's Eve in Germany. Thank you for the invitation! I'm happy and I'm very curious about how you're celebrating the new year. With us in Bulgaria ...",
+      "zh": "是的,这是我在德国的第一个新年. 谢谢你的邀请我很开心,我很好奇你们是怎么庆祝新年的我们在保加利亚...",
+      "audio": "audio/42d1da095b7437f2.mp3"
+    },
+    {
+      "id": "4.49-0",
       "track": "4.49",
+      "line": 0,
       "text": "So, jetzt muss ich aber wirklich gehen. Schade, es ist so nett hier mit euch allen!",
-      "en": "Well, now I really have to go. Too bad it's so nice here with all of you!",
       "zh": "好了,我非走不可了真遗憾,跟大家在一起真是太开心了",
+      "en": "Well, now I really have to go. Too bad it's so nice here with all of you!",
       "audio": "audio/bffa8c4f7b50ccb0.mp3"
     },
     {
+      "id": "4.49-1",
+      "track": "4.49",
+      "line": 1,
+      "text": "Ja, ich finde auch, das ist ein super Fest heute Abend! Wir haben so Glück mit dem Wetter!",
+      "en": "Yeah, I think it's a great party tonight, too! We're so lucky with the weather!",
+      "zh": "是的,我认为这是一个伟大的派对今晚! 天气真好",
+      "audio": "audio/ef2df6bfdf42ebf7.mp3"
+    },
+    {
+      "id": "4.49-2",
+      "track": "4.49",
+      "line": 2,
+      "text": "Das haben wir wirklich! Aber toll ist auch, dass wirklich alle etwas zu essen mitgebracht haben. Und die Stimmung ist super. Guck mal, die Leute da hinten an dem Tisch bleiben sicher noch länger!",
+      "en": "We really did! But it's also great that everyone really brought something to eat. And the mood is great. Look, the people in the back of the table are gonna stay longer.",
+      "zh": "我们真的做到了! 但很好,大家都带了吃的来气氛也很好看那边桌那边的人,肯定还要多待一会儿",
+      "audio": "audio/c1d4c947c6e1b3d2.mp3"
+    },
+    {
+      "id": "4.49-3",
+      "track": "4.49",
+      "line": 3,
+      "text": "Und für die Kinder ist es auch super. Sie haben die ganze Straße zum Spielen. Seht mal, was sie da hinten gemalt haben.",
+      "en": "And it's great for the kids too. They have the whole street to play with. Look what they painted back there.",
+      "zh": "孩子们也很好他们有整条街可以玩看看他们画的什么",
+      "audio": "audio/609ee16a845ddc8e.mp3"
+    },
+    {
+      "id": "4.49-4",
+      "track": "4.49",
+      "line": 4,
+      "text": "Oh ja, die Kinder haben Spaß. Aber, wie gesagt, ich muss jetzt leider gehen. Euch noch einen schönen Abend! Und nächstes Jahr organisieren wir das wieder, o.k.?",
+      "en": "Oh, yeah, the kids are having fun. But, like I said, I have to go now. Have a nice evening for you. And next year, we'll organize it again, okay?",
+      "zh": "哦,是的,孩子们玩得很开心但是,正如我所说,我得走了. 祝你們玩得開心明年我们再组织一次,好吗?",
+      "audio": "audio/c70f775a4d72f97a.mp3"
+    },
+    {
+      "id": "4.49-5",
+      "track": "4.49",
+      "line": 5,
+      "text": "Super, ich bin dabei!",
+      "en": "Great, I'm in!",
+      "zh": "太好了,我加入!",
+      "audio": "audio/f09b8c84684014d2.mp3"
+    },
+    {
+      "id": "4.50-0",
+      "track": "4.50",
+      "line": 0,
+      "text": "Lieber Herr Salinas, liebe Kolleginnen und Kollegen, ich freue mich, dass Sie alle hier sind. Ich möchte ein paar Worte sagen: Heute ist der letzte Arbeitstag von Herrn Salinas, der jetzt in Rente geht, und das wollen wir mit Ihnen, Herr Salinas, feiern. Als Sie vor 25 Jahren hier bei uns begonnen haben, sah unsere Firma noch ganz anders aus. Sie erinnern sich bestimmt. Sie haben geholfen, dass die Firma heute so erfolgreich ist. Und dafür möchte ich Ihnen ganz herzlich danken. …",
+      "en": "Dear Mr Salinas, ladies and gentlemen, I am pleased that you are all here. I would like to say a few words: today is the last working day of Mr Salinas, who is now retired, and we want to celebrate this with you, Mr Salinas. When you started here 25 years ago, our company looked quite different. I'm sure you remember. You helped make the company so successful today. And I would like to thank you very much for that. ...",
+      "zh": "亲爱的萨利纳斯先生,亲爱的同事们和同事们很高兴你们能来我想说几句:今天是萨利纳斯先生的最后一个工作日,他现在退休了,我们想与你一起庆祝一下. 25年前你从我们这儿开始工作时我们公司看起来就不一样了你一定记得你帮助公司今天取得如此成功为此,我非常感激 ...",
+      "audio": "audio/7d0e6c3f02f62cc7.mp3"
+    },
+    {
+      "id": "4.51-0",
       "track": "4.51",
+      "line": 0,
       "text": "Hallo Tim! Super, dass du Zeit hast!",
-      "en": "Hello, Tim! Great that you have time!",
       "zh": "你好,蒂姆! 真高兴你有时间!",
+      "en": "Hello, Tim! Great that you have time!",
       "audio": "audio/26fbb53e8cb42e87.mp3"
     },
     {
+      "id": "4.51-1",
+      "track": "4.51",
+      "line": 1,
+      "text": "Hallo Marie, hallo Bülent! Ja, für euch immer! Ich freue mich, dass wir zusammen das Nachbarschaftsfest planen.",
+      "en": "Hello Marie, hello Bülent! Yes, always for you! I'm glad we're planning the neighborhood party together.",
+      "zh": "你好,玛丽,你好,比伦特! 对,你们永远! 很高兴我们能一起规划社区节日",
+      "audio": "audio/1d0ea90a329e998c.mp3"
+    },
+    {
+      "id": "4.51-2",
+      "track": "4.51",
+      "line": 2,
+      "text": "Ja, ich freue mich auch! Gut, fangen wir gleich an? Die erste Frage ist: Wann wollen wir das Fest machen?",
+      "en": "Yeah, I'm happy too! All right, let's start right now? The first question is, when do we want to make the party?",
+      "zh": "是啊,我也很高兴见到你! 好,现在开始吗? 第一个问题是,我们什么时候庆祝?",
+      "audio": "audio/5a2fca2aa369dbc7.mp3"
+    },
+    {
+      "id": "4.51-3",
+      "track": "4.51",
+      "line": 3,
+      "text": "Ich schlage vor, dass wir das im Juli machen. Da sind Ferien und alle haben Zeit.",
+      "en": "I suggest we do this in July. There's vacation and everyone has time.",
+      "zh": "我建议七月再做那里有假期大家都有时间",
+      "audio": "audio/c37fc73c06d27168.mp3"
+    },
+    {
+      "id": "4.51-4",
+      "track": "4.51",
+      "line": 4,
+      "text": "Ja, Bülent, das finde ich gut.",
+      "en": "Yeah, Bülent, I think that's good.",
+      "zh": "对,比伦特,我喜欢",
+      "audio": "audio/56e1d121c3281a18.mp3"
+    },
+    {
+      "id": "4.51-5",
+      "track": "4.51",
+      "line": 5,
+      "text": "Einverstanden, dann im Juli. Und an welchem Tag? Wir könnten das Fest am Sonntag machen, oder?",
+      "en": "Agreed, then in July. And what day? We could do the party on Sunday, right?",
+      "zh": "好吧七月见哪天? 我们可以在周日举行宴会,对吧?",
+      "audio": "audio/63dc96fb6aef0de6.mp3"
+    },
+    {
+      "id": "4.51-6",
+      "track": "4.51",
+      "line": 6,
+      "text": "Ich bin dagegen. Der Samstag ist besser, dann kann man am Sonntag ausschlafen. Was meinst du, Tim?",
+      "en": "I'm against it. Saturday is better, then you can sleep on Sunday. What do you think, Tim?",
+      "zh": "我反对星期六更好,周日睡你觉得呢,蒂姆?",
+      "audio": "audio/8dadabe5e7577491.mp3"
+    },
+    {
+      "id": "4.51-7",
+      "track": "4.51",
+      "line": 7,
+      "text": "Ja, das finde ich auch.",
+      "en": "Yeah, I think so, too.",
+      "zh": "是的,我也这么认为.",
+      "audio": "audio/a4d9832550117f55.mp3"
+    },
+    {
+      "id": "4.51-8",
+      "track": "4.51",
+      "line": 8,
+      "text": "Samstag passt für mich auch. Gut, dann schauen wir doch gleich mal in den Kalender. Ich schlage den 15. Juli vor.",
+      "en": "Saturday's for me, too. All right, let's just look at the calendar. I'll hit the 15th. ==References==",
+      "zh": "周六我也有空好吧,那我们先看看日历我打15号七月前",
+      "audio": "audio/a1cb2267d92b8555.mp3"
+    },
+    {
+      "id": "4.51-9",
+      "track": "4.51",
+      "line": 9,
+      "text": "Einverstanden, der 15. Juli ist gut.",
+      "en": "All right, the 15th. July's good.",
+      "zh": "15号,同意吗? 7月很好",
+      "audio": "audio/43e1d6d92d0e6bd8.mp3"
+    },
+    {
+      "id": "4.51-10",
+      "track": "4.51",
+      "line": 10,
+      "text": "Ja, in Ordnung.",
+      "en": "Yeah, all right.",
+      "zh": "好,好",
+      "audio": "audio/a5a09729194970db.mp3"
+    },
+    {
+      "id": "4.51-11",
+      "track": "4.51",
+      "line": 11,
+      "text": "Und die Uhrzeit? Von 16 Uhr bis um Mitternacht?",
+      "en": "What's the time? From 4:00 to midnight?",
+      "zh": "时间呢? 从四点到午夜?",
+      "audio": "audio/a89a6400c35f4bcd.mp3"
+    },
+    {
+      "id": "4.51-12",
+      "track": "4.51",
+      "line": 12,
+      "text": "Um 16 Uhr anfangen finde ich gut. Ja, und Mitternacht passt auch. Wir müssen dann ja auch noch aufräumen.",
+      "en": "I think it's good to start at 4:00. Yeah, and midnight's fine. We'll have to clean up.",
+      "zh": "下午四点开始,我喜欢是啊,午夜也差不多我们还要收拾东西",
+      "audio": "audio/c7af9f98b2ac3282.mp3"
+    },
+    {
+      "id": "4.52-0",
       "track": "4.52",
+      "line": 0,
       "text": "Ja, o.k. Also, wir feiern am Samstag,",
-      "en": "Yeah, okay. So, we're celebrating Saturday,",
       "zh": "好,好那么,我们周六晚上庆祝,",
+      "en": "Yeah, okay. So, we're celebrating Saturday,",
       "audio": "audio/fae3ba5a99a08a3e.mp3"
     },
     {
+      "id": "4.52-1",
+      "track": "4.52",
+      "line": 1,
+      "text": "15. Juli, von 16 Uhr bis Mitternacht. Äh … Was müssen wir denn organisieren? Feiern wir einfach wieder bei uns im Hof?",
+      "en": "\" It Is the Way of God, \" 15 / 15 July, from 4 p.m. to midnight. Uh... What do we have to organize? Let's just go back to our yard again?",
+      "zh": "15岁 7月,下午4点到午夜呃... 我们到底要组织什么? 我们是不是该回院子里庆祝一下?",
+      "audio": "audio/ef25183d039c427d.mp3"
+    },
+    {
+      "id": "4.52-2",
+      "track": "4.52",
+      "line": 2,
+      "text": "Nee, dieses Mal lieber auf der Straße hinter dem Haus. Da fahren keine Autos und wir haben mehr Platz.",
+      "en": "No, this time, I'd rather be on the street behind the house. There are no cars and we have more space.",
+      "zh": "不这次最好是走在房子后面的街上没有车,我们还有地方",
+      "audio": "audio/eba25d0f65f8ed1f.mp3"
+    },
+    {
+      "id": "4.52-3",
+      "track": "4.52",
+      "line": 3,
+      "text": "Ja, das passt. Wie machen wir das mit dem Essen?",
+      "en": "Yeah, that fits. How do we do that with the food?",
+      "zh": "是的,这是正确的. 晚餐怎么办?",
+      "audio": "audio/943ae0b5613dee0e.mp3"
+    },
+    {
+      "id": "4.52-4",
+      "track": "4.52",
+      "line": 4,
+      "text": "Alle sollen einfach etwas mitbringen, damit wir ein leckeres Büfett haben.",
+      "en": "I want everyone to bring something so we can have a delicious buffet.",
+      "zh": "叫大家带点吃的来,好吃个美味的牛肉油",
+      "audio": "audio/610da7db21c45ae6.mp3"
+    },
+    {
+      "id": "4.52-5",
+      "track": "4.52",
+      "line": 5,
+      "text": "Ja, die Idee gefällt mir!",
+      "en": "Yeah, I like the idea!",
+      "zh": "是的,我喜欢这个主意!",
+      "audio": "audio/554a369b2aa3f028.mp3"
+    },
+    {
+      "id": "4.52-6",
+      "track": "4.52",
+      "line": 6,
+      "text": "Ja, ich bin auch dafür, ein Büfett ist immer schön. Und die Getränke kaufen wir im Getränkemarkt an der Ecke. Und wir schreiben eine Einladung und hängen sie auf. Machst du das wieder, Marie?",
+      "en": "Yeah, I'm in favour, too. A buffet is always beautiful. And we'll buy the drinks at the corner beverage market. And we write an invitation and hang it up. Will you do that again, Marie?",
+      "zh": "是的,我同意,自助餐总是很漂亮我们到街角的酒市场买饮料写个邀请函挂起来你还会这么做吗,玛丽?",
+      "audio": "audio/f2c79d3f586400b9.mp3"
+    },
+    {
+      "id": "4.52-7",
+      "track": "4.52",
+      "line": 7,
+      "text": "Gerne, kein Problem, ich kümmere mich um die Einladung. Wir müssen ein paar Spiele für die Kinder organisieren. Sie wollen ja auch ihren Spaß haben! Tim, kannst du das machen?",
+      "en": "No problem, I'll take care of the invitation. We need to organize some games for the kids. They want to have fun too! Tim, can you do that?",
+      "zh": "没问题,我来处理邀请函我们得为孩子们组织一些游戏他们也想找点乐子! 蒂姆,你能做到这一点吗?",
+      "audio": "audio/dfcebe4cf1dcec8a.mp3"
+    },
+    {
+      "id": "4.52-8",
+      "track": "4.52",
+      "line": 8,
+      "text": "O.k., einverstanden. Was brauchen wir noch?",
+      "en": "Okay, all right. What else do we need?",
+      "zh": "好吧,我同意我们还需要什么?",
+      "audio": "audio/fdeef2dc1d7f3e53.mp3"
+    },
+    {
+      "id": "4.52-9",
+      "track": "4.52",
+      "line": 9,
+      "text": "Also, ich möchte auf jeden Fall gute Musik, ich will unbedingt tanzen! Vielleicht eine Band?",
+      "en": "Well, I definitely want good music, I really want to dance! Maybe a band?",
+      "zh": "我想来点好音乐,我很想跳舞乐队?",
+      "audio": "audio/017a17eabaff6075.mp3"
+    },
+    {
+      "id": "4.52-10",
+      "track": "4.52",
+      "line": 10,
+      "text": "Meinst du nicht, eine Band ist zu teuer?",
+      "en": "Don't you think a band is too expensive?",
+      "zh": "你不觉得乐队太贵了吗?",
+      "audio": "audio/b24af6ad6af87357.mp3"
+    },
+    {
+      "id": "4.52-11",
+      "track": "4.52",
+      "line": 11,
+      "text": "Hm, du hast recht.",
+      "en": "Hmm, you're right.",
+      "zh": "你说的没错",
+      "audio": "audio/82a73b5b40b8a3a4.mp3"
+    },
+    {
+      "id": "4.52-12",
+      "track": "4.52",
+      "line": 12,
+      "text": "Bülent, du hast doch so eine tolle Musikanlage. Können wir die nicht einfach aufbauen?",
+      "en": "Bülent, you have such a great music system. Can't we just build them?",
+      "zh": "比伦特,你的音乐很精彩不能直接建成吗?",
+      "audio": "audio/ed51988c948dd9a8.mp3"
+    },
+    {
+      "id": "4.52-13",
+      "track": "4.52",
+      "line": 13,
+      "text": "Stimmt, das ist eine gute Idee. Dann sollen alle ihre Playlists mitbringen.",
+      "en": "Right, that's a good idea. Then let's all bring their playlists.",
+      "zh": "对,这是个好主意然后让所有人带上他们的播放列表",
+      "audio": "audio/f8dd532c2ae4f3dc.mp3"
+    },
+    {
+      "id": "4.52-14",
+      "track": "4.52",
+      "line": 14,
+      "text": "Ja, ich bin auch dafür. Gut, dann haben wir auch die Musik. Wir brauchen noch Bänke und Tische. Die kann man beim Getränkemarkt leihen.",
+      "en": "Yeah, I'm in favour, too. Well, then we have the music. We need benches and tables. You can borrow them at the beverage market.",
+      "zh": "是的,我同意. 好吧,那我们也有音乐了还需要些长椅和桌子酒市场上可以借来用",
+      "audio": "audio/66fc66d9e1224d58.mp3"
+    },
+    {
+      "id": "4.52-15",
+      "track": "4.52",
+      "line": 15,
+      "text": "Wenn ihr wollt, kann ich das machen. Ich frage einfach zwei Nachbarn, ob sie mir helfen.",
+      "en": "If you want, I can do it. I'm just asking two neighbors if they're gonna help me.",
+      "zh": "如果你们愿意,我可以做. 我问两个邻居,他们是否能帮我.",
+      "audio": "audio/d998e68ecd1ac5d9.mp3"
+    },
+    {
+      "id": "4.52-16",
+      "track": "4.52",
+      "line": 16,
+      "text": "Danke, Bülent, das ist toll. Dann holst du Bänke und Tische.",
+      "en": "Thank you, Bülent, that's great. Then you get benches and tables.",
+      "zh": "谢谢,比伦特,太好了然后去搬椅子和桌子",
+      "audio": "audio/48541062b6fdc139.mp3"
+    },
+    {
+      "id": "4.52-17",
+      "track": "4.52",
+      "line": 17,
+      "text": "Und was ist, wenn es regnet?",
+      "en": "And what if it rains?",
+      "zh": "如果下雨了呢?",
+      "audio": "audio/f7b90b12c1c082da.mp3"
+    },
+    {
+      "id": "4.52-18",
+      "track": "4.52",
+      "line": 18,
+      "text": "Dann leihen wir ein Festzelt. Tim, du kannst doch eines organisieren, oder?",
+      "en": "Then we'll borrow a marquee. Tim, you can organize one, can't you?",
+      "zh": "然后我们借个帐篷蒂姆,你可以安排一个,对吧?",
+      "audio": "audio/118841338280c64e.mp3"
+    },
+    {
+      "id": "4.52-19",
+      "track": "4.52",
+      "line": 19,
+      "text": "Ja, kein Problem.",
+      "en": "Yeah, no problem.",
+      "zh": "是的,没问题.",
+      "audio": "audio/9ebb9956f948e96f.mp3"
+    },
+    {
+      "id": "4.52-20",
+      "track": "4.52",
+      "line": 20,
+      "text": "Super, danke Tim! So, ich glaube, dann haben wir alles! Also, ich schreibe die Einladung und hänge sie auf, Tim organisiert die Spiele und das Festzelt, und Bülent holt die Tische und die Bänke und bringt seine Musikanlage mit. Das wird ein super Fest, ich freue mich schon!",
+      "en": "Great, thanks Tim! So, I think we'll have it all! So, I write the invitation and hang it up, Tim organizes the games and the marquee, and Bülent gets the tables and the benches and brings his music system. It's gonna be a great party, I'm happy!",
+      "zh": "太好了,谢谢蒂姆! 我想,我们得到了一切! 所以,我写下邀请函,挂上它,蒂姆组织游戏和帐篷,而比伦特会带走桌子和凳子,并带来他的音乐设备. 一定会很棒的,我很期待!",
+      "audio": "audio/052fc02b42c76ffa.mp3"
+    },
+    {
+      "id": "4.52-21",
+      "track": "4.52",
+      "line": 21,
+      "text": "Ja, ich auch!",
+      "en": "Yeah, me too!",
+      "zh": "我也是!",
+      "audio": "audio/a940096a9753756d.mp3"
+    },
+    {
+      "id": "4.52-22",
+      "track": "4.52",
+      "line": 22,
+      "text": "Ja.",
+      "en": "Yeah.",
+      "zh": "是的",
+      "audio": "audio/fcc082b205888e4f.mp3"
+    },
+    {
+      "id": "4.55-1",
       "track": "4.55",
+      "line": 1,
       "text": "Hallo Frau Mertens, haben Sie einen Augenblick Zeit, bitte?",
-      "en": "Hello, Mrs. Mertens, do you have a moment, please?",
       "zh": "你好,梅廷斯女士,能占用你一点时间吗?",
+      "en": "Hello, Mrs. Mertens, do you have a moment, please?",
       "audio": "audio/c2654d84a9010b03.mp3"
     },
     {
+      "id": "4.55-2",
+      "track": "4.55",
+      "line": 2,
+      "text": "Natürlich, Herr Zarius. Worum geht es denn?",
+      "en": "Of course, Mr. Zarius. What's this about?",
+      "zh": "当然,萨利乌斯先生有什么事吗?",
+      "audio": "audio/e6f98c31e2d23045.mp3"
+    },
+    {
+      "id": "4.55-3",
+      "track": "4.55",
+      "line": 3,
+      "text": "Sie arbeiten doch schon lange mit Herrn Salinas zusammen. Er geht nächsten Monat in Rente und ich möchte eine schöne Abschiedsfeier organisieren. Herr Salinas hat ja 25 Jahre für uns gearbeitet.",
+      "en": "You've been working with Mr. Salinas for a long time. He retires next month and I want to organize a nice farewell party. Mr Salinas has worked for us for 25 years.",
+      "zh": "你与萨利纳先生共事很久了他下个月就要退休了我想举办一个很棒的退休派对萨利纳斯先生为我们工作了25年",
+      "audio": "audio/1ba6587de631cb26.mp3"
+    },
+    {
+      "id": "4.55-4",
+      "track": "4.55",
+      "line": 4,
+      "text": "Das ist eine gute Idee!",
+      "en": "That's a good idea!",
+      "zh": "好主意!",
+      "audio": "audio/0ea87b8240daabc1.mp3"
+    },
+    {
+      "id": "4.55-5",
+      "track": "4.55",
+      "line": 5,
+      "text": "Aber natürlich brauche ich dazu ein paar Helfer und Helferinnen und Ideen von den Mitarbeitern.",
+      "en": "But of course I need a few helpers and ideas from the employees.",
+      "zh": "当然我需要几个助手和助手和员工的想法",
+      "audio": "audio/a0b794e50de666be.mp3"
+    },
+    {
+      "id": "4.55-6",
+      "track": "4.55",
+      "line": 6,
+      "text": "Ich frage mal in unserer Abteilung.",
+      "en": "I'll ask you in our department.",
+      "zh": "我去我们部门问问",
+      "audio": "audio/c90492887a14ac0d.mp3"
+    },
+    {
+      "id": "4.55-7",
+      "track": "4.55",
+      "line": 7,
+      "text": "Super! Die Firma organisiert die Getränke und das Essen und kauft natürlich Blumen. Aber vielleicht haben Sie eine Idee für ein Geschenk? Oder jemand von Ihnen möchte eine kleine Rede halten?",
+      "en": "Great! The company organizes the drinks and the food and buys flowers of course. But maybe you have an idea for a gift? Or any of you want to make a little speech?",
+      "zh": "太好了! 公司组织饮料和食物,当然,买花. 但也许你有礼物的点子? 或者你们谁想发表一个演讲?",
+      "audio": "audio/f71f331abd156437.mp3"
+    },
+    {
+      "id": "4.55-8",
+      "track": "4.55",
+      "line": 8,
+      "text": "Ja, ich weiß zum Beispiel, dass Herr Salinas gerne Ausflüge in schöne Städte macht. Wir können ihm zum Beispiel einen Reiseführer schenken. Vielleicht können wir Kollegen auch ein kleines Theaterstück aufführen, …",
+      "en": "Yes, I know, for example, that Mr Salinas likes to go out to beautiful cities. For example, we can give him a guide. Maybe we can also play a little play with colleagues, ...",
+      "zh": "是的,例如,我知道萨利纳先生喜欢在漂亮城市里旅行举个例子我们可以给他一个旅游指南也许我们可以一起表演一场戏",
+      "audio": "audio/3c11843965bc656a.mp3"
+    },
+    {
+      "id": "4.56-0",
       "track": "4.56",
+      "line": 0,
       "text": "Habt ihr schon gehört, dass Nina im Juni die Firma verlässt?",
-      "en": "Did you hear Nina left the company in June?",
       "zh": "你们听说尼娜六月离开公司了吗?",
+      "en": "Did you hear Nina left the company in June?",
       "audio": "audio/ded164bbffb9178b.mp3"
     },
     {
+      "id": "4.56-1",
+      "track": "4.56",
+      "line": 1,
+      "text": "Nein, wirklich?",
+      "en": "No, really?",
+      "zh": "真的?",
+      "audio": "audio/909430eeb54dfdd8.mp3"
+    },
+    {
+      "id": "4.56-2",
+      "track": "4.56",
+      "line": 2,
+      "text": "Ja, sie zieht nach Frankfurt. Sie hat dort eine neue Stelle gefunden.",
+      "en": "Yeah, she's moving to Frankfurt. She found a new job there.",
+      "zh": "是的她搬去法兰克福了她在那里找到了新工作",
+      "audio": "audio/2d441eb8c97fda4a.mp3"
+    },
+    {
+      "id": "4.56-3",
+      "track": "4.56",
+      "line": 3,
+      "text": "Das ist ja wirklich schade, dass sie das Unternehmen verlässt! Aber ich kann verstehen, dass Sie noch ein bisschen Karriere machen möchte. Wie alt ist sie eigentlich?",
+      "en": "That's a pity she's leaving the company! But I can understand that you still want to make a little career. How old is she, anyway?",
+      "zh": "真遗憾她离开了公司但我能理解你希望继续做下去她到底多大了?",
+      "audio": "audio/5962d85b66b9345c.mp3"
+    },
+    {
+      "id": "4.56-4",
+      "track": "4.56",
+      "line": 4,
+      "text": "32, glaube ich. Sie freut sich auf Frankfurt!",
+      "en": "32, I think. She's looking forward to Frankfurt!",
+      "zh": "我想是32岁她很期待见到法兰克福!",
+      "audio": "audio/b753ee513ea8dabe.mp3"
+    },
+    {
+      "id": "4.56-5",
+      "track": "4.56",
+      "line": 5,
+      "text": "Wollen wir ihr zum Abschied etwas schenken?",
+      "en": "Shall we give her something to say goodbye?",
+      "zh": "给她点礼物吧?",
+      "audio": "audio/a18765cae550cb5e.mp3"
+    },
+    {
+      "id": "4.56-6",
+      "track": "4.56",
+      "line": 6,
+      "text": "Gute Idee, aber was?",
+      "en": "Good idea, but what?",
+      "zh": "好主意,但是呢?",
+      "audio": "audio/0edf2a46b449d9b8.mp3"
+    },
+    {
+      "id": "4.56-7",
+      "track": "4.56",
+      "line": 7,
+      "text": "Ich kann von allen etwas Geld sammeln. Dann sehen wir, was wir davon kaufen können.",
+      "en": "I can collect some money from everyone. Then we'll see what we can buy from it.",
+      "zh": "我可以从每个人身上筹钱然后我们再看看能买到什么",
+      "audio": "audio/ee36871fce40137a.mp3"
+    },
+    {
+      "id": "4.56-8",
+      "track": "4.56",
+      "line": 8,
+      "text": "Vielleicht können wir auch alle gemeinsam essen gehen.",
+      "en": "Maybe we can all have dinner together.",
+      "zh": "也许我们可以一起吃饭",
+      "audio": "audio/e922e3204d0081f2.mp3"
+    },
+    {
+      "id": "4.56-9",
+      "track": "4.56",
+      "line": 9,
+      "text": "Ja. Und natürlich müssen wir eine kleine Karte zum Abschied schreiben. Ich kann eine schöne Karte kaufen und dann unterschreiben wir alle.",
+      "en": "Yeah. And of course, we have to write a small card to say goodbye. I can buy a nice card and then we all sign.",
+      "zh": "是的当然,我们要写张小地图来道别我可以买张好卡,然后签个名",
+      "audio": "audio/3929fd04ec4daba0.mp3"
+    },
+    {
+      "id": "4.56-10",
+      "track": "4.56",
+      "line": 10,
+      "text": "Super. Und ich habe schon eine Idee für ein Geschenk: ein toller Wanderrucksack! Sie geht doch so gerne in die Berge.",
+      "en": "Great. And I already have an idea for a gift: a great hiking backpack! She likes to go to the mountains.",
+      "zh": "真棒. 我有办法买礼物了旅行背包不错她喜欢爬山",
+      "audio": "audio/2ccf1b5d0a5e066a.mp3"
+    },
+    {
+      "id": "4.57-0",
       "track": "4.57",
+      "line": 0,
+      "text": "Wir kommen jetzt zum zweiten Teil unseres Gesprächs. Ich habe hier ein Bild für Sie, Herr Koukidis. Sehen Sie sich das Bild an. Was sehen Sie auf dem Bild? Was für eine Situation zeigt dieses Bild?",
+      "en": "We are now coming to the second part of our conversation. I have a picture for you here, Mr. Koukidis. Look at the picture. What do you see in the picture? What kind of situation does this picture show?",
+      "zh": "我们现在讨论的第二部分是... 库基底斯先生,我带了张照片给你看看那幅画照片上是什么? 照片上是什么情况?",
+      "audio": "audio/5828e06060b1f291.mp3"
+    },
+    {
+      "id": "4.57-1",
+      "track": "4.57",
+      "line": 1,
+      "text": "Man sieht auf dem Bild Menschen, die feiern. Sie haben Gläser und Flaschen in der Hand. Die Person in der Mitte hat etwas bekommen. Das ist vielleicht ein Geschenk.",
+      "en": "You can see people celebrating in the picture. They have glasses and bottles in their hands. The person in the middle got something. That's a gift.",
+      "zh": "照片上的人在庆祝他们手里拿着杯子和酒瓶中间那个人得到了一些东西这可能是礼物",
+      "audio": "audio/cd8c4945ec975265.mp3"
+    },
+    {
+      "id": "4.57-2",
+      "track": "4.57",
+      "line": 2,
       "text": "Wo ist das? Was denken Sie?",
-      "en": "Where's that? What do you think?",
       "zh": "在哪里? 你怎么想的?",
+      "en": "Where's that? What do you think?",
       "audio": "audio/3015e30cf8d47bfa.mp3"
     },
     {
+      "id": "4.57-3",
+      "track": "4.57",
+      "line": 3,
+      "text": "Wahrscheinlich ist das in einer Firma. Es ist ein großer Raum, und man sieht Schreibtische. Ja, ich denke, es ist in einer Firma.",
+      "en": "It's probably in a company. It's a big room, and you can see desks. Yeah, I think it's in a company.",
+      "zh": "很可能是在一家公司那是一间大房间可以看到办公桌是的,我想它在一个公司.",
+      "audio": "audio/128aa9d2912566c8.mp3"
+    },
+    {
+      "id": "4.57-4",
+      "track": "4.57",
+      "line": 4,
+      "text": "Ja, sehr wahrscheinlich. Was für eine Feier kann das sein?",
+      "en": "Yes, very likely. What kind of celebration can this be?",
+      "zh": "是的,很有可能. 庆祝什么?",
+      "audio": "audio/16bebd7c9ca0a74a.mp3"
+    },
+    {
+      "id": "4.57-5",
+      "track": "4.57",
+      "line": 5,
+      "text": "Vielleicht geht die Frau weg. Vielleicht hat sie eine neue Stelle. Die Kollegen feiern ihren Abschied. Es kann auch sein, dass sie Geburtstag hat.",
+      "en": "Maybe the woman's leaving. Maybe she's got a new job. Colleagues are celebrating their farewell. It may also be her birthday.",
+      "zh": "那女人可能走了也许她有新工作同事们正在庆祝他们的告别也可能是她的生日",
+      "audio": "audio/53c13caeb826d937.mp3"
+    },
+    {
+      "id": "4.57-6",
+      "track": "4.57",
+      "line": 6,
+      "text": "Ja, das kann gut sein. Bleiben wir bei Geburtstag. Wie feiern denn Sie Ihren Geburtstag, Herr Koukidis?",
+      "en": "Yeah, that can be good. Let's stick to our birthday. How do you celebrate your birthday, Mr. Koukidis?",
+      "zh": "是的,这可能. 我们继续过生日吧库基底斯先生,你生日怎么过?",
+      "audio": "audio/5e072a18d357ef98.mp3"
+    },
+    {
+      "id": "4.58-0",
       "track": "4.58",
+      "line": 0,
+      "text": "Ja, das kann gut sein. Bleiben wir bei Geburtstag. Wie feiern denn Sie Ihren Geburtstag, Herr Koukidis? Erzählen Sie doch bitte von Ihren Erfahrungen.",
+      "en": "Yeah, that can be good. Let's stick to our birthday. How do you celebrate your birthday, Mr. Koukidis? Why don't you tell me about your experiences?",
+      "zh": "是的,这可能. 我们继续过生日吧库基底斯先生,你生日怎么过? 说说你的经验吧",
+      "audio": "audio/f66a5683dacf8eb3.mp3"
+    },
+    {
+      "id": "4.58-1",
+      "track": "4.58",
+      "line": 1,
+      "text": "Also, dieses Jahr war ich an meinem Geburtstag hier in Deutschland. Und ich hatte an dem Tag Sprachkurs. Ich bin in den Kurs gekommen und die Lehrerin hat mir zum Geburtstag gratuliert, und auch die anderen im Kurs. Alle zusammen haben „Happy Birthday“ gesungen.",
+      "en": "So this year I was here in Germany on my birthday. And I had a language course that day. I came to the class and the teacher congratulated me on my birthday and the others on the course. All together have sung \"Happy Birthday\".",
+      "zh": "今年我在德国过生日那天我上了语言课老师祝我生日快乐,同学也祝我生日快乐大家都在唱生日歌",
+      "audio": "audio/4344d982adc39ec1.mp3"
+    },
+    {
+      "id": "4.58-2",
+      "track": "4.58",
+      "line": 2,
       "text": "Ach, das ist ja schön.",
-      "en": "Oh, that's nice.",
       "zh": "哦,那太好了",
+      "en": "Oh, that's nice.",
       "audio": "audio/72ec689a8c5c83c8.mp3"
     },
     {
+      "id": "4.58-3",
+      "track": "4.58",
+      "line": 3,
+      "text": "Am Abend habe ich mit ein paar Freunden aus dem Kurs gefeiert. Wir waren in einem kleinen Bistro. Es war sehr schön. Meine Eltern und meine Schwester haben mich angerufen, und ein paar Freunde aus Athen haben mir eine Nachricht geschickt.",
+      "en": "In the evening I celebrated with some friends from the class. We were in a little bistro. It was very nice. My parents and my sister called me, and some friends from Athens sent me a message.",
+      "zh": "那晚我和一些同学一起上课我们当时在小酒馆真的很好我父母打电话给我,雅典的朋友给我发了信息",
+      "audio": "audio/ab5e3db87ab28caa.mp3"
+    },
+    {
+      "id": "4.58-4",
+      "track": "4.58",
+      "line": 4,
+      "text": "Wie haben Sie Ihren Geburtstag in Griechenland gefeiert?",
+      "en": "How did you celebrate your birthday in Greece?",
+      "zh": "你怎么庆祝你在希腊的生日的?",
+      "audio": "audio/1cb79c3d2decc023.mp3"
+    },
+    {
+      "id": "4.58-5",
+      "track": "4.58",
+      "line": 5,
+      "text": "Da war die ganze Familie bei uns, und wir haben immer viel und lang gegessen. Es gab auch viele Süßigkeiten. Mit meinen Freunden habe ich am Wochenende eine Party gemacht. Wir machen lange und laute Partys.",
+      "en": "There was the whole family with us, and we always ate a lot and a lot. There were lots of sweets too. I had a party with my friends this weekend. We're having long and loud parties.",
+      "zh": "家里人都来了,我们吃得又长又长有很多糖果. 周末我和朋友开个派对我们办的派对又长又吵",
+      "audio": "audio/efb88690156b4e45.mp3"
+    },
+    {
+      "id": "4.58-6",
+      "track": "4.58",
+      "line": 6,
+      "text": "Das war sehr informativ, Herr Koukidis. Vielen Dank. Ich habe auch ein Bild für Sie, Herr Kulik. Sehen Sie sich das Bild an.",
+      "en": "That was very informative, Mr. Koukidis. Thank you. I also have a picture for you, Mr. Kulik. Look at the picture.",
+      "zh": "很有资质库基底斯先生谢谢我也为你准备了一幅画,库里克先生看看那幅画",
+      "audio": "audio/5506db70212c3d12.mp3"
+    },
+    {
+      "id": "4.59-0",
       "track": "4.59",
+      "line": 0,
+      "text": "Liebe Hörerinnen und Hörer. Bald ist Weihnachten, aber heute interessieren uns mal andere Feste! Deshalb heute die Bitte an alle, die aus anderen Kulturen kommen: Ruft uns an und erzählt uns: Was ist euer liebstes Fest? Ah, da kommt schon der erste Anruf! Anruf 1",
+      "en": "Dear listeners. It'll be Christmas soon, but we'll be interested in other parties today! Therefore today the request to all who come from other cultures: Call us and tell us: What is your favorite feast? Ah, here comes the first call! Call 1",
+      "zh": "亲爱的听众和听众. 圣诞节快到了,但今天我们感兴趣的是其他节日所以今天,请所有来自其他文化的人给我们打电话,告诉我们你们最喜欢的节日是什么? 啊第一个电话来了电话1",
+      "audio": "audio/623d28af59127aca.mp3"
+    },
+    {
+      "id": "4.59-1",
+      "track": "4.59",
+      "line": 1,
+      "text": "Hallo! Ich bin David. Meine Familie kommt aus Russland. Wir sind Juden. Von unseren Festen finde ich Chanukka am schönsten.",
+      "en": "Hello! I'm David. My family is from Russia. We're Jews. Of our festivals, I find Hanukkah the most beautiful.",
+      "zh": "你好! 我是大卫我的家人来自俄罗斯我们是犹太人盛宴上,我最爱钱卡了",
+      "audio": "audio/8ec0dc5fe979c335.mp3"
+    },
+    {
+      "id": "4.59-2",
+      "track": "4.59",
+      "line": 2,
       "text": "Aha, David, erklär uns bitte, was für ein Fest das ist.",
-      "en": "Aha, David, please tell us what a celebration this is.",
       "zh": "哦,大卫,请你解释一下这到底是什么节日",
+      "en": "Aha, David, please tell us what a celebration this is.",
       "audio": "audio/026be7f1444b7bdd.mp3"
     },
     {
+      "id": "4.59-3",
+      "track": "4.59",
+      "line": 3,
+      "text": "Es ist ein Lichterfest und dauert acht Tage. Ganz wichtig ist der neunarmige Leuchter. An jedem Abend zünden wir mit der neunten Kerze eine neue von den acht Kerzen an.",
+      "en": "It is a light festival and lasts eight days. The nine-armed lampstand is very important. Every evening we light a new one of the eight candles with the ninth candle.",
+      "zh": "是一个灯节,要八天最重要的是九臂灯塔每晚我们用第九根蜡烛点亮八根蜡烛",
+      "audio": "audio/d791d28353a257db.mp3"
+    },
+    {
+      "id": "4.59-4",
+      "track": "4.59",
+      "line": 4,
+      "text": "Und was macht ihr noch?",
+      "en": "What else are you doing?",
+      "zh": "你们还做什么?",
+      "audio": "audio/e26fcf197aa601d5.mp3"
+    },
+    {
+      "id": "4.59-5",
+      "track": "4.59",
+      "line": 5,
+      "text": "Chanukka ist ein Familienfest. Man besucht sich, und dann essen wir zusammen, beten, singen und spielen. Für die Kinder gibt es Geschenke und Geld. Man sagt den Kindern, dass sie etwas von dem Geld weiterschenken sollen. Als ich ein Kind war, fand ich das natürlich nicht so gut …",
+      "en": "Hanukkah is a family festival. You visit, and then we eat together, pray, sing and play. There are gifts and money for the children. They're told to give some of the money to the kids. When I was a kid, I didn't think it was so good...",
+      "zh": "钱卡是个家庭聚会我们一起吃饭,祈祷,唱歌和玩耍孩子们有礼物和金钱你让孩子们把钱送回去小时候,我当然不喜欢...",
+      "audio": "audio/56aed71df6d6ed98.mp3"
+    },
+    {
+      "id": "4.59-6",
+      "track": "4.59",
+      "line": 6,
+      "text": "Ja, das verstehe ich!",
+      "en": "Yes, I understand that!",
+      "zh": "是的,我明白!",
+      "audio": "audio/7cfaf02f7263a230.mp3"
+    },
+    {
+      "id": "4.59-7",
+      "track": "4.59",
+      "line": 7,
+      "text": "… aber heute gefällt mir das.",
+      "en": "... But today I like it.",
+      "zh": "... 但今天我喜欢",
+      "audio": "audio/fceb818b139ede29.mp3"
+    },
+    {
+      "id": "4.59-8",
+      "track": "4.59",
+      "line": 8,
+      "text": "Das war interessant! Danke, David! Familie, gutes Essen und Geschenke – das klingt sehr schön! Wie ist das bei unserer nächsten Anruferin?",
+      "en": "That was interesting! Thank you, David! Family, good food and gifts – that sounds very nice! How's that for our next caller?",
+      "zh": "很有趣! 谢谢你,大卫! 家庭,美食和礼物听起来不错我们下次打电话时怎么样?",
+      "audio": "audio/d16817c9bfadef4f.mp3"
+    },
+    {
+      "id": "4.60-0",
       "track": "4.60",
+      "line": 0,
+      "text": "Ja, hallo, ich heiße Mônica und komme aus Brasilien, und bei uns ist der Karneval ein ganz tolles Fest.",
+      "en": "Yes, hello, my name is Mônica and I come from Brazil, and with us the carnival is a great party.",
+      "zh": "你好,我叫Mhonica,来自巴西我们家有个很棒的狂欢节",
+      "audio": "audio/a5fecfa41566288b.mp3"
+    },
+    {
+      "id": "4.60-1",
+      "track": "4.60",
+      "line": 1,
       "text": "Ja, natürlich, der berühmte Karneval in Rio!",
-      "en": "Yes, of course, the famous Carnival in Rio!",
       "zh": "当然,里约热内卢著名的狂欢节!",
+      "en": "Yes, of course, the famous Carnival in Rio!",
       "audio": "audio/8a3def07e008e292.mp3"
     },
     {
+      "id": "4.60-2",
+      "track": "4.60",
+      "line": 2,
+      "text": "Ja, also, die Musik ist natürlich sehr wichtig. Ohne Samba geht es nicht. Und die Karnevalsgruppen bereiten sich oft das ganze Jahr auf dieses Fest vor. Es gibt immer eine große Karnevalsparade mit tollen Kostümen. Es ist wirklich wunderbar!",
+      "en": "Yeah, well, of course, the music is very important. I can't do it without Samba. And the carnival groups often prepare for this festival all year round. There is always a big carnival parade with great costumes. It's really wonderful!",
+      "zh": "当然,音乐很重要没有桑巴是不行的狂欢节派对的队伍经常为这个派对做准备总会有大型狂欢节派对穿着漂亮的服装真是太神奇了!",
+      "audio": "audio/bc17708ee898cc09.mp3"
+    },
+    {
+      "id": "4.60-3",
+      "track": "4.60",
+      "line": 3,
+      "text": "Oh ja, da möchte ich am liebsten auch mal hinfahren! Danke, Mônica!",
+      "en": "Oh, yeah, I'd like to go there, too. Thank you, Mônica!",
+      "zh": "哦,是的,我想去那里一次. 谢谢,Mhonica!",
+      "audio": "audio/4b9759b86bd2952d.mp3"
+    },
+    {
+      "id": "4.61-0",
       "track": "4.61",
+      "line": 0,
+      "text": "Und zum Schluss erzählt uns noch Uma aus Mumbai etwas über ihr Lieblingsfest, Diwali. Wie feiert ihr das denn?",
+      "en": "And finally, Uma from Mumbai tells us something about her favorite festival, Diwali. How are you celebrating this?",
+      "zh": "最后,乌马要告诉我们她最喜欢的节日,迪瓦莱你们是怎么庆祝的?",
+      "audio": "audio/6bb5ebd733bbe725.mp3"
+    },
+    {
+      "id": "4.61-1",
+      "track": "4.61",
+      "line": 1,
+      "text": "Mit Diwali feiern wir das Leben, und Diwali ist auch ein Lichterfest. Wir feiern fünf Tage lang. Ganz viele Lichter leuchten auf den Straßen und in den Häusern, damit es überall ganz hell ist. Man besucht sich, und es gibt auch Geschenke.",
+      "en": "With Diwali we celebrate life, and Diwali is also a light festival. We're celebrating for five days. A lot of lights shine on the streets and in the houses so that it is bright everywhere. You go to see yourself, and there are gifts.",
+      "zh": "迪瓦里是生活的一部分,迪瓦里也是一个灯节. 我们庆祝了五天街道和房子的灯光照亮了一切到处是阳光探望对方,还有礼物",
+      "audio": "audio/eb187401f8bf99a2.mp3"
+    },
+    {
+      "id": "4.61-2",
+      "track": "4.61",
+      "line": 2,
       "text": "Esst ihr auch etwas Besonderes?",
-      "en": "Do you eat something special?",
       "zh": "想吃什么特别的吗?",
+      "en": "Do you eat something special?",
       "audio": "audio/c6bdf5fdfceaf505.mp3"
     },
     {
+      "id": "4.61-3",
+      "track": "4.61",
+      "line": 3,
+      "text": "Ja, es gibt selbstgemachte Süßigkeiten.",
+      "en": "Yes, there are homemade sweets.",
+      "zh": "是的,有自制糖果",
+      "audio": "audio/af481ded3a4dd01f.mp3"
+    },
+    {
+      "id": "4.61-4",
+      "track": "4.61",
+      "line": 4,
+      "text": "Und welche Traditionen gibt es noch?",
+      "en": "And what other traditions are there?",
+      "zh": "還有什麼傳統呢?",
+      "audio": "audio/b1ab1cb75ec99a8e.mp3"
+    },
+    {
+      "id": "4.61-5",
+      "track": "4.61",
+      "line": 5,
+      "text": "Viele nehmen morgens ein Bad. Dann zieht man neue Kleider an. Oft gibt es auch ein Feuerwerk. Es ist ganz toll!",
+      "en": "Many take a bath in the morning. Then you put on new clothes. Often there is also a fireworks display. It's great!",
+      "zh": "很多人早上都洗澡然后穿上新衣服烟火经常出现很棒!",
+      "audio": "audio/fa6abb9b3a9012c1.mp3"
+    },
+    {
+      "id": "4.61-6",
+      "track": "4.61",
+      "line": 6,
+      "text": "Danke, Uma. So, und das war es auch schon wieder …",
+      "en": "Thank you, Uma. So, and that's it again...",
+      "zh": "謝謝你,烏馬又来了...",
+      "audio": "audio/10d92c8970353b4f.mp3"
+    },
+    {
+      "id": "4.62-1",
       "track": "4.62",
+      "line": 1,
       "text": "Weißt du eigentlich, dass unser lieber Kollege Arne am nächsten Freitag 30 Jahre alt wird?",
-      "en": "Do you know that our dear colleague Arne will be 30 years old next Friday?",
       "zh": "你知道我们亲爱的同事安纳下周五就要30岁了吗?",
+      "en": "Do you know that our dear colleague Arne will be 30 years old next Friday?",
       "audio": "audio/b858c442a85bdec9.mp3"
     },
     {
+      "id": "4.62-2",
+      "track": "4.62",
+      "line": 2,
+      "text": "Echt? Du, das müssen wir feiern! Sollen wir eine Überraschungsparty für ihn organisieren?",
+      "en": "Really? You, we have to celebrate! Should we organize a surprise party for him?",
+      "zh": "真的? 你,我们要庆祝一下! 要不要给他办个惊喜派对?",
+      "audio": "audio/9274a7f3bbc21a7c.mp3"
+    },
+    {
+      "id": "4.62-3",
+      "track": "4.62",
+      "line": 3,
+      "text": "Eine Party? Das ist eine gute Idee! Arne freut sich sicher sehr! Wann sollen wir feiern? Am Freitag nach der Arbeit?",
+      "en": "A party? That's a good idea! Arne is certainly very happy! When should we celebrate? Friday after work?",
+      "zh": "派对? 好主意! 阿恩一定很高兴我们什么时候庆祝? 周五下班后?",
+      "audio": "audio/ece7a68c17c41aa2.mp3"
+    },
+    {
+      "id": "4.62-4",
+      "track": "4.62",
+      "line": 4,
+      "text": "Also am Freitag um 17 Uhr? Ja, das finde ich gut. Und wen laden wir ein? Alle?",
+      "en": "So on Friday at 5:00? Yeah, I think that's good. And who do we invite? Everybody?",
+      "zh": "那么,星期五下午5点? 是的,我喜欢. 邀请谁呢? 全部?",
+      "audio": "audio/2ad05b8201415d40.mp3"
+    },
+    {
+      "id": "4.62-5",
+      "track": "4.62",
+      "line": 5,
+      "text": "Ich schlage vor, dass wir nur unser Team vom Export einladen.",
+      "en": "I suggest we just invite our export team.",
+      "zh": "我建议我们只邀请我们的团队离开出口",
+      "audio": "audio/1f5f4d258e6a24fb.mp3"
+    },
+    {
+      "id": "4.62-6",
+      "track": "4.62",
+      "line": 6,
+      "text": "Einverstanden, so machen wir das! Sollen wir die Chefin auch einladen?",
+      "en": "All right, that's how we do it! Should we invite the boss too?",
+      "zh": "同意,就这么办! 我们是不是也要邀请老板?",
+      "audio": "audio/7bbe3dc07fd948c2.mp3"
+    },
+    {
+      "id": "4.62-7",
+      "track": "4.62",
+      "line": 7,
+      "text": "Nein, ich bin dagegen.",
+      "en": "No, I'm against it.",
+      "zh": "不,我反对",
+      "audio": "audio/3df03ec365fd265d.mp3"
+    },
+    {
+      "id": "4.62-8",
+      "track": "4.62",
+      "line": 8,
+      "text": "O.k. Und wo feiern wir?",
+      "en": "Okay. And where are we celebrating?",
+      "zh": "好的我们在哪里庆祝?",
+      "audio": "audio/68f631cd2ac94dae.mp3"
+    },
+    {
+      "id": "4.62-9",
+      "track": "4.62",
+      "line": 9,
+      "text": "Wir können doch einfach nach der Arbeit in die Kneipe an der Ecke gehen.",
+      "en": "We can just go to the bar on the corner after work.",
+      "zh": "我们可以下班后去街角的酒吧",
+      "audio": "audio/49568d06cb138f35.mp3"
+    },
+    {
+      "id": "4.62-10",
+      "track": "4.62",
+      "line": 10,
+      "text": "Stimmt, du hast recht. Die Kneipe ist super. Und wir brauchen auch noch ein Geschenk für Arne.",
+      "en": "Right, you're right. The pub is great. And we also need a gift for Arne.",
+      "zh": "没错,你说得对酒吧很棒我们还需要一个礼物给阿恩",
+      "audio": "audio/e9b7ba3fee45f8c0.mp3"
+    },
+    {
+      "id": "4.62-11",
+      "track": "4.62",
+      "line": 11,
+      "text": "Was hältst du von einem Gutschein fürs Kino? Er liebt Filme.",
+      "en": "What do you think of a voucher for a movie? He loves movies.",
+      "zh": "电影院的优惠券怎么样? 他喜欢电影",
+      "audio": "audio/3c78ef987a500ff1.mp3"
+    },
+    {
+      "id": "4.62-12",
+      "track": "4.62",
+      "line": 12,
+      "text": "Ja, das ist ein guter Vorschlag.",
+      "en": "Yeah, that's a good suggestion.",
+      "zh": "对,这主意不错",
+      "audio": "audio/c372b790731132fc.mp3"
+    },
+    {
+      "id": "4.64-0",
       "track": "4.64",
+      "line": 0,
       "text": "… zum nächsten Teil. Sehen Sie das Bild an. Was sehen Sie?",
-      "en": "… to the next part. Look at the picture. What do you see?",
       "zh": "……进入下一部分。请看这幅图。您看到了什么？",
+      "en": "… to the next part. Look at the picture. What do you see?",
       "audio": "audio/a732991a8aae8ab1.mp3"
     },
     {
+      "id": "4.64-1",
+      "track": "4.64",
+      "line": 1,
+      "text": "Das ist in einem Garten. Ein Mann und ein Kind spielen Fußball. Und einige Leute sitzen an einem Tisch.",
+      "en": "It's in a garden. A man and a child play football. And some people are sitting at a table.",
+      "zh": "在一个花园里一个男人和一个孩子在踢足球还有一些人坐在一张桌子旁",
+      "audio": "audio/c633e8d3517989f6.mp3"
+    },
+    {
+      "id": "4.64-2",
+      "track": "4.64",
+      "line": 2,
+      "text": "Was für eine Situation zeigt dieses Bild? Was meinen Sie?",
+      "en": "What kind of situation does this picture show? What do you mean?",
+      "zh": "照片上是什么情况? 什么意思?",
+      "audio": "audio/ab675484a4990553.mp3"
+    },
+    {
+      "id": "4.64-3",
+      "track": "4.64",
+      "line": 3,
+      "text": "Ich denke, die Situation ist, dass eine Familie Freunde eingeladen hat. Wahrscheinlich haben sie zusammen gegessen.",
+      "en": "I think the situation is that a family invited friends. They probably ate together.",
+      "zh": "我想现在的情况是有家人邀请朋友来他们可能一起吃饭了",
+      "audio": "audio/077e305e4fcbd2c1.mp3"
+    },
+    {
+      "id": "4.64-4",
+      "track": "4.64",
+      "line": 4,
+      "text": "Ja, das kann sein. Und warum spielen der Mann und der Junge Fußball?",
+      "en": "Yeah, that can be. And why do the man and the boy play football?",
+      "zh": "是的,有可能. 那男人和男孩为什么踢足球?",
+      "audio": "audio/1256b39586e6ba17.mp3"
+    },
+    {
+      "id": "4.64-5",
+      "track": "4.64",
+      "line": 5,
+      "text": "Fußball macht Spaß. Der Junge möchte nicht am Tisch sitzen, wenn alle reden. Das ist langweilig.",
+      "en": "Football is fun. The boy doesn't want to sit at the table when everyone talks. That's boring.",
+      "zh": "足球很有趣那孩子不想在大家说话的时候坐在桌子边太无聊了",
+      "audio": "audio/387db65cc7b6e0c8.mp3"
+    },
+    {
+      "id": "4.64-6",
+      "track": "4.64",
+      "line": 6,
+      "text": "Spielt der Mann gern mit dem Jungen? Was meinen Sie?",
+      "en": "Does the man like to play with the boy? What do you mean?",
+      "zh": "他喜欢和男孩玩吗? 什么意思?",
+      "audio": "audio/5f25bbf2b544c400.mp3"
+    },
+    {
+      "id": "4.64-7",
+      "track": "4.64",
+      "line": 7,
+      "text": "Ich finde, dass er Spaß hat. Vielleicht ist er froh, dass er heute Zeit hat.",
+      "en": "I think he's having fun. Maybe he's glad he has time today.",
+      "zh": "我觉得他很享受也许他很高兴他今天有空",
+      "audio": "audio/e375862e0d0c72be.mp3"
+    },
+    {
+      "id": "4.64-8",
+      "track": "4.64",
+      "line": 8,
+      "text": "Haben Sie auch schon mal mit der Familie oder Freunden gegrillt? Erzählen Sie.",
+      "en": "Have you ever grilled with family or friends? Tell me.",
+      "zh": "你曾经和家人或朋友一起烧烤吗? 跟我说说",
+      "audio": "audio/950f6b7172873aa3.mp3"
+    },
+    {
+      "id": "4.64-9",
+      "track": "4.64",
+      "line": 9,
+      "text": "Ich war im Sommer bei einem Grillfest. Freunde haben mich eingeladen. …",
+      "en": "I went to a barbecue in the summer. Friends invited me. ...",
+      "zh": "我夏天去烧烤了朋友邀请我. ...",
+      "audio": "audio/71b1a989dbbde94f.mp3"
+    },
+    {
+      "id": "4.65-0",
       "track": "4.65",
+      "line": 0,
+      "text": "Willkommen beim Stadtradio! Morgen beginnt das große Festival der Kulturen, da gibt es viele interessante Stände und man kann lecker essen und trinken, aber es gibt auch viel Musik – und einen Musiker habe ich jetzt hier im Studio! Herzlich willkommen, Jonas Weller!",
+      "en": "Welcome to the city radio! Tomorrow starts the big festival of cultures, there are many interesting stalls and you can eat and drink deliciously, but there is also a lot of music – and I have a musician here in the studio! Welcome, Jonas Weller!",
+      "zh": "欢迎来到城市电台! 明天的文化节开始有很多有趣的舞蹈吃和喝但有很多音乐欢迎乔纳斯·威尔勒!",
+      "audio": "audio/a97151a316bdad17.mp3"
+    },
+    {
+      "id": "4.65-1",
+      "track": "4.65",
+      "line": 1,
+      "text": "Danke!",
+      "en": "Thank you!",
+      "zh": "谢谢!",
+      "audio": "audio/917b4c92f2319297.mp3"
+    },
+    {
+      "id": "4.65-2",
+      "track": "4.65",
+      "line": 2,
+      "text": "Jonas, du spielst ja mit deiner Band morgen auf dem Festival der Kulturen. Was spielt ihr denn da so?",
+      "en": "Jonas, you're playing with your band tomorrow at the Festival of Cultures. What are you playing at?",
+      "zh": "乔纳斯,你明天会在文化节和乐队一起玩你们在玩什么?",
+      "audio": "audio/f58742da85c98fc7.mp3"
+    },
+    {
+      "id": "4.65-3",
+      "track": "4.65",
+      "line": 3,
       "text": "Ach, das ist ganz gemischt. Natürlich spielen wir bekannte Stücke, aber wir spielen auch Lieder von mir.",
-      "en": "Oh, it is quite a mixture. Of course we play well-known pieces, but we also play songs that I wrote.",
       "zh": "我们的曲目很丰富。当然，我们会演奏知名作品，也会演奏我创作的歌曲。",
+      "en": "Oh, it is quite a mixture. Of course we play well-known pieces, but we also play songs that I wrote.",
       "audio": "audio/8a1a995d16e9a613.mp3"
     },
     {
+      "id": "4.65-4",
+      "track": "4.65",
+      "line": 4,
+      "text": "Erzähl uns doch bitte mal etwas von deiner Band.",
+      "en": "Why don't you tell us something about your band?",
+      "zh": "跟我们说说你的乐队吧",
+      "audio": "audio/888ab71ba98f3c5d.mp3"
+    },
+    {
+      "id": "4.65-5",
+      "track": "4.65",
+      "line": 5,
+      "text": "Also, ich singe, dann gibt es noch Gitarre, Schlagzeug und Klavier.",
+      "en": "Well, I'm singing, and then there's guitar, drums, and piano.",
+      "zh": "我唱歌,吉他,鼓和钢琴",
+      "audio": "audio/ea394cf1ef43677a.mp3"
+    },
+    {
+      "id": "4.65-6",
+      "track": "4.65",
+      "line": 6,
+      "text": "Also seid ihr zu viert?",
+      "en": "So you're four?",
+      "zh": "所以你们有四个人?",
+      "audio": "audio/93e2b84d3f8eefcf.mp3"
+    },
+    {
+      "id": "4.65-7",
+      "track": "4.65",
+      "line": 7,
+      "text": "Ja genau. Früher waren wir fünf, da hatten wir noch einen zweiten Gitarristen, aber der spielt leider nicht mehr mit.",
+      "en": "Yeah, that's right. We used to be five, so we had a second guitarist, but he doesn't play anymore.",
+      "zh": "是的,没错. 我们五岁那年,还有另一位吉他手但他不演了",
+      "audio": "audio/aa09a00aba11317d.mp3"
+    },
+    {
+      "id": "4.65-8",
+      "track": "4.65",
+      "line": 8,
+      "text": "Zurück zu dem Festival der Kulturen. Was gefällt dir persönlich denn dort?",
+      "en": "Back to the Festival of Cultures. What do you personally like there?",
+      "zh": "回到文明节日你个人喜欢那里什么?",
+      "audio": "audio/e04d405140f5670a.mp3"
+    },
+    {
+      "id": "4.65-9",
+      "track": "4.65",
+      "line": 9,
+      "text": "Ich finde die Stimmung super, ich liebe diese Sommerabende, wenn es ganz lange hell ist und draußen noch so schön warm! Der Sommer, das ist einfach meine Lieblingsjahreszeit!",
+      "en": "I think the atmosphere is great, I love these summer evenings, when it's bright for a long time and outside it's still so warm! Summer, this is just my favorite season!",
+      "zh": "我喜欢夏天的气氛当天很亮外面天气还这么温暖的时候夏天是我最喜爱的一年!",
+      "audio": "audio/2682efb403981d3e.mp3"
+    },
+    {
+      "id": "4.65-10",
+      "track": "4.65",
+      "line": 10,
+      "text": "Ja, meine auch! Darf ich dich denn fragen: Was sind deine Pläne für diesen Sommer?",
+      "en": "Yeah, mine too! Can I ask you, what are your plans for this summer?",
+      "zh": "是的,我的也是! 我可以问你,你这个夏天有什么计划吗?",
+      "audio": "audio/332b2be708cc495d.mp3"
+    },
+    {
+      "id": "4.65-11",
+      "track": "4.65",
+      "line": 11,
+      "text": "Ich spiele mit meiner Band noch auf ein paar anderen Festivals, das wird sicher eine tolle Zeit.",
+      "en": "I'm playing with my band at some other festivals, it's gonna be a great time.",
+      "zh": "我和我乐队的乐队还在其他节日上演奏一定会很开心的",
+      "audio": "audio/6d773bf621ba515b.mp3"
+    },
+    {
+      "id": "4.65-12",
+      "track": "4.65",
+      "line": 12,
+      "text": "Das klingt ja wunderbar! Eine letzte Frage noch: Was sind denn deine Träume?",
+      "en": "That sounds wonderful! One last question: What are your dreams?",
+      "zh": "听上去很棒! 最后一个问题,你的梦是什么?",
+      "audio": "audio/453347645caf8080.mp3"
+    },
+    {
+      "id": "4.65-13",
+      "track": "4.65",
+      "line": 13,
+      "text": "Eigentlich lebe ich die schon: Ich bin Sänger und arbeite also in meinem Traumberuf, ich habe meine Band und wir haben genug Konzerte. Es ist alles super so, wie es jetzt ist!",
+      "en": "Actually, I'm already alive: I'm a singer and so I work in my dream job, I have my band and we have enough concerts. It's all great the way it is now!",
+      "zh": "我生来就喜欢唱歌,所以在梦想中工作我有乐队,音乐会也够多的了一切都会好的.",
+      "audio": "audio/e13ebf003595a432.mp3"
+    },
+    {
+      "id": "4.65-14",
+      "track": "4.65",
+      "line": 14,
+      "text": "Das freut mich! Dann danke für …",
+      "en": "I'm glad! Well, thanks for...",
+      "zh": "我很高兴! 那谢谢你了...",
+      "audio": "audio/93ed42bf224d89ed.mp3"
+    },
+    {
+      "id": "4.66-0",
       "track": "4.66",
+      "line": 0,
+      "text": "Station 2",
+      "en": "Station 2",
+      "zh": "2号站台",
+      "audio": "audio/e8f6425e0be3008b.mp3"
+    },
+    {
+      "id": "4.66-1",
+      "track": "4.66",
+      "line": 1,
       "text": "Selina, hast du einen Moment Zeit?",
-      "en": "Selina, do you have a moment?",
       "zh": "瑟琳娜,你有空吗?",
+      "en": "Selina, do you have a moment?",
       "audio": "audio/9c240a1a792d74de.mp3"
+    },
+    {
+      "id": "4.66-2",
+      "track": "4.66",
+      "line": 2,
+      "text": "Ja, klar. Was ist denn?",
+      "en": "Yeah, sure. What is it?",
+      "zh": "当然,当然. 怎么了?",
+      "audio": "audio/021009701bd67569.mp3"
+    },
+    {
+      "id": "4.66-3",
+      "track": "4.66",
+      "line": 3,
+      "text": "Ich habe gestern Brot und Käse gekauft. Und jetzt ist nichts mehr da.",
+      "en": "I bought bread and cheese yesterday. And now there's nothing left.",
+      "zh": "我昨天买了面包和奶酪现在什么都没有了",
+      "audio": "audio/52f161d1786bfa33.mp3"
+    },
+    {
+      "id": "4.66-4",
+      "track": "4.66",
+      "line": 4,
+      "text": "Entschuldige, bitte. Ich hatte so einen Hunger.",
+      "en": "Excuse me. I was so hungry.",
+      "zh": "对不起,对不起. 我肚子好饿",
+      "audio": "audio/e4215947814c9508.mp3"
+    },
+    {
+      "id": "4.66-5",
+      "track": "4.66",
+      "line": 5,
+      "text": "Kannst du nicht einkaufen gehen, wenn du alles isst?",
+      "en": "Can't you go shopping when you eat everything?",
+      "zh": "你吃光就不能去买东西吗?",
+      "audio": "audio/da0c86839d18fded.mp3"
+    },
+    {
+      "id": "4.66-6",
+      "track": "4.66",
+      "line": 6,
+      "text": "Es war so stressig in der Uni, deshalb war ich nicht im Supermarkt.",
+      "en": "It was so stressful in college, so I wasn't in the supermarket.",
+      "zh": "大学里压力很大所以我没去超市",
+      "audio": "audio/bf4e5238d27580c6.mp3"
+    },
+    {
+      "id": "4.66-7",
+      "track": "4.66",
+      "line": 7,
+      "text": "Na gut. Wann willst du heute einkaufen? Soll ich vielleicht etwas holen?",
+      "en": "All right. When are you going to shop today? You want me to get something?",
+      "zh": "好吧你今天要买东西吗? 要不要我去拿点东西?",
+      "audio": "audio/384cec8fa9c587ca.mp3"
+    },
+    {
+      "id": "4.66-8",
+      "track": "4.66",
+      "line": 8,
+      "text": "Nein, danke, ich mach das schon. Ich muss noch eine halbe Stunde lernen. Dann gehe",
+      "en": "No, thanks, I got it. I've got half an hour to study. Then go",
+      "zh": "不用了,我自己来半小时后我还要学习那就走吧",
+      "audio": "audio/37e28b3ce889bd0d.mp3"
     }
   ]
 }

@@ -115,81 +115,976 @@
   ],
   "speakingQuests": [
     {
+      "id": "3.20-2",
       "track": "3.20",
+      "line": 2,
+      "text": "Sag mal, warum ist eigentlich der Kühlschrank fast leer?",
+      "en": "Tell me, why is the fridge almost empty?",
+      "zh": "冰箱怎么几乎是空的?",
+      "audio": "audio/909747fba12cd3c0.mp3"
+    },
+    {
+      "id": "3.20-3",
+      "track": "3.20",
+      "line": 3,
+      "text": "Äh … gestern war meine Lerngruppe hier, und wir hatten auf einmal alle Hunger …",
+      "en": "Uh... yesterday my study group was here, and we were all hungry...",
+      "zh": "呃... 昨天我的学习小组来了我们突然间都饿了",
+      "audio": "audio/fc16c4aa57f55cdf.mp3"
+    },
+    {
+      "id": "3.20-4",
+      "track": "3.20",
+      "line": 4,
+      "text": "Ja, das verstehe ich schon. Ich kriege beim Lernen auch immer gleich Hunger. Aber warum hast du heute nicht eingekauft? Ich finde es nicht o.k., wenn du einfach meine Sachen nimmst und dann nicht einkaufen gehst.",
+      "en": "Yeah, I get that. I always get hungry when I'm studying. But why didn't you buy today? I don't think it's okay if you just take my things and then don't go shopping.",
+      "zh": "是的,我明白学习的时候我总是饿了但你今天为什么不买呢? 你拿着我的东西不去逛街,我就找不到了",
+      "audio": "audio/ff22d209b8f8c951.mp3"
+    },
+    {
+      "id": "3.20-5",
+      "track": "3.20",
+      "line": 5,
       "text": "Entschuldige bitte. Aber weißt du, nächste Woche ist die Prüfung und ich muss noch so viel lernen!",
       "zh": "不好意思。可是你知道，下周就要考试了，我还有那么多东西要学！",
       "en": "I'm sorry. But you know, the exam is next week and I still have so much to study!",
       "audio": "audio/703e5d406a701f71.mp3"
     },
     {
+      "id": "3.20-6",
+      "track": "3.20",
+      "line": 6,
+      "text": "Ah ja, ich verstehe … Und was esse ich jetzt?",
+      "en": "Ah, yes, I understand... What am I eating now?",
+      "zh": "哦,我明白了... 那我现在吃什么?",
+      "audio": "audio/0594907aaa5dee53.mp3"
+    },
+    {
+      "id": "3.20-7",
+      "track": "3.20",
+      "line": 7,
+      "text": "Ich gehe gleich einkaufen. Was möchtest du denn?",
+      "en": "I'll go shopping in a minute. What do you want?",
+      "zh": "我要去买东西了你想要什么?",
+      "audio": "audio/51f3b36776edde90.mp3"
+    },
+    {
+      "id": "3.21-0",
       "track": "3.21",
+      "line": 0,
       "text": "Äh … sag mal, Janosch?",
-      "en": "Uh... Tell me, Janosh?",
       "zh": "呃... 告诉我,雅诺什?",
+      "en": "Uh... Tell me, Janosh?",
       "audio": "audio/714b6d8a3260f1a9.mp3"
     },
     {
+      "id": "3.21-1",
+      "track": "3.21",
+      "line": 1,
+      "text": "Ja, was ist?",
+      "en": "Yeah, what is it?",
+      "zh": "怎么了?",
+      "audio": "audio/beb33f4e72df2a32.mp3"
+    },
+    {
+      "id": "3.21-2",
+      "track": "3.21",
+      "line": 2,
+      "text": "Hast du vielleicht das Fieberthermometer genommen und nicht zurückgebracht?",
+      "en": "Did you take the fever thermometer and not bring it back?",
+      "zh": "你是不是用高温计了,没有归还?",
+      "audio": "audio/b56091f95e50c99f.mp3"
+    },
+    {
+      "id": "3.21-3",
+      "track": "3.21",
+      "line": 3,
+      "text": "Oh ja, tut mir leid, das war ich. Es war so viel los! Da war ich echt im Stress und da habe ich vergessen, dass ich es zurückbringen muss.",
+      "en": "Oh, yeah, I'm sorry, that was me. There was so much going on! I was really stressed out, and I forgot to bring it back.",
+      "zh": "哦,对,对不起,是我发生了这么多事! 那时候我压力很大我忘了要把它还回去",
+      "audio": "audio/5c991a428e4c03de.mp3"
+    },
+    {
+      "id": "3.21-4",
+      "track": "3.21",
+      "line": 4,
+      "text": "Ah, o.k.",
+      "en": "Ah, okay.",
+      "zh": "啊,好的",
+      "audio": "audio/31c1c5bb7d2453f5.mp3"
+    },
+    {
+      "id": "3.21-5",
+      "track": "3.21",
+      "line": 5,
+      "text": "So, hier ist es schon! Bitte entschuldige. Boh, ich bin echt froh, dass wir bald Feierabend haben!",
+      "en": "Here it is! Excuse me. Boh, I'm really glad we're off soon!",
+      "zh": "在这儿呢! 抱歉真高兴我们快下班了",
+      "audio": "audio/4f47914e708b9686.mp3"
+    },
+    {
+      "id": "3.21-6",
+      "track": "3.21",
+      "line": 6,
+      "text": "Danke!",
+      "en": "Thank you!",
+      "zh": "谢谢!",
+      "audio": "audio/917b4c92f2319297.mp3"
+    },
+    {
+      "id": "3.22-0",
       "track": "3.22",
+      "line": 0,
       "text": "Hi Laura! Mensch, du hattest ja einen langen Tag heute!",
-      "en": "Hi Laura! Man, you've had a long day today!",
       "zh": "嗨,劳拉! 你今天真累啊!",
+      "en": "Hi Laura! Man, you've had a long day today!",
       "audio": "audio/62a74d1f6904f566.mp3"
     },
     {
+      "id": "3.22-1",
+      "track": "3.22",
+      "line": 1,
+      "text": "Du sagst es! Und stressig war es auch mal wieder. Endlich Feierabend!",
+      "en": "You say it! And it was stressful again. It's time to go home!",
+      "zh": "说得好! 又紧张了一次终于下班了!",
+      "audio": "audio/acf8766a00aafc52.mp3"
+    },
+    {
+      "id": "3.22-2",
+      "track": "3.22",
+      "line": 2,
+      "text": "Du, wir haben was gekocht. Es steht in der Küche.",
+      "en": "You, we cooked something. It's in the kitchen.",
+      "zh": "我们做了点吃的在厨房里",
+      "audio": "audio/c29df268cc8f0989.mp3"
+    },
+    {
+      "id": "3.22-3",
+      "track": "3.22",
+      "line": 3,
+      "text": "Ja, es schmeckt echt lecker!",
+      "en": "Yeah, it's really delicious!",
+      "zh": "很好吃的!",
+      "audio": "audio/2d950c6f50330167.mp3"
+    },
+    {
+      "id": "3.22-4",
+      "track": "3.22",
+      "line": 4,
+      "text": "Super, danke! Da hole ich mir gleich was, und dann esse ich hier bei euch. Was schaut ihr da?",
+      "en": "Great, thank you! I'll get something right away, and then I'll eat here with you. What are you looking at?",
+      "zh": "太好了,谢谢! 我去买点东西,然后到你们家吃你们在看什么?",
+      "audio": "audio/3fc586e966cca09e.mp3"
+    },
+    {
+      "id": "3.22-5",
+      "track": "3.22",
+      "line": 5,
+      "text": "Ach, schau einfach mit. Ist total lustig!",
+      "en": "Oh, just take a look. It's so funny!",
+      "zh": "哦,只是看看. 很好笑!",
+      "audio": "audio/c4944d629a5acdeb.mp3"
+    },
+    {
+      "id": "3.23-0",
       "track": "3.23",
+      "line": 0,
       "text": "Ja! Und das Spiel ist aus!",
-      "en": "Yes! And the game is over!",
       "zh": "耶! 游戏结束了!",
+      "en": "Yes! And the game is over!",
       "audio": "audio/99e962c5a5217fd3.mp3"
     },
     {
+      "id": "3.23-1",
+      "track": "3.23",
+      "line": 1,
+      "text": "Cool, wir haben gewonnen!",
+      "en": "Cool, we won!",
+      "zh": "酷,我们赢了!",
+      "audio": "audio/840795b878f96911.mp3"
+    },
+    {
+      "id": "3.23-2",
+      "track": "3.23",
+      "line": 2,
+      "text": "Ja, das Spiel war nicht schlecht!",
+      "en": "Yeah, the game wasn't bad!",
+      "zh": "是啊,这游戏不错!",
+      "audio": "audio/6e15ecf851c30af3.mp3"
+    },
+    {
+      "id": "3.23-3",
+      "track": "3.23",
+      "line": 3,
+      "text": "Stimmt! Wir werden immer besser.",
+      "en": "That's right! We're getting better and better.",
+      "zh": "对! 我们越来越好.",
+      "audio": "audio/7a02e1afe69387ca.mp3"
+    },
+    {
+      "id": "3.23-4",
+      "track": "3.23",
+      "line": 4,
+      "text": "Ja, unsere neue Trainerin ist super. Selina macht ein tolles Training!",
+      "en": "Yeah, our new coach is great. Selina's doing a great workout!",
+      "zh": "是的,我们的新教练很棒 Selina的训练很棒!",
+      "audio": "audio/3d79beff9793a986.mp3"
+    },
+    {
+      "id": "3.23-5",
+      "track": "3.23",
+      "line": 5,
+      "text": "Ja, Selina ist mega! Aber manchmal finde ich ihr Training sehr anstrengend!",
+      "en": "Yes, Selina is mega! But sometimes I find her training very exhausting!",
+      "zh": "是啊,塞琳娜太棒了! 但有时我觉得他们的训练很辛苦",
+      "audio": "audio/aa5ec023bbe9d262.mp3"
+    },
+    {
+      "id": "3.23-6",
+      "track": "3.23",
+      "line": 6,
+      "text": "Ja, schon, aber du siehst ja, dass es viel bringt! Hoffentlich bleibt sie lange bei uns. Komm, jetzt feiern wir!",
+      "en": "Yeah, it does, but you see it's gonna be a lot good! I hope she stays with us for a long time. Come on, let's celebrate!",
+      "zh": "是的,但你知道这会有帮助! 希望她能跟我们待很久来,我们庆祝一下!",
+      "audio": "audio/ebd7cdcc6ef1da7c.mp3"
+    },
+    {
+      "id": "3.24-1",
       "track": "3.24",
+      "line": 1,
       "text": "… ja, das fand ich auch witzig.",
-      "en": "… yes, I thought that was funny too.",
       "zh": "……是的，我也觉得那很好笑。",
+      "en": "… yes, I thought that was funny too.",
       "audio": "audio/dee56f19cef08a32.mp3"
     },
     {
+      "id": "3.24-2",
+      "track": "3.24",
+      "line": 2,
+      "text": "Du, Davi?",
+      "en": "You, Davi?",
+      "zh": "你呢,戴维?",
+      "audio": "audio/accfc614d1286f6e.mp3"
+    },
+    {
+      "id": "3.24-4",
+      "track": "3.24",
+      "line": 4,
+      "text": "Das Bad ist schon wieder nicht geputzt. Das stört mich. Du bist dran mit Putzen!",
+      "en": "The bathroom's not cleaned again. That bothers me. It's your turn to clean up!",
+      "zh": "浴室又没打扫干净这点让我很困扰轮到你打扫了!",
+      "audio": "audio/e1ac970eb07eb4e5.mp3"
+    },
+    {
+      "id": "3.24-5",
+      "track": "3.24",
+      "line": 5,
+      "text": "Bitte schimpf doch nicht gleich so! Diese Woche muss Laura putzen.",
+      "en": "Please, don't be a scolder! Laura's gonna have to clean this week.",
+      "zh": "别骂我! 这周罗拉要打扫卫生",
+      "audio": "audio/4ab2af9d0c3605f2.mp3"
+    },
+    {
+      "id": "3.24-6",
+      "track": "3.24",
+      "line": 6,
+      "text": "Aber schau mal, hier im Putzplan stehst du! Du bist dran, echt!",
+      "en": "But look, you're in the cleaning plan here! It's your turn, really!",
+      "zh": "但看这里,你站在清洁计划里轮到你了,真的!",
+      "audio": "audio/fd3c421d19ff3708.mp3"
+    },
+    {
+      "id": "3.24-7",
+      "track": "3.24",
+      "line": 7,
+      "text": "Nein, ich bin nicht dran. Laura macht das!",
+      "en": "No, it's not my turn. Laura's doing this!",
+      "zh": "不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不. 萝拉会这么做",
+      "audio": "audio/f6a26f0af892b19a.mp3"
+    },
+    {
+      "id": "3.24-8",
+      "track": "3.24",
+      "line": 8,
+      "text": "Jetzt streitet doch bitte nicht! Das ist ein Missverständnis! Selina, du weißt doch, Davi hatte so viel Arbeit in der Schneiderei und dann auch noch Zahnschmerzen. Da habe ich angeboten, dass wir tauschen und dass ich diese Woche putze. Aber wir haben das nicht im Plan eingetragen und deshalb habe ich das leider komplett vergessen. Sorry, ich mache das Bad jetzt gleich sauber.",
+      "en": "Please don't argue! This is a misunderstanding! Selina, you know, Davi had so much work at the tailoring and then toothache. That's when I offered to trade, and that I would clean this week. But we didn't put that in the plan, and that's why I completely forgot. Sorry, I'm gonna clean the bathroom right now.",
+      "zh": "别吵了! 这是误会! 你知道,Selina, David在裁縫行工作太多了, 牙痛也太多了. 我提议我们交换这周我打扫房间但我们没有在计划中登记所以我完全忘了抱歉,我马上清理浴室",
+      "audio": "audio/08bcb847b27d0666.mp3"
+    },
+    {
+      "id": "3.24-9",
+      "track": "3.24",
+      "line": 9,
+      "text": "Ah, o.k., ich hatte das auch vergessen. Alles klar, danke!",
+      "en": "Ah, okay, I forgot too. All right, thank you!",
+      "zh": "哦,好吧,我也忘了好的,谢谢!",
+      "audio": "audio/9d5f72e833fca9a4.mp3"
+    },
+    {
+      "id": "3.25-0",
       "track": "3.25",
+      "line": 0,
       "text": "Sag mal Rita, das geht so nicht!",
-      "en": "Rita, you can't do that!",
       "zh": "告诉我,丽塔,你不能这样做.",
+      "en": "Rita, you can't do that!",
       "audio": "audio/96c0973b59d76e41.mp3"
     },
     {
+      "id": "3.25-1",
+      "track": "3.25",
+      "line": 1,
+      "text": "Hallo Laura! Was geht so nicht?",
+      "en": "Hello Laura! What's not going on?",
+      "zh": "你好,劳拉! 出什么事了?",
+      "audio": "audio/9f231d701bfda7e8.mp3"
+    },
+    {
+      "id": "3.25-2",
+      "track": "3.25",
+      "line": 2,
+      "text": "Wir können doch nicht gleichzeitig Urlaub nehmen. Im Juli wollen sicher viele Urlaub haben. Das müssen wir doch im Team besprechen! Du kannst nicht einfach im Juli Urlaub eintragen!",
+      "en": "We can't take holidays at the same time. I'm sure many people want a holiday in July. We have to discuss this on the team! You can't just register a vacation in July!",
+      "zh": "我们不能同时度假我想七月份会有很多假期我们一定要在团队里讨论! 你不能在七月就签假期!",
+      "audio": "audio/f0a896f08516bc76.mp3"
+    },
+    {
+      "id": "3.25-3",
+      "track": "3.25",
+      "line": 3,
+      "text": "Doch, das kann ich! Ich brauche Urlaub im Juli, weil da die Kita drei Wochen zu ist.",
+      "en": "Yes, I can! I need a vacation in July because the daycare is closed for three weeks.",
+      "zh": "不,我可以! 我需要七月的假期因为七月是三个星期.",
+      "audio": "audio/ecc569c59579f30b.mp3"
+    },
+    {
+      "id": "3.25-4",
+      "track": "3.25",
+      "line": 4,
+      "text": "So so, du brauchst also im Juli …",
+      "en": "So, you need in July...",
+      "zh": "所以你七月就要...",
+      "audio": "audio/8e9dac53b66a87a2.mp3"
+    },
+    {
+      "id": "3.25-5",
+      "track": "3.25",
+      "line": 5,
+      "text": "Mensch, was soll ich denn mit den Kindern machen?",
+      "en": "What am I supposed to do with the kids?",
+      "zh": "天啊,我该拿孩子们怎么办?",
+      "audio": "audio/29992e598dd02875.mp3"
+    },
+    {
+      "id": "3.25-6",
+      "track": "3.25",
+      "line": 6,
+      "text": "Rita, lass Laura bitte ausreden. Und Laura, hör doch bitte Rita zu. O.k.?",
+      "en": "Rita, let Laura finish, please. And Laura, please listen to Rita. Okay?",
+      "zh": "丽塔,请让劳拉说完萝拉,请你听丽塔的话好吧?",
+      "audio": "audio/4f600259688aadb1.mp3"
+    },
+    {
+      "id": "3.25-7",
+      "track": "3.25",
+      "line": 7,
+      "text": "Äh, ja, danke. Also, ich habe das schon vor ein paar Wochen auf einer Teamsitzung gesagt. Ich glaube, da warst du krank.",
+      "en": "Uh, yeah, thanks. Well, I said that a few weeks ago at a team meeting. I think you were sick.",
+      "zh": "嗯,是的,谢谢. 我几周前在团队会议上就说过了我想你当时病得很重",
+      "audio": "audio/7a9cdbadabad2b24.mp3"
+    },
+    {
+      "id": "3.25-8",
+      "track": "3.25",
+      "line": 8,
+      "text": "Ach so, das habe ich nicht gewusst. O.k. … dann, wenn das so ist … Ich wollte eigentlich auch im Juli in den Urlaub, aber dann fahre ich halt im Juni.",
+      "en": "Oh, I didn't know that. Okay. ... then, if that's the case ... I actually wanted to go on holiday in July, but then I'm going on holiday in June.",
+      "zh": "哦,我不知道. 好的 ... 那么,如果是这样... 我七月本打算去度假,但六月就要走了",
+      "audio": "audio/edbb705c0c377979.mp3"
+    },
+    {
+      "id": "3.25-9",
+      "track": "3.25",
+      "line": 9,
+      "text": "Super, danke. Und nächstes Jahr hat die Kita im August zu. Dann kannst du im Juli Urlaub machen.",
+      "en": "Great, thank you. And next year the daycare is closed in August. Then you can go on vacation in July.",
+      "zh": "很好,谢谢而明年八月的基塔号就要关门了然后你可以在七月度假",
+      "audio": "audio/7cdcb8b5ff720a9a.mp3"
+    },
+    {
+      "id": "3.25-10",
+      "track": "3.25",
+      "line": 10,
+      "text": "Alles klar. Das ist noch so weit weg für mich …",
+      "en": "All right. That's still so far away for me...",
+      "zh": "好吧距离我太远了",
+      "audio": "audio/ac02a05de76cf938.mp3"
+    },
+    {
+      "id": "3.26-0",
       "track": "3.26",
+      "line": 0,
       "text": "Herr Fendela, ich muss etwas mit Ihnen besprechen.",
-      "en": "Mr. Fendela, I need to talk to you about something.",
       "zh": "芬德拉先生,我有事找你谈",
+      "en": "Mr. Fendela, I need to talk to you about something.",
       "audio": "audio/ddcc7d01a32a2325.mp3"
     },
     {
+      "id": "3.26-1",
+      "track": "3.26",
+      "line": 1,
+      "text": "Ja, gerne. Wann? Jetzt gleich?",
+      "en": "Yeah, I'd love to. When? Right now?",
+      "zh": "好的,我很乐意. 什么时候? 现在?",
+      "audio": "audio/e51b9239b29e2a20.mp3"
+    },
+    {
+      "id": "3.26-2",
+      "track": "3.26",
+      "line": 2,
+      "text": "Ja, das ist mir am liebsten. Also, Herr Fendela, es gibt ein Problem.",
+      "en": "Yeah, that's my favorite. So, Mr. Fendela, there is a problem.",
+      "zh": "是的,这是我最爱的. 芬德拉先生,出了点问题",
+      "audio": "audio/68f5bf4544ded38f.mp3"
+    },
+    {
+      "id": "3.26-3",
+      "track": "3.26",
+      "line": 3,
+      "text": "Meinen Sie den Auftrag von gestern? Den erledige ich jetzt sofort.",
+      "en": "You mean yesterday's assignment? I'll take care of him right now.",
+      "zh": "你是说昨天的任务吗? 我现在就去解决他",
+      "audio": "audio/dbcc316a7d115c17.mp3"
+    },
+    {
+      "id": "3.26-4",
+      "track": "3.26",
+      "line": 4,
+      "text": "Nein, das ist schon in Ordnung so. Aber Sie sind letzte Woche zweimal früher gegangen.",
+      "en": "No, that's fine. But you left twice last week.",
+      "zh": "不没关系的但上周你提前了两次",
+      "audio": "audio/d3d3240ad87e7e5d.mp3"
+    },
+    {
+      "id": "3.26-5",
+      "track": "3.26",
+      "line": 5,
+      "text": "Ja, das kann ich Ihnen erklären. Ich hatte letzte Woche Zahnschmerzen und musste zweimal zum Zahnarzt. Aber jetzt ist alles wieder gut.",
+      "en": "Yes, I can explain. I had toothache last week and had to go to the dentist twice. But now it's all right.",
+      "zh": "是的,我可以解释上星期牙痛,我去看牙医两次但现在没事了",
+      "audio": "audio/29db21f4a92c06d7.mp3"
+    },
+    {
+      "id": "3.26-6",
+      "track": "3.26",
+      "line": 6,
+      "text": "Es ist natürlich in Ordnung, dass Sie zum Arzt gehen, aber warum wusste ich das nicht?",
+      "en": "Of course, it's okay that you go to the doctor, but why didn't I know?",
+      "zh": "你去看医生也没关系但我为什么不知道?",
+      "audio": "audio/dbe15052d2dd87ec.mp3"
+    },
+    {
+      "id": "3.26-7",
+      "track": "3.26",
+      "line": 7,
+      "text": "Sie waren nicht da, deshalb habe ich Ihnen einen Zettel hingelegt.",
+      "en": "You weren't there, so I left you a note.",
+      "zh": "你不在所以我给你留了张纸条",
+      "audio": "audio/5f5137e549f5c8eb.mp3"
+    },
+    {
+      "id": "3.26-8",
+      "track": "3.26",
+      "line": 8,
+      "text": "Oh, den habe ich nicht gesehen. Bitte sagen Sie nächstes Mal telefonisch Bescheid, das ist sicherer.",
+      "en": "Oh, I didn't see him. Please let me know by phone next time, that's safer.",
+      "zh": "我没看到他下次你打电话时告诉我这样比较安全",
+      "audio": "audio/7e1c1fd03b78e89e.mp3"
+    },
+    {
+      "id": "3.26-9",
+      "track": "3.26",
+      "line": 9,
+      "text": "Ja, natürlich, das mache ich gerne.",
+      "en": "Yeah, of course, I'd love to.",
+      "zh": "当然,我很乐意.",
+      "audio": "audio/d5de3b2d8ca44ef0.mp3"
+    },
+    {
+      "id": "3.28-0",
       "track": "3.28",
+      "line": 0,
       "text": "So, guten Appetit!",
-      "en": "Have a good meal.",
       "zh": "用餐愉快!",
+      "en": "Have a good meal.",
       "audio": "audio/a60e32f6e8024aa1.mp3"
     },
     {
+      "id": "3.28-1",
+      "track": "3.28",
+      "line": 1,
+      "text": "Ja, guten Appetit und danke fürs Kochen!",
+      "en": "Yes, enjoy your meal and thank you for cooking!",
+      "zh": "好,好胃口,谢谢做饭",
+      "audio": "audio/c7d9bc1675815c6c.mp3"
+    },
+    {
+      "id": "3.28-2",
+      "track": "3.28",
+      "line": 2,
+      "text": "Und, wie war die Prüfung?",
+      "en": "So, how was the exam?",
+      "zh": "考试怎么样?",
+      "audio": "audio/3ebf371ebb1e2fa3.mp3"
+    },
+    {
+      "id": "3.28-3",
+      "track": "3.28",
+      "line": 3,
+      "text": "Ach, eigentlich gar nicht so schwer. Es war super, dass ich so viel zusammen mit meinen Freundinnen gelernt habe. Da macht das Lernen einfach mehr Spaß! Und wenn ich mal keine Lust mehr hatte, haben die anderen mich wieder motiviert. Ich bin so glücklich, dass ich an der Uni so nette Leute kennen gelernt habe!",
+      "en": "Oh, not that hard, actually. It was great that I learned so much with my friends. Learning is just more fun! And once I didn't feel like it, the others motivated me again. I'm so happy that I met so nice people at college!",
+      "zh": "不算太难和朋友一起学到了这么多真是太好了学习更有趣! 当我失去兴趣时,他们又激起我了能够在大学遇到这么好的人我太高兴了!",
+      "audio": "audio/dad25011514707de.mp3"
+    },
+    {
+      "id": "3.28-4",
+      "track": "3.28",
+      "line": 4,
+      "text": "Das freut mich. Und sag mal, Davi, ist jetzt mit deiner Chefin wieder alles o.k.?",
+      "en": "I'm glad. And now, Davi, is everything okay with your boss?",
+      "zh": "我很高兴. 戴维,你老板没事吧?",
+      "audio": "audio/3ba58d52a3eb6ed7.mp3"
+    },
+    {
+      "id": "3.28-5",
+      "track": "3.28",
+      "line": 5,
+      "text": "Ja, zum Glück. Die ist wirklich o.k. Sie ist auch echt flexibel mit den Arbeitszeiten. Das gefällt mir. Ich muss ihr nur vorher persönlich sagen, wenn ich früher gehen will. Das habe ich jetzt verstanden.",
+      "en": "Yeah, luckily. It's really okay. It is also really flexible with the working hours. I like that. I just have to tell her in person first if I want to leave early. I understand that now.",
+      "zh": "是的,幸好她真的没事她的工作时间也很灵活我喜欢只需在我想提早离开前亲自告诉她我现在明白了",
+      "audio": "audio/7421ee034769dd19.mp3"
+    },
+    {
+      "id": "3.28-6",
+      "track": "3.28",
+      "line": 6,
+      "text": "Und wie sind eigentlich die anderen in der Schneiderei?",
+      "en": "And how are the others in the tailoring?",
+      "zh": "裁縫店的其他人呢?",
+      "audio": "audio/15609cfa1ab6c6c4.mp3"
+    },
+    {
+      "id": "3.28-7",
+      "track": "3.28",
+      "line": 7,
+      "text": "Ja, ganz nett, aber wir machen nicht viel zusammen. Wir arbeiten alle allein. Ab und zu machen wir mal eine Kaffeepause zusammen, aber mehr nicht. Ich finde das gut, und ich muss nicht mit meinen Kolleginnen auch noch privat was unternehmen. Mit euch ist es lustiger. Ach ja, und dein Kollege Janosch hat mir geschrieben wegen der Band. Da gehe ich mal hin, zusammen Musik machen finde ich toll!",
+      "en": "Yeah, nice, but we don't do much together. We all work alone. Now and then, we'll have a coffee break together, but that's all. I think that is good and I do not have to do anything privately with my colleagues. It's funnier with you guys. Oh, yes, and your colleague Janosch wrote me about the band. I'm going there. I love making music together.",
+      "zh": "是的,很好,但我们很少在一起. 我们都单独行动我们偶尔一起喝咖啡,但仅此而已我喜欢这样,而且我不必和同事们私底下谈跟你们在一起更有趣对了,你同事雅诺什写信给我关于乐队的事我去那里一起做音乐",
+      "audio": "audio/cdf87666c2b3ab70.mp3"
+    },
+    {
+      "id": "3.28-8",
+      "track": "3.28",
+      "line": 8,
+      "text": "Ja, probier das mal aus. Die sind richtig cool. Und Janosch ist einfach ein guter Typ. Er ist auch bei der Arbeit meistens entspannt. Und er hilft mir immer, wenn ich zu viel Arbeit habe und mir alles zu viel ist.",
+      "en": "Yeah, try this. They're really cool. And Janosh is just a good guy. He is also usually relaxed at work. And he always helps me when I have too much work and everything is too much for me.",
+      "zh": "对,试试这个他们真的很酷雅诺什是个好人他工作时也比较放松我工作太忙,工作太辛苦,他总是帮我",
+      "audio": "audio/1fcbcbc018d8e1ec.mp3"
+    },
+    {
+      "id": "3.28-9",
+      "track": "3.28",
+      "line": 9,
+      "text": "Ja, das ist super. Laura, gibst du mir mal bitte …",
+      "en": "Yeah, that's great. Laura, would you give me a...",
+      "zh": "是啊,那太好了萝拉,帮我接萝拉",
+      "audio": "audio/2a4b1d67079fc01d.mp3"
+    },
+    {
+      "id": "3.29-2",
+      "track": "3.29",
+      "line": 2,
+      "text": "Das waren die Sieben-Uhr-Nachrichten. Willkommen zum Morgenmagazin! Wir starten mit einer Umfrage in den Tag und möchten von unseren Hörerinnen und Hörern wissen: Sind Sie ein Morgenmensch? Stehen Sie gerne früh auf, und was machen Sie am Morgen? Ah, und hier ist schon der erste Anrufer.",
+      "en": "That was the seven o'clock news. Welcome to the morning magazine! We start the day with a survey and want to know from our listeners: Are you a morning person? Do you like to get up early, and what do you do in the morning? Ah, and here's the first caller.",
+      "zh": "七点新闻的新闻欢迎来到晨间杂志! 我们今天开始调查想知道我们的听众和听众是否是早间新闻? 你喜欢早起,早上做什么? 啊,这是第一个打电话的人了",
+      "audio": "audio/01deebe289bbb15b.mp3"
+    },
+    {
+      "id": "3.29-3",
+      "track": "3.29",
+      "line": 3,
+      "text": "Hallo, ich bin Jasper. Also, ich finde es schrecklich, dass ich immer so früh aus dem Bett muss, wenn ich arbeite. Aber mein Job ist super, deshalb mache ich das. Und das Beste ist: Ich verstehe mich total gut mit meinen Kolleginnen und Kollegen. Das motiviert mich zum Aufstehen. Aber ich freue mich auch schon aufs Wochenende, dann kann ich endlich mal ausschlafen!",
+      "en": "Hello, I'm Jasper. Well, I think it's terrible that I always have to get out of bed so early when I work. But my job is great, so I do it. And the best thing is, I get along perfectly well with my colleagues. That motivates me to get up. But I'm looking forward to the weekend, then I can finally sleep!",
+      "zh": "你好我是贾斯珀我工作的时候总是这么早起床,这让我很不舒服但我的工作很棒所以我会这么做最棒的是,我和同事们相处得很好激勵我站起來但我也很期待这个周末,这样我就能睡个好觉了!",
+      "audio": "audio/a654f43dfff24b97.mp3"
+    },
+    {
+      "id": "3.29-4",
+      "track": "3.29",
+      "line": 4,
+      "text": "Oh ja, ich freue mich auch schon! Danke Jasper. Dann einen schönen Tag dir und hier ist schon die nächste in der Leitung!",
+      "en": "Oh, yes, I'm happy to see you too! Thank you, Jasper. Have a nice day and here's the next one on the line!",
+      "zh": "哦,是的,我也很高兴见到你! 谢谢贾斯珀祝你今天愉快,这是下一个电话!",
+      "audio": "audio/25d271018ab7f117.mp3"
+    },
+    {
+      "id": "3.30-0",
+      "track": "3.30",
+      "line": 0,
+      "text": "Schönen guten Morgen! Mein Name ist Mariana da Silva. Also, ich finde das Aufstehen auch total schwer. Ich brauche total lang morgens, bis ich fit bin. Deshalb nehme ich mir viel Zeit für das Frühstück. Und dann fahre ich in die Sprachschule, ich lerne da gerade Deutsch. Wenn ich dort alle begrüße, dann bin ich endlich wach. Wir haben viel Spaß zusammen!",
+      "en": "Good morning. My name is Mariana da Silva. Well, I think getting up is really hard. I'm gonna need a lot of time in the morning until I'm fit. That's why I'm taking a lot of time for breakfast. And then I go to the language school, I'm learning German. When I greet everyone there, I'm finally awake. We have a lot of fun together!",
+      "zh": "早上好! 我叫玛丽安娜·达·席尔瓦我也觉得站起来很困难我早上很早起床,才能恢复体力所以我要花很多时间吃早餐然后去念语言学校,我正在学德语如果我去打招呼,我终于醒了我们在一起很开心!",
+      "audio": "audio/7a6ac643854c74be.mp3"
+    },
+    {
+      "id": "3.30-1",
+      "track": "3.30",
+      "line": 1,
+      "text": "Danke, Frau da Silva. So, jetzt haben wir noch einen Hörer, und dann geht es gleich weiter mit Musik.",
+      "en": "Thank you, Mrs. Silva. Now we have another listener, and then we'll go on with music.",
+      "zh": "谢谢你,达席尔瓦夫人现在,我们有一个听筒,然后我们开始音乐.",
+      "audio": "audio/4846e9d551966448.mp3"
+    },
+    {
+      "id": "3.31-0",
+      "track": "3.31",
+      "line": 0,
+      "text": "Hallo, ich bin Morten. Ich muss sagen, der Morgen ist für mich immer total stressig. Wir haben drei kleine Kinder, die wecken uns oft schon um 6 Uhr. Ich liebe meine Kids, aber das finde ich wirklich hart. Und es dauert total lang, bis sie mit dem Frühstück fertig sind. Meine Frau bringt sie zum Glück in die Kita und in die Schule. Ich esse dann später am Vormittag allein. Und ich bin immer froh, wenn alle weg sind! Dann trinke ich erstmal in Ruhe einen Kaffee. Später setze ich mich an den Schreibtisch und fange mit der Arbeit an.",
+      "en": "Hello, I'm Morten. I have to say, tomorrow is always stressful for me. We have three little children who wake us up at 6:00 a.m. I love my kids, but I think that's really hard. And it takes a long time for them to finish breakfast. Luckily, my wife takes her to daycare and school. I'll eat alone later in the morning. And I'm always happy when everyone's gone! Then I'll have a coffee in peace. Later, I sit at the desk and start working.",
+      "zh": "你好,我是莫顿不得不说早晨总是让我压力很大我们有三个孩子,他们通常6点就吵醒我们我爱我的孩子,但这真的很难而且要很久才能吃完早餐我妻子能带她去学堂和学堂,真是幸运我早上再一个人吃饭每个人不在时,我总是很高兴那我先喝杯咖啡吧我稍后会坐在办公桌前开始工作",
+      "audio": "audio/b2fed0c6dc260207.mp3"
+    },
+    {
+      "id": "3.32-0",
       "track": "3.32",
+      "line": 0,
       "text": "Hallo Jule, hallo Marius. Ich glaube, wir müssen ein paar Sachen besprechen!",
-      "en": "Hello Jule, hello Marius. I think we need to talk about a few things.",
       "zh": "尤乐,你好马吕斯有些事我们得谈谈",
+      "en": "Hello Jule, hello Marius. I think we need to talk about a few things.",
       "audio": "audio/9b6c599dcb9089bb.mp3"
     },
     {
+      "id": "3.32-1",
+      "track": "3.32",
+      "line": 1,
+      "text": "O.k., ich fang mal an. Papa, du wolltest doch gestern mit mir lernen. Und dann warst du am Abend nicht da! Das finde ich nicht in Ordnung.",
+      "en": "Okay, I'll start. Dad, you wanted to study with me yesterday. And then you weren't there in the evening! I don't think that's right.",
+      "zh": "好吧,我先来爸爸,你昨天不是说好要和我一起学习的吗? 那晚你不在这让我很不舒服",
+      "audio": "audio/e397bea5b06ac3e6.mp3"
+    },
+    {
+      "id": "3.32-2",
+      "track": "3.32",
+      "line": 2,
+      "text": "Oh stimmt, Entschuldigung. Gestern musste ich lange arbeiten. Mein Chef wollte noch etwas von mir …",
+      "en": "Oh, right, excuse me. I had to work a long time yesterday. My boss wanted something else from me...",
+      "zh": "哦,对了,对不起. 昨天我工作很辛苦我老板要我...",
+      "audio": "audio/21844e0597b1109c.mp3"
+    },
+    {
+      "id": "3.32-3",
+      "track": "3.32",
+      "line": 3,
+      "text": "… dass ihr so schön aufgeräumt habt. Und sag mal, Jule, wo ist eigentlich die schöne blaue Vase?",
+      "en": "... That you've cleaned up so nicely. And tell me, Jule, where's the beautiful blue vase?",
+      "zh": "... 这么干净,你们这么干净尤乐,那个漂亮的蓝色花瓶呢?",
+      "audio": "audio/6a57d515a0faa4be.mp3"
+    },
+    {
+      "id": "3.32-4",
+      "track": "3.32",
+      "line": 4,
+      "text": "Die ist gestern leider …",
+      "en": "I'm afraid she's yesterday...",
+      "zh": "- 很遗憾,昨天...",
+      "audio": "audio/0b2c4011b875be41.mp3"
+    },
+    {
+      "id": "3.32-5",
+      "track": "3.32",
+      "line": 5,
+      "text": "Ist sie kaputt?",
+      "en": "Is it broken?",
+      "zh": "坏了吗?",
+      "audio": "audio/f4c5e812c53cf8df.mp3"
+    },
+    {
+      "id": "3.32-6",
+      "track": "3.32",
+      "line": 6,
+      "text": "Bitte lass sie doch ausreden.",
+      "en": "Please let her finish.",
+      "zh": "请让她说完",
+      "audio": "audio/ac30275e809910e7.mp3"
+    },
+    {
+      "id": "3.32-7",
+      "track": "3.32",
+      "line": 7,
+      "text": "O.k., Entschuldigung. Was wolltest du sagen, Jule?",
+      "en": "Okay, excuse me. What were you gonna say, Jule?",
+      "zh": "好吧,抱歉你想說什麼,尤樂?",
+      "audio": "audio/34c86dc5b76a2f10.mp3"
+    },
+    {
+      "id": "3.32-8",
+      "track": "3.32",
+      "line": 8,
+      "text": "Ja, die Vase ist kaputt.",
+      "en": "Yeah, the vase's broken.",
+      "zh": "对,花瓶坏了",
+      "audio": "audio/45010c76d045496a.mp3"
+    },
+    {
+      "id": "3.32-9",
+      "track": "3.32",
+      "line": 9,
+      "text": "Das war meine Lieblingsvase!",
+      "en": "That was my favorite vase!",
+      "zh": "那是我最爱的一幕!",
+      "audio": "audio/9d0a6ed477d40a3c.mp3"
+    },
+    {
+      "id": "3.32-10",
+      "track": "3.32",
+      "line": 10,
+      "text": "Mama, das war doch keine Absicht! Ich weiß, das war deine Lieblingsvase! Es tut mir wirklich sehr leid. Weißt du was, ich besorge dir …",
+      "en": "Mom, I didn't mean to! I know that was your favorite vase! I'm really sorry. You know what, I'll get you...",
+      "zh": "妈,我不是故意的我知道那是你最喜欢的真的很抱歉你知道吗,我会给你...",
+      "audio": "audio/ce5135779c96985f.mp3"
+    },
+    {
+      "id": "3.32-11",
+      "track": "3.32",
+      "line": 11,
+      "text": "… habe ich schon früh geschlafen. Jule, wann bist du eigentlich gestern nach Hause gekommen?",
+      "en": "... I slept early. Jule, when did you get home last night?",
+      "zh": "... 我睡的早尤乐,你昨天几点回家的?",
+      "audio": "audio/ebd85dfec08caada.mp3"
+    },
+    {
+      "id": "3.32-12",
+      "track": "3.32",
+      "line": 12,
+      "text": "Um elf.",
+      "en": "At 11:00.",
+      "zh": "11点",
+      "audio": "audio/b34f6fa0ab84687b.mp3"
+    },
+    {
+      "id": "3.32-13",
+      "track": "3.32",
+      "line": 13,
+      "text": "Und heute ist ein wichtiger Test. Das geht so nicht!",
+      "en": "And today is an important test. I can't do that!",
+      "zh": "今天的测试很重要不可以这样!",
+      "audio": "audio/bf28d0074f05f58d.mp3"
+    },
+    {
+      "id": "3.32-14",
+      "track": "3.32",
+      "line": 14,
+      "text": "Ja, aber gestern war doch die Party bei Jakob. Papa hat das erlaubt!",
+      "en": "Yeah, but yesterday the party was with Jakob. Dad let you do that!",
+      "zh": "是的,但昨天在雅各家开派对爸爸允许的!",
+      "audio": "audio/4f3ce2f7f074dcca.mp3"
+    },
+    {
+      "id": "3.32-15",
+      "track": "3.32",
+      "line": 15,
+      "text": "Ich glaube, das war ein Missverständnis. Ich wusste nicht, dass der Test schon heute ist.",
+      "en": "I think that was a misunderstanding. I didn't know the test was already today.",
+      "zh": "我想这是场误会我不知道测试已经到了今天",
+      "audio": "audio/ff21a257f514aab4.mp3"
+    },
+    {
+      "id": "3.32-16",
+      "track": "3.32",
+      "line": 16,
+      "text": "Na ja, dann ist es jetzt so. Alles Gute für den Test!",
+      "en": "Well, that's the way it is now. Happy test!",
+      "zh": "好吧,现在是这样了祝你考试顺利!",
+      "audio": "audio/2a3b5f7c60f0e675.mp3"
+    },
+    {
+      "id": "3.34-0",
       "track": "3.34",
+      "line": 0,
       "text": "1 ● Haben Sie einen Moment Zeit, bitte?",
-      "en": "1 ● Do you have a moment, please?",
       "zh": "有时间吗?",
+      "en": "1 ● Do you have a moment, please?",
       "audio": "audio/71e1a38d06790457.mp3"
     },
     {
+      "id": "3.34-1",
+      "track": "3.34",
+      "line": 1,
+      "text": "2 ● Ich möchte etwas mit Ihnen besprechen.",
+      "en": "2 ● I would like to discuss something with you.",
+      "zh": "2: 我想跟你谈谈.",
+      "audio": "audio/ecf0182e57cbb4eb.mp3"
+    },
+    {
+      "id": "3.34-2",
+      "track": "3.34",
+      "line": 2,
+      "text": "3 ● Sie sind gestern einfach früher gegangen.",
+      "en": "3 ● They just left early yesterday.",
+      "zh": "你昨天早走了3次",
+      "audio": "audio/f3b1ed20cb323d64.mp3"
+    },
+    {
+      "id": "3.34-3",
+      "track": "3.34",
+      "line": 3,
+      "text": "4 ● Bitte geben Sie mir nächstes Mal doch gleich Bescheid, wenn Sie krank sind.",
+      "en": "4 ● Please let me know next time you are ill.",
+      "zh": "下一次你生病的时候,请告诉我一声",
+      "audio": "audio/8d7cf40a1ce323e8.mp3"
+    },
+    {
+      "id": "3.34-4",
+      "track": "3.34",
+      "line": 4,
+      "text": "5 ● Es ist in Ordnung, wenn Sie zum Arzt gehen. Ich muss es nur wissen.",
+      "en": "● It's okay if you go to a doctor. I just need to know.",
+      "zh": "你去看医生没问题的我只想知道",
+      "audio": "audio/effd4efabde5ec02.mp3"
+    },
+    {
+      "id": "3.35-1",
       "track": "3.35",
+      "line": 1,
       "text": "Haben Sie einen Moment Zeit, bitte?",
-      "en": "Do you have a moment, please?",
       "zh": "有时间吗?",
+      "en": "Do you have a moment, please?",
       "audio": "audio/77cea5853a5085f3.mp3"
+    },
+    {
+      "id": "3.35-2",
+      "track": "3.35",
+      "line": 2,
+      "text": "Ja, natürlich.",
+      "en": "Yes, of course.",
+      "zh": "是的,当然.",
+      "audio": "audio/33318c52708509f6.mp3"
+    },
+    {
+      "id": "3.35-4",
+      "track": "3.35",
+      "line": 4,
+      "text": "Ich möchte etwas mit Ihnen besprechen.",
+      "en": "I want to talk to you about something.",
+      "zh": "我想跟你谈谈",
+      "audio": "audio/e2c0f73243d807ef.mp3"
+    },
+    {
+      "id": "3.35-5",
+      "track": "3.35",
+      "line": 5,
+      "text": "Gerne.",
+      "en": "Sure.",
+      "zh": "乐意之至",
+      "audio": "audio/ea48b822332ca80e.mp3"
+    },
+    {
+      "id": "3.35-7",
+      "track": "3.35",
+      "line": 7,
+      "text": "Sie sind gestern einfach früher gegangen.",
+      "en": "You just left early yesterday.",
+      "zh": "他们昨天提前离开了",
+      "audio": "audio/d7c133d9c8b4e746.mp3"
+    },
+    {
+      "id": "3.35-8",
+      "track": "3.35",
+      "line": 8,
+      "text": "Das kann ich Ihnen erklären.",
+      "en": "I can explain.",
+      "zh": "我可以向你解释",
+      "audio": "audio/8656d1361e3048a7.mp3"
+    },
+    {
+      "id": "3.35-10",
+      "track": "3.35",
+      "line": 10,
+      "text": "Bitte geben Sie mir nächstes Mal doch gleich Bescheid, wenn Sie krank sind.",
+      "en": "Please let me know next time you're sick.",
+      "zh": "下次你生病的时候,告诉我一声",
+      "audio": "audio/27a445b3c1a41a6e.mp3"
+    },
+    {
+      "id": "3.35-11",
+      "track": "3.35",
+      "line": 11,
+      "text": "Natürlich, das mache ich.",
+      "en": "Of course, I will.",
+      "zh": "当然,我会的.",
+      "audio": "audio/92d968e5938b1350.mp3"
+    },
+    {
+      "id": "3.35-13",
+      "track": "3.35",
+      "line": 13,
+      "text": "Es ist in Ordnung, wenn Sie zum Arzt gehen. Ich muss es nur wissen.",
+      "en": "It's okay if you go to the doctor. I just need to know.",
+      "zh": "你去看医生也没关系我只想知道",
+      "audio": "audio/f4ab021fb9e37623.mp3"
+    },
+    {
+      "id": "3.35-14",
+      "track": "3.35",
+      "line": 14,
+      "text": "O.k., nächstes Mal sage ich direkt Bescheid.",
+      "en": "Okay, next time, I'll let you know.",
+      "zh": "好吧下次我会直接告诉你",
+      "audio": "audio/d04e869f91db7073.mp3"
+    },
+    {
+      "id": "3.37-0",
+      "track": "3.37",
+      "line": 0,
+      "text": "Wir freuen uns, dass Sie uns hören! Heute ist unser Thema „Berlin“. Sie bekommen bei uns jetzt gleich die besten Tipps für ein Wochenende in Berlin. Wo kann man günstig übernachten? Welche kulturellen Angebote sind interessant? Und wenn Sie Musikfan sind, können Sie auch Karten gewinnen. Die Band „Suchtpotenzial“ spielt bald in Berlin!",
+      "en": "We are glad that you hear us! Today, our theme is \"Berlin. You will get the best tips for a weekend in Berlin right now. Where can you stay cheaply? Which cultural offers are interesting? And if you're a music fan, you can also win cards. The band \"Suchtpotenzial\" will soon be playing in Berlin!",
+      "zh": "很高兴你们能听到我们今天我们讨论的主题是柏林你将得到柏林周末最好的建议在哪里住得起? 有什么文化提议? 如果你喜欢音乐,你也可以赢牌乐队的搜索潜力即将在柏林开始!",
+      "audio": "audio/b05c22f639b2c319.mp3"
+    },
+    {
+      "id": "3.38-0",
+      "track": "3.38",
+      "line": 0,
+      "text": "regnet es in Norddeutschland endlich nicht mehr, aber es gibt viel Wind und es bleibt mit 14 Grad immer noch sehr kühl für diese Jahreszeit. In der Mitte bleibt der Regen noch das ganze Wochenende über. Im Süden gibt es Badewetter bei Sonnenschein und Temperaturen über 25 Grad!",
+      "en": "It finally does not rain in northern Germany anymore, but there is a lot of wind and it still remains very cool for this season at 14 degrees. In the middle, the rain remains for the whole weekend. In the south there is bathing weather in sunshine and temperatures above 25 degrees!",
+      "zh": "北德终于不下雨了但风很大气温为14度每年的这个季节仍非常冷在中间,雨会持续整个周末南方的阳光和温度超过25度",
+      "audio": "audio/068ec29eb10cf15a.mp3"
+    },
+    {
+      "id": "3.39-0",
+      "track": "3.39",
+      "line": 0,
+      "text": "liegen zwischen den Ausfahrten Falkensee und Brieselang Reifen auf der Fahrbahn, bitte fahren Sie vorsichtig. Wir melden uns, sobald die Gefahr vorbei ist. Auf der A115 ist die Unfallstelle wieder frei, und auf den Berliner Stadtautobahnen gibt es auch keine Staus mehr! Wir wünschen Ihnen eine gute Fahrt!",
+      "en": "lie between the exits Falkensee and Brieselang tires on the road, please drive carefully. We'll be in touch as soon as the danger is over. On the A115 the accident site is free again, and on the Berlin city highways there are no more traffic jams! We wish you a good trip!",
+      "zh": "跑道上有鹰湖和布里塞河之间的轮胎请小心开车危险解除后我们会通知你 A115公路上的事故现场又空出来了柏林高速公路上也没有交通堵塞! 祝您旅途愉快",
+      "audio": "audio/bd84f89757f061f0.mp3"
+    },
+    {
+      "id": "3.40-0",
+      "track": "3.40",
+      "line": 0,
+      "text": "der Lehrer von Ihrer Tochter Aurica. Ich rufe Sie an, weil … Wie soll ich das sagen? Auricas Noten sind schon besser. Man merkt, dass Sie mit Aurica lernen. Aber es gibt noch eine Sache, über die ich gerne mit Ihnen reden würde. Können Sie bitte am Mittwoch um 14 Uhr in die Schule kommen?",
+      "en": "the teacher of your daughter Aurica. I'll call you because... How can I say that? Aurica's grades are better. You can tell that you're studying with Aurica. But there's one more thing I'd like to talk to you about. Can you please come to school at 2:00 on Wednesday?",
+      "zh": "你女儿奥瑞卡的老师我打电话给你是因为... 怎么说呢? 奥瑞卡的成绩已经更好了你正在和奥瑞卡学习但还有一件事我想和你谈谈周三下午2点到学校来好吗?",
+      "audio": "audio/a0aa79e26c7136a7.mp3"
+    },
+    {
+      "id": "3.41-0",
+      "track": "3.41",
+      "line": 0,
+      "text": "mir geschickt hast. Toll, dass du an meinen Geburtstag gedacht hast! Ach ja, und ich wollte dich auch noch bitten, zur Party ein paar Songs zum Tanzen mitzubringen. Den Rest habe ich schon organisiert. Jens bringt einen Salat mit und Rosa einen Nachtisch. Dann bis Samstag, ich freu mich schon!",
+      "en": "I sent it to you. I'm glad you thought about my birthday. Oh, and I wanted to ask you to bring some songs to the party to dance. I've already organized the rest. Jens brings a salad and Rosa a dessert. See you Saturday, I'm happy!",
+      "zh": "你派我来的真高兴你还记得我的生日对了,我还想让你带一些歌来派对跳舞其余的我都安排好了延斯带一份沙拉来,罗莎带点心来周六见,我很期待",
+      "audio": "audio/574cb62354a1fdeb.mp3"
     }
   ]
 }

@@ -95,109 +95,1138 @@
   ],
   "speakingQuests": [
     {
+      "id": "2.01-1",
       "track": "2.01",
+      "line": 1,
       "text": "Was machen wir denn heute?",
       "zh": "我们今天做什么呢？",
       "en": "What are we doing today?",
       "audio": "audio/0f792e01c1d97b4b.mp3"
     },
     {
+      "id": "2.01-2",
+      "track": "2.01",
+      "line": 2,
+      "text": "Also, heute ist Samstag und wir putzen am Samstag immer zusammen. Und wir kochen.",
+      "en": "So today's Saturday and we always clean up on Saturday. And we cook.",
+      "zh": "今天是周六我们周六总是一起打扫煮饭",
+      "audio": "audio/e1432b9c1c1a10ff.mp3"
+    },
+    {
+      "id": "2.01-3",
+      "track": "2.01",
+      "line": 3,
+      "text": "Putzen, immer putzen! Es ist doch sauber genug.",
+      "en": "Clean, always clean! It's clean enough.",
+      "zh": "打扫,总是打扫! 够干净了",
+      "audio": "audio/1015e9c5813ea22f.mp3"
+    },
+    {
+      "id": "2.01-4",
+      "track": "2.01",
+      "line": 4,
+      "text": "Wir putzen, o.k.? Und wir machen eine Pizza!",
+      "en": "We're cleaning, okay? And we'll make a pizza!",
+      "zh": "我们打扫卫生,好吗? 我们做匹萨!",
+      "audio": "audio/2af2810d47abcf3e.mp3"
+    },
+    {
+      "id": "2.01-5",
+      "track": "2.01",
+      "line": 5,
+      "text": "Ja, Pizza ist super.",
+      "en": "Yeah, pizza's great.",
+      "zh": "对,披萨很好",
+      "audio": "audio/6178b11bc918e6f1.mp3"
+    },
+    {
+      "id": "2.01-6",
+      "track": "2.01",
+      "line": 6,
+      "text": "Na gut … Und wann spielen wir Fußball? Morgen?",
+      "en": "All right. And when do we play football? Tomorrow?",
+      "zh": "好吧... 我们什么时候去踢足球? 明天?",
+      "audio": "audio/924ab9dd063a723c.mp3"
+    },
+    {
+      "id": "2.01-7",
+      "track": "2.01",
+      "line": 7,
+      "text": "Oma und Opa kommen am Sonntag, und wir frühstücken alle zusammen. Wir haben keine Zeit für Fußball.",
+      "en": "Grandma and Grandpa are coming on Sunday, and we're all having breakfast together. We don't have time for football.",
+      "zh": "外公奶奶周日来我们一起吃早餐没时间踢足球了",
+      "audio": "audio/f191bf1daae7e25e.mp3"
+    },
+    {
+      "id": "2.01-8",
+      "track": "2.01",
+      "line": 8,
+      "text": "O.k., aber wir spielen am Montag Fußball!",
+      "en": "Okay, but we'll play football on Monday.",
+      "zh": "好吧,但我们周一就要踢足球了!",
+      "audio": "audio/918657226b55eba4.mp3"
+    },
+    {
+      "id": "2.01-9",
+      "track": "2.01",
+      "line": 9,
+      "text": "Ja, gut. Aber ohne Arthur. Der Hund macht immer den Ball kaputt. Und wann lernst du für die Schule?",
+      "en": "Yeah, good. But without Arthur. The dog always breaks the ball. And when do you learn for school?",
+      "zh": "好,好但没有亚瑟狗总是把球弄坏. 你什麼時候去學校學習?",
+      "audio": "audio/ec1888ab51a030d2.mp3"
+    },
+    {
+      "id": "2.01-10",
+      "track": "2.01",
+      "line": 10,
+      "text": "Am Dienstag. – Und am Mittwoch und am Donnerstag!",
+      "en": "Tuesday. – And on Wednesday and Thursday!",
+      "zh": "星期二星期三和星期四!",
+      "audio": "audio/f484f39e411e6b5d.mp3"
+    },
+    {
+      "id": "2.01-11",
+      "track": "2.01",
+      "line": 11,
+      "text": "Na dann! … Und Jana, … Tanzabend am Mittwoch … wir tanzen wieder zusammen …",
+      "en": "All right! ... And Jana, ... Dance evening on Wednesday ... we dance together again ...",
+      "zh": "好吧! ... 雅娜... 星期三晚上跳舞... 我们又一起跳舞了...",
+      "audio": "audio/7559aeb8e8326c12.mp3"
+    },
+    {
+      "id": "2.01-12",
+      "track": "2.01",
+      "line": 12,
+      "text": "Super. Tanzen ist so toll.",
+      "en": "Great. Dancing's so great.",
+      "zh": "真棒. 跳舞太爽了",
+      "audio": "audio/bd89d56c32b3c776.mp3"
+    },
+    {
+      "id": "2.01-13",
+      "track": "2.01",
+      "line": 13,
+      "text": "Und Freunde sind toll! Mama, ähm, ich gehe am Donnerstag nach der Schule zu Janek und Tim.",
+      "en": "And friends are great! Mama, um, I'm going to Janek and Tim's after school on Thursday.",
+      "zh": "朋友也很棒! 妈妈,周四放学后我会去Janek和Tim家.",
+      "audio": "audio/36761efb457e88e9.mp3"
+    },
+    {
+      "id": "2.01-14",
+      "track": "2.01",
+      "line": 14,
+      "text": "Freunde besuchen! Du hast es gut. Ich habe diese Woche viel Arbeit. Ich habe viele Termine und ich telefoniere am Freitag endlich mit der Firma in Spanien.",
+      "en": "Visit friends! You're good. I've got a lot of work to do this week. I've got a lot of appointments and I'm finally on the phone with the company in Spain on Friday.",
+      "zh": "探访朋友! 你做得很好这周我有很多工作要做我有很多约会周五我终于会和西班牙的公司通了电话",
+      "audio": "audio/1ce31c061bf6b259.mp3"
+    },
+    {
+      "id": "2.01-15",
+      "track": "2.01",
+      "line": 15,
+      "text": "Ich habe am Freitag ein Zoom-Meeting mit Freunden.",
+      "en": "I have a zoom meeting with friends on Friday.",
+      "zh": "我周五要和朋友开个放大会议",
+      "audio": "audio/da8fd0a296988d54.mp3"
+    },
+    {
+      "id": "2.01-16",
+      "track": "2.01",
+      "line": 16,
+      "text": "So viele Pläne. Jetzt brauche ich einen Kaffee. Lukas, du auch? Und für dich Saft, Oskar?",
+      "en": "So many plans. Now I need some coffee. Lukas, you too? And for you juice, Oskar?",
+      "zh": "这么多计划现在,我需要一杯咖啡. 卢卡斯,你呢? 奥斯卡,你喝果汁吗?",
+      "audio": "audio/c90853602c578c61.mp3"
+    },
+    {
+      "id": "2.01-17",
+      "track": "2.01",
+      "line": 17,
+      "text": "Sehr gern.",
+      "en": "I'd love to.",
+      "zh": "乐意之至",
+      "audio": "audio/1144a735feeea9ba.mp3"
+    },
+    {
+      "id": "2.01-18",
+      "track": "2.01",
+      "line": 18,
+      "text": "Klar!",
+      "en": "Sure!",
+      "zh": "安全!",
+      "audio": "audio/da36863fd1fbb007.mp3"
+    },
+    {
+      "id": "2.02-1",
       "track": "2.02",
+      "line": 1,
       "text": "Guten Morgen Oskar. Weckst du Mama?",
-      "en": "Good morning, Oskar. Are you gonna wake Mom up?",
       "zh": "早安,奥斯卡你能叫醒妈妈吗?",
+      "en": "Good morning, Oskar. Are you gonna wake Mom up?",
       "audio": "audio/71b32474c2202b40.mp3"
     },
     {
+      "id": "2.02-2",
+      "track": "2.02",
+      "line": 2,
+      "text": "Guten Morgen Papa. Ja, mache ich. Wie spät ist es?",
+      "en": "Good morning, Dad. Yes, I will. What time is it?",
+      "zh": "早上好,爸爸好的,我会的现在几点了?",
+      "audio": "audio/c82cd56c67aa57a7.mp3"
+    },
+    {
+      "id": "2.02-3",
+      "track": "2.02",
+      "line": 3,
+      "text": "Es ist 6 Uhr 20.",
+      "en": "It's 6:20.",
+      "zh": "6点20分了",
+      "audio": "audio/db97cfb7daeeb83c.mp3"
+    },
+    {
+      "id": "2.03-0",
+      "track": "2.03",
+      "line": 0,
+      "text": "Guten Morgen Mama! … Mama? … Mama, träumst du? … Mama, frühstücken! … Es ist gleich 6 Uhr 25.",
+      "en": "Good morning, Mom! ... Mom? ... Mom, are you dreaming? ... Mom, have breakfast! ... It's equal to 6:25.",
+      "zh": "早上好,妈妈! ... 妈妈? ... 妈,你在做梦吗? ... 妈妈,吃早餐了! ... 快6点25分了",
+      "audio": "audio/06795e268fdd3806.mp3"
+    },
+    {
+      "id": "2.04-0",
       "track": "2.04",
+      "line": 0,
+      "text": "Jana, guten Morgen, … Kaffee! Der Kaffee ist fertig …, Jana, es ist schon 6 Uhr 40! – Die Arbeit! – Um 7:25 Uhr kommt der Bus.",
+      "en": "Jana, good morning, ... Coffee! The coffee is ready..., Jana, it's already 6:40! - The work! – At 7:25 a.m. the bus arrives.",
+      "zh": "雅娜,早安咖啡! 咖啡好了,雅娜,已经6: 40了工作! 7点25分,巴士会到",
+      "audio": "audio/05ce8a856dfe6828.mp3"
+    },
+    {
+      "id": "2.04-1",
+      "track": "2.04",
+      "line": 1,
+      "text": "Sonntag … Wochenende … schlafen … wunderbar … Ich liebe Sonntag … frühstücken … und Freunde besuchen. – Was ist los? Arbeit??? Der Bus??? Aber heute ist doch Sonntag!",
+      "en": "Sunday... Weekend ... Sleep... Wonderful... I love Sunday... Breakfast ... and visit friends. - What's going on? Work??? The bus?? But it's Sunday!",
+      "zh": "星期天... 周末... 睡觉... 棒极了... ... 我爱星期天... 早餐... 探访朋友怎么了? 工作? 巴士? 但今天是星期天!",
+      "audio": "audio/aa25de130702b310.mp3"
+    },
+    {
+      "id": "2.04-2",
+      "track": "2.04",
+      "line": 2,
       "text": "Nein, heute ist nicht Sonntag. Heute ist Donnerstag!",
-      "en": "No, it's not Sunday. It's Thursday!",
       "zh": "不,今天不是星期天今天是星期四!",
+      "en": "No, it's not Sunday. It's Thursday!",
       "audio": "audio/c95a3975e820aea6.mp3"
     },
     {
+      "id": "2.04-3",
+      "track": "2.04",
+      "line": 3,
+      "text": "Was?? Wie viel Uhr ist es?",
+      "en": "What? What time is it?",
+      "zh": "什么? 几点了?",
+      "audio": "audio/e6ad6688fa008757.mp3"
+    },
+    {
+      "id": "2.04-4",
+      "track": "2.04",
+      "line": 4,
+      "text": "Uhr 40.",
+      "en": "40 o'clock.",
+      "zh": "读作：40: 00.",
+      "audio": "audio/946bc811ed6cf250.mp3"
+    },
+    {
+      "id": "2.04-5",
+      "track": "2.04",
+      "line": 5,
+      "text": "Oh nein!",
+      "en": "Oh, no!",
+      "zh": "哦,不!",
+      "audio": "audio/3b916d1481e4b1e1.mp3"
+    },
+    {
+      "id": "2.05-0",
       "track": "2.05",
+      "line": 0,
       "text": "Tschüss Lukas, tschüss Oskar. Bis heute Abend.",
-      "en": "Bye Luke, bye Oskar. See you tonight.",
       "zh": "再见,卢卡斯,奥斯卡今晚见",
+      "en": "Bye Luke, bye Oskar. See you tonight.",
       "audio": "audio/125fe395ffdbdd0b.mp3"
     },
     {
+      "id": "2.05-1",
+      "track": "2.05",
+      "line": 1,
+      "text": "Tschüss Mama!",
+      "en": "Bye, Mom!",
+      "zh": "再见,妈妈!",
+      "audio": "audio/c65f805ce83b90c4.mp3"
+    },
+    {
+      "id": "2.05-2",
+      "track": "2.05",
+      "line": 2,
+      "text": "Tschüss Jana! Schnell! Der Bus kommt um",
+      "en": "Bye, Jana! Quick! The bus is going to die",
+      "zh": "再见雅娜快! 公交车就要死了",
+      "audio": "audio/7c349f88cc00ac7e.mp3"
+    },
+    {
+      "id": "2.05-3",
+      "track": "2.05",
+      "line": 3,
+      "text": "Uhr 25.",
+      "en": "25 a.m.",
+      "zh": "25点整",
+      "audio": "audio/3934851186e243c8.mp3"
+    },
+    {
+      "id": "2.05-4",
+      "track": "2.05",
+      "line": 4,
+      "text": "… Oh nein! Stopp!",
+      "en": "... Oh, no! Stop!",
+      "zh": "... 哦,不! 住手!",
+      "audio": "audio/d1cd456631444eb7.mp3"
+    },
+    {
+      "id": "2.06-0",
       "track": "2.06",
+      "line": 0,
       "text": "Der Bus ist weg!",
-      "en": "The bus's gone!",
       "zh": "巴士不见了!",
+      "en": "The bus's gone!",
       "audio": "audio/cfa8941337de39cd.mp3"
     },
     {
+      "id": "2.06-1",
+      "track": "2.06",
+      "line": 1,
+      "text": "Es ist schon 7:27 Uhr.",
+      "en": "It's already 7:27.",
+      "zh": "已经7点27分了",
+      "audio": "audio/fbad5a26d593cd0f.mp3"
+    },
+    {
+      "id": "2.06-2",
+      "track": "2.06",
+      "line": 2,
+      "text": "Aber gleich kommt noch ein Bus.",
+      "en": "But there's another bus coming.",
+      "zh": "不过还有一辆巴士要来了",
+      "audio": "audio/b53ebfffa09d205b.mp3"
+    },
+    {
+      "id": "2.06-3",
+      "track": "2.06",
+      "line": 3,
+      "text": "Ja. Ich weiß.",
+      "en": "Yeah. I know.",
+      "zh": "是的我知道",
+      "audio": "audio/3ea1e4291e65d27d.mp3"
+    },
+    {
+      "id": "2.07-0",
       "track": "2.07",
+      "line": 0,
       "text": "Liebe Kundinnen und Kunden. Es ist 20 Uhr. Wir schließen. Bitte gehen Sie zum Ausgang.",
-      "en": "Dear customers. It's 8:00. We're closing. Please go to the exit.",
       "zh": "亲爱的客户和顾客现在是8: 00 我们要关门了请前往出口",
+      "en": "Dear customers. It's 8:00. We're closing. Please go to the exit.",
       "audio": "audio/5747abafed722e84.mp3"
     },
     {
+      "id": "2.07-1",
+      "track": "2.07",
+      "line": 1,
+      "text": "Es ist sieben Uhr. Hier ist Radio Energy mit den Nachrichten. Guten Morgen. London. …",
+      "en": "It's seven o'clock. This is Radio Energy with the news. Good morning. London. ...",
+      "zh": "现在是早上7点这是广播能量,有新闻早上好伦敦 ...",
+      "audio": "audio/1d78f70f14d678b6.mp3"
+    },
+    {
+      "id": "2.07-2",
+      "track": "2.07",
+      "line": 2,
+      "text": "Beim nächsten Ton ist es 21 Uhr 51.",
+      "en": "The next sound is 21 51.",
+      "zh": "下一音符是9点51分",
+      "audio": "audio/6a0f46b548ae7889.mp3"
+    },
+    {
+      "id": "2.07-3",
+      "track": "2.07",
+      "line": 3,
+      "text": "Es ist jetzt 16 Uhr 28.",
+      "en": "It's now 4 p.m. 28.",
+      "zh": "现在是下午4点28分",
+      "audio": "audio/06123eaa21ef3976.mp3"
+    },
+    {
+      "id": "2.08-1",
       "track": "2.08",
+      "line": 1,
       "text": "Guten Morgen! … Es ist Viertel nach sieben. Der Kaffee ist fertig!",
-      "en": "Good morning! … It is a quarter past seven. The coffee is ready!",
       "zh": "早上好！……现在是七点一刻。咖啡煮好了！",
+      "en": "Good morning! … It is a quarter past seven. The coffee is ready!",
       "audio": "audio/2729a274266c1aa5.mp3"
     },
     {
+      "id": "2.08-2",
+      "track": "2.08",
+      "line": 2,
+      "text": "Viertel nach sieben … Noch 10 Minuten schlafen …",
+      "en": "Quarter after seven ... Sleep for 10 minutes...",
+      "zh": "7点15分... 十分钟后睡觉...",
+      "audio": "audio/c07cb0dc877bb92f.mp3"
+    },
+    {
+      "id": "2.08-4",
+      "track": "2.08",
+      "line": 4,
+      "text": "Kommst du?",
+      "en": "Are you coming?",
+      "zh": "你来吗?",
+      "audio": "audio/f4082fab9f607079.mp3"
+    },
+    {
+      "id": "2.08-5",
+      "track": "2.08",
+      "line": 5,
+      "text": "Warte kurz. Wo ist mein Handy?",
+      "en": "Wait a minute. Where's my phone?",
+      "zh": "等等我的手机呢?",
+      "audio": "audio/efba770b7e1ea7fd.mp3"
+    },
+    {
+      "id": "2.08-6",
+      "track": "2.08",
+      "line": 6,
+      "text": "Jetzt komm schon. Es ist schon halb acht.",
+      "en": "Come on. It's already half past eight.",
+      "zh": "来吧,来吧. 已经七点半了",
+      "audio": "audio/5bbf4094ed73b049.mp3"
+    },
+    {
+      "id": "2.08-8",
+      "track": "2.08",
+      "line": 8,
+      "text": "Es ist Viertel vor acht. Haben wir jetzt Englisch?",
+      "en": "It's a quarter to eight. Do we have English now?",
+      "zh": "下午8点45分英文好了吗?",
+      "audio": "audio/acdf0ffa443b0f16.mp3"
+    },
+    {
+      "id": "2.08-9",
+      "track": "2.08",
+      "line": 9,
+      "text": "Ja, da kommt Frau Bürkle.",
+      "en": "Yes, here comes Mrs. Bürkle.",
+      "zh": "是的,巴勃克夫人来了",
+      "audio": "audio/67e95a34fde5054c.mp3"
+    },
+    {
+      "id": "2.08-11",
+      "track": "2.08",
+      "line": 11,
+      "text": "Wann hast du den Termin beim Arzt?",
+      "en": "When do you have a doctor's appointment?",
+      "zh": "你什么时候去医生那里?",
+      "audio": "audio/02702c39392adfbc.mp3"
+    },
+    {
+      "id": "2.08-12",
+      "track": "2.08",
+      "line": 12,
+      "text": "Um halb neun. Wie spät ist es jetzt?",
+      "en": "At 2:30. What time is it now?",
+      "zh": "9: 30. 现在几点了?",
+      "audio": "audio/82247ab5c0abc56e.mp3"
+    },
+    {
+      "id": "2.08-13",
+      "track": "2.08",
+      "line": 13,
+      "text": "Fünf vor acht.",
+      "en": "Five to eight.",
+      "zh": "8点差5分",
+      "audio": "audio/e9303909f07e425b.mp3"
+    },
+    {
+      "id": "2.08-14",
+      "track": "2.08",
+      "line": 14,
+      "text": "Oh, so spät …",
+      "en": "Oh, so late...",
+      "zh": "哦,这么晚了...",
+      "audio": "audio/718912ed90863d12.mp3"
+    },
+    {
+      "id": "2.09-1",
       "track": "2.09",
+      "line": 1,
       "text": "Oskar, hast du heute Nachmittag von zwei bis halb vier Zeit?",
-      "en": "Oskar, do you have two to half this afternoon?",
       "zh": "奥斯卡,下午2: 30到4: 30你有空吗?",
+      "en": "Oskar, do you have two to half this afternoon?",
       "audio": "audio/6f3c19ab0a6662ad.mp3"
     },
     {
+      "id": "2.09-2",
+      "track": "2.09",
+      "line": 2,
+      "text": "Nein Papa, tut mir leid. Ich komme erst um",
+      "en": "No, Dad, I'm sorry. I'm just dying.",
+      "zh": "不,爸爸,对不起. 我差点死掉",
+      "audio": "audio/4025737daae01017.mp3"
+    },
+    {
+      "id": "2.09-3",
+      "track": "2.09",
+      "line": 3,
+      "text": "Wie lange dauert das?",
+      "en": "How long does it take?",
+      "zh": "需要多久?",
+      "audio": "audio/7b2f2b11278e395a.mp3"
+    },
+    {
+      "id": "2.09-4",
+      "track": "2.09",
+      "line": 4,
+      "text": "Zwei Stunden. Von drei bis fünf.",
+      "en": "Two hours. From three to five.",
+      "zh": "两小时从三到五",
+      "audio": "audio/3c11212e4eda8dc7.mp3"
+    },
+    {
+      "id": "2.09-5",
+      "track": "2.09",
+      "line": 5,
+      "text": "Viel Spaß! Bis heute Abend!",
+      "en": "Have fun! See you tonight!",
+      "zh": "玩得开心! 今晚见!",
+      "audio": "audio/5c69e5a63029f8c8.mp3"
+    },
+    {
+      "id": "2.10-0",
       "track": "2.10",
+      "line": 0,
       "text": "Lukas, ich komme heute spät. Erst um Viertel vor neun oder so.",
-      "en": "Lukas, I'm late tonight. It's only about a quarter to nine or so.",
       "zh": "卢卡斯,我今天很晚才回来 9: 45左右左右.",
+      "en": "Lukas, I'm late tonight. It's only about a quarter to nine or so.",
       "audio": "audio/96886fb17a93f455.mp3"
     },
     {
+      "id": "2.10-1",
+      "track": "2.10",
+      "line": 1,
+      "text": "Hast du Stress?",
+      "en": "Are you stressed?",
+      "zh": "你压力很大吗?",
+      "audio": "audio/080261d2f1b1c89e.mp3"
+    },
+    {
+      "id": "2.10-2",
+      "track": "2.10",
+      "line": 2,
+      "text": "Es geht. Ich bin nachmittags beim Friseur. Um halb sieben habe ich dann ein Meeting mit Kollegen in Toronto.",
+      "en": "It's okay. I'll be at the hairdresser's in the afternoon. I'll have a meeting with colleagues in Toronto at 7:30.",
+      "zh": "还行吧? 我下午去理发店我6点半要和同事在多伦多开会",
+      "audio": "audio/35acc6843270a1fb.mp3"
+    },
+    {
+      "id": "2.10-3",
+      "track": "2.10",
+      "line": 3,
+      "text": "Dauert das lange?",
+      "en": "Is this gonna take a long time?",
+      "zh": "要花多长时间?",
+      "audio": "audio/60e904780fd4ace2.mp3"
+    },
+    {
+      "id": "2.10-4",
+      "track": "2.10",
+      "line": 4,
+      "text": "Minuten. Von halb sieben bis acht. Aber dann komme ich gleich.",
+      "en": "Minutes. From half past seven to eight. But then I'll be right there.",
+      "zh": "分钟从7: 30到8: 但我马上过去",
+      "audio": "audio/d1d8d01bc0bd32af.mp3"
+    },
+    {
+      "id": "2.10-5",
+      "track": "2.10",
+      "line": 5,
+      "text": "O.k., bis später.",
+      "en": "Okay, see you later.",
+      "zh": "好,待会见",
+      "audio": "audio/91a352a15a2ea570.mp3"
+    },
+    {
+      "id": "2.10-6",
+      "track": "2.10",
+      "line": 6,
+      "text": "Ja, bis dann!",
+      "en": "See you later.",
+      "zh": "- 再见 - 再见",
+      "audio": "audio/1e173c4548102a9d.mp3"
+    },
+    {
+      "id": "2.11-0",
       "track": "2.11",
+      "line": 0,
+      "text": "Fahrradklingel",
+      "en": "Bicycle bell",
+      "zh": "脚踏车铃声",
+      "audio": "audio/d3b196cdbcf0d33a.mp3"
+    },
+    {
+      "id": "2.11-2",
+      "track": "2.11",
+      "line": 2,
       "text": "Julia, was kosten die Bio-Bananen heute?",
-      "en": "Julia, how much do the organic bananas cost today?",
       "zh": "茱莉亚,今天的生物香蕉多少钱?",
+      "en": "Julia, how much do the organic bananas cost today?",
       "audio": "audio/42653a34b40e13de.mp3"
     },
     {
+      "id": "2.11-3",
+      "track": "2.11",
+      "line": 3,
+      "text": "Eins neunundfünfzig.",
+      "en": "Fifty-nine.",
+      "zh": "一九五九",
+      "audio": "audio/fac6f3c0cfea9ebd.mp3"
+    },
+    {
+      "id": "2.11-4",
+      "track": "2.11",
+      "line": 4,
+      "text": "Danke!",
+      "en": "Thank you!",
+      "zh": "谢谢!",
+      "audio": "audio/917b4c92f2319297.mp3"
+    },
+    {
+      "id": "2.11-5",
+      "track": "2.11",
+      "line": 5,
+      "text": "Hallo Markus. Schön, dass du anrufst …",
+      "en": "Hello, Markus. I'm glad you called...",
+      "zh": "你好,马库斯很高兴你打来...",
+      "audio": "audio/e44d12d1d9384192.mp3"
+    },
+    {
+      "id": "2.11-6",
+      "track": "2.11",
+      "line": 6,
+      "text": "4 ● So ein Chaos!! Oskar, hier sind noch deine Fußballschuhe!",
+      "en": "4 ● Such chaos! Oskar, here's your soccer shoes!",
+      "zh": "4 -1 -4 奥斯卡,你的足球鞋",
+      "audio": "audio/40e38aa26fe011c2.mp3"
+    },
+    {
+      "id": "2.11-7",
+      "track": "2.11",
+      "line": 7,
+      "text": "Ich räume sie ja gleich auf, Mama. Kein Stress!",
+      "en": "I'll clean it up, Mama. No stress!",
+      "zh": "妈妈,我马上去收拾 - 别紧张!",
+      "audio": "audio/87274143dd04ddce.mp3"
+    },
+    {
+      "id": "2.11-9",
+      "track": "2.11",
+      "line": 9,
+      "text": "Kommt ihr am Samstag zum Frühstück?",
+      "en": "Are you coming for breakfast on Saturday?",
+      "zh": "你们周六来吃早餐吗?",
+      "audio": "audio/36a7d7141e4c565d.mp3"
+    },
+    {
+      "id": "2.11-10",
+      "track": "2.11",
+      "line": 10,
+      "text": "Ja, gerne. Um wie viel Uhr?",
+      "en": "Yeah, I'd love to. What time?",
+      "zh": "好的,我很乐意. 几点?",
+      "audio": "audio/96bc88a874cc04b0.mp3"
+    },
+    {
+      "id": "2.11-11",
+      "track": "2.11",
+      "line": 11,
+      "text": "Um 10:00, o.k.?",
+      "en": "At 10:00, okay?",
+      "zh": "10点,好吗?",
+      "audio": "audio/1b20b4eeffbb9f73.mp3"
+    },
+    {
+      "id": "2.11-12",
+      "track": "2.11",
+      "line": 12,
+      "text": "Wecker klingelt",
+      "en": "Alarm clock rings",
+      "zh": "闹钟响起",
+      "audio": "audio/58e900a80bcefd8a.mp3"
+    },
+    {
+      "id": "2.11-14",
+      "track": "2.11",
+      "line": 14,
+      "text": "Gibt es noch Kartoffelsalat?",
+      "en": "Is there any potato salad left?",
+      "zh": "还有土豆沙拉吗?",
+      "audio": "audio/3492652cf393e53a.mp3"
+    },
+    {
+      "id": "2.11-15",
+      "track": "2.11",
+      "line": 15,
+      "text": "Ja, hier bitte. Möchtest du auch noch ein Stück Käse?",
+      "en": "Yes, here you go. Would you like some more cheese?",
+      "zh": "是的,给你. 还要点奶酪吗?",
+      "audio": "audio/3c71e1680c1c19f7.mp3"
+    },
+    {
+      "id": "2.11-16",
+      "track": "2.11",
+      "line": 16,
+      "text": "Nein, danke.",
+      "en": "No, thank you.",
+      "zh": "不用了,谢谢",
+      "audio": "audio/662f1d08c5c1c483.mp3"
+    },
+    {
+      "id": "2.11-17",
+      "track": "2.11",
+      "line": 17,
+      "text": "Der Park ist so schön!",
+      "en": "The park is so beautiful!",
+      "zh": "公园太漂亮了!",
+      "audio": "audio/455f4c5080ee5f47.mp3"
+    },
+    {
+      "id": "2.11-18",
+      "track": "2.11",
+      "line": 18,
+      "text": "Nachrichten",
+      "en": "News",
+      "zh": "消息",
+      "audio": "audio/3bd5ea3fd1bdf010.mp3"
+    },
+    {
+      "id": "2.12-0",
       "track": "2.12",
+      "line": 0,
       "text": "… bitte grüß Mutti! Und gute Besserung! Ja, mache ich. Tschüss!",
-      "en": "… Please say hello to Mum! And wish her a speedy recovery! Yes, I will. Bye!",
       "zh": "……请代我向妈妈问好！也祝她早日康复！好的，我会的。再见！",
+      "en": "… Please say hello to Mum! And wish her a speedy recovery! Yes, I will. Bye!",
       "audio": "audio/8f326d5606276c10.mp3"
     },
     {
+      "id": "2.12-1",
+      "track": "2.12",
+      "line": 1,
+      "text": "Ist alles o.k.?",
+      "en": "Is everything okay?",
+      "zh": "还好吗?",
+      "audio": "audio/3b4f447fd88dab4b.mp3"
+    },
+    {
+      "id": "2.12-2",
+      "track": "2.12",
+      "line": 2,
+      "text": "Meine Eltern kommen am Sonntag doch nicht zum Frühstück. Meine Mutter ist krank.",
+      "en": "My parents don't come for breakfast on Sunday. My mother's sick.",
+      "zh": "我父母星期天不会来吃早餐的我母亲病了",
+      "audio": "audio/0a3b0116b41acf1c.mp3"
+    },
+    {
+      "id": "2.12-3",
+      "track": "2.12",
+      "line": 3,
+      "text": "Oh, schade! Das tut mir leid! Aber … dann stehen wir spät auf, frühstücken lange …",
+      "en": "Oh, too bad! I'm sorry about that! But... then we get up late, have breakfast long ...",
+      "zh": "哦,真可惜! 对不起! 但是... 然后晚起,吃早饭...",
+      "audio": "audio/e187a122ac3a0fec.mp3"
+    },
+    {
+      "id": "2.12-4",
+      "track": "2.12",
+      "line": 4,
+      "text": "… und räumen nicht auf. Ist doch schön!",
+      "en": "... And don't clean up. It's beautiful!",
+      "zh": "... 而且不清理. 真漂亮!",
+      "audio": "audio/4778951a0fea0ea8.mp3"
+    },
+    {
+      "id": "2.12-5",
+      "track": "2.12",
+      "line": 5,
+      "text": "O.k. Und was machen wir am Nachmittag?",
+      "en": "Okay. And what do we do in the afternoon?",
+      "zh": "好的下午我们做什么?",
+      "audio": "audio/283c37355b22147d.mp3"
+    },
+    {
+      "id": "2.12-6",
+      "track": "2.12",
+      "line": 6,
+      "text": "Wir gehen spazieren.",
+      "en": "We're going for a walk.",
+      "zh": "我们出去走走",
+      "audio": "audio/10d1c388cf69a5ba.mp3"
+    },
+    {
+      "id": "2.12-7",
+      "track": "2.12",
+      "line": 7,
+      "text": "Nein, das finde ich langweilig.",
+      "en": "No, I think that's boring.",
+      "zh": "不,我觉得很无聊",
+      "audio": "audio/2f1baa63329a1329.mp3"
+    },
+    {
+      "id": "2.12-8",
+      "track": "2.12",
+      "line": 8,
+      "text": "Was möchtest du denn machen?",
+      "en": "What do you want to do?",
+      "zh": "你想做什么?",
+      "audio": "audio/8104485bc2c869e7.mp3"
+    },
+    {
+      "id": "2.12-9",
+      "track": "2.12",
+      "line": 9,
+      "text": "Ich habe eine super Idee. Wir machen ein Picknick. Wir laden ein paar Freunde ein und dann machen wir ein Picknick im Park.",
+      "en": "I have a great idea. We're going for a picnic. We'll invite some friends and then we'll have a picnic in the park.",
+      "zh": "我有个好主意我们去野餐我们邀请几个朋友来,然后去公园野餐",
+      "audio": "audio/a7912044aa37ea71.mp3"
+    },
+    {
+      "id": "2.12-10",
+      "track": "2.12",
+      "line": 10,
+      "text": "Das ist eine gute Idee. Das machen wir.",
+      "en": "That's a good idea. We'll do that.",
+      "zh": "好主意就这么办",
+      "audio": "audio/e8605f64aea62e85.mp3"
+    },
+    {
+      "id": "2.12-11",
+      "track": "2.12",
+      "line": 11,
+      "text": "Wunderbar, ich rufe nach dem Frühstück Peter an und du fragst Marina. O.k.?",
+      "en": "Wonderful, I'll call Peter after breakfast and you ask Marina. Okay?",
+      "zh": "太好了,我吃完早餐就打电话给彼得你问玛丽娜好吧?",
+      "audio": "audio/a33899772eff30c0.mp3"
+    },
+    {
+      "id": "2.14-1",
       "track": "2.14",
+      "line": 1,
       "text": "Es ist jetzt genau siebzehn Uhr vierzig.",
-      "en": "It's exactly seventeen o'clock forty now.",
       "zh": "现在是下午5点40分",
+      "en": "It's exactly seventeen o'clock forty now.",
       "audio": "audio/cebd5380881aa616.mp3"
     },
     {
+      "id": "2.14-2",
+      "track": "2.14",
+      "line": 2,
+      "text": "Hitradio Bayern. Es ist vier Uhr siebzehn.",
+      "en": "Hit radio Bayern. It's four seventeen.",
+      "zh": "流行电台巴伐利亚. 现在是4点17分",
+      "audio": "audio/c4c894ac1ace515b.mp3"
+    },
+    {
+      "id": "2.14-3",
+      "track": "2.14",
+      "line": 3,
+      "text": "Herzlich willkommen beim Mittagsmagazin. – Es ist dreizehn Uhr zehn.",
+      "en": "Welcome to the midday magazine. – It's thirteen o'clock ten.",
+      "zh": "欢迎光临\"午间杂志\" 现在是下午3点10分",
+      "audio": "audio/12be50f86f8fc8b1.mp3"
+    },
+    {
+      "id": "2.14-4",
+      "track": "2.14",
+      "line": 4,
+      "text": "Vor den Nachrichten spielen wir noch etwas Musik. – Die Zeit: fünfzehn Uhr dreiundzwanzig.",
+      "en": "We'll play some music before the news. – Time: 15 o'clock, twenty-three.",
+      "zh": "新闻前我们先放点音乐时间是15点23分",
+      "audio": "audio/ea94cce8af140b2d.mp3"
+    },
+    {
+      "id": "2.14-5",
+      "track": "2.14",
+      "line": 5,
+      "text": "Guten Morgen. Es ist sechs Uhr zweiundzwanzig.",
+      "en": "Good morning. It's six twenty-two.",
+      "zh": "早上好现在是6点22分",
+      "audio": "audio/4e795a0b1c1b48a2.mp3"
+    },
+    {
+      "id": "2.14-6",
+      "track": "2.14",
+      "line": 6,
+      "text": "Das waren die Nachrichten. Es ist jetzt neun Uhr fünfzehn.",
+      "en": "That was the news. It's now nine o'clock fifteen.",
+      "zh": "这是新闻. 现在9点15分了",
+      "audio": "audio/2a2ece3ac8556cd7.mp3"
+    },
+    {
+      "id": "2.14-7",
+      "track": "2.14",
+      "line": 7,
+      "text": "Es ist zwölf Uhr dreißig.",
+      "en": "It's 12:30.",
+      "zh": "现在是12: 30",
+      "audio": "audio/71adaf87697494e4.mp3"
+    },
+    {
+      "id": "2.14-8",
+      "track": "2.14",
+      "line": 8,
+      "text": "Guten Abend. Es ist einundzwanzig Uhr fünfzehn.",
+      "en": "Good evening. It's twenty-one fifteen.",
+      "zh": "晚上好. 现在是晚上10点15分",
+      "audio": "audio/3fde40678ecb174f.mp3"
+    },
+    {
+      "id": "2.15-0",
       "track": "2.15",
+      "line": 0,
+      "text": "Lehmann, hallo.",
+      "en": "Lehmann, hello.",
+      "zh": "雷曼,你好",
+      "audio": "audio/4d161e8cd2dbe6c4.mp3"
+    },
+    {
+      "id": "2.15-1",
+      "track": "2.15",
+      "line": 1,
       "text": "Guten Morgen Frau Lehmann. Berger hier.",
-      "en": "Good morning, Mrs. Lehmann. Berger here.",
       "zh": "早安,雷曼太太我是伯格",
+      "en": "Good morning, Mrs. Lehmann. Berger here.",
       "audio": "audio/eec037ce6c63b43d.mp3"
     },
     {
+      "id": "2.15-2",
+      "track": "2.15",
+      "line": 2,
+      "text": "Guten Morgen Frau Berger. Sind Sie schon im Büro?",
+      "en": "Good morning, Mrs Berger. Are you in the office yet?",
+      "zh": "早安,柏格夫人你到办公室了吗?",
+      "audio": "audio/3ee3385421eee5ac.mp3"
+    },
+    {
+      "id": "2.15-3",
+      "track": "2.15",
+      "line": 3,
+      "text": "Nein, mein Bus ist weg.",
+      "en": "No, my bus's gone.",
+      "zh": "不,我的公车不见了",
+      "audio": "audio/7c9f1274c09d6695.mp3"
+    },
+    {
+      "id": "2.15-4",
+      "track": "2.15",
+      "line": 4,
+      "text": "Wann sind Sie hier? Um neun haben wir ein Meeting.",
+      "en": "When are you here? We have a meeting at nine.",
+      "zh": "你何时到? 9点有个会议",
+      "audio": "audio/c2bf7b7aa9835f1f.mp3"
+    },
+    {
+      "id": "2.15-5",
+      "track": "2.15",
+      "line": 5,
+      "text": "Ich bin um acht Uhr vierzig im Büro.",
+      "en": "I'll be in the office at eight forty.",
+      "zh": "我8点40分到办公室",
+      "audio": "audio/e8955b3a226f1bf6.mp3"
+    },
+    {
+      "id": "2.15-6",
+      "track": "2.15",
+      "line": 6,
+      "text": "Dann ist alles gut. Bis später.",
+      "en": "Then everything's fine. See you later.",
+      "zh": "那么一切都会好起来的待会见",
+      "audio": "audio/7c6d74a3343d475c.mp3"
+    },
+    {
+      "id": "2.15-7",
+      "track": "2.15",
+      "line": 7,
+      "text": "Bis später, Frau Lehmann.",
+      "en": "See you later, Mrs. Lehmann.",
+      "zh": "待会见,雷曼太太",
+      "audio": "audio/e68418795f4f1c71.mp3"
+    },
+    {
+      "id": "2.16-0",
       "track": "2.16",
+      "line": 0,
       "text": "Guten Tag Herr Brunner. Der Chef möchte Sie um Viertel nach elf in seinem Büro sprechen.",
-      "en": "Hello, Mr Brunner. The boss would like to speak with you in his office at a quarter past eleven.",
       "zh": "您好，布伦纳先生。老板想在十一点一刻在办公室和您谈谈。",
+      "en": "Hello, Mr Brunner. The boss would like to speak with you in his office at a quarter past eleven.",
       "audio": "audio/423c3603c92139e5.mp3"
     },
     {
+      "id": "2.16-1",
+      "track": "2.16",
+      "line": 1,
+      "text": "2 ● Schatz, wie spät ist es?",
+      "en": "2 ● Honey, what time is it?",
+      "zh": "亲爱的,几点了?",
+      "audio": "audio/734bd2f2b29a44cc.mp3"
+    },
+    {
+      "id": "2.16-2",
+      "track": "2.16",
+      "line": 2,
+      "text": "Halb sechs. Schlaf weiter.",
+      "en": "Half six. Go back to sleep.",
+      "zh": "五点半继续睡吧",
+      "audio": "audio/a1a71ec733f4db91.mp3"
+    },
+    {
+      "id": "2.16-3",
+      "track": "2.16",
+      "line": 3,
+      "text": "3 ● Entschuldigung. Wie spät ist es?",
+      "en": "3 ● Apologies. What time is it?",
+      "zh": "对不起,3个. 现在几点了?",
+      "audio": "audio/42a6fc931c7ba5e0.mp3"
+    },
+    {
+      "id": "2.16-4",
+      "track": "2.16",
+      "line": 4,
+      "text": "Viertel vor elf.",
+      "en": "Four-fourth to eleven.",
+      "zh": "11点45分",
+      "audio": "audio/41d75c25e6ee6a53.mp3"
+    },
+    {
+      "id": "2.16-5",
+      "track": "2.16",
+      "line": 5,
+      "text": "4 ● Wo bleibst du denn, Adrian? Es ist schon zwanzig nach acht.",
+      "en": "4 ● Where are you, Adrian? It's already twenty past eight.",
+      "zh": "4点钟方向,艾德里安? 已经8点20分了",
+      "audio": "audio/5da647ab1f2e8fa3.mp3"
+    },
+    {
+      "id": "2.16-6",
+      "track": "2.16",
+      "line": 6,
+      "text": "Moment, ich komme gleich.",
+      "en": "Wait a minute, I'll be right there.",
+      "zh": "等一下,我马上过去",
+      "audio": "audio/eac54157d26832b1.mp3"
+    },
+    {
+      "id": "2.16-7",
+      "track": "2.16",
+      "line": 7,
+      "text": "5 ● Wann beginnt der Film?",
+      "en": "5 ● When does the film begin?",
+      "zh": "5: 00电影何时开始?",
+      "audio": "audio/b3dc019718391799.mp3"
+    },
+    {
+      "id": "2.16-8",
+      "track": "2.16",
+      "line": 8,
+      "text": "Um Viertel nach sieben.",
+      "en": "At quarter past seven.",
+      "zh": "7点15分",
+      "audio": "audio/ebe2d242477fe0a3.mp3"
+    },
+    {
+      "id": "2.19-0",
       "track": "2.19",
+      "line": 0,
       "text": "1 ● Entschuldigung. Wie spät ist es?",
-      "en": "1 ● Apologies. What time is it?",
       "zh": "对不起. 现在几点了?",
+      "en": "1 ● Apologies. What time is it?",
       "audio": "audio/a10ae510d72c2b36.mp3"
+    },
+    {
+      "id": "2.19-1",
+      "track": "2.19",
+      "line": 1,
+      "text": "Es ist Viertel nach zehn.",
+      "en": "It's a quarter past ten.",
+      "zh": "现在是10点15分",
+      "audio": "audio/c0c8f427db9d249d.mp3"
+    },
+    {
+      "id": "2.19-2",
+      "track": "2.19",
+      "line": 2,
+      "text": "2 ● Wo spielt ihr Fußball?",
+      "en": "2 ● Where do you play football?",
+      "zh": "你们在哪里踢足球?",
+      "audio": "audio/c478ac7f88d58d96.mp3"
+    },
+    {
+      "id": "2.19-3",
+      "track": "2.19",
+      "line": 3,
+      "text": "Auf der Straße.",
+      "en": "On the street.",
+      "zh": "在大街上",
+      "audio": "audio/b3d27a94b47e3d4f.mp3"
+    },
+    {
+      "id": "2.19-4",
+      "track": "2.19",
+      "line": 4,
+      "text": "3 ● Möchten Sie einen Stuhl?",
+      "en": "3 ● Would you like a chair?",
+      "zh": "3--3,你想坐椅子吗?",
+      "audio": "audio/fa42c4f15411b416.mp3"
+    },
+    {
+      "id": "2.19-6",
+      "track": "2.19",
+      "line": 6,
+      "text": "4 ● Wie schreibt man die Stadt Stuttgart?",
+      "en": "4 ● How do you write the city of Stuttgart?",
+      "zh": "斯图加特市怎么拼?",
+      "audio": "audio/f0b501f29d08eb4b.mp3"
+    },
+    {
+      "id": "2.19-7",
+      "track": "2.19",
+      "line": 7,
+      "text": "Ich buchstabiere: S-T-U-T-T-G-A-R-T.",
+      "en": "I spell S-T-U-T-T-G-A-R-T.",
+      "zh": "我拼写: S -T -U",
+      "audio": "audio/f8483a9416c0a94a.mp3"
+    },
+    {
+      "id": "2.19-8",
+      "track": "2.19",
+      "line": 8,
+      "text": "5 ● Sprichst du Spanisch?",
+      "en": "5 ● Do you speak Spanish?",
+      "zh": "你会说西班牙语吗?",
+      "audio": "audio/aa69806a522fbf5d.mp3"
+    },
+    {
+      "id": "2.19-9",
+      "track": "2.19",
+      "line": 9,
+      "text": "Ja, und ich spreche auch Portugiesisch.",
+      "en": "Yes, and I speak Portuguese.",
+      "zh": "是的,我也会说葡萄牙语",
+      "audio": "audio/b2597e1b71c98152.mp3"
     }
   ]
 }

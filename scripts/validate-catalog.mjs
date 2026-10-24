@@ -9,6 +9,9 @@ const audioManifest = JSON.parse(await readFile(resolve(distRoot, 'audio/manifes
 const seen = new Set();
 let chapterCount = 0, trackCount = 0, questCount = 0;
 const fail = message => { throw new Error(`Invalid course catalog: ${message}`); };
+const cleanPracticeText = line => line.replace(/^[●○□■▪]\s*/, '').replace(/^\d+\s+(?=[A-ZÄÖÜ])/, '').trim();
+const normalize = text => text.toLowerCase().replace(/[.,!?;:„“‚‘'"…–—()\-]/g, ' ').replace(/\s+/g, ' ').trim();
+const suitable = text => text && !/^\d+$/.test(text) && /[A-Za-zÄÖÜäöüß0-9]/.test(text) && !/^(Dialog|Aufgabe|Übung|Nummer|Satz|Text|Kapitel)\b/i.test(text);
 if (catalog.schemaVersion !== 2) fail('schemaVersion must be 2');
 if (!Array.isArray(catalog.products) || !catalog.products.length) fail('products must be a non-empty array');
 for (const product of catalog.products) {
@@ -37,13 +40,24 @@ for (const product of catalog.products) {
           codes.add(track.code);
         }
         if (!Array.isArray(pack.speakingQuests) || !pack.speakingQuests.length) fail(`${unit.id} has no speaking quest`);
-        const questTracks = new Set();
+        const questIds = new Set(), expected = [], usedText = new Set();
+        for (const track of pack.tracks) {
+          track.text.split('\n').forEach((line, lineIndex) => {
+            const text = cleanPracticeText(line), key = normalize(text);
+            if (!suitable(text) || usedText.has(key)) return;
+            usedText.add(key);
+            expected.push({ id: `${track.code}-${lineIndex}`, track: track.code, line: lineIndex, text });
+          });
+        }
+        if (pack.speakingQuests.length !== expected.length) fail(`${unit.id} covers ${pack.speakingQuests.length}/${expected.length} usable transcript lines`);
         for (const quest of pack.speakingQuests) {
-          if (!quest.track || !quest.text || !quest.zh || !quest.en || !quest.audio) fail(`${unit.id} has an incomplete speaking quest`);
+          if (!quest.id || !quest.track || !Number.isInteger(quest.line) || !quest.text || !quest.zh || !quest.en || !quest.audio) fail(`${unit.id} has an incomplete speaking quest`);
           if (!/[\u3400-\u9fff]/.test(quest.zh) || !/[A-Za-z]/.test(quest.en)) fail(`${unit.id} ${quest.track} has an invalid bilingual translation`);
           if (!codes.has(quest.track)) fail(`${unit.id} speaking quest references missing track ${quest.track}`);
-          if (questTracks.has(quest.track)) fail(`${unit.id} has duplicate speaking quest track ${quest.track}`);
-          questTracks.add(quest.track);
+          if (questIds.has(quest.id)) fail(`${unit.id} has duplicate speaking quest id ${quest.id}`);
+          questIds.add(quest.id);
+          const source = expected.find(item => item.id === quest.id);
+          if (!source || source.track !== quest.track || source.line !== quest.line || source.text !== quest.text) fail(`${unit.id} ${quest.id} does not match its transcript source line`);
           if (!audioManifest[quest.text]) fail(`${unit.id} speaking quest has no bundled reference audio`);
           if (quest.audio !== audioManifest[quest.text]) fail(`${unit.id} ${quest.track} has a mismatched reference audio path`);
           const audio = await stat(resolve(distRoot, audioManifest[quest.text]));

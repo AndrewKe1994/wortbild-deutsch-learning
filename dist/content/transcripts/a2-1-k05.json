@@ -85,81 +85,553 @@
   ],
   "speakingQuests": [
     {
+      "id": "2.02-2",
       "track": "2.02",
+      "line": 2,
+      "text": "Oh Mann, wir stehen schon wieder im Stau! Um wie viel Uhr geht Ihr Flug?",
+      "en": "Oh, man, we're in traffic again! What time is your flight?",
+      "zh": "哦,天啊,又堵车了! 你的航班几点?",
+      "audio": "audio/ae28eac16566a547.mp3"
+    },
+    {
+      "id": "2.02-3",
+      "track": "2.02",
+      "line": 3,
+      "text": "In drei Stunden. Wir haben noch Zeit. Ist das jeden Tag so?",
+      "en": "Three hours. We still have time. Is that so every day?",
+      "zh": "三小时后我们还有时间每天都是这样吗?",
+      "audio": "audio/9f9f5f41b01a1904.mp3"
+    },
+    {
+      "id": "2.02-4",
+      "track": "2.02",
+      "line": 4,
+      "text": "Ja, es wird immer anstrengender.",
+      "en": "Yeah, it's getting harder and harder.",
+      "zh": "是啊,事情越来越复杂了",
+      "audio": "audio/5c18cc7eb3cf975d.mp3"
+    },
+    {
+      "id": "2.02-5",
+      "track": "2.02",
+      "line": 5,
       "text": "Dann ist Taxifahrer auch kein Traumberuf mehr, oder?",
       "zh": "那么开出租车也不再是理想职业了，对吧？",
       "en": "Being a taxi driver isn't a dream job anymore either, is it?",
       "audio": "audio/3d7e258a5261d11f.mp3"
     },
     {
+      "id": "2.02-6",
+      "track": "2.02",
+      "line": 6,
+      "text": "Na ja, was heißt Traumberuf? Ich mache meinen Job gern, weil ich gern mit Menschen zusammen bin und mich gern unterhalte.",
+      "en": "Well, what does dreaming mean? I like to do my job because I like to be with people and talk.",
+      "zh": "梦想是什么? 我喜欢做我的工作因为我喜欢和人交往喜欢聊天",
+      "audio": "audio/e0c2808ccc17fe48.mp3"
+    },
+    {
+      "id": "2.02-7",
+      "track": "2.02",
+      "line": 7,
+      "text": "Bei dem Verkehr hat man ja viel Zeit dazu.",
+      "en": "There's a lot of time to do this with traffic.",
+      "zh": "交通堵塞时间很多啊",
+      "audio": "audio/093026b377760642.mp3"
+    },
+    {
+      "id": "2.02-8",
+      "track": "2.02",
+      "line": 8,
+      "text": "Da haben Sie recht! Wohin fliegen Sie denn? …",
+      "en": "You're right! Where are you going? ...",
+      "zh": "没错! 你要飞去哪里? ...",
+      "audio": "audio/069018d3ba19637c.mp3"
+    },
+    {
+      "id": "2.03-0",
       "track": "2.03",
+      "line": 0,
+      "text": "Herr Keser?",
+      "en": "Mr. Keser?",
+      "zh": "Keser先生?",
+      "audio": "audio/2225dc484716f168.mp3"
+    },
+    {
+      "id": "2.03-1",
+      "track": "2.03",
+      "line": 1,
       "text": "Ja, am Apparat.",
-      "en": "Yeah, on the phone.",
       "zh": "是的,我是.",
+      "en": "Yeah, on the phone.",
       "audio": "audio/e5d4025b2a8f9e48.mp3"
     },
     {
+      "id": "2.03-2",
+      "track": "2.03",
+      "line": 2,
+      "text": "Alex Zorn hier. Es tut mir leid, aber ich komme eine halbe Stunde später zur Besprechung.",
+      "en": "Alex Zorn here. I'm sorry, but I'll be back half an hour later for the meeting.",
+      "zh": "我是艾力克斯抱歉,我半小时后要开会",
+      "audio": "audio/be853aac00267fd9.mp3"
+    },
+    {
+      "id": "2.03-3",
+      "track": "2.03",
+      "line": 3,
+      "text": "Warum? Ist etwas passiert, Herr Zorn?",
+      "en": "Why? Has something happened, Mr. Zorn?",
+      "zh": "为什么? 出了什么事吗,愤怒先生?",
+      "audio": "audio/0c32fa2d8e865dcf.mp3"
+    },
+    {
+      "id": "2.03-4",
+      "track": "2.03",
+      "line": 4,
+      "text": "Ja, mein Fahrrad ist kaputt. Ich bin gerade zur Straßenbahn gelaufen und steige gleich ein. Dann brauche ich noch 25 Minuten.",
+      "en": "Yeah, my bike's broken. I just walked to the tram and got in the car. Then I'll need 25 more minutes.",
+      "zh": "是的,我的自行车坏了我刚走到电车站马上就上车了那我要再25分钟",
+      "audio": "audio/c4c0bf495d952ddc.mp3"
+    },
+    {
+      "id": "2.03-5",
+      "track": "2.03",
+      "line": 5,
+      "text": "Da kann man nichts machen. Wir fangen schon mal ohne Sie an und Sie kommen dann dazu.",
+      "en": "There's nothing you can do. We'll start without you, and you'll get there.",
+      "zh": "你无能为力我们先从你开始,然后你再来",
+      "audio": "audio/ecf6c537af1ae8ce.mp3"
+    },
+    {
+      "id": "2.03-6",
+      "track": "2.03",
+      "line": 6,
+      "text": "O.k., bis gleich.",
+      "en": "Okay, see you soon.",
+      "zh": "好,待会见",
+      "audio": "audio/f125eccc5c25c065.mp3"
+    },
+    {
+      "id": "2.04-0",
       "track": "2.04",
+      "line": 0,
       "text": "Kann ich Ihnen in den Bus helfen?",
-      "en": "Can I help you on the bus?",
       "zh": "需要搭便车吗?",
+      "en": "Can I help you on the bus?",
       "audio": "audio/013768b88bcf63ab.mp3"
     },
     {
+      "id": "2.04-1",
+      "track": "2.04",
+      "line": 1,
+      "text": "Oh, das ist sehr nett. Normalerweise schaffe ich das allein, aber irgendetwas funktioniert heute nicht.",
+      "en": "Oh, that's very nice. Normally I can do this alone, but something doesn't work today.",
+      "zh": "哦,你真好. 通常我一个人可以解决但今天有些事不太对劲",
+      "audio": "audio/47509fc134d91ec8.mp3"
+    },
+    {
+      "id": "2.04-2",
+      "track": "2.04",
+      "line": 2,
+      "text": "Kein Problem, das haben wir gleich. Uups … o.k., schon erledigt.",
+      "en": "No problem, we're about to. Uups... Okay, I'm done.",
+      "zh": "没问题,我们马上就可以了 Upup... 好了,都搞定了",
+      "audio": "audio/4484721399e1b9e4.mp3"
+    },
+    {
+      "id": "2.04-3",
+      "track": "2.04",
+      "line": 3,
+      "text": "Wohin fahren Sie denn?",
+      "en": "Where are you going?",
+      "zh": "你要去哪儿?",
+      "audio": "audio/ee00a20247af55a4.mp3"
+    },
+    {
+      "id": "2.04-4",
+      "track": "2.04",
+      "line": 4,
+      "text": "Ich steige am Marktplatz aus.",
+      "en": "I'm getting out of the marketplace.",
+      "zh": "我在广场下车了",
+      "audio": "audio/5642fe701327274d.mp3"
+    },
+    {
+      "id": "2.04-5",
+      "track": "2.04",
+      "line": 5,
+      "text": "Könnten Sie mir da vielleicht beim Aussteigen helfen?",
+      "en": "Could you help me get out of there?",
+      "zh": "你能帮我下车吗?",
+      "audio": "audio/16744aa0533ea5e2.mp3"
+    },
+    {
+      "id": "2.04-6",
+      "track": "2.04",
+      "line": 6,
+      "text": "Ja klar, kein Problem. Am Marktplatz steige …",
+      "en": "Yeah, sure, no problem. At the market square, climb up ...",
+      "zh": "当然,没问题在市场广场上...",
+      "audio": "audio/42eb75f3f3b6435b.mp3"
+    },
+    {
+      "id": "2.05-1",
       "track": "2.05",
+      "line": 1,
       "text": "Schatz, brauchst du heute das Auto?",
-      "en": "Honey, do you need the car today?",
       "zh": "亲爱的,你今天需要车吗?",
+      "en": "Honey, do you need the car today?",
       "audio": "audio/e40a85622d0c66a1.mp3"
     },
     {
+      "id": "2.05-2",
+      "track": "2.05",
+      "line": 2,
+      "text": "Nein, ich fahre lieber mit dem Rad zur Arbeit. Das ist gesünder.",
+      "en": "No, I'd rather ride my bike to work. That's healthier.",
+      "zh": "不,我宁愿骑自行车去上班这样更健康",
+      "audio": "audio/5d4ae9e406595ce9.mp3"
+    },
+    {
+      "id": "2.05-3",
+      "track": "2.05",
+      "line": 3,
+      "text": "Aber das Auto ist schneller.",
+      "en": "But the car's faster.",
+      "zh": "但车子更快",
+      "audio": "audio/615082e7d9096401.mp3"
+    },
+    {
+      "id": "2.05-4",
+      "track": "2.05",
+      "line": 4,
+      "text": "Das glaubst du.",
+      "en": "You think so.",
+      "zh": "你是这么想的",
+      "audio": "audio/3e4c685177d0ee32.mp3"
+    },
+    {
+      "id": "2.06-0",
       "track": "2.06",
+      "line": 0,
       "text": "Hallo Elli, ich brauche etwa 30 Minuten länger. Ich stehe im Stau. Es gibt jeden Tag mehr Autos.",
-      "en": "Hello, Elli, I need about 30 minutes longer. I'm in traffic. There are more cars every day.",
       "zh": "你好,艾莉,我还需要30分钟我堵车了每天都有很多车",
+      "en": "Hello, Elli, I need about 30 minutes longer. I'm in traffic. There are more cars every day.",
       "audio": "audio/a4a487cc426c686f.mp3"
     },
     {
+      "id": "2.06-1",
+      "track": "2.06",
+      "line": 1,
+      "text": "Vielleicht ist die U-Bahn dann besser?",
+      "en": "Maybe the subway's better then?",
+      "zh": "也许地铁会更好?",
+      "audio": "audio/2b504f8ba763d0fd.mp3"
+    },
+    {
+      "id": "2.06-2",
+      "track": "2.06",
+      "line": 2,
+      "text": "Ist ja gut …",
+      "en": "It's all right.",
+      "zh": "好了,好了,好了,好了,好了,好了",
+      "audio": "audio/5fe2d191b62f81d8.mp3"
+    },
+    {
+      "id": "2.07-0",
       "track": "2.07",
+      "line": 0,
       "text": "So ein Mist. Der Bus kommt schon wieder später! Das Auto ist doch praktischer.",
-      "en": "That's bullshit. The bus will be back later! The car's more practical.",
       "zh": "狗屎. 校车会晚点到车比较方便",
+      "en": "That's bullshit. The bus will be back later! The car's more practical.",
       "audio": "audio/b59ca4ec44316ca1.mp3"
     },
     {
+      "id": "2.07-1",
+      "track": "2.07",
+      "line": 1,
+      "text": "Meinen Sie? Ich finde, es ist viel teurer und meistens noch langsamer.",
+      "en": "You think so? I think it's much more expensive and usually even slower.",
+      "zh": "你这么认为吗? 我觉得要贵得多,而且通常慢得多",
+      "audio": "audio/cbd6143ab5d22154.mp3"
+    },
+    {
+      "id": "2.07-2",
+      "track": "2.07",
+      "line": 2,
+      "text": "Aber bequemer.",
+      "en": "But more comfortable.",
+      "zh": "但更舒服",
+      "audio": "audio/f9e80be6f1dba6b2.mp3"
+    },
+    {
+      "id": "2.10-1",
       "track": "2.10",
+      "line": 1,
       "text": "Mann, dauert das wieder lange heute! Es gibt einfach zu viele Taxis und zu wenig Kunden.",
-      "en": "Man, this is gonna take a long time! There are just too many taxis and too few customers.",
       "zh": "今天又是这么长时间啊! 出租車太多了,顧客太少",
+      "en": "Man, this is gonna take a long time! There are just too many taxis and too few customers.",
       "audio": "audio/a267e4aaab5f2488.mp3"
     },
     {
+      "id": "2.10-2",
+      "track": "2.10",
+      "line": 2,
+      "text": "Am längsten habe ich am Sonntag am Flughafen gewartet. Eine Stunde! Da hat man echt keine Lust mehr, sag ich dir. Ich möchte jetzt am liebsten im Biergarten sitzen.",
+      "en": "The longest I've waited at the airport on Sunday. One hour! You don't feel like it anymore, I tell you. I'd like to sit in the beer garden.",
+      "zh": "星期天我在机场等最久了一小时! 我告诉你,你不再有欲望了我现在最想坐在啤酒花园里",
+      "audio": "audio/dee5f79403d08cd8.mp3"
+    },
+    {
+      "id": "2.10-3",
+      "track": "2.10",
+      "line": 3,
+      "text": "Am liebsten würde ich jetzt aufhören. Das wird heute nichts mehr.",
+      "en": "I'd like to stop now. It won't be any more today.",
+      "zh": "我想现在停止今天不会了",
+      "audio": "audio/86b5ad41950e2c93.mp3"
+    },
+    {
+      "id": "2.10-4",
+      "track": "2.10",
+      "line": 4,
+      "text": "Am besten ist es nachts zwischen 11 und",
+      "en": "It is best to spend the night between 11 and",
+      "zh": "最好是在晚上11: 00和11: 00之间",
+      "audio": "audio/7d59b39711997053.mp3"
+    },
+    {
+      "id": "2.10-5",
+      "track": "2.10",
+      "line": 5,
+      "text": "Uhr. Da fahren am wenigsten Taxis und du kommst am häufigsten dran.",
+      "en": "Clock. You're the least taxis drive and you get the most.",
+      "zh": "表. 出租车最差,你最常去",
+      "audio": "audio/cdb766acde502b96.mp3"
+    },
+    {
+      "id": "2.11-0",
       "track": "2.11",
+      "line": 0,
       "text": "Das Benzin wird auch immer teurer.",
-      "en": "The gasoline is getting more expensive.",
       "zh": "汽油也越来越贵了",
+      "en": "The gasoline is getting more expensive.",
       "audio": "audio/3fb953454716dae8.mp3"
     },
     {
+      "id": "2.11-1",
+      "track": "2.11",
+      "line": 1,
+      "text": "Am billigsten war es gestern am Vormittag bei der Tankstelle am Supermarkt.",
+      "en": "The cheapest thing was yesterday morning at the gas station at the supermarket.",
+      "zh": "昨天早上在超市加油站最便宜的",
+      "audio": "audio/b7689b97444f8d92.mp3"
+    },
+    {
+      "id": "2.11-2",
+      "track": "2.11",
+      "line": 2,
+      "text": "Ich sehe jetzt immer häufiger E-Autos als Taxis.",
+      "en": "I see more and more e-cars than taxis now.",
+      "zh": "我越来越常看到E车比出租车还多",
+      "audio": "audio/710f827538127d96.mp3"
+    },
+    {
+      "id": "2.11-3",
+      "track": "2.11",
+      "line": 3,
+      "text": "Klar, das ist die Zukunft, aber momentan sind E-Autos noch am teuersten.",
+      "en": "Sure, that's the future, but at the moment, e-cars are the most expensive.",
+      "zh": "当然,这是未来,但现在电子汽车是最贵的.",
+      "audio": "audio/725b50a4196c5f81.mp3"
+    },
+    {
+      "id": "2.11-4",
+      "track": "2.11",
+      "line": 4,
+      "text": "Und der Verkehr wird auch nicht besser, wenn alle elektrisch fahren.",
+      "en": "And traffic doesn't get any better when everyone's electric.",
+      "zh": "交通也不可能改善,因为所有人都用电动车.",
+      "audio": "audio/fb46f18430e71f1a.mp3"
+    },
+    {
+      "id": "2.11-5",
+      "track": "2.11",
+      "line": 5,
+      "text": "Klar ist Taxifahren anstrengend. Ich hatte aber schon viele Jobs, und Taxifahren finde ich am interessantesten.",
+      "en": "Of course, taxi rides are exhausting. But I've had a lot of jobs, and I find taxiing the most interesting.",
+      "zh": "开计程车当然很辛苦我做过很多工作开计程车是最有意思的",
+      "audio": "audio/314ffdf0d345da7d.mp3"
+    },
+    {
+      "id": "2.11-6",
+      "track": "2.11",
+      "line": 6,
+      "text": "Ja, das stimmt, man trifft viele Menschen.",
+      "en": "Yeah, that's right, you meet a lot of people.",
+      "zh": "没错,你见了很多人",
+      "audio": "audio/29c593e44e48e4cd.mp3"
+    },
+    {
+      "id": "2.12-0",
       "track": "2.12",
+      "line": 0,
       "text": "Sind Sie der Nächste?",
-      "en": "Are you next?",
       "zh": "你是下一个吗?",
+      "en": "Are you next?",
       "audio": "audio/7c8dadb2a5e23028.mp3"
     },
     {
+      "id": "2.12-1",
+      "track": "2.12",
+      "line": 1,
+      "text": "Ja, bitte. …",
+      "en": "Yes, please. ...",
+      "zh": "是的,请. ...",
+      "audio": "audio/cec9dc320e93bcba.mp3"
+    },
+    {
+      "id": "2.12-2",
+      "track": "2.12",
+      "line": 2,
+      "text": "Sagen Sie, kennen wir uns nicht? Ich glaube, ich habe Sie neulich zum Flughafen gefahren, richtig?",
+      "en": "Tell me, don't we know each other? I think I drove you to the airport the other day, right?",
+      "zh": "我们见过面吗? 我想我前几天开车送你到机场了,对吧?",
+      "audio": "audio/b6c458f06da0151c.mp3"
+    },
+    {
+      "id": "2.12-3",
+      "track": "2.12",
+      "line": 3,
+      "text": "Ja, da haben wir doch länger im Stau gestanden. Aber meinen Flug habe ich bekommen. Jetzt möchte ich in die Hafenstraße 25. Am besten fahren wir am Fluss entlang, das ist am schönsten.",
+      "en": "Yeah, we've been in traffic for a while. But I got my flight. Now I want to go to Hafenstrasse 25. The best way is to drive along the river, which is the most beautiful.",
+      "zh": "是啊,我们塞车的时间比较长但我的航班到了现在我想进入25号港口路我们最好沿着河走,这是最好的办法",
+      "audio": "audio/9f130de2be83d1db.mp3"
+    },
+    {
+      "id": "2.12-4",
+      "track": "2.12",
+      "line": 4,
+      "text": "Aber es hat einen Unfall gegeben.",
+      "en": "But there was an accident.",
+      "zh": "但出了点意外",
+      "audio": "audio/45c04ec21f697635.mp3"
+    },
+    {
+      "id": "2.12-5",
+      "track": "2.12",
+      "line": 5,
+      "text": "Sie haben es auch nicht leicht. O.k., dann nehmen wir die Autobahn, das ist am kürzesten und am schnellsten.",
+      "en": "You don't have it easy either. Okay, then we'll take the highway, which is the shortest and fastest.",
+      "zh": "你也不轻松好,那我们走高速公路,最短最快最快",
+      "audio": "audio/b6931d9bc1d7d7ee.mp3"
+    },
+    {
+      "id": "2.12-6",
+      "track": "2.12",
+      "line": 6,
+      "text": "Alles klar, mach ich … Ja, es ist schon schwer mit den vielen Staus in der Stadt …",
+      "en": "All right, I'll... Yes, it's hard with the many traffic jams in the city ...",
+      "zh": "好吧,我... 对,市内塞车很难...",
+      "audio": "audio/6783eda36f4144f2.mp3"
+    },
+    {
+      "id": "2.13-1",
       "track": "2.13",
+      "line": 1,
       "text": "Guten Morgen, Frau Zorn. Sind Sie jetzt erst gekommen?",
-      "en": "Good morning, Mrs. Zorn. Did you just get here?",
       "zh": "早上好愤怒女士你才刚来?",
+      "en": "Good morning, Mrs. Zorn. Did you just get here?",
       "audio": "audio/8d27b7c48a41d440.mp3"
     },
     {
+      "id": "2.13-2",
+      "track": "2.13",
+      "line": 2,
+      "text": "Ja, Herr Behn, ich habe ewig im Stau gestanden. Ich war fast eine Stunde unterwegs.",
+      "en": "Yes, Mr. Behn, I've been stuck in traffic forever. I was on my way for almost an hour.",
+      "zh": "是的,比恩先生,我塞了好久了我在路上已经快一个小时了",
+      "audio": "audio/49d5c417933d9e1a.mp3"
+    },
+    {
+      "id": "2.13-3",
+      "track": "2.13",
+      "line": 3,
+      "text": "Oh je. Ich fahre ja mit der U-Bahn. Da passiert mir das nicht.",
+      "en": "Oh, my God. I'm on the subway. It's not gonna happen to me.",
+      "zh": "哦,天啊我坐地铁这种事不会发生在我身上的",
+      "audio": "audio/38ce1543f3090895.mp3"
+    },
+    {
+      "id": "2.13-4",
+      "track": "2.13",
+      "line": 4,
+      "text": "Und dann habe ich lange keinen Parkplatz gefunden. Jetzt habe ich das Auto ins Parkhaus gestellt. Das ist teuer.",
+      "en": "And then I haven't found a parking lot in a long time. Now I put the car in the parking garage. That's expensive.",
+      "zh": "很久没有找到停车位了现在我把车停在停车场了这很贵的",
+      "audio": "audio/a6a0f70c6947b899.mp3"
+    },
+    {
+      "id": "2.13-5",
+      "track": "2.13",
+      "line": 5,
+      "text": "Und warum nehmen Sie nicht den Bus?",
+      "en": "And why don't you take the bus?",
+      "zh": "那你为什么不坐公交车?",
+      "audio": "audio/7e64f61f2ca26189.mp3"
+    },
+    {
+      "id": "2.13-6",
+      "track": "2.13",
+      "line": 6,
+      "text": "Weil ich zu lange brauche, und nach der Arbeit muss ich meinen Sohn pünktlich von der Kita abholen.",
+      "en": "Because I'm taking too long, and after work, I have to pick up my son from the daycare center on time.",
+      "zh": "因为我得等太久下班后我得准时从基塔接我儿子",
+      "audio": "audio/ba835b78fa9acb88.mp3"
+    },
+    {
+      "id": "2.16-0",
+      "track": "2.16",
+      "line": 0,
+      "text": "Durchsage 1 Das waren die Nachrichten und jetzt die Verkehrsmeldungen: Achtung, auf der Autobahn A1 hat es einen schweren Unfall gegeben. Die Autobahn von Hamburg nach Lübeck ist zwischen Reinfeld und Kreuz Lübeck gesperrt. Der Stau ist zurzeit 15 Kilometer lang. Bitte benutzen Sie die ausgeschilderten Umleitungen. Auch in Richtung Hamburg haben wir einen Stau von drei Kilometern. Bitte halten Sie an der Unfallstelle nicht an.",
+      "en": "This was the news and now the traffic reports: Attention, there was a serious accident on the A1 motorway. The motorway from Hamburg to Lübeck is closed between Reinfeld and Kreuz Lübeck. The traffic jam is currently 15 kilometres long. Please use the signposted detours. We also have a traffic jam of three kilometres towards Hamburg. Please don't stop at the accident site.",
+      "zh": "这是新闻新闻,现在播报交通信息... ...A1高速公路发生严重事故从汉堡到劳贝克的高速公路在莱因菲尔德和劳贝克的之间被封锁了交通堵塞目前有15公里长请使用上标的重定向汉堡方向也堵车了三公里请在事故现场不要停车",
+      "audio": "audio/58df81ba915da397.mp3"
+    },
+    {
+      "id": "2.17-0",
+      "track": "2.17",
+      "line": 0,
+      "text": "Achtung, alle Autofahrer in Hamburg. Heute Abend findet das Fußballspiel HSV gegen Werder Bremen statt. Alle Parkplätze am Stadion sind bereits besetzt. Bitte benutzen Sie die öffentlichen Verkehrsmittel. Mit der Eintrittskarte zum Spiel können Sie U-Bahn und Busse kostenlos benutzen.",
+      "en": "Attention, all drivers in Hamburg. Tonight the football match HSV against Werder Bremen takes place. All parking spaces at the stadium are already occupied. Please use public transport. With the ticket to the game you can use metro and buses for free.",
+      "zh": "所有汉堡的司机请注意今晚有HSV足球赛对战Wender Breemen 体育场的停车场都被占了请使用公共交通工具赌局的票可以免费使用地铁和公交车",
+      "audio": "audio/284ed72657590047.mp3"
+    },
+    {
+      "id": "2.18-0",
       "track": "2.18",
+      "line": 0,
+      "text": "Und noch eine Information für die Bahnfahrer: Die Deutsche Bahn hat Folgendes mitgeteilt: Auf der Strecke Hamburg–Hannover gibt es technische Probleme. Die Züge in Richtung Hannover haben zurzeit eine Verspätung von",
+      "en": "And another information for the rail drivers: Deutsche Bahn has communicated the following: On the Hamburg–Hannover route there are technical problems. The trains in the direction of Hannover are currently delayed by",
+      "zh": "还有火车司机的进一步信息德国火车站刚刚宣布汉堡汉诺威大道上出现了技术问题前往汉诺威的火车现在延误了",
+      "audio": "audio/2bfcd95dc19b5349.mp3"
+    },
+    {
+      "id": "2.18-1",
+      "track": "2.18",
+      "line": 1,
       "text": "Minuten. Züge aus Hannover kommen mit einer Verspätung von etwa 40 Minuten in Hamburg Hauptbahnhof an.",
-      "en": "Minutes. Trains from Hanover arrive at Hamburg Hauptbahnhof with a delay of about 40 minutes.",
       "zh": "分钟. 从汉诺威来的火车会延误40分钟到达汉堡中央火车站",
+      "en": "Minutes. Trains from Hanover arrive at Hamburg Hauptbahnhof with a delay of about 40 minutes.",
       "audio": "audio/f9b3fffbe5e5ccf3.mp3"
+    },
+    {
+      "id": "2.19-0",
+      "track": "2.19",
+      "line": 0,
+      "text": "Die Lösung heißt: Mehr Fahrräder und Fahrradwege in die Städte! Viele Bürgerinnen und Bürger in den Städten möchten mehr Fahrradwege. So können wir täglich viel Öl sparen. Das ist schön und günstiger als Autofahren. Väter und Söhne können täglich mit ihren Fahrrädern fahren und Mütter und Töchter auch. Schüler und Schülerinnen kommen sicher zur Schule.",
+      "en": "The solution is: More bicycles and bike paths to the cities! Many citizens in the cities want more bicycle paths. So we can save a lot of oil every day. That's nice and cheaper than driving a car. Fathers and sons can ride their bikes daily and mothers and daughters can ride. Students are sure to come to school.",
+      "zh": "解决办法就是多派几辆自行车和几条脚踏车到城市去城市里很多女人和市民都想要更多的自行车道这样我们每天可以省下很多石油这比开车便宜多了父亲和儿子可以每天骑单车母亲和女儿也可以学生和女生会安全到学校去",
+      "audio": "audio/edc2bbb171e116ad.mp3"
     }
   ]
 }

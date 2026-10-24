@@ -100,102 +100,1093 @@
   ],
   "speakingQuests": [
     {
+      "id": "2.54-2",
       "track": "2.54",
+      "line": 2,
       "text": "Und was sind eure Vorschläge für den Berlin- Ausflug? Du hast doch die anderen gefragt, Lea.",
-      "en": "And what are your suggestions for the Berlin trip? You asked the others, Lea.",
       "zh": "柏林之旅有什么建议? 你问过其他人了莉亚",
+      "en": "And what are your suggestions for the Berlin trip? You asked the others, Lea.",
       "audio": "audio/7c05e1cc5dde3143.mp3"
     },
     {
+      "id": "2.54-3",
+      "track": "2.54",
+      "line": 3,
+      "text": "Also, Herr Weber, wir haben natürlich viele Ideen. Wir haben über den Tierpark gesprochen. Aber nicht alle finden das interessant. Osman hat den Fernsehturm vorgeschlagen. Er sagt, dass man von da oben die ganze Stadt sehen kann. Und Maria wollte, dass wir nach Kreuzberg fahren. Aber auf jeden Fall wollen wir alle auf den Fernsehturm.",
+      "en": "So, Mr Weber, of course we have a lot of ideas. We talked about the zoo. But not everyone thinks it's interesting. Osman suggested the TV tower. He says you can see the whole city from up there. And Mary wanted us to go to Kreuzberg. But in any case, we all want to go to the TV tower.",
+      "zh": "韦伯先生,我们有很多想法我们讨论过动物公园但并不是所有人都觉得这样很有趣 Osman建议的电视塔. 他说从上面能看到整个城市 Maria让我们去Crossberg 但无论如何,我们都要上电视台",
+      "audio": "audio/e194f964ad65c211.mp3"
+    },
+    {
+      "id": "2.54-4",
+      "track": "2.54",
+      "line": 4,
+      "text": "Gut, dann machen wir das zuerst. Und wenn wir genug Zeit haben, besuchen wir …",
+      "en": "All right, let's do this first. And if we have enough time, we'll visit...",
+      "zh": "好吧,那我们先来等我们有足够的时间,我们就会去看望...",
+      "audio": "audio/dd6efb625c3e2da8.mp3"
+    },
+    {
+      "id": "2.55-0",
       "track": "2.55",
+      "line": 0,
       "text": "Hi, wie geht es dir, mein lieber Cousin?",
       "zh": "嗨，我亲爱的表亲，你好吗？",
       "en": "Hi, how are you, my dear cousin?",
       "audio": "audio/6d1db573a23d7989.mp3"
     },
     {
+      "id": "2.55-1",
+      "track": "2.55",
+      "line": 1,
+      "text": "Alles gut, Selina, und dir?",
+      "en": "Are you okay, Selina?",
+      "zh": "一切都好,瑟琳娜,你呢?",
+      "audio": "audio/e76236459414ff9b.mp3"
+    },
+    {
+      "id": "2.55-2",
+      "track": "2.55",
+      "line": 2,
+      "text": "Auch gut! In zwei Wochen bin ich in Berlin, das wird super!",
+      "en": "Good. In two weeks I'll be in Berlin, it'll be great!",
+      "zh": "也好! 两周后我就到柏林了一定会很棒的",
+      "audio": "audio/24f3fb79907e787b.mp3"
+    },
+    {
+      "id": "2.55-3",
+      "track": "2.55",
+      "line": 3,
+      "text": "Ja, endlich kommst du mal! Machst du jetzt auch den Tanz-Workshop?",
+      "en": "Yeah, you're finally coming! Are you doing the dance workshop now?",
+      "zh": "是啊,你终于来了! 你现在也参加了舞蹈社团吗?",
+      "audio": "audio/767d428020611c79.mp3"
+    },
+    {
+      "id": "2.55-4",
+      "track": "2.55",
+      "line": 4,
+      "text": "Ne, du, das ist mir doch zu viel. Ich will mehr Zeit mit dir haben. Wir haben uns so lange nicht gesehen. Wir gehen zusammen zum Fußballspiel von Union Berlin und bummeln dann ein bisschen, o.k.? Die Tickets für das Spiel hast du doch bekommen, oder?",
+      "en": "No, you, that's too much for me. I want more time with you. We haven't seen each other in so long. We're going to the Union Berlin football match together and then we're going to stroll a little bit, okay? You got the tickets for the game, didn't you?",
+      "zh": "不,你,这对我来说太过分了我需要更多时间陪你好久不见我们一起参加柏林联盟的足球赛然后转一圈,好吗? 你拿到球赛的票了,对吧?",
+      "audio": "audio/727477004fd92f54.mp3"
+    },
+    {
+      "id": "2.55-5",
+      "track": "2.55",
+      "line": 5,
+      "text": "Ja, klar habe ich die organisiert!",
+      "en": "Yes, of course I organized them!",
+      "zh": "是的,我当然安排好了",
+      "audio": "audio/37e67d6d0e75e8f7.mp3"
+    },
+    {
+      "id": "2.55-6",
+      "track": "2.55",
+      "line": 6,
+      "text": "Du bist einfach der Beste!",
+      "en": "You're just the best!",
+      "zh": "你是最棒的!",
+      "audio": "audio/2b68bfa6d951dd2a.mp3"
+    },
+    {
+      "id": "2.55-7",
+      "track": "2.55",
+      "line": 7,
+      "text": "Sag mal, wie geht es dir?",
+      "en": "Tell me, how are you?",
+      "zh": "- 你好吗?",
+      "audio": "audio/360f4cd6fce179a9.mp3"
+    },
+    {
+      "id": "2.55-8",
+      "track": "2.55",
+      "line": 8,
+      "text": "Heute bin ich müde. Ich habe zuerst gejobbt und dann noch die Küche geputzt.",
+      "en": "Today I'm tired. I did my first job and then I cleaned the kitchen.",
+      "zh": "我今天很累我先去打工,然后打扫厨房",
+      "audio": "audio/9597351bccee6884.mp3"
+    },
+    {
+      "id": "2.55-9",
+      "track": "2.55",
+      "line": 9,
+      "text": "Ach ja, das WG-Leben! Ich bin froh, dass ich jetzt allein lebe!",
+      "en": "Oh, yes, the WG life! I'm glad I'm living alone now!",
+      "zh": "哦,对了,WG生活! 我很高兴我一个人住!",
+      "audio": "audio/1e23022f43212c5e.mp3"
+    },
+    {
+      "id": "2.56-0",
       "track": "2.56",
+      "line": 0,
       "text": "Weißt du schon, dass ich nach Berlin gehe?",
-      "en": "Do you know I'm going to Berlin?",
       "zh": "你知道我要去柏林吗?",
+      "en": "Do you know I'm going to Berlin?",
       "audio": "audio/6a0a95b0675a7698.mp3"
     },
     {
+      "id": "2.56-1",
+      "track": "2.56",
+      "line": 1,
+      "text": "Wann? Am Wochenende? Du willst bestimmt shoppen?",
+      "en": "When? The weekend? You sure you want to shop?",
+      "zh": "什么时候? 周末? 你确定你想买东西?",
+      "audio": "audio/d9114a8a6a2ee6c8.mp3"
+    },
+    {
+      "id": "2.56-2",
+      "track": "2.56",
+      "line": 2,
+      "text": "Nein, nein …",
+      "en": "No, no...",
+      "zh": "不,不...",
+      "audio": "audio/ac606beffab2baff.mp3"
+    },
+    {
+      "id": "2.56-3",
+      "track": "2.56",
+      "line": 3,
+      "text": "Oder besuchst du deine Freunde?",
+      "en": "Or are you visiting your friends?",
+      "zh": "还是去拜访你的朋友?",
+      "audio": "audio/6853b2716998d330.mp3"
+    },
+    {
+      "id": "2.56-4",
+      "track": "2.56",
+      "line": 4,
+      "text": "Nein. Ich mache da meine Ausbildung. Es gibt viele Elektronik-Firmen. Ich habe einen Ausbildungsplatz bekommen. In Berlin!",
+      "en": "Nope. I'm doing my training. There are many electronics companies. I got a training place. In Berlin!",
+      "zh": "不我在那里受训有很多电子公司我得到了一个训练场. 在柏林!",
+      "audio": "audio/7a4f3015bfb9c55a.mp3"
+    },
+    {
+      "id": "2.56-5",
+      "track": "2.56",
+      "line": 5,
+      "text": "Oh toll! Gratuliere, das ist ja super. Wann fängst du an?",
+      "en": "Oh, great! Congratulations, that's great. When do you start?",
+      "zh": "哦,太好了! 恭喜,太棒了你什麼時候開始?",
+      "audio": "audio/0b02694b0e713131.mp3"
+    },
+    {
+      "id": "2.58-0",
       "track": "2.58",
+      "line": 0,
       "text": "Ooo Oo oOoooo Ooooo oOooo",
-      "en": "Ooo Oo oOoo Ooooo oOooo",
       "zh": "哦,哇,哇,哇,哇,哇,哇,哇",
+      "en": "Ooo Oo oOoo Ooooo oOooo",
       "audio": "audio/271d985405222b07.mp3"
     },
     {
+      "id": "2.59-0",
       "track": "2.59",
+      "line": 0,
       "text": "Das war sehr interessant auf dem Schiff! Und wohin gehen wir jetzt?",
-      "en": "That was very interesting on the ship! And where are we going now?",
       "zh": "那艘船很有意思! 那我们现在去哪?",
+      "en": "That was very interesting on the ship! And where are we going now?",
       "audio": "audio/196076af9eb5e87e.mp3"
     },
     {
+      "id": "2.59-1",
+      "track": "2.59",
+      "line": 1,
+      "text": "Wir sind hier auf der Museumsinsel. Gehen wir jetzt ins Museum oder fahren wir auf den Fernsehturm?",
+      "en": "We're here on Museum Island. Are we going to the museum or are we going to the TV tower?",
+      "zh": "这里是博物馆岛我们到博物馆去还是上电视塔?",
+      "audio": "audio/9d53c7fe6695b444.mp3"
+    },
+    {
+      "id": "2.59-2",
+      "track": "2.59",
+      "line": 2,
+      "text": "Das Wetter ist super. Ich hoffe, dass wir jetzt auf den Fernsehturm fahren! Von dort oben hat man einen Blick über die ganze Stadt!",
+      "en": "The weather is great. I hope we're going to the TV tower now! From up there you have a view over the whole city!",
+      "zh": "天气很好我希望我们现在能登上电视塔你可以从上面看看整个城市",
+      "audio": "audio/f794b63175c6c549.mp3"
+    },
+    {
+      "id": "2.59-3",
+      "track": "2.59",
+      "line": 3,
+      "text": "Herr Weber, jetzt gehen wir auf den Fernsehturm, oder?",
+      "en": "Mr. Weber, we're going to the TV tower now, aren't we?",
+      "zh": "韦伯先生,我们现在要去电视台了,对吗?",
+      "audio": "audio/dbefe2034358a1a3.mp3"
+    },
+    {
+      "id": "2.59-4",
+      "track": "2.59",
+      "line": 4,
+      "text": "Genau! Jetzt gehen wir zusammen auf den Fernsehturm und heute Nachmittag kann",
+      "en": "Exactly! Now we go to the TV tower together and this afternoon we can",
+      "zh": "没错! 现在我们一起上电视台今天下午我们就可以...",
+      "audio": "audio/a41558e3fca546d5.mp3"
+    },
+    {
+      "id": "2.59-5",
+      "track": "2.59",
+      "line": 5,
+      "text": "Und wie kommen wir zum Fernsehturm? Gehen wir hier rechts durch den Park?",
+      "en": "And how do we get to the TV tower? Are we going right through the park?",
+      "zh": "我们怎么到电视塔? 我们从这里穿过公园吗?",
+      "audio": "audio/c00ba0bb89649caf.mp3"
+    },
+    {
+      "id": "2.59-6",
+      "track": "2.59",
+      "line": 6,
+      "text": "Nein, ich glaube, das ist die falsche Richtung. Warte, wir schauen mal auf den Stadtplan. Guck mal, wir sind hier am Dom. Wir gehen da vorne links über die Brücke und dann geradeaus bis zum Fernsehturm.",
+      "en": "No, I think that's the wrong direction. Wait, let's look at the map. Look, we're here at the cathedral. We go left over the bridge and then straight ahead to the TV tower.",
+      "zh": "不,我想走错方向了等等,我们看看城市地图看,我们是在多姆河. 左转过桥然后直走到电视台",
+      "audio": "audio/c8906351a76607ab.mp3"
+    },
+    {
+      "id": "2.59-7",
+      "track": "2.59",
+      "line": 7,
+      "text": "Aber Lea, das ist so weit! Können wir nicht Bus fahren? Hier gegenüber ist eine Bushaltestelle.",
+      "en": "But Lea, that's it! Can't we take a bus? There's a bus stop across the street.",
+      "zh": "但是莉亚,这已经足够了! 不能开公交车吗? 对面有公交站",
+      "audio": "audio/604c30abfaceba8b.mp3"
+    },
+    {
+      "id": "2.59-8",
+      "track": "2.59",
+      "line": 8,
+      "text": "Weit? Das sind doch nur 15 Minuten!",
+      "en": "Far? It's only 15 minutes!",
+      "zh": "远吗? 就15分钟而已!",
+      "audio": "audio/14c677776baeb008.mp3"
+    },
+    {
+      "id": "2.60-1",
       "track": "2.60",
+      "line": 1,
       "text": "Du kannst gerne hier bei uns übernachten!",
-      "en": "You can stay here with us!",
       "zh": "你可以来我们家过夜",
+      "en": "You can stay here with us!",
       "audio": "audio/9d76aae8ef097630.mp3"
     },
     {
+      "id": "2.60-2",
+      "track": "2.60",
+      "line": 2,
+      "text": "Danke, das ist lieb, vielleicht schlafe ich das nächste Mal bei euch!",
+      "en": "Thank you, that's sweet, maybe next time I'll sleep with you!",
+      "zh": "谢谢,我下次可能会跟你们一起睡",
+      "audio": "audio/864663f2b05f5012.mp3"
+    },
+    {
+      "id": "2.60-4",
+      "track": "2.60",
+      "line": 4,
+      "text": "Suchen Sie etwas? Kann ich Ihnen helfen?",
+      "en": "Looking for something? Can I help you?",
+      "zh": "你在找什么? 有什么事吗?",
+      "audio": "audio/548f5aedcc125800.mp3"
+    },
+    {
+      "id": "2.60-5",
+      "track": "2.60",
+      "line": 5,
+      "text": "Danke, sehr freundlich, aber das ist nicht nötig. Ich habe hier eine Wegbeschreibung.",
+      "en": "Thank you, very kind, but that's not necessary. I've got directions here.",
+      "zh": "谢谢你,但不必这样我这里有一条线索",
+      "audio": "audio/8bf4fb9b5c0f486b.mp3"
+    },
+    {
+      "id": "2.60-7",
+      "track": "2.60",
+      "line": 7,
+      "text": "Warten Sie, ich nehme schnell Ihren Koffer.",
+      "en": "Wait, I'll take your suitcase.",
+      "zh": "等等,我去拿你的行李",
+      "audio": "audio/eea271c0861da8ff.mp3"
+    },
+    {
+      "id": "2.60-8",
+      "track": "2.60",
+      "line": 8,
+      "text": "Der Koffer ist nicht so schwer, ich komme allein zurecht, danke.",
+      "en": "It's not so hard, I can handle it alone, thank you.",
+      "zh": "箱子没那么重,我自己可以,谢谢",
+      "audio": "audio/286b861ec3468277.mp3"
+    },
+    {
+      "id": "2.60-10",
+      "track": "2.60",
+      "line": 10,
+      "text": "Nimm doch noch ein Stück Kuchen!",
+      "en": "Why don't you take another piece of cake?",
+      "zh": "再吃一块蛋糕吧!",
+      "audio": "audio/7fed79fbf9848585.mp3"
+    },
+    {
+      "id": "2.60-11",
+      "track": "2.60",
+      "line": 11,
+      "text": "Vielen Dank, der schmeckt sehr lecker, aber ich bin wirklich schon satt!",
+      "en": "Thank you very much, it tastes delicious, but I'm really tired!",
+      "zh": "谢谢,它很好吃,但我已经饱了",
+      "audio": "audio/8cbec365e0e89dd3.mp3"
+    },
+    {
+      "id": "2.60-13",
+      "track": "2.60",
+      "line": 13,
+      "text": "Brauchen Sie noch Tickets?",
+      "en": "Do you need any more tickets?",
+      "zh": "还需要票吗?",
+      "audio": "audio/56c0b5a42aba9b4a.mp3"
+    },
+    {
+      "id": "2.60-14",
+      "track": "2.60",
+      "line": 14,
+      "text": "Nein, danke. Wir haben schon Karten.",
+      "en": "No, thank you. We already have tickets.",
+      "zh": "不用了,谢谢我们已经有票了",
+      "audio": "audio/e0bdcf2dfaf65006.mp3"
+    },
+    {
+      "id": "2.60-16",
+      "track": "2.60",
+      "line": 16,
+      "text": "Möchtest du mit uns spielen?",
+      "en": "Would you like to play with us?",
+      "zh": "你想跟我们玩吗?",
+      "audio": "audio/b197cbd82d4cffb9.mp3"
+    },
+    {
+      "id": "2.60-17",
+      "track": "2.60",
+      "line": 17,
+      "text": "Danke, das ist wirklich nett von euch, aber ich lese jetzt lieber.",
+      "en": "Thank you, that's really nice of you, but I'd rather read now.",
+      "zh": "谢谢,你们真好,但我最好先看书",
+      "audio": "audio/e89fd933671aacae.mp3"
+    },
+    {
+      "id": "2.61-0",
       "track": "2.61",
+      "line": 0,
       "text": "Stimmt es, dass du Elektronikerin werden willst, Pina?",
-      "en": "Is it true you want to be an electronician, Pina?",
       "zh": "你真的想当电子家吗皮纳",
+      "en": "Is it true you want to be an electronician, Pina?",
       "audio": "audio/9fa2a47d1e0bc643.mp3"
     },
     {
+      "id": "2.61-1",
+      "track": "2.61",
+      "line": 1,
+      "text": "Ja. Und du, Finn, was möchtest du machen?",
+      "en": "Yeah. And you, Finn, what do you want to do?",
+      "zh": "是的你呢,芬恩,你想做什么?",
+      "audio": "audio/b40de9f6aed7f56e.mp3"
+    },
+    {
+      "id": "2.61-2",
+      "track": "2.61",
+      "line": 2,
+      "text": "Ich weiß es noch nicht genau. Ich glaube, ich will Bäcker werden. Ich möchte zuerst mal ein Praktikum machen. Hast du schon einen Ausbildungsplatz gefunden?",
+      "en": "I don't know yet. I think I want to be a baker. I'd like to do an internship first. Have you found a training place yet?",
+      "zh": "我还不知道我想做面包师我想先做一次实习你找到训练场了吗?",
+      "audio": "audio/0fe41e0d3e6e71bc.mp3"
+    },
+    {
+      "id": "2.61-3",
+      "track": "2.61",
+      "line": 3,
+      "text": "Ja, vor ein paar Tagen.",
+      "en": "Yeah, a few days ago.",
+      "zh": "对,几天前",
+      "audio": "audio/2fcd807ddcd73a89.mp3"
+    },
+    {
+      "id": "2.61-4",
+      "track": "2.61",
+      "line": 4,
+      "text": "Und wo?",
+      "en": "Where?",
+      "zh": "在哪里?",
+      "audio": "audio/1c5e67067fc381d4.mp3"
+    },
+    {
+      "id": "2.61-5",
+      "track": "2.61",
+      "line": 5,
+      "text": "Dreimal darfst du raten. In Berlin! Ich habe mich dort bei vier Firmen beworben. Und es hat geklappt.",
+      "en": "You can guess three times. In Berlin! I applied to four companies there. And it worked.",
+      "zh": "你可以猜三次在柏林! 我申请了四家公司成功了",
+      "audio": "audio/d997b2cd93cef274.mp3"
+    },
+    {
+      "id": "2.61-6",
+      "track": "2.61",
+      "line": 6,
+      "text": "Ich kann es gar nicht glauben, du gehst als Azubi nach Berlin. Nach Berlin. Wahnsinn. Wo wohnst du? Hast du Freunde in Berlin? Kannst du bei ihnen wohnen?",
+      "en": "I can't believe you're going to Berlin as an apprentice. To Berlin. It's amazing. Where do you live? Do you have friends in Berlin? Can you stay with them?",
+      "zh": "真不敢相信你扮成阿祖比去柏林去柏林疯狂. 你住哪? 你在柏林有朋友吗? 你能和他们一起住吗?",
+      "audio": "audio/efb9962e173b0599.mp3"
+    },
+    {
+      "id": "2.61-7",
+      "track": "2.61",
+      "line": 7,
+      "text": "Nein, Papa hat für mich eine kleine Wohnung gefunden. Sie liegt zwar ziemlich weit weg von der Firma, aber mit der U-Bahn ist das kein Problem.",
+      "en": "No, Dad found me a small apartment. It's a long way from the company, but it's not a problem with the subway.",
+      "zh": "不,爸爸给我找了间小公寓她离公司很远,但地铁没问题",
+      "audio": "audio/84e76111a22b86fe.mp3"
+    },
+    {
+      "id": "2.61-8",
+      "track": "2.61",
+      "line": 8,
+      "text": "Wann fängst du in Berlin an?",
+      "en": "When do you start in Berlin?",
+      "zh": "你什么时候开始柏林?",
+      "audio": "audio/b1c0f63f3db98a68.mp3"
+    },
+    {
+      "id": "2.61-9",
+      "track": "2.61",
+      "line": 9,
+      "text": "In zwei Wochen. In ein paar Tagen fahre ich mit Papa hin. Er hilft mir noch in der Wohnung. Und dann geht’s los. Ich bin schon neugierig, aber auch ein bisschen nervös.",
+      "en": "In two weeks. In a few days, I'll go with Dad. He's still helping me in the apartment. And then it starts. I'm curious, but also a little nervous.",
+      "zh": "两周后我过几天要和爸爸一起去他还在公寓帮我然后,我们开始. 我很好奇,但也有点紧张",
+      "audio": "audio/d71f94f3dfbffd5e.mp3"
+    },
+    {
+      "id": "2.62-0",
       "track": "2.62",
+      "line": 0,
       "text": "Woher kommen Sie denn?",
-      "en": "Where are you from?",
       "zh": "你是哪里人?",
+      "en": "Where are you from?",
       "audio": "audio/6c9b9b5c85f69b33.mp3"
     },
     {
+      "id": "2.62-1",
+      "track": "2.62",
+      "line": 1,
+      "text": "Meine Eltern wohnen in Bielefeld, und da bin ich auch zur Realschule gegangen.",
+      "en": "My parents live in Bielefeld, and I went to real school.",
+      "zh": "我父母住在比弗费德我也去实习了",
+      "audio": "audio/dee75f19ac946024.mp3"
+    },
+    {
+      "id": "2.62-2",
+      "track": "2.62",
+      "line": 2,
+      "text": "Und woher kommt Ihr Interesse an Elektronik? Haben Sie schon mal in dem Bereich gearbeitet?",
+      "en": "And where does your interest in electronics come from? Have you ever worked in this area?",
+      "zh": "你为什么会对电子产品感兴趣? 你以前在这个领域工作过吗?",
+      "audio": "audio/baca13028ba57a73.mp3"
+    },
+    {
+      "id": "2.62-3",
+      "track": "2.62",
+      "line": 3,
+      "text": "In der Realschule habe ich ein Praktikum gemacht. Da war ich zwei Wochen in einer Firma. Das hat mir gut gefallen. Und ein Onkel von mir ist Elektroniker. Er findet seinen Beruf super. Und er hat gesagt, dass ich das auch lernen soll.",
+      "en": "I did an internship at the secondary school. I was in a company for two weeks. I liked that. And an uncle of mine is an electronician. He thinks his profession is great. And he said that I should learn that too.",
+      "zh": "我在实习时做过实习我在一家公司待了两周我喜欢这个我叔叔是电子商务员他喜欢自己的工作. 他让我也学这个",
+      "audio": "audio/d9c5206fd8a8f517.mp3"
+    },
+    {
+      "id": "2.62-4",
+      "track": "2.62",
+      "line": 4,
+      "text": "Da hat er recht. Mir macht die Arbeit auch Spaß. Und jetzt besonders, weil ich die Ausbildung der Azubis betreue. Ich möchte, dass sie selbstständig arbeiten können und dass sie in der Berufsschule keine Probleme haben. Warum wollten Sie denn zu uns nach Berlin kommen?",
+      "en": "He's right. I enjoy my work too. And now especially because I'm taking care of the trainees' training. I want them to be able to work independently and have no problems in the vocational school. Why did you want to come to us in Berlin?",
+      "zh": "他说得对我也喜欢工作尤其是因为我对阿基比斯的教育我希望他们能独立工作在职业学校里,他们不会遇到任何问题你为什么要来柏林?",
+      "audio": "audio/2f244a0f72ba763d.mp3"
+    },
+    {
+      "id": "2.62-5",
+      "track": "2.62",
+      "line": 5,
+      "text": "Unsere Familie hat Freunde in Berlin, die haben wir schon ein paar Mal besucht. Es gefällt mir einfach in Berlin, es ist immer viel los! Ich habe ja wirklich Glück, dass ich die Stelle hier bekommen habe.",
+      "en": "Our family has friends in Berlin, we have visited them a few times. I just like it in Berlin, it's always a lot going on! I'm really lucky I got this job.",
+      "zh": "我们家在柏林有朋友我们去过几次我只是喜欢柏林,总是很忙我很幸运能在这里找到工作",
+      "audio": "audio/7436d64d698bbfea.mp3"
+    },
+    {
+      "id": "2.62-6",
+      "track": "2.62",
+      "line": 6,
+      "text": "Wohnen Sie bei Ihren Freunden?",
+      "en": "Do you live with your friends?",
+      "zh": "你和朋友一起住吗?",
+      "audio": "audio/7f58dbd3c382bb7d.mp3"
+    },
+    {
+      "id": "2.62-7",
+      "track": "2.62",
+      "line": 7,
+      "text": "Nein, die haben zu wenig Platz. Meine Eltern haben für mich eine kleine Wohnung gefunden. Sind Sie Berliner, Herr Singer?",
+      "en": "No, they don't have enough space. My parents found me a small apartment. Are you Berliner, Mr. Singer?",
+      "zh": "不,他们太挤了我父母给我找了间小公寓你是柏林人吗,辛格先生?",
+      "audio": "audio/0577f16337c979ac.mp3"
+    },
+    {
+      "id": "2.62-8",
+      "track": "2.62",
+      "line": 8,
+      "text": "Ich denke ja. Ich bin zwar nicht in Berlin geboren, ich lebe aber schon 15 Jahre hier.",
+      "en": "I think so. I was not born in Berlin, but I have lived here for 15 years.",
+      "zh": "我想是吧我虽然不是柏林人但我在这里住了15年",
+      "audio": "audio/a87908eb43e08851.mp3"
+    },
+    {
+      "id": "2.62-9",
+      "track": "2.62",
+      "line": 9,
+      "text": "Haben Sie immer als Elektroniker gearbeitet?",
+      "en": "Have you always worked as an electronics technician?",
+      "zh": "你以前是电子商务员吗?",
+      "audio": "audio/8b9a12d67be4cda4.mp3"
+    },
+    {
+      "id": "2.62-10",
+      "track": "2.62",
+      "line": 10,
+      "text": "Ja, ich mag den Beruf, und mein Sohn auch. Er wohnt noch bei mir und ist bald mit der Ausbildung fertig. In dieser Firma habe ich vor drei Jahren angefangen. Ach, wenn wir schon so schön beim Reden sind: In meiner Abteilung, da sagen wir alle „du“. Ich bin Lukas.",
+      "en": "Yeah, I like the profession, and so do my son. He still lives with me and is soon finished with the training. I started in this company three years ago. Oh, if we're so good at talking, in my department, we all say, \"You.\" I'm Lukas.",
+      "zh": "是的,我喜欢这份工作,我儿子也喜欢他住在我家很快就要完成训练了我三年前开始在这家公司工作啊,既然我们这么善于说话,就在我的部门里,我们全都说\"你\" 我是卢卡斯",
+      "audio": "audio/f07c6e94e3c9ae66.mp3"
+    },
+    {
+      "id": "2.62-11",
+      "track": "2.62",
+      "line": 11,
+      "text": "Danke, das ist sehr nett. Pina!",
+      "en": "Thank you, that's very nice. Pina!",
+      "zh": "谢谢,你真好皮纳!",
+      "audio": "audio/6ee547a19b5cbef9.mp3"
+    },
+    {
+      "id": "2.62-12",
+      "track": "2.62",
+      "line": 12,
+      "text": "O.k., dann wollen wir mal. Zurück zur Arbeit.",
+      "en": "Okay, let's do it. Back to work.",
+      "zh": "好吧,我们开始吧回去工作吧",
+      "audio": "audio/811888fe3ccfddc7.mp3"
+    },
+    {
+      "id": "2.63-1",
       "track": "2.63",
+      "line": 1,
       "text": "Hallo Lea, seid ihr schon in Berlin angekommen?",
-      "en": "Hello Lea, have you arrived in Berlin yet?",
       "zh": "嗨,莉亚,你们到了柏林吗?",
+      "en": "Hello Lea, have you arrived in Berlin yet?",
       "audio": "audio/5fe2fe100cef1b0b.mp3"
     },
     {
+      "id": "2.63-2",
+      "track": "2.63",
+      "line": 2,
+      "text": "Ja, Elif! Die Zugfahrt war lustig. Jetzt sind wir schon im Hostel. Es liegt ganz zentral. Wirklich schade, Elif, dass du nicht mitgekommen bist!",
+      "en": "Yes, Elif! The train ride was funny. We're already at the hostel. It's very central. It's a pity, Elif, you didn't come with me.",
+      "zh": "是的,艾力夫! 火车旅行很有趣现在,我们已经进入了宿舍. 中央位置. 艾力夫,真遗憾你没来",
+      "audio": "audio/8fa48893ecf06a18.mp3"
+    },
+    {
+      "id": "2.63-3",
+      "track": "2.63",
+      "line": 3,
+      "text": "Hm, finde ich auch!",
+      "en": "I think so too!",
+      "zh": "啊,我也这么想!",
+      "audio": "audio/6fc78df1a66be080.mp3"
+    },
+    {
+      "id": "2.63-4",
+      "track": "2.63",
+      "line": 4,
+      "text": "Wie geht es dir denn?",
+      "en": "How are you?",
+      "zh": "你好吗?",
+      "audio": "audio/bfb739eff2c58236.mp3"
+    },
+    {
+      "id": "2.63-5",
+      "track": "2.63",
+      "line": 5,
+      "text": "Es geht schon wieder besser. Ich war eben beim Zahnarzt. Was wollt ihr denn heute Nachmittag machen? Da habt ihr doch frei, oder?",
+      "en": "It's all better. I just went to the dentist's. What are you going to do this afternoon? You're free, aren't you?",
+      "zh": "好多了我刚去看牙医今天下午你们打算干什么? 你们现在可以休息了吧?",
+      "audio": "audio/a08fa89e935d36f6.mp3"
+    },
+    {
+      "id": "2.63-6",
+      "track": "2.63",
+      "line": 6,
+      "text": "Also, das ist gar nicht so einfach. Alle wollen etwas anderes. Ich möchte in den Reichstag. Den sehe ich so oft im Fernsehen, da will ich hin!",
+      "en": "Well, it's not that easy. Everyone wants something else. I want to go to the Reichstag. I see him on TV so many times, I want to go there!",
+      "zh": "这很难说每个人都想要别的东西我想参加帝国大会我常在电视上看到他,我想上那台",
+      "audio": "audio/25f75092e5c4edb3.mp3"
+    },
+    {
+      "id": "2.63-7",
+      "track": "2.63",
+      "line": 7,
+      "text": "Da kommt Martin doch sicher mit.",
+      "en": "I'm sure Martin's coming with you.",
+      "zh": "马丁一定会去的",
+      "audio": "audio/6b931555146950d5.mp3"
+    },
+    {
+      "id": "2.63-8",
+      "track": "2.63",
+      "line": 8,
+      "text": "Ne, Martin will heute ins KaDeWe gehen und shoppen. Du weißt ja, das ist das Kaufhaus in Berlin. Da will er unbedingt hin.",
+      "en": "No, Martin wants to go to KaDeWe today and shop. You know, this is the department store in Berlin. That's where he wants to go.",
+      "zh": "不,马丁今天想去卡德维购物你知道这是柏林的百货公司他很想去那里",
+      "audio": "audio/6582b758bd93978d.mp3"
+    },
+    {
+      "id": "2.63-9",
+      "track": "2.63",
+      "line": 9,
+      "text": "Aha, und was macht Daniel?",
+      "en": "Oh, and what's Daniel doing?",
+      "zh": "丹尼尔呢?",
+      "audio": "audio/da3505e801bd8d5c.mp3"
+    },
+    {
+      "id": "2.63-10",
+      "track": "2.63",
+      "line": 10,
+      "text": "Daniel will mit der U-Bahn nach Kreuzberg fahren. Er sagt, dass der Stadtteil super interessant ist und dass man da auch gut essen kann. Er denkt ja immer zuerst ans Essen.",
+      "en": "Daniel wants to take the subway to Kreuzberg. He says that the neighborhood is super interesting and that you can eat well there. He always thinks about food first.",
+      "zh": "丹尼尔想搭地铁去克罗斯特伯格他说这区非常有趣吃起来也很好他总是先想到食物",
+      "audio": "audio/e0f8edb5746ff25f.mp3"
+    },
+    {
+      "id": "2.63-11",
+      "track": "2.63",
+      "line": 11,
+      "text": "Das stimmt! Er hat mir vor ein paar Tagen schon erzählt, dass er unbedingt nach Kreuzberg will. Und was hat Oscar vor?",
+      "en": "That's right! He told me a few days ago that he wanted to go to Kreuzberg. And what's Oscar doing?",
+      "zh": "没错! 几天前他告诉我他很想去克罗兹堡奥斯卡打算做什么?",
+      "audio": "audio/9f7d593d2fb236ec.mp3"
+    },
+    {
+      "id": "2.63-12",
+      "track": "2.63",
+      "line": 12,
+      "text": "Das weißt du doch, Oscar liebt Museen! Er geht heute Nachmittag ins Mauer-Museum.",
+      "en": "You know that, Oscar loves museums! He's going to the Wall Museum this afternoon.",
+      "zh": "你知道奥斯卡喜欢博物馆吧? 他今天下午要去长城博物馆",
+      "audio": "audio/3f4a8808859c6a78.mp3"
+    },
+    {
+      "id": "2.63-13",
+      "track": "2.63",
+      "line": 13,
+      "text": "Und Dina? Sie findet Geschichte interessant. Geht sie mit?",
+      "en": "And Dina? She finds history interesting. Is she going?",
+      "zh": "迪娜呢? 她觉得故事很有趣她要去吗?",
+      "audio": "audio/23c363cd9116041d.mp3"
+    },
+    {
+      "id": "2.63-14",
+      "track": "2.63",
+      "line": 14,
+      "text": "Ja, das stimmt. Aber sie will mit Yusuf zum Tempelhofer Feld. Das war ja früher ein Flughafen und jetzt kann man da spazieren gehen, skaten, …",
+      "en": "Yeah, that's right. But she wants to go with Yusuf to the Tempelhofer Feld. It used to be an airport, and now you can walk, skate, skate, skate, skate.",
+      "zh": "是的,是的. 但她想带约瑟夫去圣殿场以前是机场现在你可以去散步溜冰",
+      "audio": "audio/61becc2e4f351f86.mp3"
+    },
+    {
+      "id": "2.63-15",
+      "track": "2.63",
+      "line": 15,
+      "text": "Oh oh, Dina und Yusuf … Trefft ihr euch dann alle heute Abend wieder?",
+      "en": "Oh, Dina and Yusuf... Will you all meet again tonight?",
+      "zh": "哦,迪娜和约瑟夫... 你们今晚还会再见面吗?",
+      "audio": "audio/b8a3c26a92458303.mp3"
+    },
+    {
+      "id": "2.63-16",
+      "track": "2.63",
+      "line": 16,
+      "text": "Genau. Jeder macht am Nachmittag, was er am liebsten will. Und später gehen wir dann zusammen essen.",
+      "en": "Exactly. Everyone does what they want to do in the afternoon. And later we'll have dinner together.",
+      "zh": "没错每个人都在下午做自己想做的事然后我们一起吃饭",
+      "audio": "audio/ce38133f4a67c54d.mp3"
+    },
+    {
+      "id": "2.63-17",
+      "track": "2.63",
+      "line": 17,
+      "text": "Eine Currywurst?",
+      "en": "A currywurst?",
+      "zh": "咖哩香肠?",
+      "audio": "audio/8c5a5671b4a74e17.mp3"
+    },
+    {
+      "id": "2.63-18",
+      "track": "2.63",
+      "line": 18,
+      "text": "Vielleicht. Nur Alexa kommt leider nicht mit. Sie möchte heute Abend auf ein Konzert von Tim Bendzko gehen.",
+      "en": "Maybe. Only Alexa isn't coming. She wants to go to a concert by Tim Bendzko tonight.",
+      "zh": "或许吧很遗憾,只有阿丽克萨不能去她今晚想去看蒂姆·本茨科的演唱会",
+      "audio": "audio/e5e1c087ca793fd2.mp3"
+    },
+    {
+      "id": "2.63-19",
+      "track": "2.63",
+      "line": 19,
+      "text": "Hat sie denn schon eine Karte?",
+      "en": "Does she have a card yet?",
+      "zh": "她有地图吗?",
+      "audio": "audio/432390fdbf3a1ede.mp3"
+    },
+    {
+      "id": "2.63-20",
+      "track": "2.63",
+      "line": 20,
+      "text": "Ich glaube ja. Elif, ich geh jetzt los zum Reichstag. Ich schreibe dir später eine Nachricht. O.k.?",
+      "en": "I think so. Elif, I'm going to the Reichstag. I'll send you a message later. Okay?",
+      "zh": "我想是吧艾力,我要去参加帝国日了待会再给你发短信好吧?",
+      "audio": "audio/4ef5ccde7973468b.mp3"
+    },
+    {
+      "id": "2.63-21",
+      "track": "2.63",
+      "line": 21,
+      "text": "Ja, tschüss Lea und viel Spaß heute!",
+      "en": "Yes, bye Lea and have fun today!",
+      "zh": "是啊,再见莉亚,玩得愉快!",
+      "audio": "audio/0d91c791a77617cf.mp3"
+    },
+    {
+      "id": "2.63-22",
+      "track": "2.63",
+      "line": 22,
+      "text": "Und dir gute Besserung. Nächstes Mal kommst du mit!",
+      "en": "And you're getting better. Next time you'll come with me!",
+      "zh": "早日康复下次你跟我回去!",
+      "audio": "audio/2395d93b30cd53d9.mp3"
+    },
+    {
+      "id": "2.65-1",
       "track": "2.65",
+      "line": 1,
       "text": "Entschuldigen Sie bitte, wie komme ich zum Brandenburger Tor?",
-      "en": "Excuse me, how do I get to the Brandenburg Gate?",
       "zh": "请问勃兰登堡门怎么走?",
+      "en": "Excuse me, how do I get to the Brandenburg Gate?",
       "audio": "audio/62feef623249e808.mp3"
     },
     {
+      "id": "2.65-2",
+      "track": "2.65",
+      "line": 2,
+      "text": "O.k., Sie sind hier an der Friedrichstraße. Gehen Sie geradeaus, bis Sie zu einer ganz großen Straße kommen. Da gehen Sie rechts und dann immer geradeaus. Sie sehen dann schon das Brandenburger Tor.",
+      "en": "Okay, you're here on Friedrichstraße. Go straight ahead until you get to a very big road. You go right and then straight ahead. You'll see the Brandenburg Gate.",
+      "zh": "好吧,你在弗里德里希大街直走,直到你走到一条大路你往右走然后一直向前走你会看到勃兰登堡之门",
+      "audio": "audio/e539a669de4fd7af.mp3"
+    },
+    {
+      "id": "2.65-3",
+      "track": "2.65",
+      "line": 3,
+      "text": "Vielen Dank!",
+      "en": "Thank you very much.",
+      "zh": "谢谢!",
+      "audio": "audio/b973f5ca3c1dd287.mp3"
+    },
+    {
+      "id": "2.66-0",
       "track": "2.66",
+      "line": 0,
       "text": "Entschuldigung, könnt ihr uns helfen? Wir wollen zum Brandenburger Tor.",
-      "en": "Excuse me, can you help us? We want to go to the Brandenburg Gate.",
       "zh": "对不起,你们能帮助我们吗? 我们要去勃兰登堡大门",
+      "en": "Excuse me, can you help us? We want to go to the Brandenburg Gate.",
       "audio": "audio/cca003f35983ba5e.mp3"
     },
     {
+      "id": "2.66-1",
+      "track": "2.66",
+      "line": 1,
+      "text": "Klar, kein Problem. Hier ist die U-Bahn- Haltestelle „Französische Straße“. Geht einfach hier die Straße geradeaus. An der zweiten Kreuzung geht ihr links, da ist eine Ampel, und dann wieder geradeaus.",
+      "en": "Sure, no problem. Here is the metro stop \"French Road\". Just go straight out here. At the second intersection you go left, there is a traffic light, and then straight ahead again.",
+      "zh": "没问题这里是法属街的地铁站沿着这条路走就行了第二个路口左转,有红绿灯,然后直走",
+      "audio": "audio/78f1133f165ba24a.mp3"
+    },
+    {
+      "id": "2.66-2",
+      "track": "2.66",
+      "line": 2,
+      "text": "Ist das weit?",
+      "en": "Is that far?",
+      "zh": "远吗?",
+      "audio": "audio/8001e40bd4c84bd5.mp3"
+    },
+    {
+      "id": "2.66-3",
+      "track": "2.66",
+      "line": 3,
+      "text": "Nein, gar nicht. Vielleicht 10 Minuten zu Fuß.",
+      "en": "No, not at all. Maybe 10 minutes on foot.",
+      "zh": "不,不,不,不,不,不. 步行10分钟吧",
+      "audio": "audio/26ed33c4e14fc388.mp3"
+    },
+    {
+      "id": "2.66-4",
+      "track": "2.66",
+      "line": 4,
+      "text": "Super, danke.",
+      "en": "Great, thank you.",
+      "zh": "很好,谢谢",
+      "audio": "audio/d690f046d850ea8f.mp3"
+    },
+    {
+      "id": "2.67-0",
       "track": "2.67",
+      "line": 0,
       "text": "Entschuldigen Sie, wie komme ich von hier zum Brandenburger Tor?",
-      "en": "Excuse me, how do I get to the Brandenburg Gate from here?",
       "zh": "不好意思,我怎么才能从这儿到勃兰登堡门?",
+      "en": "Excuse me, how do I get to the Brandenburg Gate from here?",
       "audio": "audio/c5a31373c5bf55f6.mp3"
     },
     {
+      "id": "2.67-1",
+      "track": "2.67",
+      "line": 1,
+      "text": "Gehen Sie hier bis zur U-Bahn-Haltestelle „Bundestag“ und dann immer geradeaus durch den Park. An der ersten Kreuzung gehen Sie links. Dann wieder geradeaus und dann rechts. Und dann sehen Sie schon das Brandenburger Tor.",
+      "en": "Go here to the underground stop \"Bundestag\" and then always straight through the park. At the first intersection, turn left. Then straight ahead again and then right. And then you'll see the Brandenburg Gate.",
+      "zh": "从这里走到联邦车站然后一直穿过公园第一个路口左转然后直走,然后右转然后你会看到勃兰登堡大门",
+      "audio": "audio/30460f0918f248da.mp3"
+    },
+    {
+      "id": "2.68-0",
+      "track": "2.68",
+      "line": 0,
+      "text": "Hallo, ich bin Martin. Ich wohne in Norddeutschland, an der Ostsee. Die Berge sind weit weg, aber ich bin früher viel Ski gefahren. Das hat mir einfach viel Spaß gemacht. Heute habe ich leider Probleme mit meinen Knien. Aber ich sehe mir gern Skirennen im Fernsehen an. Beim Skifahren gibt es jetzt eine ganz junge und sehr interessante Sportlerin. Sie heißt Emma Aicher. Sie fährt einfach gut. Sie hat schon ein paar Rennen gewonnen. Noch kennen sie erst wenige Leute, aber ich glaube, sie hat echt Zukunft im Skisport! Sie braucht jetzt gute Trainer, dann schafft sie das! Leider kann ich nicht direkt zu den Skirennen gehen, das ist einfach zu weit weg.",
+      "en": "Hello, I'm Martin. I live in northern Germany, on the Baltic Sea. The mountains are far away, but I used to ski a lot. I just enjoyed it a lot. I'm having trouble with my knees today. But I like watching ski races on TV. There is now a very young and very interesting athlete when it comes to skiing. Her name is Emma Aicher. She's just driving well. She's already won a few races. They only know a few people yet, but I think she really has a future in skiing! She needs good coaches now, then she can do it! Unfortunately, I can't go straight to the ski races, that's just too far away.",
+      "zh": "你好,我是马丁我住在北德,在东海山在很远的地方但我以前常滑雪我玩得很开心今天的膝盖有点问题但我喜欢看电视看滑雪滑雪比赛现在有个年轻又有趣的运动员她叫艾玛·艾默什她开车很顺利她已经赢过几次了她以前认识的人很少但我相信她真的有滑雪的前途她现在需要好教练,这样她就能成功很不幸我不能直接去滑雪比赛那太远了",
+      "audio": "audio/8e27422e97a8f42a.mp3"
+    },
+    {
+      "id": "2.69-0",
+      "track": "2.69",
+      "line": 0,
+      "text": "Mein Name ist Bella. Ich gehe gern ins Theater und ich liebe gute Schauspieler. Ich mag auch Filme, besonders dann, wenn die Schauspieler gut sind. Ich bin schon sehr lange ein absoluter Fan von Lars Eidinger. Ich finde, er ist ein genialer Schauspieler. Er kann wirklich alles spielen, von lieb und nett bis sehr, sehr böse. Und er gibt immer alles, er spielt wirklich mit dem ganzen Körper, er singt, er tanzt, er ist einfach unglaublich gut! Ich habe ihn schon sehr oft im Theater gesehen. Auch seine Kinofilme finde ich richtig gut. Aber Lars Eidinger macht nicht nur Theater und Filme, er ist ein sehr kreativer Mensch und macht zum Beispiel ganz tolle Fotos. Das finde ich super!",
+      "en": "My name is Bella. I like going to the theater and I love good actors. I also like movies, especially when the actors are good. I've been an absolute fan of Lars Eidinger for a very long time. I think he's a brilliant actor. He can really play everything, from sweet and nice to very, very bad. And he always gives everything, he really plays with the whole body, he sings, he dances, he's just incredibly good! I've seen him a lot in the theater. I also like his movies really well. But Lars Eidinger not only makes theatre and films, he is a very creative person and takes great photos, for example. I think that's great!",
+      "zh": "我叫Bella 我喜欢看戏,我喜欢好演员我也喜欢电影尤其是当演员们表现好的时候我是拉尔斯·雷文格的超级粉丝很久以来我认为他是个天才演员他真的可以弹出任何一首好歌从温柔到邪恶他总是尽一切努力和整个身体玩耍他唱歌,他跳舞,他太棒了我在剧院见过他很多次了我也很喜欢他的电影但拉尔斯・拉辛格不仅演戏剧和电影他很有创造力,还拍出很棒的照片我喜欢!",
+      "audio": "audio/a01d3901550e738a.mp3"
+    },
+    {
+      "id": "2.70-0",
+      "track": "2.70",
+      "line": 0,
+      "text": "Ich heiße Jonas. Ich spiele selbst Gitarre und singe ein bisschen, aber nur so, als Hobby. Wenn Leute von ihrer Musik leben können, dann finde ich das toll! Ich bin ein großer Fan von Silbermond. Das ist meine Band! Silbermond hat als Schülerband angefangen, und jetzt sind sie schon so lange so erfolgreiche Profi-Musiker. Ich war schon auf vielen Konzerten von ihnen, keine Ahnung, wie viele das waren, aber mehr als zehn sicher! Mir gefällt die Musik, ich finde die Texte super! Und ich finde auch richtig gut, dass die Musiker von Silbermond so viel für andere tun. Sie geben zum Beispiel jungen Bands eine Chance. Die können auf ihren Konzerten im Vorprogramm spielen und so auch bekannter werden.",
+      "en": "My name is Jonas. I play guitar myself and sing a bit, but only as a hobby. If people can live on their music, I think it's great! I'm a big fan of Silver Moon. This is my band! Silbermond has started as a student band, and now they have been so successful professional musicians for so long. I've been to many concerts of them, I don't know how many of them were, but more than ten sure! I like the music, I think the lyrics are great! And I also think it's really good that the musicians of Silbermond do so much for others. For example, they give young bands a chance. They can play in the preliminary program at their concerts and become more well known.",
+      "zh": "我叫乔纳斯我弹吉他,唱歌,但只是业余爱好当人们能靠音乐过活时, 我喜欢这样! 我是银色月亮的大粉丝这是我的乐队! 银月亮开始成为学生乐队了,而现在,他们一直是个成功的职业音乐家我去过很多音乐会我不知道有多少但肯定超过10个我喜欢音乐,我喜欢歌词银月亮音乐家为别人做这么多比如,他们给年轻乐队一个机会他们可以在节目中表演,更出名",
+      "audio": "audio/a333f4583d8842b3.mp3"
+    },
+    {
+      "id": "2.71-1",
       "track": "2.71",
+      "line": 1,
       "text": "Möchten Sie diesen Platz hier?",
-      "en": "Would you like this place?",
       "zh": "你想坐这里吗?",
+      "en": "Would you like this place?",
       "audio": "audio/b8fcd4b23ec6db6d.mp3"
     },
     {
+      "id": "2.71-2",
+      "track": "2.71",
+      "line": 2,
+      "text": "Danke, das ist nett, aber ich stehe lieber.",
+      "en": "Thank you, that's nice, but I'd rather stand.",
+      "zh": "谢谢,你真好,但我宁愿站着",
+      "audio": "audio/7dfd3706c79a4c4b.mp3"
+    },
+    {
+      "id": "2.71-4",
+      "track": "2.71",
+      "line": 4,
+      "text": "Möchten Sie vielleicht einen Kaffee?",
+      "en": "Would you like some coffee?",
+      "zh": "要喝咖啡吗?",
+      "audio": "audio/449873f3260460c9.mp3"
+    },
+    {
+      "id": "2.71-5",
+      "track": "2.71",
+      "line": 5,
+      "text": "Nein danke, im Moment nicht.",
+      "en": "No, thank you. Not right now.",
+      "zh": "不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不.",
+      "audio": "audio/d4943a59d2c51ce4.mp3"
+    },
+    {
+      "id": "2.71-7",
+      "track": "2.71",
+      "line": 7,
+      "text": "Bleib doch zum Abendessen!",
+      "en": "Why don't you stay for dinner?",
+      "zh": "留下来吃晚饭吧",
+      "audio": "audio/6177de5375b929b9.mp3"
+    },
+    {
+      "id": "2.71-8",
+      "track": "2.71",
+      "line": 8,
+      "text": "Tut mir leid, aber ich muss jetzt wirklich gehen.",
+      "en": "I'm sorry, but I really have to go.",
+      "zh": "抱歉,我得走了",
+      "audio": "audio/0be270453e8085e7.mp3"
+    },
+    {
+      "id": "2.71-10",
+      "track": "2.71",
+      "line": 10,
+      "text": "Soll ich Ihre Tasche tragen?",
+      "en": "Should I carry your bag?",
+      "zh": "要我替你拿包包吗?",
+      "audio": "audio/661b2ec84a913f9f.mp3"
+    },
+    {
+      "id": "2.71-11",
+      "track": "2.71",
+      "line": 11,
+      "text": "Vielen Dank, das ist sehr freundlich, aber ich schaffe das allein.",
+      "en": "Thank you very much, that's very kind, but I can do it alone.",
+      "zh": "谢谢,你真好,但我能自己搞定",
+      "audio": "audio/55e312074c57fd65.mp3"
+    },
+    {
+      "id": "2.71-13",
+      "track": "2.71",
+      "line": 13,
+      "text": "Nimm doch noch ein Glas Wein!",
+      "en": "Why don't you take another glass of wine?",
+      "zh": "再喝一杯吧!",
+      "audio": "audio/aa93acb29b66cde7.mp3"
+    },
+    {
+      "id": "2.71-14",
+      "track": "2.71",
+      "line": 14,
+      "text": "Danke, aber ich möchte lieber ein Glas Wasser.",
+      "en": "Thank you, but I'd rather have a glass of water.",
+      "zh": "谢谢,但我想喝点水",
+      "audio": "audio/9937d150919d8c41.mp3"
+    },
+    {
+      "id": "2.72-1",
       "track": "2.72",
+      "line": 1,
       "text": "So, was darf es für Sie sein?",
-      "en": "So, what can it be for you?",
       "zh": "有什么事吗?",
+      "en": "So, what can it be for you?",
       "audio": "audio/e7a18a04c33ee135.mp3"
+    },
+    {
+      "id": "2.72-2",
+      "track": "2.72",
+      "line": 2,
+      "text": "Ich hätte gerne eine Kartoffelsuppe.",
+      "en": "I'd like a potato soup.",
+      "zh": "我要一碗土豆汤",
+      "audio": "audio/cc3c6139f45d8520.mp3"
+    },
+    {
+      "id": "2.72-3",
+      "track": "2.72",
+      "line": 3,
+      "text": "Mit Speck oder vegetarisch?",
+      "en": "With bacon or vegetarian?",
+      "zh": "培根还是素食?",
+      "audio": "audio/c8f7e4bef7721af2.mp3"
+    },
+    {
+      "id": "2.72-4",
+      "track": "2.72",
+      "line": 4,
+      "text": "Vegetarisch, bitte.",
+      "en": "Vegetarian, please.",
+      "zh": "素食主义者,请.",
+      "audio": "audio/abaf52bd800beca9.mp3"
+    },
+    {
+      "id": "2.72-5",
+      "track": "2.72",
+      "line": 5,
+      "text": "Möchten Sie auch eine Hauptspeise?",
+      "en": "Would you like a main course?",
+      "zh": "想吃主餐吗?",
+      "audio": "audio/4c05abc0901c9462.mp3"
+    },
+    {
+      "id": "2.72-6",
+      "track": "2.72",
+      "line": 6,
+      "text": "Ja, was ist Matjesfilet?",
+      "en": "Yeah, what's Matjesfilet?",
+      "zh": "是的,马提耶斯泰特是什么?",
+      "audio": "audio/e6cdc1d32c6bfc13.mp3"
+    },
+    {
+      "id": "2.72-7",
+      "track": "2.72",
+      "line": 7,
+      "text": "Das ist Fisch, Hering. Schmeckt sehr gut.",
+      "en": "That's fish, Hering. It's very good.",
+      "zh": "这是鱼,海林很好吃的",
+      "audio": "audio/0321cf8f6f97bbbd.mp3"
+    },
+    {
+      "id": "2.72-8",
+      "track": "2.72",
+      "line": 8,
+      "text": "O.k., ich probiere das. Und ein Mineralwasser, bitte.",
+      "en": "Okay, I'll try this. And a mineral water, please.",
+      "zh": "好吧,我试试这个还有一瓶矿泉水",
+      "audio": "audio/ea497cc1eb7783a3.mp3"
+    },
+    {
+      "id": "2.72-9",
+      "track": "2.72",
+      "line": 9,
+      "text": "Und für Sie?",
+      "en": "And for you?",
+      "zh": "你呢?",
+      "audio": "audio/7efa43a5ec37d2d8.mp3"
+    },
+    {
+      "id": "2.72-10",
+      "track": "2.72",
+      "line": 10,
+      "text": "Ich hätte gerne die Frikadellen mit Kartoffelsalat.",
+      "en": "I'd like to have the frikadels with potato salad.",
+      "zh": "我要一份薯片和土豆沙拉",
+      "audio": "audio/b22fac20474283ad.mp3"
+    },
+    {
+      "id": "2.72-11",
+      "track": "2.72",
+      "line": 11,
+      "text": "Und was möchten Sie trinken?",
+      "en": "And what do you want to drink?",
+      "zh": "你想喝什么?",
+      "audio": "audio/c854a01aa98e6048.mp3"
+    },
+    {
+      "id": "2.72-12",
+      "track": "2.72",
+      "line": 12,
+      "text": "Ein Bier bitte.",
+      "en": "A beer, please.",
+      "zh": "麻烦给我一杯啤酒",
+      "audio": "audio/d08831af03b420d6.mp3"
     }
   ]
 }

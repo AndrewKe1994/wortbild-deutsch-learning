@@ -70,60 +70,796 @@
   ],
   "speakingQuests": [
     {
+      "id": "1.51-1",
       "track": "1.51",
+      "line": 1,
       "text": "Opa Carl feiert bald Geburtstag. Da brauche ich was zum Anziehen!",
       "zh": "Carl 爷爷快过生日了。我得找件衣服穿！",
       "en": "Grandpa Carl is celebrating his birthday soon. I need something to wear!",
       "audio": "audio/abcbd74c7f7f131d.mp3"
     },
     {
+      "id": "1.51-2",
+      "track": "1.51",
+      "line": 2,
+      "text": "Aber Papa, da ist doch ganz viel im Schrank!",
+      "en": "But Dad, there's a lot in the closet!",
+      "zh": "爸爸,衣橱里有很多东西",
+      "audio": "audio/e1dde8107348d912.mp3"
+    },
+    {
+      "id": "1.51-3",
+      "track": "1.51",
+      "line": 3,
+      "text": "Klar, Theo, aber zu Opas 70. Geburtstag muss ich schon ein bisschen schick aussehen.",
+      "en": "Sure, Theo, but to Grandpa's 70. I'm gonna have to look a little fancy on my birthday.",
+      "zh": "当然,西奥多,但去爷爷的70号房生日一定让我看起来帅气一点",
+      "audio": "audio/9bf6a9db77dad153.mp3"
+    },
+    {
+      "id": "1.51-4",
+      "track": "1.51",
+      "line": 4,
+      "text": "Du hast eine grüne Hose mit vielen Taschen, Papa. Die ist so schön!",
+      "en": "You've got green pants with lots of pockets, Dad. It's so beautiful!",
+      "zh": "你有一条带很多包的绿色裤子爸爸真漂亮!",
+      "audio": "audio/fe13cff2cf07d09f.mp3"
+    },
+    {
+      "id": "1.51-5",
+      "track": "1.51",
+      "line": 5,
+      "text": "Die ist gut für zu Hause, Theo, aber nicht für die Geburtstagsfeier von Opa. Ich glaube, ich brauche etwas Neues … Oskar, passt dir deine",
+      "en": "It's good for home, Theo, but not for Grandpa's birthday party. I think I need something new... Oskar, do you like your",
+      "zh": "这对家里好,西奥,但不适合爷爷的生日派对我想我需要新的... 奥斯卡,你穿成你自己的",
+      "audio": "audio/a7c04d5f38fce70b.mp3"
+    },
+    {
+      "id": "1.51-6",
+      "track": "1.51",
+      "line": 6,
+      "text": "Die ist viel zu klein!",
+      "en": "It's way too small!",
+      "zh": "太小了!",
+      "audio": "audio/7c1f4b0cfdde3902.mp3"
+    },
+    {
+      "id": "1.51-7",
+      "track": "1.51",
+      "line": 7,
+      "text": "Aber du kannst zu Opas Geburtstagsfeier nicht in alten Jeans und T-Shirt gehen!",
+      "en": "But you can't go to Grandpa's birthday party in old jeans and t-shirt!",
+      "zh": "但你不能穿着牛仔裤和T恤参加外公的生日派对!",
+      "audio": "audio/fef91fa87327c3af.mp3"
+    },
+    {
+      "id": "1.51-8",
+      "track": "1.51",
+      "line": 8,
+      "text": "Wieso?",
+      "en": "Why?",
+      "zh": "为什么?",
+      "audio": "audio/d5c1675871f649ad.mp3"
+    },
+    {
+      "id": "1.51-9",
+      "track": "1.51",
+      "line": 9,
+      "text": "Oskar, mach es einfach für Opa, o.k.? Mama geht sicher gern mit dir einkaufen. Vielleicht kann sie dich am Montag von der Schule abholen und dann geht ihr zusammen einkaufen.",
+      "en": "Oskar, just do it for grandpa, okay? I'm sure Mom would like to go shopping with you. Maybe she can pick you up from school on Monday, and then she'll go shopping together.",
+      "zh": "奥斯卡,就当是爷爷吧我敢肯定,妈妈会很乐意带你去购物. 周一她可以去接你上学然后你们一起去逛街",
+      "audio": "audio/aee96cea3ca82405.mp3"
+    },
+    {
+      "id": "1.51-10",
+      "track": "1.51",
+      "line": 10,
+      "text": "Einkaufen – oh, nee! Das ist langweilig und am Montag kann ich nicht, da gehe ich mit Olli schwimmen.",
+      "en": "Shopping – oh, no! That's boring and I can't go swimming with Olli on Monday.",
+      "zh": "哦,不! 太无聊了星期一我不行,我和欧利去游泳",
+      "audio": "audio/53dcb2de6bd304f9.mp3"
+    },
+    {
+      "id": "1.51-11",
+      "track": "1.51",
+      "line": 11,
+      "text": "Dann geht ihr eben am Dienstag einkaufen.",
+      "en": "Then you'll go shopping on Tuesday.",
+      "zh": "那周二你们去购物吧",
+      "audio": "audio/b4cefea06e8a78d0.mp3"
+    },
+    {
+      "id": "1.51-12",
+      "track": "1.51",
+      "line": 12,
+      "text": "Na super!",
+      "en": "That's great!",
+      "zh": "太好了!",
+      "audio": "audio/840f5665bd44271a.mp3"
+    },
+    {
+      "id": "1.51-13",
+      "track": "1.51",
+      "line": 13,
+      "text": "Und was soll ich anziehen, Papa?",
+      "en": "And what am I supposed to wear, Dad?",
+      "zh": "爸爸,我该穿什么?",
+      "audio": "audio/e16e65224df9f089.mp3"
+    },
+    {
+      "id": "1.51-14",
+      "track": "1.51",
+      "line": 14,
+      "text": "Deine blaue Hose ist sehr schön, Theo. Die kannst du anziehen. Und den neuen Pullover.",
+      "en": "Your blue pants are very nice, Theo. You can put them on. And the new sweater.",
+      "zh": "你的蓝色裤子很漂亮,西奥你可以穿上它和新的毛衣.",
+      "audio": "audio/e46e4e8953225c46.mp3"
+    },
+    {
+      "id": "1.51-15",
+      "track": "1.51",
+      "line": 15,
+      "text": "Au ja! Und meine blauen Gummistiefel! Die sind so schön!",
+      "en": "Oh, yes! And my blue rubber boots! They're so beautiful!",
+      "zh": "哦,是的! 还有我的蓝色橡皮鞋! 真漂亮!",
+      "audio": "audio/55a1cfee4dcc8fa7.mp3"
+    },
+    {
+      "id": "1.52-1",
       "track": "1.52",
+      "line": 1,
       "text": "Kann ich Ihnen helfen?",
-      "en": "Can I help you?",
       "zh": "有什么事吗?",
+      "en": "Can I help you?",
       "audio": "audio/91e0d5226d299b5c.mp3"
     },
     {
+      "id": "1.52-2",
+      "track": "1.52",
+      "line": 2,
+      "text": "Ja, gern. Mein Sohn braucht eine Hose.",
+      "en": "Yeah, I'd love to. My son needs pants.",
+      "zh": "好的,我很乐意. 我儿子需要条裤子",
+      "audio": "audio/69f5016f905a3639.mp3"
+    },
+    {
+      "id": "1.52-3",
+      "track": "1.52",
+      "line": 3,
+      "text": "Welche Größe hast du denn?",
+      "en": "What size are you?",
+      "zh": "你穿几号?",
+      "audio": "audio/920f5456ead36296.mp3"
+    },
+    {
+      "id": "1.52-4",
+      "track": "1.52",
+      "line": 4,
+      "text": "Er hat Größe 172.",
+      "en": "It has a size of 172.",
+      "zh": "尺码是172",
+      "audio": "audio/7db71d19756105a6.mp3"
+    },
+    {
+      "id": "1.52-5",
+      "track": "1.52",
+      "line": 5,
+      "text": "Schau mal, die Hose steht dir sicher gut.",
+      "en": "Look, I'm sure your pants look good.",
+      "zh": "看,你穿这裤子一定很合身",
+      "audio": "audio/96d7178799024dd3.mp3"
+    },
+    {
+      "id": "1.52-6",
+      "track": "1.52",
+      "line": 6,
+      "text": "Hm, ich weiß nicht. Aber o.k., ich probier sie mal an.",
+      "en": "Hmm, I don't know. But, okay, I'll try it on.",
+      "zh": "嗯,我不知道. 好吧,我试试",
+      "audio": "audio/4b7fc34a88755cfc.mp3"
+    },
+    {
+      "id": "1.52-7",
+      "track": "1.52",
+      "line": 7,
+      "text": "Die Anprobe ist da hinten rechts.",
+      "en": "The sample is right back there.",
+      "zh": "样品在右边右边",
+      "audio": "audio/3fbd3064c3b1a8b8.mp3"
+    },
+    {
+      "id": "1.53-0",
       "track": "1.53",
+      "line": 0,
       "text": "Oskar, die Hose sieht sehr schön aus.",
-      "en": "Oskar, these pants look very nice.",
       "zh": "奥斯卡,这裤子真漂亮",
+      "en": "Oskar, these pants look very nice.",
       "audio": "audio/605492bc7d7b7c3a.mp3"
     },
     {
+      "id": "1.53-1",
+      "track": "1.53",
+      "line": 1,
+      "text": "Das finde ich auch. Die steht ihm ausgezeichnet. Der Stoff ist auch sehr gut.",
+      "en": "I think so, too. It's a great one for him. The fabric is also very good.",
+      "zh": "我也这么想他穿这件衣服很好看毒品也很好",
+      "audio": "audio/f51d2dccecfd91a8.mp3"
+    },
+    {
+      "id": "1.53-2",
+      "track": "1.53",
+      "line": 2,
+      "text": "Oh nee! Die Hose gefällt mir gar nicht. Sie ist hässlich, absolut uncool und sie passt mir auch nicht. Sie ist viel zu weit.",
+      "en": "Oh, no! I don't like those pants. She's ugly, absolutely uncool, and I don't like her either. She's way too far.",
+      "zh": "哦,不! 我不喜欢这条裤子她丑,一点都不酷,我不喜欢她她离得太远了",
+      "audio": "audio/8ff88646a174797e.mp3"
+    },
+    {
+      "id": "1.53-3",
+      "track": "1.53",
+      "line": 3,
+      "text": "Haben Sie diese Hose auch in Größe 164?",
+      "en": "Do you have these pants in size 164?",
+      "zh": "这条裤子有164码吗?",
+      "audio": "audio/8f72a05242bcc8bf.mp3"
+    },
+    {
+      "id": "1.53-4",
+      "track": "1.53",
+      "line": 4,
+      "text": "Ja natürlich, einen Augenblick …",
+      "en": "Yes, of course, just a moment...",
+      "zh": "是的,当然,等一下...",
+      "audio": "audio/d0e4da62580367fa.mp3"
+    },
+    {
+      "id": "1.54-0",
       "track": "1.54",
+      "line": 0,
       "text": "Oskar, wollen wir jetzt im Internet nach einer Hose für dich suchen?",
-      "en": "Oskar, are we looking for a pair of pants for you on the Internet now?",
       "zh": "奥斯卡,要不要上网帮你找条裤子?",
+      "en": "Oskar, are we looking for a pair of pants for you on the Internet now?",
       "audio": "audio/6040a65cc767131b.mp3"
     },
     {
+      "id": "1.54-1",
+      "track": "1.54",
+      "line": 1,
+      "text": "O.k., ich komme. Hoffentlich finden wir da was!",
+      "en": "Okay, I'm coming. Let's hope we find something!",
+      "zh": "好,我来了希望能找到线索",
+      "audio": "audio/9a80719e9c6e92e3.mp3"
+    },
+    {
+      "id": "1.54-2",
+      "track": "1.54",
+      "line": 2,
+      "text": "Dann lass uns doch mal auf dieser Webseite gucken. www.kleider… Hier: Pullover. Ich brauche einen Pullover. Die Pullover hier sehen doch gut aus!",
+      "en": "Well, let's look at this website. www.kleider... Here's a sweater. I need a sweater. These sweaters look good!",
+      "zh": "让我们看看这个网站啊,衣着... 这里: 毛衣. 我需要一件毛衣这些毛衣看起来不错",
+      "audio": "audio/3b5b1d3ebd47ec1e.mp3"
+    },
+    {
+      "id": "1.54-3",
+      "track": "1.54",
+      "line": 3,
+      "text": "Was für einen Pullover willst du denn, Papa?",
+      "en": "What kind of sweater do you want, Dad?",
+      "zh": "爸爸,你想要哪种毛衣?",
+      "audio": "audio/a6450271b4f89d9d.mp3"
+    },
+    {
+      "id": "1.54-4",
+      "track": "1.54",
+      "line": 4,
+      "text": "Ich brauche einen schicken Pullover.",
+      "en": "I need a fancy sweater.",
+      "zh": "我需要一件漂亮的毛衣",
+      "audio": "audio/bb48b73a9c5bf060.mp3"
+    },
+    {
+      "id": "1.54-5",
+      "track": "1.54",
+      "line": 5,
+      "text": "Welche Farbe willst du? Den hier gibt es in Grau, Blau und Braun.",
+      "en": "What color do you want? This one's in grey, blue and brown.",
+      "zh": "你要什么颜色? 灰色,蓝色和棕色的",
+      "audio": "audio/b31c81bf337246b9.mp3"
+    },
+    {
+      "id": "1.54-6",
+      "track": "1.54",
+      "line": 6,
+      "text": "Das ist eigentlich egal. Vielleicht grau? O.k., Größe XL und ab in den Warenkorb. Und hier, schau mal, Oskar, das ist doch ein schöner Pullover für dich.",
+      "en": "It doesn't really matter. Maybe gray? Ok, size XL and from to the shopping cart. And here, look, Oskar, this is a nice sweater for you.",
+      "zh": "其实这不重要也许灰色的? 好的,尺寸是XL,再放在货篮里看,奥斯卡,你穿这件毛衣很好看",
+      "audio": "audio/481c1f0edfb7ffda.mp3"
+    },
+    {
+      "id": "1.54-7",
+      "track": "1.54",
+      "line": 7,
+      "text": "Für mich? Mein blauer Pullover ist doch super! Ich brauche keinen neuen Pullover.",
+      "en": "For me? My blue sweater is great! I don't need a new sweater.",
+      "zh": "给我的? 我的蓝色毛衣很棒! 我不需要换毛衣",
+      "audio": "audio/a93cbf2f50416b88.mp3"
+    },
+    {
+      "id": "1.54-8",
+      "track": "1.54",
+      "line": 8,
+      "text": "O.k., du hast recht. Aber ein Hemd brauchst du! Was für ein Hemd willst du zu Opas Geburtstag anziehen?",
+      "en": "Okay, you're right. But you need a shirt! What shirt do you want to wear for Grandpa's birthday?",
+      "zh": "好吧,你说得对但你需要一件衬衫! 爷爷生日时你要穿什么衬衫?",
+      "audio": "audio/bd031a1ddc5b5137.mp3"
+    },
+    {
+      "id": "1.54-9",
+      "track": "1.54",
+      "line": 9,
+      "text": "Mama sagt, dass ich ein weißes Hemd anziehen soll.",
+      "en": "Mom says I should wear a white shirt.",
+      "zh": "妈妈说我应该穿一件白衬衫",
+      "audio": "audio/4530e790389a431a.mp3"
+    },
+    {
+      "id": "1.54-10",
+      "track": "1.54",
+      "line": 10,
+      "text": "Hier ist ein schönes Hemd. Komm, das kaufen wir.",
+      "en": "Here's a nice shirt. Come on, let's buy this.",
+      "zh": "这件衬衫不错来吧,我们买这个.",
+      "audio": "audio/f172d675b9feb767.mp3"
+    },
+    {
+      "id": "1.54-11",
+      "track": "1.54",
+      "line": 11,
+      "text": "Na gut.",
+      "en": "All right.",
+      "zh": "好吧",
+      "audio": "audio/faf4a52f62fb51c0.mp3"
+    },
+    {
+      "id": "1.54-12",
+      "track": "1.54",
+      "line": 12,
+      "text": "Welche Größe hast du?",
+      "en": "What size are you?",
+      "zh": "你穿几号?",
+      "audio": "audio/282f47fcc1052e47.mp3"
+    },
+    {
+      "id": "1.54-13",
+      "track": "1.54",
+      "line": 13,
+      "text": "Größe 172 glaub ich. Eine Hose brauche ich auch noch.",
+      "en": "Size 172, I think. I need a pair of pants too.",
+      "zh": "我想是172码我还需要一条裤子",
+      "audio": "audio/cca1fe2b5dc726e8.mp3"
+    },
+    {
+      "id": "1.54-14",
+      "track": "1.54",
+      "line": 14,
+      "text": "Was für eine?",
+      "en": "What kind?",
+      "zh": "什麼樣的?",
+      "audio": "audio/f3884850928902b5.mp3"
+    },
+    {
+      "id": "1.54-15",
+      "track": "1.54",
+      "line": 15,
+      "text": "Sie muss elegant sein, hat Mama gesagt. Aber bitte keine weite Hose. Ich mag keine weiten Hosen.",
+      "en": "She must be elegant, Mom said. But please don't take your pants. I don't like wide pants.",
+      "zh": "她一定是很优雅妈妈说. 但不要穿大裤子我不喜欢长裤子",
+      "audio": "audio/4a921f20cb7800b6.mp3"
+    },
+    {
+      "id": "1.54-16",
+      "track": "1.54",
+      "line": 16,
+      "text": "Wie findest du die schwarze hier?",
+      "en": "What do you think of the black ones here?",
+      "zh": "你觉得这个黑的怎么样?",
+      "audio": "audio/250af56d62c0d01d.mp3"
+    },
+    {
+      "id": "1.54-17",
+      "track": "1.54",
+      "line": 17,
+      "text": "Die sieht o.k. aus. Schwarz ist o.k.",
+      "en": "She looks okay. ==References== Black's okay.",
+      "zh": "她看的出来. 关黑色没问题",
+      "audio": "audio/2e7e9cfbab1b6f07.mp3"
+    },
+    {
+      "id": "1.54-18",
+      "track": "1.54",
+      "line": 18,
+      "text": "Gut, dann bestellen wir sie. Größe 172, klick und fertig. Und ich brauche noch ein Paar Socken. Die grünen Socken aus Baumwolle hier sind im Moment günstig. Die nehme ich. Haben wir dann alles? … Gut, hier muss man seine Adresse eingeben. Und jetzt „Bestellung abschicken“, „mit der Kreditkarte bezahlen“ … und übermorgen haben wir die Sachen.",
+      "en": "All right, let's order them. Size 172, click and finish. And I need some more socks. The green socks made of cotton here are cheap at the moment. I'll take that. Do we have everything? ... All right, here's where you have to enter your address. And now \"Send order\", \"pay with the credit card\" ... And the day after tomorrow we have the things.",
+      "zh": "好,我们点吧 172号,点击,完成我还要一双袜子棉花的绿袜子现在很便宜我拿着这个东西都拿齐了吗? ... 好,这里需要输入地址寄出订单用信用卡付款... 后天我们拿到东西了",
+      "audio": "audio/a48e2c5c29cd284a.mp3"
+    },
+    {
+      "id": "1.56-0",
       "track": "1.56",
+      "line": 0,
       "text": "Guckt mal, Mama und Papa, was ich gemalt habe …",
-      "en": "Look, Mom and Dad, what I painted...",
       "zh": "你看,爸爸妈妈,我画的...",
+      "en": "Look, Mom and Dad, what I painted...",
       "audio": "audio/4089ef5db764035b.mp3"
     },
     {
+      "id": "1.56-1",
+      "track": "1.56",
+      "line": 1,
+      "text": "Theo, das ist aber ein schönes Bild! So viele Leute in bunten Kleidern und da tanzt ja auch jemand. Und wo ist das?",
+      "en": "Theo, that's a nice picture! So many people in colorful clothes and someone's dancing. And where is that?",
+      "zh": "西奥多,这幅画真好看那么多人穿着彩色衣服,还跳舞在哪里?",
+      "audio": "audio/8810a2e30bc85c77.mp3"
+    },
+    {
+      "id": "1.56-2",
+      "track": "1.56",
+      "line": 2,
+      "text": "Ohh, Mama, das ist bei Opas Geburtstagsfeier! Und das sind wir!",
+      "en": "Oh, Mom, this is Grandpa's birthday party! And that's us!",
+      "zh": "妈妈,这是爷爷的生日派对! 而这是我们!",
+      "audio": "audio/a3c20079b3523ff5.mp3"
+    },
+    {
+      "id": "1.56-3",
+      "track": "1.56",
+      "line": 3,
+      "text": "Wir? Aber wir waren doch ganz anders angezogen …",
+      "en": "We? But we were dressed quite differently ...",
+      "zh": "我们? 但我们穿的衣服不一样",
+      "audio": "audio/4006b17256e7f487.mp3"
+    },
+    {
+      "id": "1.56-4",
+      "track": "1.56",
+      "line": 4,
+      "text": "Ja, aber ich habe uns bunt gemalt. Das bist du, Mama.",
+      "en": "Yeah, but I painted us in color. That's you, Mama.",
+      "zh": "对,但我画了颜料是你,妈妈",
+      "audio": "audio/725cfb0439e77ac1.mp3"
+    },
+    {
+      "id": "1.56-5",
+      "track": "1.56",
+      "line": 5,
+      "text": "Oh, ich trage ein rotes Kleid mit einem grünen Hut?",
+      "en": "Oh, I'm wearing a red dress with a green hat?",
+      "zh": "我穿红裙子戴绿帽子?",
+      "audio": "audio/0bcb0e40149541cf.mp3"
+    },
+    {
+      "id": "1.56-6",
+      "track": "1.56",
+      "line": 6,
+      "text": "Ja, schön, oder? Und das ist Opa mit einem blauen Anzug und einer gelben Krawatte.",
+      "en": "Yeah, nice, right? And this is Grandpa with a blue suit and a yellow tie.",
+      "zh": "是啊,很漂亮,是吧? 这是爷爷穿着蓝色西装戴着黄领带",
+      "audio": "audio/44d63d1d9578ecf7.mp3"
+    },
+    {
+      "id": "1.56-7",
+      "track": "1.56",
+      "line": 7,
+      "text": "Ja, das steht ihm gut. Und er tanzt, das finde ich schön! Und wer ist das?",
+      "en": "Yeah, that looks good on him. And he's dancing, I think that's nice! And who's that?",
+      "zh": "是啊,他穿起来挺帅的他跳舞,我很喜欢那是谁?",
+      "audio": "audio/faaf9c2f16a88fdf.mp3"
+    },
+    {
+      "id": "1.56-8",
+      "track": "1.56",
+      "line": 8,
+      "text": "Das ist Oskar mit seiner kurzen, blauen Hose und einem roten Hemd. Ich habe ihm auch gelbe Haare gemalt! Er sieht schön aus, oder?",
+      "en": "This is Oskar with his short blue pants and a red shirt. I also painted yellow hair for him! He looks beautiful, doesn't he?",
+      "zh": "这是奥斯卡穿着短蓝色短裤和红衬衫我还给他画过黄色的头发! 他看起来很漂亮,不是吗?",
+      "audio": "audio/cf19fbe87a65042b.mp3"
+    },
+    {
+      "id": "1.56-9",
+      "track": "1.56",
+      "line": 9,
+      "text": "Ja, er sieht sehr zufrieden aus! Und er war so sauer, weil wir gesagt haben, dass er sich schick anziehen muss. Und dann waren die anderen Gäste ganz normal angezogen und nur wir so schick …",
+      "en": "Yeah, he looks very happy! And he was so mad because we said he had to dress up. And then the other guests were dressed quite normally and only us so chic ...",
+      "zh": "是的,他看起来很高兴. 他很生气,因为我们告诉他要穿好衣服然后其他客人就穿得很普通只有我们穿成这样...",
+      "audio": "audio/19944be2540a5b4c.mp3"
+    },
+    {
+      "id": "1.56-10",
+      "track": "1.56",
+      "line": 10,
+      "text": "Mama, nun guck doch mal. Also, das hier ist Oma. Sie trägt ein grünes Kleid mit einem gelben Gürtel.",
+      "en": "Mama, look at this. So, this is Grandma. She wears a green dress with a yellow belt.",
+      "zh": "妈,你看这是奶奶她穿着绿色的裙子带黄带",
+      "audio": "audio/c97f92f548e464a2.mp3"
+    },
+    {
+      "id": "1.56-11",
+      "track": "1.56",
+      "line": 11,
+      "text": "Hm.",
+      "en": "Hmm.",
+      "zh": "嗯.",
+      "audio": "audio/02208f3bc1577565.mp3"
+    },
+    {
+      "id": "1.56-12",
+      "track": "1.56",
+      "line": 12,
+      "text": "Und das hier ist Papa. Er hat seine Jeans an und trägt eine große, grüne Brille.",
+      "en": "And this is Dad. He wears his jeans and wears large green glasses.",
+      "zh": "这是爸爸他穿着牛仔裤戴着大绿眼镜",
+      "audio": "audio/305537acc886573c.mp3"
+    },
+    {
+      "id": "1.56-13",
+      "track": "1.56",
+      "line": 13,
+      "text": "Aber Papa braucht doch keine Brille?!",
+      "en": "But Dad doesn't need glasses?!",
+      "zh": "爸爸不需要戴眼镜吧?",
+      "audio": "audio/ea460e16d8284c37.mp3"
+    },
+    {
+      "id": "1.56-14",
+      "track": "1.56",
+      "line": 14,
+      "text": "Na und, ich finde Papa schön mit einer grünen Brille!",
+      "en": "Well, I think Dad's beautiful with a green pair of glasses!",
+      "zh": "啊,我发现爸爸戴绿眼镜很好看",
+      "audio": "audio/f225e79b4bbe8d7e.mp3"
+    },
+    {
+      "id": "1.56-15",
+      "track": "1.56",
+      "line": 15,
+      "text": "Und wer bist du, Theo?",
+      "en": "And who are you, Theo?",
+      "zh": "你是谁,西奥?",
+      "audio": "audio/a67b9674a920967e.mp3"
+    },
+    {
+      "id": "1.56-16",
+      "track": "1.56",
+      "line": 16,
+      "text": "Schau, das hier bin ich mit meinen blauen Gummistiefeln.",
+      "en": "Look, this is me with my blue rubber boots.",
+      "zh": "你看,这是我和蓝色的橡皮鞋.",
+      "audio": "audio/d691de1ba31c24d8.mp3"
+    },
+    {
+      "id": "1.56-17",
+      "track": "1.56",
+      "line": 17,
+      "text": "Wie schön, Theo!",
+      "en": "How nice, Theo!",
+      "zh": "太好了,西奥多!",
+      "audio": "audio/946279d0d615f437.mp3"
+    },
+    {
+      "id": "1.58-0",
+      "track": "1.58",
+      "line": 0,
+      "text": "Frankreich zu Gast. In unserer Lebensmittel- abteilung im Untergeschoss haben wir in dieser Woche ein besonderes Angebot für Sie: Käse und Weine aus Frankreich zu super Preisen. Herr Dumas berät Sie heute und morgen gern. Heute auch im Angebot: frische Orangen aus Marokko!",
+      "en": "France as a guest. In our food department in the basement we have a special offer for you this week: cheeses and wines from France at great prices. Mr. Dumas will be happy to advise you today and tomorrow. Today also on offer: fresh oranges from Morocco!",
+      "zh": "法国客人. 本周在下层的食品部门,我们为您准备了特别的特价法国奶酪和葡萄酒,价格极高大仲马先生今天和明天都很乐意为您提供咨询摩洛哥的新鲜橙子!",
+      "audio": "audio/150440e84519e789.mp3"
+    },
+    {
+      "id": "1.59-0",
+      "track": "1.59",
+      "line": 0,
+      "text": "Frau Neubert, kommen Sie bitte zu Kasse 1 im zweiten Stock, ich wiederhole: Frau Neubert, kommen Sie bitte in den zweiten Stock. Achtung, eine wichtige Durchsage: Der kleine Felix wartet an der Information im Erdgeschoss auf seine Eltern. Die Eltern von Felix: Bitte holen Sie Ihren Sohn dort ab.",
+      "en": "Mrs. Neubert, please come to checkout 1 on the second floor, I repeat: Mrs. Neubert, please come to the second floor. Attention, an important announcement: Little Felix waits for his parents at the information on the ground floor. Felix's parents: Please pick up your son there.",
+      "zh": "紐伯特太太,請到二樓的1號收银台来重复一遍,诺伯特女士,请到二楼来请注意,小菲利克斯在一楼等父母菲利克斯的父母: 请去接你儿子",
+      "audio": "audio/c21cadf2c3dca158.mp3"
+    },
+    {
+      "id": "1.60-1",
       "track": "1.60",
+      "line": 1,
       "text": "Ja, gerne. Ich brauche einen Mantel.",
-      "en": "Yeah, I'd love to. I need a coat.",
       "zh": "乐意之至我需要一件大衣",
+      "en": "Yeah, I'd love to. I need a coat.",
       "audio": "audio/a1ceff78cc39bf09.mp3"
     },
     {
+      "id": "1.60-2",
+      "track": "1.60",
+      "line": 2,
+      "text": "Welche Größe haben Sie denn?",
+      "en": "What size are you?",
+      "zh": "你穿几号?",
+      "audio": "audio/719dcdfa3687e10d.mp3"
+    },
+    {
+      "id": "1.60-3",
+      "track": "1.60",
+      "line": 3,
+      "text": "Ich habe Größe 42.",
+      "en": "I'm in size 42.",
+      "zh": "我穿42码",
+      "audio": "audio/0a07a5200d0f8d7e.mp3"
+    },
+    {
+      "id": "1.60-4",
+      "track": "1.60",
+      "line": 4,
+      "text": "Sehen Sie mal hier, der Mantel steht Ihnen sicher gut.",
+      "en": "Look here, I'm sure you'll like that coat.",
+      "zh": "看这里,你穿这件衣服一定很合身",
+      "audio": "audio/7638a0f3a5a88ee4.mp3"
+    },
+    {
+      "id": "1.60-5",
+      "track": "1.60",
+      "line": 5,
+      "text": "Ich weiß nicht. Kann ich ihn mal anprobieren?",
+      "en": "I don't know. Can I try it on?",
+      "zh": "我不知道我能试试吗?",
+      "audio": "audio/6415408a22c45e88.mp3"
+    },
+    {
+      "id": "1.60-6",
+      "track": "1.60",
+      "line": 6,
+      "text": "Ja, natürlich.",
+      "en": "Yes, of course.",
+      "zh": "是的,当然.",
+      "audio": "audio/33318c52708509f6.mp3"
+    },
+    {
+      "id": "1.60-7",
+      "track": "1.60",
+      "line": 7,
+      "text": "Ich glaube, er ist mir zu groß.",
+      "en": "I think it's too big for me.",
+      "zh": "我觉得它太大了",
+      "audio": "audio/7c76a59dbce41213.mp3"
+    },
+    {
+      "id": "1.60-8",
+      "track": "1.60",
+      "line": 8,
+      "text": "Finden Sie? Ich habe ihn auch in Größe 40.",
+      "en": "You think so? I got it in size 40, too.",
+      "zh": "你这样认为吗? 我也穿40码的",
+      "audio": "audio/45d1f6fc8310afca.mp3"
+    },
+    {
+      "id": "1.61-0",
       "track": "1.61",
+      "line": 0,
       "text": "Ich habe nächste Woche mein erstes Bewerbungsgespräch. Kann ich da meine blaue Jeans anziehen?",
-      "en": "I have my first job interview next week. Can I wear my blue jeans for it?",
       "zh": "我下周要参加第一次求职面试。我可以穿蓝色牛仔裤去吗？",
+      "en": "I have my first job interview next week. Can I wear my blue jeans for it?",
       "audio": "audio/0a6570b3edb089f8.mp3"
     },
     {
+      "id": "1.61-1",
+      "track": "1.61",
+      "line": 1,
+      "text": "Deine alte Jeans? Nein, das geht gar nicht!",
+      "en": "Your old jeans? No, you can't!",
+      "zh": "你的旧牛仔裤? 不,这是不可能的!",
+      "audio": "audio/9a5508b91705f9da.mp3"
+    },
+    {
+      "id": "1.61-2",
+      "track": "1.61",
+      "line": 2,
+      "text": "Soll ich etwa einen schwarzen Anzug anziehen? So etwas habe ich nicht.",
+      "en": "You want me to wear a black suit? I don't have that kind of thing.",
+      "zh": "你要我穿黑色西装吗? 我没有那种东西",
+      "audio": "audio/db283213d188d856.mp3"
+    },
+    {
+      "id": "1.61-3",
+      "track": "1.61",
+      "line": 3,
+      "text": "Nein, aber du hast bestimmt eine graue Hose und ein weißes Hemd.",
+      "en": "No, but you must have gray pants and a white shirt.",
+      "zh": "不,但你的裤子是灰色的衬衫是白色的",
+      "audio": "audio/ee1af60f997b2c83.mp3"
+    },
+    {
+      "id": "1.61-4",
+      "track": "1.61",
+      "line": 4,
+      "text": "Und dazu dann meine alten Sportschuhe? Das geht nicht.",
+      "en": "And then my old sports shoes? I can't do that.",
+      "zh": "还有我的旧运动鞋? 不可以",
+      "audio": "audio/c1b4caa6b16f898b.mp3"
+    },
+    {
+      "id": "1.61-5",
+      "track": "1.61",
+      "line": 5,
+      "text": "Das stimmt. Du brauchst neue Schuhe.",
+      "en": "That's right. You need new shoes.",
+      "zh": "没错 That's right. 你需要新鞋",
+      "audio": "audio/492eac306733bbab.mp3"
+    },
+    {
+      "id": "1.61-6",
+      "track": "1.61",
+      "line": 6,
+      "text": "Oh Mann! Ich gehe lieber nicht zu diesem Gespräch.",
+      "en": "Oh, man! I'd rather not go to this conversation.",
+      "zh": "哦,天啊! 我最好别去参加这个对话",
+      "audio": "audio/f34324f97926b442.mp3"
+    },
+    {
+      "id": "1.61-7",
+      "track": "1.61",
+      "line": 7,
+      "text": "Klar gehst du!",
+      "en": "Of course you're leaving!",
+      "zh": "你当然要去!",
+      "audio": "audio/e96452ab51f99806.mp3"
+    },
+    {
+      "id": "1.63-0",
       "track": "1.63",
+      "line": 0,
       "text": "Sie liebt weiße Kleidung.",
-      "en": "She loves white clothes.",
       "zh": "她喜欢白衣服",
+      "en": "She loves white clothes.",
       "audio": "audio/840169e3f5adc286.mp3"
+    },
+    {
+      "id": "1.63-1",
+      "track": "1.63",
+      "line": 1,
+      "text": "Bei meiner Hochzeit hat meine Freundin viel fotografiert.",
+      "en": "At my wedding, my girlfriend photographed a lot.",
+      "zh": "我女朋友在我婚礼上拍了很多照片",
+      "audio": "audio/44568497c209c34a.mp3"
+    },
+    {
+      "id": "1.63-2",
+      "track": "1.63",
+      "line": 2,
+      "text": "Sara zieht ihr schickes Winterkleid an.",
+      "en": "Sara puts on her fancy winter dress.",
+      "zh": "Sara正给她穿漂亮的冬装",
+      "audio": "audio/b3f41ea047b186de.mp3"
+    },
+    {
+      "id": "1.63-3",
+      "track": "1.63",
+      "line": 3,
+      "text": "Michael findet, dass seine Stiefel sehr schön sind.",
+      "en": "Michael thinks his boots are very beautiful.",
+      "zh": "Michael觉得他的靴子很漂亮",
+      "audio": "audio/97bbf4325eb0e96d.mp3"
+    },
+    {
+      "id": "1.63-4",
+      "track": "1.63",
+      "line": 4,
+      "text": "Die grüne Hose kann er nicht bei der Feier anziehen.",
+      "en": "He can't wear the green pants at the party.",
+      "zh": "他不能穿绿色的裤子参加庆典",
+      "audio": "audio/1237d532fe011893.mp3"
+    },
+    {
+      "id": "1.63-5",
+      "track": "1.63",
+      "line": 5,
+      "text": "Es tut mir leid, dass sie am Dienstag nicht mitkommen kann.",
+      "en": "I'm sorry she can't come with me on Tuesday.",
+      "zh": "我很抱歉她不能在周二来",
+      "audio": "audio/f37c7a908fc980fb.mp3"
     }
   ]
 }

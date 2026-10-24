@@ -70,74 +70,526 @@
   ],
   "speakingQuests": [
     {
+      "id": "1.61-2",
       "track": "1.61",
+      "line": 2,
       "text": "Hast du alles?",
-      "en": "Do you have everything?",
       "zh": "东西都拿齐了吗?",
+      "en": "Do you have everything?",
       "audio": "audio/cd1ea242afa09911.mp3"
     },
     {
+      "id": "1.61-3",
+      "track": "1.61",
+      "line": 3,
+      "text": "Ja, ich habe das Buch, das Heft, … Wo ist der Rucksack?",
+      "en": "Yes, I have the book, the book, ... Where's the backpack?",
+      "zh": "是的,我有书,杂志, 背包呢?",
+      "audio": "audio/f6f0bee88228e6bc.mp3"
+    },
+    {
+      "id": "1.61-4",
+      "track": "1.61",
+      "line": 4,
+      "text": "Der Rucksack ist hier. Und hier ist auch die Flasche.",
+      "en": "The backpack is here. And here's the bottle.",
+      "zh": "背包在这里瓶子也在这里",
+      "audio": "audio/dde5eadf067be27e.mp3"
+    },
+    {
+      "id": "1.61-5",
+      "track": "1.61",
+      "line": 5,
+      "text": "Danke.",
+      "en": "Thank you.",
+      "zh": "谢谢",
+      "audio": "audio/d1b9146e204a1483.mp3"
+    },
+    {
+      "id": "1.62-0",
       "track": "1.62",
+      "line": 0,
+      "text": "Hier arbeite ich.",
+      "en": "This is where I work.",
+      "zh": "这是我工作的地方",
+      "audio": "audio/73e83a7e67ba97a5.mp3"
+    },
+    {
+      "id": "1.62-1",
+      "track": "1.62",
+      "line": 1,
       "text": "Oh, der Tisch ist schön. Und der Stuhl ist auch super.",
       "zh": "哦，桌子很漂亮。椅子也很棒。",
       "en": "Oh, the table is nice. And the chair is great too.",
       "audio": "audio/7b5430ea60394159.mp3"
     },
     {
+      "id": "1.62-3",
+      "track": "1.62",
+      "line": 3,
+      "text": "Die Lampe ist auch schön.",
+      "en": "The lamp is nice too.",
+      "zh": "灯也很漂亮",
+      "audio": "audio/3700a962c278d273.mp3"
+    },
+    {
+      "id": "1.62-4",
+      "track": "1.62",
+      "line": 4,
+      "text": "Vielen Dank.",
+      "en": "Thank you.",
+      "zh": "谢谢",
+      "audio": "audio/16c48d3be01c19bf.mp3"
+    },
+    {
+      "id": "1.63-0",
       "track": "1.63",
+      "line": 0,
+      "text": "Hallo Tarek.",
+      "en": "Hello, Tarek.",
+      "zh": "你好,Tarek.",
+      "audio": "audio/ffcb8547fb728566.mp3"
+    },
+    {
+      "id": "1.63-1",
+      "track": "1.63",
+      "line": 1,
       "text": "Hi Ines. Wie geht’s?",
-      "en": "Hi Ines. How's it going?",
       "zh": "嗨,伊内斯. 你好吗?",
+      "en": "Hi Ines. How's it going?",
       "audio": "audio/a995fd96b4d14a49.mp3"
     },
     {
+      "id": "1.63-2",
+      "track": "1.63",
+      "line": 2,
+      "text": "Danke, gut. Und dir?",
+      "en": "Thank you. How are you?",
+      "zh": "谢谢,很好你呢?",
+      "audio": "audio/1694af236843746a.mp3"
+    },
+    {
+      "id": "1.63-3",
+      "track": "1.63",
+      "line": 3,
+      "text": "Danke, auch gut.",
+      "en": "Thank you, too.",
+      "zh": "谢谢,很好",
+      "audio": "audio/b9122a6ee22aa67d.mp3"
+    },
+    {
+      "id": "1.63-4",
+      "track": "1.63",
+      "line": 4,
+      "text": "Wie ist der Kaffee?",
+      "en": "How's the coffee?",
+      "zh": "咖啡怎么样?",
+      "audio": "audio/4b43266aa57536f8.mp3"
+    },
+    {
+      "id": "1.63-5",
+      "track": "1.63",
+      "line": 5,
+      "text": "Super. – Oh, Entschuldigung. Das Handy.",
+      "en": "Great. - Oh, excuse me. The phone.",
+      "zh": "真棒. 哦,抱歉手机",
+      "audio": "audio/ed695f683f634a04.mp3"
+    },
+    {
+      "id": "1.64-0",
       "track": "1.64",
+      "line": 0,
+      "text": "Guten Tag.",
+      "en": "Hello.",
+      "zh": "你好",
+      "audio": "audio/631a435cac6254ed.mp3"
+    },
+    {
+      "id": "1.64-2",
+      "track": "1.64",
+      "line": 2,
       "text": "So, der Koffer ist im Auto.",
-      "en": "Well, the suitcase's in the car.",
       "zh": "箱子在车里",
+      "en": "Well, the suitcase's in the car.",
       "audio": "audio/5475f5a0b2170313.mp3"
     },
     {
+      "id": "1.64-4",
+      "track": "1.64",
+      "line": 4,
+      "text": "Jetzt noch die Tasche.",
+      "en": "Now the bag.",
+      "zh": "袋子还在这里",
+      "audio": "audio/4a6108533f2576c2.mp3"
+    },
+    {
+      "id": "1.64-5",
+      "track": "1.64",
+      "line": 5,
+      "text": "Danke. Zum Hotel Central, bitte.",
+      "en": "Thank you. Hotel Central, please.",
+      "zh": "谢谢请到中央酒店",
+      "audio": "audio/d6a23b8a76f14313.mp3"
+    },
+    {
+      "id": "1.64-6",
+      "track": "1.64",
+      "line": 6,
+      "text": "Hotel Central. O.k.",
+      "en": "Hotel Central. Okay.",
+      "zh": "中央酒店. 好的",
+      "audio": "audio/eaabcff50d820204.mp3"
+    },
+    {
+      "id": "1.65-0",
+      "track": "1.65",
+      "line": 0,
+      "text": "A das Buch – der Stift – das Heft – die Flasche – der Rucksack B der Stuhl – der Tisch – der Laptop – die Lampe – die Maus C der Teller – das Glas – der Kaffee – das Geld – das Handy D das Auto – der Koffer – die Tasche – die Brille – die Jacke",
+      "en": "A a book – a pen – a notebook – a bottle – a backpack B of a chair – a table – a laptop – a lamp – a mouse C of plates – a glass – a coffee – a money – a mobile phone D a car – a suitcase – a bag – glasses – a jacket",
+      "zh": "A书笔迹笔刷笔记本笔记本笔记本纸巾的背面B 纸巾笔记本电脑的背面",
+      "audio": "audio/81c7c7338bf2da06.mp3"
+    },
+    {
+      "id": "1.67-0",
       "track": "1.67",
+      "line": 0,
       "text": "Hier ist ein Stift. Ist das dein Stift, Noah?",
-      "en": "Here's a pen. Is that your pen, Noah?",
       "zh": "这里有支笔这是你的笔吗诺亚",
+      "en": "Here's a pen. Is that your pen, Noah?",
       "audio": "audio/dd3ccc0c2ec2cc8b.mp3"
     },
     {
+      "id": "1.67-1",
+      "track": "1.67",
+      "line": 1,
+      "text": "Nein, das ist der Stift von Lars.",
+      "en": "No, this is Lars' pen.",
+      "zh": "不,那是拉斯的笔",
+      "audio": "audio/c58ac03101b43398.mp3"
+    },
+    {
+      "id": "1.67-2",
+      "track": "1.67",
+      "line": 2,
+      "text": "Ist das dein Stift, Lars?",
+      "en": "Is that your pen, Lars?",
+      "zh": "这是你的笔吗,拉斯?",
+      "audio": "audio/6ea50edae127e0a0.mp3"
+    },
+    {
+      "id": "1.67-3",
+      "track": "1.67",
+      "line": 3,
+      "text": "Ja, das ist mein Stift. Danke.",
+      "en": "Yeah, that's my pen. Thank you.",
+      "zh": "对,那是我的笔谢谢",
+      "audio": "audio/64370f2973f30c27.mp3"
+    },
+    {
+      "id": "1.68-0",
       "track": "1.68",
+      "line": 0,
       "text": "Ist das ein Hund?",
-      "en": "Is that a dog?",
       "zh": "那是狗吗?",
+      "en": "Is that a dog?",
       "audio": "audio/43056adbc55db451.mp3"
     },
     {
+      "id": "1.68-1",
+      "track": "1.68",
+      "line": 1,
+      "text": "Nein, das ist kein Hund.",
+      "en": "No, it's not a dog.",
+      "zh": "不,那不是狗",
+      "audio": "audio/0cdac8c7c0877875.mp3"
+    },
+    {
+      "id": "1.68-2",
+      "track": "1.68",
+      "line": 2,
+      "text": "Ah, das ist eine Katze!",
+      "en": "Ah, that's a cat!",
+      "zh": "啊,是只猫!",
+      "audio": "audio/d0e4ffd51a441b7c.mp3"
+    },
+    {
+      "id": "1.68-3",
+      "track": "1.68",
+      "line": 3,
+      "text": "Hm … Das ist ein Auto!",
+      "en": "Hmm... It's a car!",
+      "zh": "嗯... 这是车!",
+      "audio": "audio/4607af965b4c753b.mp3"
+    },
+    {
+      "id": "1.68-4",
+      "track": "1.68",
+      "line": 4,
+      "text": "Ja, das ist ein Auto.",
+      "en": "Yeah, that's a car.",
+      "zh": "是的,这是一辆车.",
+      "audio": "audio/d153cdebcead3897.mp3"
+    },
+    {
+      "id": "1.70-1",
       "track": "1.70",
+      "line": 1,
+      "text": "Becker.",
+      "en": "Becker.",
+      "zh": "贝克",
+      "audio": "audio/72c028b7f538fc5f.mp3"
+    },
+    {
+      "id": "1.70-2",
+      "track": "1.70",
+      "line": 2,
       "text": "Guten Morgen Frau Becker, hier ist Thomas Weger.",
-      "en": "Good morning, Mrs. Becker, it's Thomas Weger.",
       "zh": "早上好,贝克夫人,我是汤玛斯韦格",
+      "en": "Good morning, Mrs. Becker, it's Thomas Weger.",
       "audio": "audio/f6e6a8267a995627.mp3"
     },
     {
+      "id": "1.70-3",
+      "track": "1.70",
+      "line": 3,
+      "text": "Guten Morgen.",
+      "en": "Good morning.",
+      "zh": "早上好",
+      "audio": "audio/ce47a5cafe2b9cde.mp3"
+    },
+    {
+      "id": "1.70-4",
+      "track": "1.70",
+      "line": 4,
+      "text": "Frau Becker, mein Computer funktioniert nicht.",
+      "en": "Mrs Becker, my computer is not working.",
+      "zh": "贝克夫人,我的电脑坏了",
+      "audio": "audio/5847623719f6d839.mp3"
+    },
+    {
+      "id": "1.70-5",
+      "track": "1.70",
+      "line": 5,
+      "text": "Sind Sie sicher?",
+      "en": "Are you sure?",
+      "zh": "你确定?",
+      "audio": "audio/d7c44e30a707d02b.mp3"
+    },
+    {
+      "id": "1.70-6",
+      "track": "1.70",
+      "line": 6,
+      "text": "Ja, der Bildschirm ist schwarz.",
+      "en": "Yes, the screen is black.",
+      "zh": "对,屏幕是黑色的",
+      "audio": "audio/618e76d40d9814b2.mp3"
+    },
+    {
+      "id": "1.70-7",
+      "track": "1.70",
+      "line": 7,
+      "text": "Einen Moment, ich komme gleich.",
+      "en": "Wait a minute, I'll be right there.",
+      "zh": "等一下,我马上过去",
+      "audio": "audio/37c863efeeab2e8f.mp3"
+    },
+    {
+      "id": "1.71-0",
       "track": "1.71",
+      "line": 0,
       "text": "Was ist los?",
-      "en": "What's going on?",
       "zh": "怎么了?",
+      "en": "What's going on?",
       "audio": "audio/47cb8f355f395547.mp3"
     },
     {
+      "id": "1.71-1",
+      "track": "1.71",
+      "line": 1,
+      "text": "Mein Tablet!",
+      "en": "My tablet!",
+      "zh": "我的平板电脑!",
+      "audio": "audio/7c9627509df85afb.mp3"
+    },
+    {
+      "id": "1.71-2",
+      "track": "1.71",
+      "line": 2,
+      "text": "Was ist? Ist das Tablet kaputt?",
+      "en": "What? Is the tablet broken?",
+      "zh": "怎么了? 平板车坏了吗?",
+      "audio": "audio/fbed59e17f4fb6b6.mp3"
+    },
+    {
+      "id": "1.71-3",
+      "track": "1.71",
+      "line": 3,
+      "text": "Nein, es ist nicht da. Mein Tablet ist weg.",
+      "en": "No, it's not here. My tablet's gone.",
+      "zh": "不,它不在那里. 我的平板电脑不见了",
+      "audio": "audio/842b8e4f479f944b.mp3"
+    },
+    {
+      "id": "1.71-4",
+      "track": "1.71",
+      "line": 4,
+      "text": "Vielleicht ist es zu Hause?",
+      "en": "Maybe it's home?",
+      "zh": "也许它在家?",
+      "audio": "audio/6e183452d35c88a7.mp3"
+    },
+    {
+      "id": "1.71-5",
+      "track": "1.71",
+      "line": 5,
+      "text": "Hm, ich weiß nicht.",
+      "en": "Hmm, I don't know.",
+      "zh": "嗯,我不知道.",
+      "audio": "audio/d0e2f64a00a227dd.mp3"
+    },
+    {
+      "id": "1.72-0",
       "track": "1.72",
+      "line": 0,
       "text": "Mist! Meine Brille!",
-      "en": "Shit! My glasses!",
       "zh": "该死! 我的眼镜!",
+      "en": "Shit! My glasses!",
       "audio": "audio/fb48d6daf52465cd.mp3"
     },
     {
+      "id": "1.72-1",
+      "track": "1.72",
+      "line": 1,
+      "text": "Was ist das Problem? Ist sie kaputt?",
+      "en": "What's the problem? Is it broken?",
+      "zh": "有什么问题吗? 坏了吗?",
+      "audio": "audio/684ef08102f271fe.mp3"
+    },
+    {
+      "id": "1.72-2",
+      "track": "1.72",
+      "line": 2,
+      "text": "Nein, aber sie ist weg. Wo ist meine Brille?",
+      "en": "No, but she's gone. Where's my glasses?",
+      "zh": "没有,但她走了我的眼镜呢?",
+      "audio": "audio/578bd7463b9a3426.mp3"
+    },
+    {
+      "id": "1.72-3",
+      "track": "1.72",
+      "line": 3,
+      "text": "Sie ist nicht weg. Hier ist sie doch!",
+      "en": "She's not gone. Here she is!",
+      "zh": "她没走她在这里!",
+      "audio": "audio/5d935a5ac1488186.mp3"
+    },
+    {
+      "id": "1.72-4",
+      "track": "1.72",
+      "line": 4,
+      "text": "Ah, das ist gut. Vielen Dank.",
+      "en": "Ah, that's good. Thank you.",
+      "zh": "啊,这很好. 谢谢",
+      "audio": "audio/75d40e65e350c69c.mp3"
+    },
+    {
+      "id": "1.76-2",
       "track": "1.76",
+      "line": 2,
       "text": "Sie gehen aus dem Haus. Was ist wichtig für Sie? Was ist immer dabei?",
-      "en": "They're going out of the house. What's important to you? What's always there?",
       "zh": "他们离开房子了什么对你很重要? 每次都有什么问题吗?",
+      "en": "They're going out of the house. What's important to you? What's always there?",
       "audio": "audio/8c42a5adce51ac94.mp3"
+    },
+    {
+      "id": "1.76-3",
+      "track": "1.76",
+      "line": 3,
+      "text": "Das Handy.",
+      "en": "The phone.",
+      "zh": "手机",
+      "audio": "audio/badfecabc5a878b5.mp3"
+    },
+    {
+      "id": "1.76-4",
+      "track": "1.76",
+      "line": 4,
+      "text": "Was noch?",
+      "en": "What else?",
+      "zh": "还有呢?",
+      "audio": "audio/70e7a169be4597ea.mp3"
+    },
+    {
+      "id": "1.76-5",
+      "track": "1.76",
+      "line": 5,
+      "text": "Ähm, also, der Schlüssel und – was noch? – Das Geld.",
+      "en": "Um, so, the key and – what else? - The money.",
+      "zh": "呃,钥匙和别的什么? 钱.",
+      "audio": "audio/3c570ec654c1a68a.mp3"
+    },
+    {
+      "id": "1.76-9",
+      "track": "1.76",
+      "line": 9,
+      "text": "Die Tasche. Da ist alles drin.",
+      "en": "The bag. It's all in there.",
+      "zh": "袋子都在这里了",
+      "audio": "audio/05b5d24d9edb945c.mp3"
+    },
+    {
+      "id": "1.76-10",
+      "track": "1.76",
+      "line": 10,
+      "text": "Was ist immer in der Tasche?",
+      "en": "What's always in the bag?",
+      "zh": "袋子里总是有什么?",
+      "audio": "audio/6b0633c9e764a1b0.mp3"
+    },
+    {
+      "id": "1.76-11",
+      "track": "1.76",
+      "line": 11,
+      "text": "Taschentuch und Brille. Die Brille ist wichtig. Und noch viel mehr.",
+      "en": "Handkerchief and glasses. The glasses are important. And much more.",
+      "zh": "纸巾和眼镜眼镜很重要而且不止如此",
+      "audio": "audio/b3b5c29cc3085d85.mp3"
+    },
+    {
+      "id": "1.76-14",
+      "track": "1.76",
+      "line": 14,
+      "text": "Du gehst zur Schule. Was ist wichtig für dich? Was ist immer dabei?",
+      "en": "You're going to school. What's important to you? What's always there?",
+      "zh": "你上学去对你来说什么很重要? 每次都有什么问题吗?",
+      "audio": "audio/1e172a83920b1787.mp3"
+    },
+    {
+      "id": "1.76-15",
+      "track": "1.76",
+      "line": 15,
+      "text": "Der Rucksack.",
+      "en": "The backpack.",
+      "zh": "背包",
+      "audio": "audio/2bb0b69637f8a87b.mp3"
+    },
+    {
+      "id": "1.76-16",
+      "track": "1.76",
+      "line": 16,
+      "text": "Was ist immer im Rucksack?",
+      "en": "What's always in the backpack?",
+      "zh": "背包里总是有什么?",
+      "audio": "audio/5a34f39fa877c00b.mp3"
+    },
+    {
+      "id": "1.76-17",
+      "track": "1.76",
+      "line": 17,
+      "text": "Äh, der Laptop. Und die Flasche.",
+      "en": "Uh, the laptop. And the bottle.",
+      "zh": "呃,笔记本电脑. 还有酒瓶",
+      "audio": "audio/86b0caeb648e2a65.mp3"
     }
   ]
 }

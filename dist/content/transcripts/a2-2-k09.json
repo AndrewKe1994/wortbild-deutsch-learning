@@ -85,81 +85,796 @@
   ],
   "speakingQuests": [
     {
+      "id": "3.02-1",
       "track": "3.02",
+      "line": 1,
+      "text": "Guten Morgen.",
+      "en": "Good morning.",
+      "zh": "早上好",
+      "audio": "audio/ce47a5cafe2b9cde.mp3"
+    },
+    {
+      "id": "3.02-2",
+      "track": "3.02",
+      "line": 2,
+      "text": "Morgen.",
+      "en": "Tomorrow.",
+      "zh": "早上好",
+      "audio": "audio/e3fa95b0d7848c39.mp3"
+    },
+    {
+      "id": "3.02-5",
+      "track": "3.02",
+      "line": 5,
+      "text": "Welche Termine haben wir diese Woche, Andreas?",
+      "en": "What are the dates for this week, Andreas?",
+      "zh": "安德烈亚斯,这周我们有什么约会?",
+      "audio": "audio/f22863a350e0a29c.mp3"
+    },
+    {
+      "id": "3.02-6",
+      "track": "3.02",
+      "line": 6,
       "text": "Am Donnerstag ist der Elternsprechtag von Jonas.",
       "zh": "星期四是 Jonas 的家长面谈日。",
       "en": "Jonas has his parent-teacher conference on Thursday.",
       "audio": "audio/903ea1936cb6cbd4.mp3"
     },
     {
+      "id": "3.02-7",
+      "track": "3.02",
+      "line": 7,
+      "text": "Was ist ein Elternsprechtag?",
+      "en": "What is a parent's day?",
+      "zh": "家长会是什么?",
+      "audio": "audio/b494989b4dad508e.mp3"
+    },
+    {
+      "id": "3.02-8",
+      "track": "3.02",
+      "line": 8,
+      "text": "Da gehen die Eltern in die Schule.",
+      "en": "That's where the parents go to school.",
+      "zh": "父母在那里上学",
+      "audio": "audio/1c09745338cb8821.mp3"
+    },
+    {
+      "id": "3.02-9",
+      "track": "3.02",
+      "line": 9,
+      "text": "Und was macht ihr da?",
+      "en": "What are you doing?",
+      "zh": "你们在做什么?",
+      "audio": "audio/fab6f1dde7b65535.mp3"
+    },
+    {
+      "id": "3.02-10",
+      "track": "3.02",
+      "line": 10,
+      "text": "Die Lehrerinnen und Lehrer geben uns Informationen über Jonas. Zum Beispiel: Arbeitet er gut? Gibt es Probleme? Und wir können fragen, wenn wir etwas wissen möchten.",
+      "en": "The teachers give us information about Jonas. For example, does he work well? Are there any problems? And we can ask if we want to know something.",
+      "zh": "老师和老师会提供乔纳斯的信息比如,他工作很出色? 有什么问题吗? 如果我们想知道什么我们可以问",
+      "audio": "audio/ef56e999abb98f3b.mp3"
+    },
+    {
+      "id": "3.02-11",
+      "track": "3.02",
+      "line": 11,
+      "text": "Was hast du gesagt? Wann ist der Eltern- sprechtag? Donnerstag? Um wie viel Uhr denn?",
+      "en": "What did you say? When's the parent's day? Thursday? What time?",
+      "zh": "你说什么? 父母的发言时间是几点? 星期四? 几点?",
+      "audio": "audio/fa81e40f15964d69.mp3"
+    },
+    {
+      "id": "3.02-12",
+      "track": "3.02",
+      "line": 12,
+      "text": "Er beginnt um 15 Uhr und geht bis 18 Uhr. Wir haben drei Termine ausgemacht.",
+      "en": "He starts at 3:00 and goes until 6:00. We've set three dates.",
+      "zh": "下午3点开始,到6点我们约了三次见面",
+      "audio": "audio/0c71dfd33bf32f36.mp3"
+    },
+    {
+      "id": "3.02-13",
+      "track": "3.02",
+      "line": 13,
+      "text": "Oh Mist! Das habe ich total vergessen. Am Donnerstag habe ich gar keine Zeit. Da habe ich wichtige Termine bis 19 Uhr. Ich kann nicht zum Elternsprechtag gehen. Du musst dieses Mal hingehen.",
+      "en": "Shit! I totally forgot. I don't have time on Thursday. I have important appointments until 7:00. I can't go to the parents' meeting. You have to go this time.",
+      "zh": "哦,该死! 我完全忘了周四我没时间我七点前还有重要约会我不能去参加家长会这次你一定要去",
+      "audio": "audio/a74803caeadc9246.mp3"
+    },
+    {
+      "id": "3.02-14",
+      "track": "3.02",
+      "line": 14,
+      "text": "O.k., ich kann mir da frei nehmen. Jonas, jetzt mach mal dein Handy aus. Wir müssen gleich losgehen.",
+      "en": "Okay, I can take my leave. Jonas, turn off your phone. We've got to get going.",
+      "zh": "好吧,我可以请假乔纳斯,把手机关掉我们马上出发",
+      "audio": "audio/a6fd88672e30ee50.mp3"
+    },
+    {
+      "id": "3.02-15",
+      "track": "3.02",
+      "line": 15,
+      "text": "Ich muss noch die Hausaufgaben für Mathe machen. Dennis schickt mir die jetzt gleich.",
+      "en": "I still have to do my math homework. Dennis is sending them to me right now.",
+      "zh": "我还得做数学作业丹尼斯现在就给我寄来",
+      "audio": "audio/bb8020df49d1ffcb.mp3"
+    },
+    {
+      "id": "3.02-16",
+      "track": "3.02",
+      "line": 16,
+      "text": "Wie bitte? Dennis schickt dir die Hausaufgaben? Die sollst du selber machen. Ihr schreibt doch am Mittwoch eine Klassenarbeit.",
+      "en": "Excuse me? Dennis sent you your homework? I want you to do it yourself. You're writing a class paper on Wednesday.",
+      "zh": "什么? 丹尼斯把作业寄给你了? 你自己做吧周三你们不是要写课本吗?",
+      "audio": "audio/ef2f40ea15e2829b.mp3"
+    },
+    {
+      "id": "3.02-17",
+      "track": "3.02",
+      "line": 17,
+      "text": "Ja, ich weiß. Aber ich hab es vergessen.",
+      "en": "Yeah, I know. But I forgot.",
+      "zh": "是的,我知道. 但我忘了",
+      "audio": "audio/3ec220df1dfaa897.mp3"
+    },
+    {
+      "id": "3.02-18",
+      "track": "3.02",
+      "line": 18,
+      "text": "Vergessen? O.k., wir reden heute Nachmittag darüber. Und Anna, was macht ihr heute in der Schule?",
+      "en": "Forget it? Okay, we'll talk about it this afternoon. And Anna, what are you doing at school today?",
+      "zh": "忘记? 好吧,我们下午再讨论这个安娜,你們今天在學校做什麼?",
+      "audio": "audio/ff0a2e735ced0d84.mp3"
+    },
+    {
+      "id": "3.02-19",
+      "track": "3.02",
+      "line": 19,
+      "text": "In der ersten und zweiten Stunde haben wir Frau Heuer. Da erzählen wir zuerst vom Wochenende. Dann machen wir Deutsch und dann Mathe. Und dann haben wir Musik.",
+      "en": "In the first and second hour we have Mrs. Heuer. We'll talk about the weekend first. Then we make German and then math. And then we have music.",
+      "zh": "第一个和第二个钟头,我们有杜格夫人我们先谈谈这个周末然后我们做德语和数学然后我们有音乐.",
+      "audio": "audio/9d766f836cfec973.mp3"
+    },
+    {
+      "id": "3.02-20",
+      "track": "3.02",
+      "line": 20,
+      "text": "Und macht dir Mathe noch Spaß?",
+      "en": "And you still enjoy math?",
+      "zh": "你仍然喜欢数学吗?",
+      "audio": "audio/019c59ca1835c2e0.mp3"
+    },
+    {
+      "id": "3.02-21",
+      "track": "3.02",
+      "line": 21,
+      "text": "Ja, Mathe mag ich sehr, aber Musik auch.",
+      "en": "Yeah, I like math very much, but music too.",
+      "zh": "是的,我很喜欢数学,但音乐也是",
+      "audio": "audio/ad637720e73b0f7e.mp3"
+    },
+    {
+      "id": "3.02-22",
+      "track": "3.02",
+      "line": 22,
+      "text": "Na prima, dann hast du ja einen schönen Tag. Oh, wir müssen uns beeilen. Jonas …",
+      "en": "Well, then you'll have a good day. Oh, we have to hurry. Jonas...",
+      "zh": "很好,那你今天过得愉快哦,我们得快点了乔纳斯...",
+      "audio": "audio/1b6e2532139b9703.mp3"
+    },
+    {
+      "id": "3.03-1",
       "track": "3.03",
+      "line": 1,
       "text": "Ich habe „etwas Neues“ gelernt. Schreibt man „Neues“ da groß oder klein?",
-      "en": "I have \"learned something new.\" Do you write \"news big or small?",
       "zh": "我学到了一些新东西你在那里写字还是写字?",
+      "en": "I have \"learned something new.\" Do you write \"news big or small?",
       "audio": "audio/ee89c1c38bd7289e.mp3"
     },
     {
+      "id": "3.03-2",
+      "track": "3.03",
+      "line": 2,
+      "text": "Ich glaube, groß, aber ich weiß es auch nicht genau. Am besten fragst du Saida. Sie weiß das bestimmt. Sie ist doch super in Deutsch.",
+      "en": "I think big, but I don't know exactly. You'd better ask Saida. I'm sure she knows. She's great in German.",
+      "zh": "我想是很大,但我不确定最好去问赛义达她一定知道她的德语很出色",
+      "audio": "audio/61221bbf45706cea.mp3"
+    },
+    {
+      "id": "3.03-3",
+      "track": "3.03",
+      "line": 3,
+      "text": "Gute Idee. Hey, Saida …",
+      "en": "Good idea. Hey, Saida...",
+      "zh": "好主意嘿 Saida...",
+      "audio": "audio/fcbd6d9a927faef9.mp3"
+    },
+    {
+      "id": "3.04-0",
       "track": "3.04",
+      "line": 0,
+      "text": "Warum müssen wir denn diese ganzen Jahreszahlen lernen? Französische Revolution, Napoleon, 1. Weltkrieg, 2. Weltkrieg, Deutsche Einheit. Wer braucht das? Ich vergesse das sofort wieder.",
+      "en": "Why do we have to learn all these years? French Revolution, Napoleon, 1. ==References== World War I, German Unity. Who needs this? I'll forget about that right away.",
+      "zh": "为什么我们还要学年薪? 法国革命拿破仑 1 世界大戰,二戰世界大战,德国统一军谁需要这个? 我会马上忘记的",
+      "audio": "audio/fd2c8a04b1ced6d8.mp3"
+    },
+    {
+      "id": "3.04-1",
+      "track": "3.04",
+      "line": 1,
       "text": "Ja, ich auch. Wenn ich das wissen will, dann frage ich sowieso Herrn Google! Der weiß alles.",
-      "en": "Yeah, me too. If I want to know, I'll ask Mr. Google anyway! He knows everything.",
       "zh": "是啊,我也是. 我若想知道,我一定会问谷歌先生他什么都知道",
+      "en": "Yeah, me too. If I want to know, I'll ask Mr. Google anyway! He knows everything.",
       "audio": "audio/85f6cd946f4367f6.mp3"
     },
     {
+      "id": "3.04-2",
+      "track": "3.04",
+      "line": 2,
+      "text": "Genau!",
+      "en": "Exactly!",
+      "zh": "没错!",
+      "audio": "audio/a58c275edfb250c7.mp3"
+    },
+    {
+      "id": "3.05-0",
       "track": "3.05",
+      "line": 0,
       "text": "Das war ja total interessant heute.",
-      "en": "That was really interesting today.",
       "zh": "今天真是有趣极了",
+      "en": "That was really interesting today.",
       "audio": "audio/8afe9aa5cc0b9910.mp3"
     },
     {
+      "id": "3.05-1",
+      "track": "3.05",
+      "line": 1,
+      "text": "Was meinst du?",
+      "en": "What do you mean?",
+      "zh": "什么意思?",
+      "audio": "audio/3545f0bb7df7f23f.mp3"
+    },
+    {
+      "id": "3.05-2",
+      "track": "3.05",
+      "line": 2,
+      "text": "Na, die kleinen Tierchen unter dem Mikroskop. Da konnte man alles genau sehen.",
+      "en": "Well, the little animals under the microscope. You could see everything.",
+      "zh": "显微镜下的小动物能看到一切",
+      "audio": "audio/09793a6d91c2dccb.mp3"
+    },
+    {
+      "id": "3.05-3",
+      "track": "3.05",
+      "line": 3,
+      "text": "Stimmt, das war echt gut. Hoffentlich machen wir das bald wieder.",
+      "en": "Right, that was really good. Hopefully we'll do it again soon.",
+      "zh": "没错,这真的很不错希望我们很快能重温旧梦",
+      "audio": "audio/62ed954d03686933.mp3"
+    },
+    {
+      "id": "3.06-0",
       "track": "3.06",
+      "line": 0,
       "text": "Zeig mal deine Hausaufgabe. (a + b)2 = a2 + 2ab + b2",
-      "en": "Let's see your homework. (a + b)2 = a2 + 2ab + b2",
       "zh": "让我看看你的家庭作业 (a +b) 2 = a2 + 2ab + b2",
+      "en": "Let's see your homework. (a + b)2 = a2 + 2ab + b2",
       "audio": "audio/0271bdc39854c8b3.mp3"
     },
     {
+      "id": "3.06-1",
+      "track": "3.06",
+      "line": 1,
+      "text": "Bist du sicher?",
+      "en": "Are you sure?",
+      "zh": "你确定?",
+      "audio": "audio/d723e55f49a34aca.mp3"
+    },
+    {
+      "id": "3.06-2",
+      "track": "3.06",
+      "line": 2,
+      "text": "Nein, gar nicht … und was machen wir jetzt?",
+      "en": "No, not at all... And what do we do now?",
+      "zh": "不,不,不,不,不,不,不,不,不,不. 现在怎么办?",
+      "audio": "audio/961394c402e6a828.mp3"
+    },
+    {
+      "id": "3.06-3",
+      "track": "3.06",
+      "line": 3,
+      "text": "Du, fragen wir lieber im Klassenchat.",
+      "en": "You, let's ask in class chat.",
+      "zh": "你不如到班级聊天室问吧",
+      "audio": "audio/5fb23e2ee872d3f3.mp3"
+    },
+    {
+      "id": "3.07-0",
       "track": "3.07",
+      "line": 0,
       "text": "Hast du schon das Referat über Picasso geschrieben?",
-      "en": "Have you written the paper on Picasso yet?",
       "zh": "你写毕加索的论文了吗?",
+      "en": "Have you written the paper on Picasso yet?",
       "audio": "audio/eb66c2b7ae5ba692.mp3"
     },
     {
+      "id": "3.07-1",
+      "track": "3.07",
+      "line": 1,
+      "text": "Na klar, meine Schwester hat mir geholfen. Picasso ist ihr Lieblingskünstler.",
+      "en": "Of course, my sister helped me. Picasso is her favorite artist.",
+      "zh": "当然,我妹妹帮了我畢加索是她最爱的艺术家",
+      "audio": "audio/7a0909b87ddb624e.mp3"
+    },
+    {
+      "id": "3.07-2",
+      "track": "3.07",
+      "line": 2,
+      "text": "Wirklich?",
+      "en": "Really?",
+      "zh": "真的?",
+      "audio": "audio/6ad88aefc4b7fd32.mp3"
+    },
+    {
+      "id": "3.07-3",
+      "track": "3.07",
+      "line": 3,
+      "text": "Ja, und sie kann auch total gut malen.",
+      "en": "Yeah, and she's really good at painting.",
+      "zh": "是的,她也非常擅长画画",
+      "audio": "audio/45556dd343870abc.mp3"
+    },
+    {
+      "id": "3.10-1",
       "track": "3.10",
+      "line": 1,
       "text": "Guten Tag Herr Wächter. Vielen Dank, dass Sie zum Elternsprechtag gekommen sind.",
-      "en": "Hello, Mr. Guardian. Thank you for coming to the parents' meeting.",
       "zh": "你好守护者先生感谢各位出席家长会议",
+      "en": "Hello, Mr. Guardian. Thank you for coming to the parents' meeting.",
       "audio": "audio/b29e004304ad5e26.mp3"
     },
     {
+      "id": "3.10-2",
+      "track": "3.10",
+      "line": 2,
+      "text": "Guten Tag Frau Qasim. Wie läuft es denn bei Jonas in der Schule?",
+      "en": "Hello, Mrs. Qasim. How's Jonas doing at school?",
+      "zh": "你好,卡西姆夫人乔纳斯在学校怎么样?",
+      "audio": "audio/8af59a4ca49f0665.mp3"
+    },
+    {
+      "id": "3.10-3",
+      "track": "3.10",
+      "line": 3,
+      "text": "Jonas wird immer besser in Mathematik und Physik. Aber in letzter Zeit macht er häufiger die Hausaufgaben nicht. Wissen Sie, was da los ist?",
+      "en": "Jonas is getting better in mathematics and physics. But lately, he's not doing his homework more often. Do you know what's going on?",
+      "zh": "乔纳斯在数学和物理方面越来越好但最近他很少做作业你知道发生什么事吗?",
+      "audio": "audio/217ca4286dbe0686.mp3"
+    },
+    {
+      "id": "3.10-4",
+      "track": "3.10",
+      "line": 4,
+      "text": "Tja, er macht viel Sport und hat viele Freunde. Er engagiert sich für die Umwelt, denkt an viele andere Sachen … Ich denke, er hat einfach zu wenig Zeit für die Hausaufgaben und kann sich schlecht konzentrieren.",
+      "en": "Well, he does a lot of sports and has a lot of friends. He is committed to the environment, thinks of many other things ... I think he just has too little time to do his homework and can't concentrate.",
+      "zh": "他有很多运动,有很多朋友他致力于环境问题思考各种其它问题我觉得他没时间做作业没法集中精力",
+      "audio": "audio/c9f9dfa306274f18.mp3"
+    },
+    {
+      "id": "3.10-5",
+      "track": "3.10",
+      "line": 5,
+      "text": "Kann es sein, dass er zu viel macht?",
+      "en": "Is it possible he's doing too much?",
+      "zh": "他会不会做得太过分了?",
+      "audio": "audio/7de4a9c9c102080c.mp3"
+    },
+    {
+      "id": "3.10-6",
+      "track": "3.10",
+      "line": 6,
+      "text": "Na ja, Sie kennen das ja, in diesem Alter ist alles wichtiger als die Schule.",
+      "en": "Well, you know, at this age, everything is more important than school.",
+      "zh": "你知道,在这种年龄,一切都比学校重要",
+      "audio": "audio/9e8aad6bc01ef7ca.mp3"
+    },
+    {
+      "id": "3.10-7",
+      "track": "3.10",
+      "line": 7,
+      "text": "Meine Tochter ist auch 15. Ich kenne das, Herr Wächter. Vielleicht ist das aber zu viel für ihn.",
+      "en": "My daughter is 15. I know that, Mr. Guardian. Maybe that's too much for him.",
+      "zh": "我女儿也15岁我知道,守护者先生也许这对他来说太沉重了",
+      "audio": "audio/a7de4d79cf66d3a7.mp3"
+    },
+    {
+      "id": "3.10-8",
+      "track": "3.10",
+      "line": 8,
+      "text": "Aber klar. Wir reden mal in Ruhe mit ihm.",
+      "en": "Of course. We'll talk to him in peace.",
+      "zh": "当然我们先和他谈谈",
+      "audio": "audio/7290b5ee3ffd7090.mp3"
+    },
+    {
+      "id": "3.10-9",
+      "track": "3.10",
+      "line": 9,
+      "text": "Aber Sie müssen sich bis jetzt keine Sorgen machen. Die Noten sind ja noch gut.",
+      "en": "But you don't have to worry so far. The grades are still good.",
+      "zh": "但目前为止你不必担心成绩还很好",
+      "audio": "audio/9231c4e163370896.mp3"
+    },
+    {
+      "id": "3.11-0",
       "track": "3.11",
+      "line": 0,
       "text": "Guten Abend Frau Roth. Schön, dass Sie gekommen sind. Ich wollte ja mit Ihnen über Katja sprechen.",
-      "en": "Good evening, Mrs. Roth. I'm glad you came. I wanted to talk to you about Katja.",
       "zh": "晚上好,罗斯夫人. 很高兴你能来我想跟你谈谈卡提亚的事",
+      "en": "Good evening, Mrs. Roth. I'm glad you came. I wanted to talk to you about Katja.",
       "audio": "audio/fcc8e246c231bc55.mp3"
     },
     {
+      "id": "3.11-1",
+      "track": "3.11",
+      "line": 1,
+      "text": "Guten Abend Herr Ogabe. Ja, gerne. Was müssen wir denn besprechen?",
+      "en": "Good evening, Mr. Ogabe. Yeah, I'd love to. What do we need to discuss?",
+      "zh": "晚上好,奥列格先生好的,我很乐意. 我们到底要讨论什么?",
+      "audio": "audio/5fb90a87bcc209bc.mp3"
+    },
+    {
+      "id": "3.11-2",
+      "track": "3.11",
+      "line": 2,
+      "text": "Zunächst mal: Ich freue mich, dass Katja sich in Englisch sehr verbessert hat und im Unterricht gut mitmacht.",
+      "en": "First of all, I'm glad that Katja has improved very much in English and is well involved in teaching.",
+      "zh": "首先,我很高兴Katja的英语进步很大而且在课堂上表现很好",
+      "audio": "audio/bb19fb39fb356300.mp3"
+    },
+    {
+      "id": "3.11-3",
+      "track": "3.11",
+      "line": 3,
+      "text": "Oh, das freut mich. Ihr Unterricht macht Katja auch großen Spaß und sie surft jetzt viel auf englischsprachigen Internetseiten.",
+      "en": "Oh, I'm glad. Katja also enjoys her lessons and she now surfs a lot on English-language websites.",
+      "zh": "哦,我很高兴. 卡提雅的课也很有趣现在她经常在英语网站上冲浪",
+      "audio": "audio/7ebe5e570b0127ae.mp3"
+    },
+    {
+      "id": "3.11-4",
+      "track": "3.11",
+      "line": 4,
+      "text": "Das ist gut. Aber da ist etwas anderes. Ich habe bemerkt, dass sie Probleme in der Klasse hat. Und meine Kolleginnen sagen das auch.",
+      "en": "That's good. But there's something else. I noticed she's having problems in class. And my fellow Members say that too.",
+      "zh": "很好 That's good. 但还有别的东西我注意到她班上有问题我的同事们也这么说",
+      "audio": "audio/f0c951c5341cf9a6.mp3"
+    },
+    {
+      "id": "3.11-5",
+      "track": "3.11",
+      "line": 5,
+      "text": "Hm, das höre ich zum ersten Mal. Was ist denn passiert?",
+      "en": "Hmm, that's the first time I've heard that. What happened?",
+      "zh": "这是我第一次听说这个发生什么了?",
+      "audio": "audio/3b69696837ea3caf.mp3"
+    },
+    {
+      "id": "3.11-6",
+      "track": "3.11",
+      "line": 6,
+      "text": "Nichts, aber sie hat immer weniger Kontakt in der Klasse. Haben Sie zu Hause auch etwas bemerkt? Hat sie sich verändert?",
+      "en": "Nothing, but she's less and less in contact in class. Did you notice anything at home? Has she changed?",
+      "zh": "没什么,但她班上的联系越来越少你在家有注意到什么吗? 她变了吗?",
+      "audio": "audio/d367a038c5b78022.mp3"
+    },
+    {
+      "id": "3.11-7",
+      "track": "3.11",
+      "line": 7,
+      "text": "Eigentlich nicht. Sie ist aber gern allein.",
+      "en": "Not really. She likes to be alone.",
+      "zh": "不尽然. 她喜欢一个人",
+      "audio": "audio/a2c862d9f5a77fdb.mp3"
+    },
+    {
+      "id": "3.11-8",
+      "track": "3.11",
+      "line": 8,
+      "text": "Hat Sie denn Hobbys oder macht sie Sport?",
+      "en": "Does she have hobbies or does she exercise?",
+      "zh": "她有嗜好吗? 还是她有运动?",
+      "audio": "audio/92e84d2ce74c7bf1.mp3"
+    },
+    {
+      "id": "3.11-9",
+      "track": "3.11",
+      "line": 9,
+      "text": "Ja, sie spielt Tennis und hat da auch Freundinnen.",
+      "en": "Yeah, she's playing tennis, and she's got girlfriends.",
+      "zh": "是的,她打网球,她在那里有女朋友",
+      "audio": "audio/37e9aab3705d1c23.mp3"
+    },
+    {
+      "id": "3.12-0",
       "track": "3.12",
+      "line": 0,
       "text": "Guten Tag Frau Schneider. Schön, dass Sie gekommen sind.",
-      "en": "Hello, Mrs. Schneider. I'm glad you came.",
       "zh": "你好,施耐德女士很高兴你能来",
+      "en": "Hello, Mrs. Schneider. I'm glad you came.",
       "audio": "audio/c9b992823bf3317a.mp3"
     },
     {
+      "id": "3.12-1",
+      "track": "3.12",
+      "line": 1,
+      "text": "Ja, Herr Throm, wir machen uns ein wenig Sorgen in letzter Zeit.",
+      "en": "Yes, Mr Throm, we've been a little worried lately.",
+      "zh": "是的,瑟罗姆先生,我们最近有点担心",
+      "audio": "audio/e6092007d73e70c4.mp3"
+    },
+    {
+      "id": "3.12-2",
+      "track": "3.12",
+      "line": 2,
+      "text": "Das geht uns auch so. Dennis hat in Mathematik und in Biologie immer mehr Probleme. Seine Noten sind sehr viel schlechter geworden. Wir können uns das nicht erklären. Wie sehen Sie das?",
+      "en": "We're doing the same. Dennis has more and more problems in mathematics and biology. His grades have become much worse. We can't explain this. How do you see that?",
+      "zh": "我们也是丹尼斯的数学和生物学问题越来越严重他的成绩已经下降了很多我们无法解释你怎么想的?",
+      "audio": "audio/5836d3e98f66bbc3.mp3"
+    },
+    {
+      "id": "3.12-3",
+      "track": "3.12",
+      "line": 3,
+      "text": "Mein Mann und ich haben bemerkt, dass er in letzter Zeit sehr viel mit seinen Freunden zusammen ist und wenig für die Schule arbeitet. Aber uns hat er gesagt, dass mit den Noten alles in Ordnung ist.",
+      "en": "My husband and I have noticed that he's been working a lot with his friends lately and he doesn't work much for school. But he told us that the grades were fine.",
+      "zh": "我的丈夫和我注意到最近他和朋友在一起很少上学但他告诉我们音符没问题",
+      "audio": "audio/1c14c484de4c8100.mp3"
+    },
+    {
+      "id": "3.12-4",
+      "track": "3.12",
+      "line": 4,
+      "text": "Leider stimmt das nicht. Mein Kollege sagt, dass er in der letzten Mathearbeit die schlechteste Arbeit in der Klasse geschrieben hat.",
+      "en": "Unfortunately, that's not true. My colleague says he wrote the worst work in the class in the last math work.",
+      "zh": "很不幸,那不是真的我同事说他在上个数学班上写过最差的工作",
+      "audio": "audio/30c21a91dd047026.mp3"
+    },
+    {
+      "id": "3.12-5",
+      "track": "3.12",
+      "line": 5,
+      "text": "Oh, da wissen wir wohl einiges nicht. Danke, dass Sie mich informieren. Wir sprechen mit ihm.",
+      "en": "Oh, we don't know a lot about that. Thank you for letting me know. We'll talk to him.",
+      "zh": "哦,我们可能不知道一些事情. 谢谢你通知我我们会和他谈谈的",
+      "audio": "audio/3dedf4a10ea27793.mp3"
+    },
+    {
+      "id": "3.12-6",
+      "track": "3.12",
+      "line": 6,
+      "text": "Das ist gut. Wir sprechen natürlich auch noch einmal mit ihm. Wenn ich noch etwas tun kann, dann rufen Sie mich gerne an. Er ist ja ein intelligenter Junge.",
+      "en": "That's good. Of course, we'll talk to him again. If there's anything else I can do, you'll be happy to call me. He's an intelligent boy.",
+      "zh": "很好 That's good. 当然,我们会再跟他谈谈的如果还有什么我能做的请随时打电话给我他是个聪明的孩子",
+      "audio": "audio/ad622b6aab0d983c.mp3"
+    },
+    {
+      "id": "3.13-1",
       "track": "3.13",
+      "line": 1,
       "text": "Wer von Ihnen möchte das Interview vorspielen?",
-      "en": "Which one of you would like to play the interview?",
       "zh": "你们谁想试镜?",
+      "en": "Which one of you would like to play the interview?",
       "audio": "audio/0318bbb7bb6a3099.mp3"
     },
     {
+      "id": "3.13-2",
+      "track": "3.13",
+      "line": 2,
+      "text": "Das können wir zwei machen. O.k., Aleks?",
+      "en": "We can do that. Okay, Aleks?",
+      "zh": "我们可以一起做. 阿列克斯?",
+      "audio": "audio/b4cac3bc8daaa0a0.mp3"
+    },
+    {
+      "id": "3.13-3",
+      "track": "3.13",
+      "line": 3,
+      "text": "O.k. Fangen wir an.",
+      "en": "Okay. Let's get started.",
+      "zh": "好的开始吧",
+      "audio": "audio/03f4008e64136ee6.mp3"
+    },
+    {
+      "id": "3.13-4",
+      "track": "3.13",
+      "line": 4,
+      "text": "Ich interviewe zuerst dich. Woher kommst du, Aleks?",
+      "en": "I'll interview you first. Where are you from, Aleks?",
+      "zh": "我先采访你阿列克斯,你是哪里人?",
+      "audio": "audio/f9b2c7831268906f.mp3"
+    },
+    {
+      "id": "3.13-5",
+      "track": "3.13",
+      "line": 5,
+      "text": "Aus Charkiw.",
+      "en": "From Kharkiv.",
+      "zh": "查尔斯·夏可夫",
+      "audio": "audio/ddb2335c32160b14.mp3"
+    },
+    {
+      "id": "3.13-6",
+      "track": "3.13",
+      "line": 6,
+      "text": "Liegt das in Ungarn?",
+      "en": "Is that in Hungary?",
+      "zh": "这是匈牙利吗?",
+      "audio": "audio/411db07e0cf25840.mp3"
+    },
+    {
+      "id": "3.13-7",
+      "track": "3.13",
+      "line": 7,
+      "text": "Nein, das liegt im Osten von der Ukraine. Das ist eine große Stadt mit einer wichtigen Universität.",
+      "en": "No, it's in the east of Ukraine. This is a big city with an important university.",
+      "zh": "不,这是乌克兰东部. 这是一个大城市拥有一个重要的大学",
+      "audio": "audio/242551ea276431f9.mp3"
+    },
+    {
+      "id": "3.13-8",
+      "track": "3.13",
+      "line": 8,
+      "text": "Ach so, das habe ich nicht gewusst. Wie lange warst du in der Schule, Aleks?",
+      "en": "Oh, I didn't know that. How long have you been in school, Aleks?",
+      "zh": "哦,我不知道. 阿列克斯,你在学校待多久了?",
+      "audio": "audio/1fabd145794d47fc.mp3"
+    },
+    {
+      "id": "3.13-9",
+      "track": "3.13",
+      "line": 9,
+      "text": "Ich war elf Jahre in der Schule. Aber jetzt haben sie das System geändert und alle müssen zwölf Jahre in die Schule gehen.",
+      "en": "I was in school for 11 years. But now they've changed the system and they all have to go to school for 12 years.",
+      "zh": "我在学校待过11年但现在他们改变了系统每个人都得上学12年",
+      "audio": "audio/5b260d642617b8d4.mp3"
+    },
+    {
+      "id": "3.13-10",
+      "track": "3.13",
+      "line": 10,
+      "text": "Ab wann müssen die Kinder zur Schule gehen?",
+      "en": "When do the children have to go to school?",
+      "zh": "孩子们什么时候要上学?",
+      "audio": "audio/59dd5ddcef2b65ed.mp3"
+    },
+    {
+      "id": "3.13-11",
+      "track": "3.13",
+      "line": 11,
+      "text": "Ab sechs Jahren. Das ist fast genauso wie in Deutschland, glaube ich. Ich habe aber erst mit sieben angefangen, weil ich krank war.",
+      "en": "Six years and up. That's almost the same as in Germany, I think. But I didn't start until I was seven because I was sick.",
+      "zh": "六年了和德国差不多我七岁才开始上班因为我病了",
+      "audio": "audio/b9c04525cbd6e803.mp3"
+    },
+    {
+      "id": "3.13-12",
+      "track": "3.13",
+      "line": 12,
+      "text": "In Deutschland gehen ja viele Kinder in den Kindergarten. Gibt es das bei euch auch?",
+      "en": "In Germany many children go to kindergarten. Is that what you guys are?",
+      "zh": "德国有很多孩子在幼儿园长大你们有这种东西吗?",
+      "audio": "audio/e9b0f701a3e03300.mp3"
+    },
+    {
+      "id": "3.13-13",
+      "track": "3.13",
+      "line": 13,
+      "text": "Das kann man nur schwer vergleichen. Viele Kinder gehen heute in eine Art Vorschule. Da kann man schon mit einem Jahr hingehen. Mit sechs Jahren wechselt man dann in die Grundschule.",
+      "en": "It's hard to compare. Many children today go to some kind of preschool. You can go there with a year. When you're six, you go to primary school.",
+      "zh": "很难比较今天很多孩子都上幼儿园一年就能到那儿了六年以后,你就会换班了",
+      "audio": "audio/cd4ed30ff9fa88ac.mp3"
+    },
+    {
+      "id": "3.13-14",
+      "track": "3.13",
+      "line": 14,
+      "text": "Was hat dir in der Schule gut gefallen und was nicht?",
+      "en": "What did you like at school and what didn't?",
+      "zh": "你在学校里喜欢什么不喜欢什么?",
+      "audio": "audio/f7537b72a6d80cf7.mp3"
+    },
+    {
+      "id": "3.13-15",
+      "track": "3.13",
+      "line": 15,
+      "text": "Mathe war immer mein Lieblingsfach und in den ersten Jahren fand ich auch Musik ganz toll, weil wir da eine super nette Lehrerin hatten. Wir haben viel gesungen und gemeinsam richtig Musik gemacht, Aber dann haben wir einen anderen Lehrer bekommen …",
+      "en": "Math was always my favorite subject and in the first years I also loved music because we had a super nice teacher. We sang a lot and made music together, but then we got another teacher ...",
+      "zh": "数学是我的最爱,第一年我很喜欢音乐因为我们有个很棒的老师我们唱了很多歌,我们一起做真正的音乐但后来我们有了另一个老师...",
+      "audio": "audio/83803a87efd98397.mp3"
+    },
+    {
+      "id": "3.13-16",
+      "track": "3.13",
+      "line": 16,
+      "text": "Wie bist du zur Schule gekommen?",
+      "en": "How did you get to school?",
+      "zh": "你怎么上学的?",
+      "audio": "audio/1ec5c84d7083b7c7.mp3"
+    },
+    {
+      "id": "3.13-17",
+      "track": "3.13",
+      "line": 17,
+      "text": "Meistens bin ich mit dem Fahrrad gefahren. Bei schlechtem Wetter und im Winter mit dem Bus. Manchmal hat mich auch mein Vater in die Schule gefahren, aber sehr selten.",
+      "en": "Most of the time, I was riding my bike. In bad weather and in winter by bus. Sometimes my father drove me to school, but very rarely.",
+      "zh": "大多数时候我骑着自行车在恶劣的天气和冬季的公交车. 有时候我爸也会送我去学校但很少人送我去学校",
+      "audio": "audio/72440e5183ae2216.mp3"
+    },
+    {
+      "id": "3.13-18",
+      "track": "3.13",
+      "line": 18,
+      "text": "Und wie lange war dein Schultag?",
+      "en": "And how long was your school day?",
+      "zh": "你上学多久了?",
+      "audio": "audio/cf7a7f0b9fbe71b4.mp3"
+    },
+    {
+      "id": "3.13-19",
+      "track": "3.13",
+      "line": 19,
+      "text": "Das war so ähnlich wie in Deutschland. Morgens hatten wir Schule und dann sind wir nach Hause gefahren und haben Hausaufgaben gemacht. Wenn man wollte, konnte man nach dem Unterricht die Hausaufgaben in der Schule machen und dabei haben dann Lehrerinnen geholfen.",
+      "en": "This was similar to that in Germany. In the morning we had school and then we went home and did homework. If you wanted to, you could do your homework in school after class and then help teachers.",
+      "zh": "就像在德国一样我们早上去上学然后开车回家做功课你可以在学校做功课然后帮老师做老师",
+      "audio": "audio/57a9dd1c4ce2ca74.mp3"
+    },
+    {
+      "id": "3.16-0",
+      "track": "3.16",
+      "line": 0,
+      "text": "Welche Vorteile und Nachteile hat die Ganztagsschule? Dieses Thema diskutieren Fachleute, die Politik, die Eltern und die Schülerinnen und Schüler seit vielen Jahren. Deshalb ist das heute unser Thema in unserer Sendung „Schule heute“. Zu Beginn hören Sie die Meinungen von zwei Eltern, einer Schülerin und einem Schüler. Beispiel Also, ich verstehe nicht, warum es in Deutschland so wenige Ganztagsschulen gibt. In Finnland, den USA, Frankreich oder Schweden ist es ganz normal, dass die Kinder auch nachmittags in der Schule sind. Das hat viele Vorteile für alle, die Schüler und Schülerinnen, die Eltern und auch für die Institution Schule. Warum geht das in Deutschland nicht? Das habe ich nie verstanden und verstehe es bis heute nicht.",
+      "en": "What are the advantages and disadvantages of the full-time school? This topic has been discussed by experts, politicians, parents and students for many years. That is why today this is our theme in our program \"School Today\". At the beginning you hear the opinions of two parents, one student and one student. Example So, I don't understand why there are so few full-time schools in Germany. In Finland, the USA, France or Sweden, it is quite normal that the children are also in school in the afternoon. This has many advantages for all, the students, the parents and also for the institution school. Why can't it be done in Germany? I never understood that and I still don't understand it.",
+      "zh": "全班学校有什么好处和缺点? 这个问题已经讨论了多年的专业人员,政治,父母,学生和学生这就是为什么今天我们今天在校园节目上讨论这个主题一开始,你们会听到两个父母,一个学生和一个学生的意见举例来说,我不明白为什么德国的全班学校这么少在芬兰,美国,法国或瑞典孩子们下午也去上学是很正常的对所有学生,学生,父母和学校都有好处为什么德国不能? 我从来就不明白,直到现在我还没明白",
+      "audio": "audio/ea1b26e1c0e683c8.mp3"
+    },
+    {
+      "id": "3.17-0",
       "track": "3.17",
+      "line": 0,
+      "text": "Ganztagsschule oder nur Unterricht am Vormittag? Darüber kann man lange diskutieren. Ich denke, es gibt gute Argumente für beides. Aber eigentlich finde ich die Frage gar nicht so wichtig. Ich weiß natürlich, dass oft beide Eltern arbeiten. Für diese Eltern ist die Ganztagsbetreuung natürlich sehr wichtig. Wenn wir aber über die Qualität sprechen, dann finde ich viel wichtiger, dass die Schule hervorragend ausgestattet ist und die Lehrerinnen und Lehrer engagiert sind und einen guten Unterricht machen. Wenn das Lehrpersonal schlecht ist, dann hilft es auch nicht, wenn die Kinder bis",
+      "en": "All day school or just morning classes? You can discuss that for a long time. I think there are good arguments for both. But actually, I don't think the question is that important. I know, of course, that both parents often work. Of course, day care is very important for these parents. But when we talk about quality, I think it's much more important that the school is well equipped and that the teachers are committed and do a good teaching. If the teaching staff is poor, it does not help if the children are to",
+      "zh": "全天候学校还是早上的课? 这个问题可以讨论很久我认为两者都有合理的理由但我并不觉得这个问题有多重要我知道父母经常都在工作当然,全天候的护理对于他们来说非常重要最重要的是,学校是精良的教师和老师都受雇于学校,并且学习得也很好如果教职工不好,那么孩子到学校的时候,他们也帮不上忙",
+      "audio": "audio/6099e5b40dab414f.mp3"
+    },
+    {
+      "id": "3.17-1",
+      "track": "3.17",
+      "line": 1,
       "text": "Uhr nachmittags in der Schule sind.",
-      "en": "In the afternoon you will be in school.",
       "zh": "下午四点到学校",
+      "en": "In the afternoon you will be in school.",
       "audio": "audio/734f24e0c838f7a8.mp3"
+    },
+    {
+      "id": "3.18-0",
+      "track": "3.18",
+      "line": 0,
+      "text": "Ich finde es toll, dass wir jetzt nachmittags Schule haben. Da machen wir viele interessante Projekte, zum Beispiel Theater, Computer, Sport. Und es ist immer ein Lehrer oder eine Lehrerin da, die man fragen kann. Meine Eltern arbeiten beide und sind meistens sehr müde, wenn sie abends nach Hause kommen. Da können sie mir nicht mehr viel helfen. Und der größte Vorteil ist, dass ich jetzt nach Hause komme und Freizeit habe, weil ich alle Hausaufgaben schon in der Schule gemacht habe. Da stelle ich die Schultasche weg und treffe mich mit meinen Freunden.",
+      "en": "I think it's great that we have school in the afternoon. We do many interesting projects, for example theatre, computers, sports. And there's always a teacher or a teacher there that you can ask. My parents both work and are usually very tired when they come home at night. They can't help me much anymore. And the biggest advantage is that I'm coming home now and I have free time because I've done all my homework in school. I'll put the school bag away and meet my friends.",
+      "zh": "真高兴我们现在有下午的课我们做了很多有趣的项目比如戏剧,电脑,体育总会有老师或老师的我父母都工作,通常晚上回家都很累他们帮不了我什么最大的好处是,我回家后可以休息了因为我在学校都做功课了我放学后把书包放下去见我的朋友",
+      "audio": "audio/ef45056cac05358f.mp3"
+    },
+    {
+      "id": "3.19-0",
+      "track": "3.19",
+      "line": 0,
+      "text": "Ein halber Tag Schule ist genug. Ich will nachmittags Freizeit haben und machen, was mir Spaß macht: Freundinnen besuchen, ins Kino gehen, Musik hören … Dafür bleibt aber viel zu wenig Zeit, wenn ich den ganzen Tag in der Schule bin. Ich will mir auch meine Zeit selbst einteilen. Wenn zum Beispiel im Sommer schönes Wetter ist, dann gehe ich nach der Schule gleich ins Schwimmbad und mache meine Hausaufgaben danach. Ich finde, dass die Ganztagsschule mehr Nachteile als Vorteile hat.",
+      "en": "Half a day of school is enough. I want to have free time in the afternoon and do what I enjoy: visit friends, go to the movies, listen to music ... But there is far too little time left when I'm in school all day. I also want to share my time with myself. For example, if the weather is nice in the summer, I go to the swimming pool after school and do my homework afterwards. I think that all-day school has more disadvantages than benefits.",
+      "zh": "上学半天就够了我想在下午休息,做我喜欢的事去看朋友,看电影,听音乐我整天在学校里时间不够用我也想自己花时间比如,如果夏天天气好的话, 我放学后就去游泳,然后做功课我觉得全班学校比优势更重要",
+      "audio": "audio/896dd535d6871cbc.mp3"
     }
   ]
 }

@@ -95,116 +95,958 @@
   ],
   "speakingQuests": [
     {
+      "id": "1.02-1",
       "track": "1.02",
+      "line": 1,
+      "text": "Herzlich Willkommen. Ich heiße Bülent Keser.",
+      "en": "Welcome. My name is Bülent Keser.",
+      "zh": "欢迎光临我叫比伦特·克塞",
+      "audio": "audio/60c96e7f2d48fe67.mp3"
+    },
+    {
+      "id": "1.02-2",
+      "track": "1.02",
+      "line": 2,
       "text": "Guten Tag, ich heiße Rafael Díaz. Ich bin in Quito, Ecuador.",
       "zh": "您好，我叫 Rafael Díaz。我在厄瓜多尔的基多。",
       "en": "Hello, my name is Rafael Díaz. I'm in Quito, Ecuador.",
       "audio": "audio/a4c6352bcabb2df6.mp3"
     },
     {
+      "id": "1.02-3",
+      "track": "1.02",
+      "line": 3,
+      "text": "Guten Tag, ich heiße Adita Bitok. Ich bin in Nairobi, Kenia.",
+      "en": "Hello, my name is Adita Bitok. I'm in Nairobi, Kenya.",
+      "zh": "你好,我是阿迪塔比特克我在肯尼亚内罗毕",
+      "audio": "audio/163315134d7b96e7.mp3"
+    },
+    {
+      "id": "1.02-4",
+      "track": "1.02",
+      "line": 4,
+      "text": "Guten Tag, ich bin Mila Kovač.",
+      "en": "Hello, I'm Mila Kovač.",
+      "zh": "你好,我是蜜拉柯娃",
+      "audio": "audio/1b66d234524f8367.mp3"
+    },
+    {
+      "id": "1.03-0",
       "track": "1.03",
+      "line": 0,
       "text": "Guten Morgen Papa, hallo Mama, hallo Leon. Das ist Molly, Molly Bell.",
-      "en": "Good morning, Dad, hello, Mom, hello, Leon. This is Molly, Molly Bell.",
       "zh": "早上好爸爸你好妈妈你好里昂这是莫莉,莫莉・贝尔.",
+      "en": "Good morning, Dad, hello, Mom, hello, Leon. This is Molly, Molly Bell.",
       "audio": "audio/c8aed08821596617.mp3"
     },
     {
+      "id": "1.03-1",
+      "track": "1.03",
+      "line": 1,
+      "text": "Guten Morgen!",
+      "en": "Good morning!",
+      "zh": "早上好!",
+      "audio": "audio/337dd6ca43a4d74a.mp3"
+    },
+    {
+      "id": "1.03-2",
+      "track": "1.03",
+      "line": 2,
+      "text": "Guten Morgen? Ach ja: Guten Morgen in Los Angeles. Guten Abend in Köln.",
+      "en": "Good morning? Good morning in Los Angeles. Good evening in Cologne.",
+      "zh": "早上好? 哦,对,洛杉机早 -晚上好 -晚上好",
+      "audio": "audio/57e8a6909e76149a.mp3"
+    },
+    {
+      "id": "1.03-3",
+      "track": "1.03",
+      "line": 3,
+      "text": "Hallo Selina! Guten Abend Molly – äh – guten Morgen!",
+      "en": "Hello Selina! Good evening Molly – ah – good morning!",
+      "zh": "你好,瑟琳娜! - 晚上好,莫莉 - 早上好",
+      "audio": "audio/bddfad9e107b6c10.mp3"
+    },
+    {
+      "id": "1.10-0",
       "track": "1.10",
+      "line": 0,
       "text": "Guten Tag, ich bin Adita Bitok. Ich komme aus Nairobi in Kenia. Ich lerne Deutsch.",
-      "en": "Hello, I'm Adita Bitok. I'm from Nairobi, Kenya. I'm learning German.",
       "zh": "你好,我是阿迪塔比特克我来自肯尼亚内罗毕我在学德语",
+      "en": "Hello, I'm Adita Bitok. I'm from Nairobi, Kenya. I'm learning German.",
       "audio": "audio/b6aaa9d2864fc6bb.mp3"
     },
     {
+      "id": "1.10-1",
+      "track": "1.10",
+      "line": 1,
+      "text": "Ich heiße Kamińska, Lena Kamińska. Ich komme aus Toruń. Toruń ist in Polen.",
+      "en": "My name is Kamińska, Lena Kamińska. I'm from Toruń. Toruń is in Poland.",
+      "zh": "我叫Kamilieska,Lena Kamilieska. 我是托鲁利人托鲁伊在波兰",
+      "audio": "audio/65be51647fe27a4f.mp3"
+    },
+    {
+      "id": "1.10-2",
+      "track": "1.10",
+      "line": 2,
+      "text": "Guten Tag, ich heiße Abadi, Tarek Abadi. Ich komme aus Damaskus in Syrien.",
+      "en": "Hello, my name is Abadi, Tarek Abadi. I come from Damascus in Syria.",
+      "zh": "你好,我是阿卜迪,塔列克·阿巴迪我来自叙利亚的大马士革",
+      "audio": "audio/cc95feb74253cfb1.mp3"
+    },
+    {
+      "id": "1.10-3",
+      "track": "1.10",
+      "line": 3,
+      "text": "Hallo, ich bin Molly Bell. Ich komme aus den USA. Meine Stadt heißt Los Angeles.",
+      "en": "Hello, I'm Molly Bell. I'm from the United States. My city is called Los Angeles.",
+      "zh": "你好,我是莫莉・贝尔我来自美国我的城市叫做洛杉矶",
+      "audio": "audio/d3c6f52facd03c51.mp3"
+    },
+    {
+      "id": "1.10-4",
+      "track": "1.10",
+      "line": 4,
+      "text": "Hallo, ich heiße Ines Monte und komme aus Mexiko. Ich wohne in Puebla.",
+      "en": "Hello, my name is Ines Monte and I'm from Mexico. I live in Puebla.",
+      "zh": "你好,我叫伊涅蒙特,来自墨西哥我住在普布拉",
+      "audio": "audio/9bd7996cf220d871.mp3"
+    },
+    {
+      "id": "1.17-0",
       "track": "1.17",
+      "line": 0,
+      "text": "Guten Tag.",
+      "en": "Hello.",
+      "zh": "你好",
+      "audio": "audio/631a435cac6254ed.mp3"
+    },
+    {
+      "id": "1.17-1",
+      "track": "1.17",
+      "line": 1,
       "text": "Guten Tag, wie heißen Sie, bitte?",
-      "en": "Hello, what's your name, please?",
       "zh": "你好请问贵姓大名?",
+      "en": "Hello, what's your name, please?",
       "audio": "audio/059f4241a627e39c.mp3"
     },
     {
+      "id": "1.17-2",
+      "track": "1.17",
+      "line": 2,
+      "text": "Ines Monte.",
+      "en": "Ines Monte.",
+      "zh": "印尼蒙特",
+      "audio": "audio/5324d73742815d71.mp3"
+    },
+    {
+      "id": "1.17-3",
+      "track": "1.17",
+      "line": 3,
+      "text": "Und wie ist der Familienname?",
+      "en": "And what's the surname?",
+      "zh": "家族姓什么?",
+      "audio": "audio/a16c13b8e88a1160.mp3"
+    },
+    {
+      "id": "1.17-4",
+      "track": "1.17",
+      "line": 4,
+      "text": "Monte ist mein Familienname: M-O-N-T-E. Mein Vorname ist Ines.",
+      "en": "Monte is my surname: M-O-N-T-E. My first name is Ines.",
+      "zh": "蒙特是我家族的姓 M -O -N 我叫伊内斯",
+      "audio": "audio/baed88b706533fe2.mp3"
+    },
+    {
+      "id": "1.17-5",
+      "track": "1.17",
+      "line": 5,
+      "text": "Wo wohnen Sie?",
+      "en": "Where do you live?",
+      "zh": "你住在哪里?",
+      "audio": "audio/8fe0f9f1e2d40f58.mp3"
+    },
+    {
+      "id": "1.17-6",
+      "track": "1.17",
+      "line": 6,
+      "text": "In Köln, Heinestraße 9.",
+      "en": "In Cologne, Heinestraße 9.",
+      "zh": "在科隆,海因路9号",
+      "audio": "audio/df867c31d7ecbe6b.mp3"
+    },
+    {
+      "id": "1.17-7",
+      "track": "1.17",
+      "line": 7,
+      "text": "Wie ist die Telefonnummer?",
+      "en": "What's the phone number?",
+      "zh": "电话号码是多少?",
+      "audio": "audio/2da929f61567c0e6.mp3"
+    },
+    {
+      "id": "1.17-8",
+      "track": "1.17",
+      "line": 8,
+      "text": "0175 519056.",
+      "en": "Read as: 0175 519056.",
+      "zh": "读作：0175 519056",
+      "audio": "audio/81a4662ec778d568.mp3"
+    },
+    {
+      "id": "1.18-1",
       "track": "1.18",
+      "line": 1,
       "text": "Woher kommst du?",
-      "en": "Where are you from?",
       "zh": "你是哪里人?",
+      "en": "Where are you from?",
       "audio": "audio/1f0fecc9a9f597a3.mp3"
     },
     {
+      "id": "1.18-2",
+      "track": "1.18",
+      "line": 2,
+      "text": "Aus Hamburch. Ich komm aus Hamburg.",
+      "en": "From Hamburch. I'm from Hamburg.",
+      "zh": "来自汉伯奇我来自汉堡",
+      "audio": "audio/73c6bf7a736b99d5.mp3"
+    },
+    {
+      "id": "1.18-3",
+      "track": "1.18",
+      "line": 3,
+      "text": "Wie sagt man bei euch „Auf Wiedersehen“?",
+      "en": "How do you say \"Goodbye\"?",
+      "zh": "跟你们说再见时怎么说?",
+      "audio": "audio/19cdf81c529455f0.mp3"
+    },
+    {
+      "id": "1.18-4",
+      "track": "1.18",
+      "line": 4,
+      "text": "Hm, auch „Auf Wiedersehen“, aber ich sage meistens „Tschüss“.",
+      "en": "Hm, also \"Goodbye,\" but I usually say \"Goodbye.\"",
+      "zh": "再见了,不过我通常都说再见",
+      "audio": "audio/81ce50516f87afeb.mp3"
+    },
+    {
+      "id": "1.19-0",
       "track": "1.19",
+      "line": 0,
       "text": "Wo wohnst du?",
-      "en": "Where do you live?",
       "zh": "你住哪?",
+      "en": "Where do you live?",
       "audio": "audio/697124233ae597f7.mp3"
     },
     {
+      "id": "1.19-1",
+      "track": "1.19",
+      "line": 1,
+      "text": "Ich wohne in Köln.",
+      "en": "I live in Cologne.",
+      "zh": "我住在科隆",
+      "audio": "audio/692f743d8c4ed48d.mp3"
+    },
+    {
+      "id": "1.19-2",
+      "track": "1.19",
+      "line": 2,
+      "text": "Wie sagt man in Köln „Auf Wiedersehen“?",
+      "en": "How do you say \"Goodbye\" in Cologne?",
+      "zh": "在科隆时,\"再见\"怎么说?",
+      "audio": "audio/362cfce83b596dc2.mp3"
+    },
+    {
+      "id": "1.19-3",
+      "track": "1.19",
+      "line": 3,
+      "text": "Tschöö.",
+      "en": "Tschöö.",
+      "zh": "说来话长",
+      "audio": "audio/2327a82be8e8a792.mp3"
+    },
+    {
+      "id": "1.19-4",
+      "track": "1.19",
+      "line": 4,
+      "text": "Wie bitte? „Tschöö?“",
+      "en": "Excuse me? \"The Week\"",
+      "zh": "什么? 有事嗎?",
+      "audio": "audio/2abecbd0467e442e.mp3"
+    },
+    {
+      "id": "1.19-5",
+      "track": "1.19",
+      "line": 5,
+      "text": "Ja genau: „Tschöö!“",
+      "en": "Yes, exactly: \"Tschöö!",
+      "zh": "亲亲亲亲亲亲",
+      "audio": "audio/8bd052a5767be7fe.mp3"
+    },
+    {
+      "id": "1.20-1",
       "track": "1.20",
+      "line": 1,
       "text": "Aus München. I bin aus Bayern.",
-      "en": "From Munich. I'm from Bavaria.",
       "zh": "从慕尼黑来的我是巴伐利亚人",
+      "en": "From Munich. I'm from Bavaria.",
       "audio": "audio/9acc0821f410728c.mp3"
     },
     {
+      "id": "1.20-3",
+      "track": "1.20",
+      "line": 3,
+      "text": "Wir sagen oft „Wiederschaun“ oder „Servus“!",
+      "en": "We often say, \"Looking back\" or \"Servus\"!",
+      "zh": "我们常说\"再见\"或\"再见\"",
+      "audio": "audio/9ecd5841e182d059.mp3"
+    },
+    {
+      "id": "1.20-4",
+      "track": "1.20",
+      "line": 4,
+      "text": "Na dann: Servus!",
+      "en": "Well, Servus!",
+      "zh": "好吧,你好!",
+      "audio": "audio/5cc0ee4e86d1cbf8.mp3"
+    },
+    {
+      "id": "1.21-2",
       "track": "1.21",
+      "line": 2,
       "text": "Guten Tag Frau Kovač.",
-      "en": "Hello, Mrs. Kovač.",
       "zh": "你好,柯娃太太",
+      "en": "Hello, Mrs. Kovač.",
       "audio": "audio/fe17c863ace3e381.mp3"
     },
     {
+      "id": "1.21-3",
+      "track": "1.21",
+      "line": 3,
+      "text": "Guten Tag Herr Keser.",
+      "en": "Hello, Mr. Keser.",
+      "zh": "你好,凯瑟先生",
+      "audio": "audio/42a9c653e39b8b2f.mp3"
+    },
+    {
+      "id": "1.21-5",
+      "track": "1.21",
+      "line": 5,
+      "text": "Wie heißen Sie?",
+      "en": "What's your name?",
+      "zh": "你叫什么名字?",
+      "audio": "audio/64549b877b4c25f8.mp3"
+    },
+    {
+      "id": "1.21-6",
+      "track": "1.21",
+      "line": 6,
+      "text": "Ich heiße Anna Benn.",
+      "en": "My name is Anna Benn.",
+      "zh": "我叫安娜·贝恩",
+      "audio": "audio/ce205ffa644f9510.mp3"
+    },
+    {
+      "id": "1.21-7",
+      "track": "1.21",
+      "line": 7,
+      "text": "Ich bin Stefanie Hein.",
+      "en": "I'm Stefanie Hein.",
+      "zh": "我是Stefanie Hein",
+      "audio": "audio/5f83634032adf50e.mp3"
+    },
+    {
+      "id": "1.22-1",
       "track": "1.22",
+      "line": 1,
       "text": "Guten Morgen, ich bin Bülent Keser. Wie heißen Sie?",
-      "en": "Good morning, I'm Bülent Keser. What's your name?",
       "zh": "早安,我是比伦特·凯瑟你叫什么名字?",
+      "en": "Good morning, I'm Bülent Keser. What's your name?",
       "audio": "audio/27437086d16d0c38.mp3"
     },
     {
+      "id": "1.22-2",
+      "track": "1.22",
+      "line": 2,
+      "text": "Guten Morgen, ich heiße Ada Bien.",
+      "en": "Good morning, my name is Ada Bien.",
+      "zh": "早上好,我叫艾达·比恩",
+      "audio": "audio/5953194dbb767159.mp3"
+    },
+    {
+      "id": "1.22-4",
+      "track": "1.22",
+      "line": 4,
+      "text": "Guten Abend, ich heiße Marie Keser. Und Sie?",
+      "en": "Good evening, my name is Marie Keser. And you?",
+      "zh": "晚上好,我叫玛丽·凯瑟你呢?",
+      "audio": "audio/252a071732dc535e.mp3"
+    },
+    {
+      "id": "1.22-5",
+      "track": "1.22",
+      "line": 5,
+      "text": "Guten Abend, ich heiße Stefan Wetz.",
+      "en": "Good evening, my name is Stefan Wetz.",
+      "zh": "晚上好我叫Stefan Witz",
+      "audio": "audio/9bd63281a4186328.mp3"
+    },
+    {
+      "id": "1.23-1",
       "track": "1.23",
+      "line": 1,
       "text": "Guten Tag. Ich heiße Kovač. Und Sie?",
-      "en": "Hello. My name is Kovač. And you?",
       "zh": "午安我叫科瓦拉斯你呢?",
+      "en": "Hello. My name is Kovač. And you?",
       "audio": "audio/5acad6617c678867.mp3"
     },
     {
+      "id": "1.23-2",
+      "track": "1.23",
+      "line": 2,
+      "text": "Ich heiße Broder.",
+      "en": "My name is Broder.",
+      "zh": "我叫布洛德",
+      "audio": "audio/26d169502ac17fb5.mp3"
+    },
+    {
+      "id": "1.23-3",
+      "track": "1.23",
+      "line": 3,
+      "text": "Ah, Sie sind Herr Broder.",
+      "en": "Ah, you're Mr. Broder.",
+      "zh": "你是布洛德先生",
+      "audio": "audio/f9e28c43036abf93.mp3"
+    },
+    {
+      "id": "1.23-4",
+      "track": "1.23",
+      "line": 4,
+      "text": "Ja, ich bin Tom Broder.",
+      "en": "Yeah, I'm Tom Broder.",
+      "zh": "是的,我是汤姆·布洛德",
+      "audio": "audio/79aee5499d45c51b.mp3"
+    },
+    {
+      "id": "1.23-5",
+      "track": "1.23",
+      "line": 5,
+      "text": "Wie geht’s, Herr Broder?",
+      "en": "How's it going, Mr. Broder?",
+      "zh": "你好吗,布洛德先生?",
+      "audio": "audio/c41b49cd7078b6ee.mp3"
+    },
+    {
+      "id": "1.23-6",
+      "track": "1.23",
+      "line": 6,
+      "text": "Danke, gut.",
+      "en": "Thank you.",
+      "zh": "谢谢,很好",
+      "audio": "audio/20b51a2f0f3a3092.mp3"
+    },
+    {
+      "id": "1.23-8",
+      "track": "1.23",
+      "line": 8,
+      "text": "Hallo, ich bin Sandra. Wer bist du?",
+      "en": "Hello, I'm Sandra. Who are you?",
+      "zh": "你好,我是桑德拉你是谁?",
+      "audio": "audio/dab854fd7103e801.mp3"
+    },
+    {
+      "id": "1.23-9",
+      "track": "1.23",
+      "line": 9,
+      "text": "Hallo Sandra! Ich bin Tarek.",
+      "en": "Hello Sandra! I'm Tarek.",
+      "zh": "你好,桑德拉! 我是Tarek",
+      "audio": "audio/226b69f178e7cc31.mp3"
+    },
+    {
+      "id": "1.23-10",
+      "track": "1.23",
+      "line": 10,
+      "text": "Entschuldigung, wie heißt du?",
+      "en": "Excuse me, what's your name?",
+      "zh": "抱歉,你叫什么名字?",
+      "audio": "audio/1f0cfba3ca8d3726.mp3"
+    },
+    {
+      "id": "1.23-11",
+      "track": "1.23",
+      "line": 11,
+      "text": "Tarek.",
+      "en": "Tarek.",
+      "zh": "读作：Tarek",
+      "audio": "audio/34b66eb81085d2f1.mp3"
+    },
+    {
+      "id": "1.23-12",
+      "track": "1.23",
+      "line": 12,
+      "text": "Wie geht’s, Tarek?",
+      "en": "How's it going, Tarek?",
+      "zh": "你好吗,Tarek?",
+      "audio": "audio/08d8ad27ce700271.mp3"
+    },
+    {
+      "id": "1.24-1",
       "track": "1.24",
+      "line": 1,
       "text": "Ich heiße Sandra und du?",
-      "en": "My name's Sandra and you?",
       "zh": "我叫桑德拉,你呢?",
+      "en": "My name's Sandra and you?",
       "audio": "audio/c9d8890e2ff2908d.mp3"
     },
     {
+      "id": "1.24-2",
+      "track": "1.24",
+      "line": 2,
+      "text": "Sita Goyal.",
+      "en": "Sita Goyal.",
+      "zh": "读作：Sita Goyal.",
+      "audio": "audio/8d2572dccab88288.mp3"
+    },
+    {
+      "id": "1.24-4",
+      "track": "1.24",
+      "line": 4,
+      "text": "Ich komme aus Indien, aus Chennai.",
+      "en": "I'm from India, from Chennai.",
+      "zh": "我来自印度钱奈市",
+      "audio": "audio/cbee8521582b8db2.mp3"
+    },
+    {
+      "id": "1.24-6",
+      "track": "1.24",
+      "line": 6,
+      "text": "Wie heißt du?",
+      "en": "What's your name?",
+      "zh": "你叫什么名字?",
+      "audio": "audio/99173331a5f9003e.mp3"
+    },
+    {
+      "id": "1.24-7",
+      "track": "1.24",
+      "line": 7,
+      "text": "Ramil Agra.",
+      "en": "Ramil Agra.",
+      "zh": "拉米爾·阿格拉",
+      "audio": "audio/37c3a07a8c9950d5.mp3"
+    },
+    {
+      "id": "1.24-9",
+      "track": "1.24",
+      "line": 9,
+      "text": "Aus Ankara.",
+      "en": "From Ankara.",
+      "zh": "安卡拉.",
+      "audio": "audio/b904f449852c2f8b.mp3"
+    },
+    {
+      "id": "1.24-12",
+      "track": "1.24",
+      "line": 12,
+      "text": "Tom Scheer.",
+      "en": "Tom Scheer.",
+      "zh": "汤姆·谢尔",
+      "audio": "audio/c5cee587ce772b21.mp3"
+    },
+    {
+      "id": "1.24-13",
+      "track": "1.24",
+      "line": 13,
+      "text": "Und woher kommen Sie, Herr Scheer?",
+      "en": "And where are you from, Mr. Scheer?",
+      "zh": "你来自哪里,Scheer先生?",
+      "audio": "audio/32365d464f001006.mp3"
+    },
+    {
+      "id": "1.24-14",
+      "track": "1.24",
+      "line": 14,
+      "text": "Aus Berlin.",
+      "en": "From Berlin.",
+      "zh": "从柏林来的",
+      "audio": "audio/5baed1c021d65357.mp3"
+    },
+    {
+      "id": "1.25-1",
       "track": "1.25",
+      "line": 1,
       "text": "Ich komme aus Frankfurt.",
-      "en": "I'm from Frankfurt.",
       "zh": "我来自法兰克福",
+      "en": "I'm from Frankfurt.",
       "audio": "audio/3db8c5380a240e98.mp3"
     },
     {
+      "id": "1.25-2",
+      "track": "1.25",
+      "line": 2,
+      "text": "Wie schreibt man das?",
+      "en": "How do you write that?",
+      "zh": "如何拼写?",
+      "audio": "audio/5a1a18e6ef74c162.mp3"
+    },
+    {
+      "id": "1.25-3",
+      "track": "1.25",
+      "line": 3,
+      "text": "F-R-A-N-K-F-U-R-T.",
+      "en": "F-R-A-N-K-F-U-R-T.",
+      "zh": "读作：F -R -A -N",
+      "audio": "audio/ec9d9d989c1a5cb2.mp3"
+    },
+    {
+      "id": "1.25-4",
+      "track": "1.25",
+      "line": 4,
+      "text": "Frankfurt?",
+      "en": "Frankfurt?",
+      "zh": "法兰克福?",
+      "audio": "audio/a6f74a1f25263d2b.mp3"
+    },
+    {
+      "id": "1.25-6",
+      "track": "1.25",
+      "line": 6,
+      "text": "Woher kommen Sie?",
+      "en": "Where are you from?",
+      "zh": "你是哪里人?",
+      "audio": "audio/1f2842e847a57bba.mp3"
+    },
+    {
+      "id": "1.25-7",
+      "track": "1.25",
+      "line": 7,
+      "text": "Aus Dresden.",
+      "en": "From Dresden.",
+      "zh": "从德累斯顿来的",
+      "audio": "audio/9cde6ecfb7cacb9e.mp3"
+    },
+    {
+      "id": "1.25-8",
+      "track": "1.25",
+      "line": 8,
+      "text": "Buchstabieren Sie das bitte.",
+      "en": "Spell that, please.",
+      "zh": "请拼一下",
+      "audio": "audio/ef86c711f8e1a8a0.mp3"
+    },
+    {
+      "id": "1.25-9",
+      "track": "1.25",
+      "line": 9,
+      "text": "D-R-E-S-D-E-N.",
+      "en": "D-R-E-S-D-E-N.",
+      "zh": "读作：-R -S -D",
+      "audio": "audio/de57f6663be4aa03.mp3"
+    },
+    {
+      "id": "1.25-10",
+      "track": "1.25",
+      "line": 10,
+      "text": "Dresden?",
+      "en": "Dresden?",
+      "zh": "德累斯顿?",
+      "audio": "audio/a5d36587ad0fffcf.mp3"
+    },
+    {
+      "id": "1.25-11",
+      "track": "1.25",
+      "line": 11,
+      "text": "Ja, richtig.",
+      "en": "Yeah, right.",
+      "zh": "对,没错",
+      "audio": "audio/341ab4500275707b.mp3"
+    },
+    {
+      "id": "1.25-13",
+      "track": "1.25",
+      "line": 13,
+      "text": "Ich komme aus Rostock.",
+      "en": "I'm from Rostock.",
+      "zh": "我来自罗斯托克",
+      "audio": "audio/fb7d7bff808fb523.mp3"
+    },
+    {
+      "id": "1.25-14",
+      "track": "1.25",
+      "line": 14,
+      "text": "Rostock mit ck?",
+      "en": "Rostock with ck?",
+      "zh": "Rostock 和 tick?",
+      "audio": "audio/5831d561c9fa6b07.mp3"
+    },
+    {
+      "id": "1.25-15",
+      "track": "1.25",
+      "line": 15,
+      "text": "Ja, R-O-S-T-O-C-K.",
+      "en": "Yeah, R-O-S-T-O-C-K.",
+      "zh": "是的,R -O -S",
+      "audio": "audio/915a150a943053eb.mp3"
+    },
+    {
+      "id": "1.25-16",
+      "track": "1.25",
+      "line": 16,
+      "text": "Danke.",
+      "en": "Thank you.",
+      "zh": "谢谢",
+      "audio": "audio/d1b9146e204a1483.mp3"
+    },
+    {
+      "id": "1.25-19",
+      "track": "1.25",
+      "line": 19,
+      "text": "Aus Hamburg.",
+      "en": "From Hamburg.",
+      "zh": "汉堡.",
+      "audio": "audio/10f31fbb3dd3182a.mp3"
+    },
+    {
+      "id": "1.25-20",
+      "track": "1.25",
+      "line": 20,
+      "text": "Woher?",
+      "en": "How?",
+      "zh": "怎么知道的?",
+      "audio": "audio/90c49bda529d3803.mp3"
+    },
+    {
+      "id": "1.25-21",
+      "track": "1.25",
+      "line": 21,
+      "text": "Hamburg. H-A-M-B-U-R-G.",
+      "en": "Hamburg. H-A-M-B-U-R-G.",
+      "zh": "汉堡. H -A -M -B",
+      "audio": "audio/59eef19715166272.mp3"
+    },
+    {
+      "id": "1.25-22",
+      "track": "1.25",
+      "line": 22,
+      "text": "Ach so, Hamburg. Alles klar.",
+      "en": "Oh, Hamburg. All right.",
+      "zh": "哦,汉堡. 好吧",
+      "audio": "audio/9e2026d8da9822f7.mp3"
+    },
+    {
+      "id": "1.26-0",
       "track": "1.26",
+      "line": 0,
       "text": "Guten Tag Herr Keser, woher kommen Sie?",
-      "en": "Hello, Mr. Keser, where are you from?",
       "zh": "你好,凯瑟先生,你是哪里人?",
+      "en": "Hello, Mr. Keser, where are you from?",
       "audio": "audio/fd95780c5a68fe8e.mp3"
     },
     {
+      "id": "1.26-1",
+      "track": "1.26",
+      "line": 1,
+      "text": "Ich komme aus Deutschland, aus Frankfurt.",
+      "en": "I come from Germany, from Frankfurt.",
+      "zh": "我是德国的法兰克福人",
+      "audio": "audio/34cbac2c2e1570c9.mp3"
+    },
+    {
+      "id": "1.26-2",
+      "track": "1.26",
+      "line": 2,
+      "text": "Und wo wohnen Sie jetzt?",
+      "en": "Where do you live now?",
+      "zh": "你现在住哪?",
+      "audio": "audio/73588944216edc52.mp3"
+    },
+    {
+      "id": "1.26-3",
+      "track": "1.26",
+      "line": 3,
+      "text": "Ich wohne in Köln. Und Sie, Frau Monte?",
+      "en": "I live in Cologne. And you, Mrs. Monte?",
+      "zh": "我住在科隆你呢,蒙特女士?",
+      "audio": "audio/1a43999076db2989.mp3"
+    },
+    {
+      "id": "1.26-4",
+      "track": "1.26",
+      "line": 4,
+      "text": "Ich komme aus Mexiko und wohne in Köln.",
+      "en": "I come from Mexico and live in Cologne.",
+      "zh": "我来自墨西哥,住在科隆",
+      "audio": "audio/ed29c2d42c867b87.mp3"
+    },
+    {
+      "id": "1.27-0",
       "track": "1.27",
+      "line": 0,
       "text": "Hallo, ich bin Ada. Und wer bist du?",
-      "en": "Hello, I'm Ada. And who are you?",
       "zh": "你好,我是艾达你是谁?",
+      "en": "Hello, I'm Ada. And who are you?",
       "audio": "audio/9172cfba92ffa135.mp3"
     },
     {
+      "id": "1.27-1",
+      "track": "1.27",
+      "line": 1,
+      "text": "Ich heiße Lena. Ich komme aus Toruń. Das ist in Polen. Woher kommst du?",
+      "en": "My name is Lena. I'm from Toruń. It's in Poland. Where are you from?",
+      "zh": "我叫莉娜我是托鲁利人在波兰你是哪里人?",
+      "audio": "audio/ea398c1c0ae71e4d.mp3"
+    },
+    {
+      "id": "1.27-2",
+      "track": "1.27",
+      "line": 2,
+      "text": "Ich komme aus Boston, USA.",
+      "en": "I'm from Boston, USA.",
+      "zh": "我来自美国波士顿",
+      "audio": "audio/d3fb5725923d1f99.mp3"
+    },
+    {
+      "id": "1.27-3",
+      "track": "1.27",
+      "line": 3,
+      "text": "Und wo wohnst du jetzt?",
+      "en": "Where do you live now?",
+      "zh": "你现在住哪?",
+      "audio": "audio/f40b65d160ff3863.mp3"
+    },
+    {
+      "id": "1.27-4",
+      "track": "1.27",
+      "line": 4,
+      "text": "In Köln.",
+      "en": "In Cologne.",
+      "zh": "在科隆",
+      "audio": "audio/c22e9dd209780068.mp3"
+    },
+    {
+      "id": "1.28-0",
       "track": "1.28",
+      "line": 0,
       "text": "null eins zwei drei vier fünf sechs sieben acht neun zehn",
-      "en": "zero, one, two, three, four, five, six, seven, eight, nine, ten",
       "zh": "零、一、二、三、四、五、六、七、八、九、十",
+      "en": "zero, one, two, three, four, five, six, seven, eight, nine, ten",
       "audio": "audio/00b250d18d162777.mp3"
     },
     {
+      "id": "1.29-0",
       "track": "1.29",
+      "line": 0,
+      "text": "a",
+      "en": "a",
+      "zh": "读作：a.",
+      "audio": "audio/9ec8ba584f7c6d27.mp3"
+    },
+    {
+      "id": "1.29-1",
+      "track": "1.29",
+      "line": 1,
       "text": "Wie ist deine Telefonnummer?",
-      "en": "What's your phone number?",
       "zh": "你的号码是多少?",
+      "en": "What's your phone number?",
       "audio": "audio/925a1c4018d997e6.mp3"
+    },
+    {
+      "id": "1.29-2",
+      "track": "1.29",
+      "line": 2,
+      "text": "Meine Nummer ist 06203 81654.",
+      "en": "My number is 06203 81654.",
+      "zh": "我的号码是026203081654",
+      "audio": "audio/02a1b1e585a7459b.mp3"
+    },
+    {
+      "id": "1.29-3",
+      "track": "1.29",
+      "line": 3,
+      "text": "06203 81654.",
+      "en": "Read as: 06203 81654.",
+      "zh": "读作：026203081654",
+      "audio": "audio/25170457ff6de954.mp3"
+    },
+    {
+      "id": "1.29-4",
+      "track": "1.29",
+      "line": 4,
+      "text": "Ja, richtig. b",
+      "en": "Yeah, right. b",
+      "zh": "对,没错 b.",
+      "audio": "audio/c73a78cdbf13ae83.mp3"
+    },
+    {
+      "id": "1.29-6",
+      "track": "1.29",
+      "line": 6,
+      "text": "01978 9032457.",
+      "en": "Read as: 01978 9032457.",
+      "zh": "01978年,9032457.",
+      "audio": "audio/53f89edc7bafa71a.mp3"
+    },
+    {
+      "id": "1.29-7",
+      "track": "1.29",
+      "line": 7,
+      "text": "01978 9022457?",
+      "en": "Read as: 01978 9022457?",
+      "zh": "01978年,9022457年?",
+      "audio": "audio/320b469532779f48.mp3"
+    },
+    {
+      "id": "1.29-8",
+      "track": "1.29",
+      "line": 8,
+      "text": "Nein, 01978 9032457. c",
+      "en": "No, 01978 9032457. c",
+      "zh": "不,是0.07 9032457 c.",
+      "audio": "audio/a44f1ab4f158fa74.mp3"
+    },
+    {
+      "id": "1.29-9",
+      "track": "1.29",
+      "line": 9,
+      "text": "Name?",
+      "en": "Name?",
+      "zh": "姓名?",
+      "audio": "audio/15f5e549460b0eb7.mp3"
+    },
+    {
+      "id": "1.29-11",
+      "track": "1.29",
+      "line": 11,
+      "text": "Telefon?",
+      "en": "Phone?",
+      "zh": "电话?",
+      "audio": "audio/a4793e231d957988.mp3"
+    },
+    {
+      "id": "1.29-12",
+      "track": "1.29",
+      "line": 12,
+      "text": "030 7819632.",
+      "en": "Read as: 030 7819632.",
+      "zh": "读作：0.3057819632",
+      "audio": "audio/86568e17d54b13db.mp3"
+    },
+    {
+      "id": "1.29-13",
+      "track": "1.29",
+      "line": 13,
+      "text": "Danke. d Ruf mich bitte an. Meine Telefonnummer ist",
+      "en": "Thank you. d Call me, please. My phone number is",
+      "zh": "谢谢打给我,好吗? 我的电话号码是...",
+      "audio": "audio/314e5ae2c8676cee.mp3"
+    },
+    {
+      "id": "1.29-14",
+      "track": "1.29",
+      "line": 14,
+      "text": "01123 485760.",
+      "en": "Read as: 01123 48560.",
+      "zh": "读作：01123485760.",
+      "audio": "audio/12aca7d07a9b0b88.mp3"
     }
   ]
 }

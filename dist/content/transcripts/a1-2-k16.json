@@ -110,116 +110,1354 @@
   ],
   "speakingQuests": [
     {
+      "id": "4.73-1",
       "track": "4.73",
+      "line": 1,
       "text": "Oh, der Markt ist so schön dieses Jahr.",
       "zh": "哦，今年的市场真漂亮。",
       "en": "Oh, the market is so beautiful this year.",
       "audio": "audio/a94dadf347f53fd9.mp3"
     },
     {
+      "id": "4.73-2",
+      "track": "4.73",
+      "line": 2,
+      "text": "So schön wie immer.",
+      "en": "As beautiful as ever.",
+      "zh": "和往常一样美",
+      "audio": "audio/712205adc5332f9f.mp3"
+    },
+    {
+      "id": "4.73-3",
+      "track": "4.73",
+      "line": 3,
+      "text": "Mama, guck mal, das Karussell. Ich will Karussell fahren. Können wir da hingehen? Und ich will Zuckerwatte!",
+      "en": "Mom, look at the carousel. I want to drive merry-go-round. Can we go there? And I want cotton candy!",
+      "zh": "妈妈,看那旋转木马我想坐旋转木马我们可以去吗? 我要棉花糖!",
+      "audio": "audio/cbf672a56bc68206.mp3"
+    },
+    {
+      "id": "4.73-4",
+      "track": "4.73",
+      "line": 4,
+      "text": "Zuckerwatte, au ja! Und ich möchte auch Karussell fahren! Und ich möchte ein Lebkuchenherz kaufen, für Papa.",
+      "en": "Cotton candy, huh? And I'd like to ride a carousel too! And I want to buy a gingerbread heart for Dad.",
+      "zh": "棉花糖,耶! 我也想坐旋转木马我想买颗姜饼心,给爸爸",
+      "audio": "audio/6c39991e98c541d1.mp3"
+    },
+    {
+      "id": "4.73-5",
+      "track": "4.73",
+      "line": 5,
+      "text": "Ja natürlich Schatz. Aber erst essen und trinken wir etwas, ja? Wie wär’s mit einem Kinderpunsch?",
+      "en": "Yes, of course, honey. But first, let's eat and drink, shall we? How about a child punch?",
+      "zh": "当然,亲爱的但先吃点东西,再喝一杯,好吗? 来点儿童饮料怎么样?",
+      "audio": "audio/facbba83b9676677.mp3"
+    },
+    {
+      "id": "4.73-6",
+      "track": "4.73",
+      "line": 6,
+      "text": "Trinkt ihr Kinderpunsch, ich trinke einen",
+      "en": "If you kids drink, I'll have a drink.",
+      "zh": "你们喝小酒,我喝小酒",
+      "audio": "audio/df33485b027b3fef.mp3"
+    },
+    {
+      "id": "4.73-7",
+      "track": "4.73",
+      "line": 7,
+      "text": "Ach, ich mag jetzt nichts.",
+      "en": "Oh, I don't like anything now.",
+      "zh": "哦,我现在不喜欢了.",
+      "audio": "audio/2d30666932762f49.mp3"
+    },
+    {
+      "id": "4.73-8",
+      "track": "4.73",
+      "line": 8,
+      "text": "Na klar, stimmt! Du willst doch Weihnachtskugeln kaufen, oder?",
+      "en": "Of course, right! You want to buy Christmas balls, don't you?",
+      "zh": "当然,没错! 你想买圣诞球,对吧?",
+      "audio": "audio/8f36184b1475d4f9.mp3"
+    },
+    {
+      "id": "4.73-9",
+      "track": "4.73",
+      "line": 9,
+      "text": "Ja, und Schmuck. Und Handschuhe. Und …",
+      "en": "Yeah, and jewelry. And gloves. And...",
+      "zh": "对还有珠宝还有手套还有...",
+      "audio": "audio/9d05b3701dd6911b.mp3"
+    },
+    {
+      "id": "4.73-10",
+      "track": "4.73",
+      "line": 10,
+      "text": "O.k., o.k. Aber erst trinken und essen wir etwas. Guck mal.",
+      "en": "Okay, okay. But first, let's drink and eat. Look.",
+      "zh": "好吧,好吧但首先,我们先喝酒,再吃点东西你看",
+      "audio": "audio/b07d01db59a19168.mp3"
+    },
+    {
+      "id": "4.73-11",
+      "track": "4.73",
+      "line": 11,
+      "text": "Was gibt‘s?",
+      "en": "What's up?",
+      "zh": "什么事?",
+      "audio": "audio/f6b2f09bfad5bb78.mp3"
+    },
+    {
+      "id": "4.73-12",
+      "track": "4.73",
+      "line": 12,
+      "text": "Da hinten ist mein Freund Hannes. Warte mal.",
+      "en": "There's my friend Hannes back there. Wait a minute.",
+      "zh": "我朋友汉内斯在那边等等",
+      "audio": "audio/f0f92621232e4638.mp3"
+    },
+    {
+      "id": "4.74-0",
       "track": "4.74",
+      "line": 0,
       "text": "Hannes, hallo Hannes! Er hat uns gesehen. ▲ Hallo, Mareike. Was machst du denn hier?",
-      "en": "Hannes, hello Hannes! He saw us. Hello, Mareike. What are you doing here?",
       "zh": "汉内斯,你好,汉内斯他看见我们了你好马崔克你在这里做什么?",
+      "en": "Hannes, hello Hannes! He saw us. Hello, Mareike. What are you doing here?",
       "audio": "audio/08319444c1edb07f.mp3"
     },
     {
+      "id": "4.74-1",
+      "track": "4.74",
+      "line": 1,
+      "text": "Hallo Hannes. Ich bin hier mit meiner Freundin und den Kindern. Das ist Fariba. ▲ Hallo Fariba.",
+      "en": "Hello, Hannes. I'm here with my girlfriend and the kids. This is Fariba. Hello, Fariba.",
+      "zh": "你好,汉内斯我和朋友和孩子在一起这是法利巴你好法利巴",
+      "audio": "audio/d44754101baab63a.mp3"
+    },
+    {
+      "id": "4.74-2",
+      "track": "4.74",
+      "line": 2,
+      "text": "Hallo Hannes. Du, der Weihnachtsmarkt ist super. ▲ Für Besucher, ja. Aber ich habe die letzten vier Stunden an meinem Würstchenstand gearbeitet, puh. Ich brauche grad mal eine Pause.",
+      "en": "Hello, Hannes. You, the Christmas market is great. For visitors, yes. But I've been working on my sausage stand for the last four hours, puh. I just need a break.",
+      "zh": "你好,汉内斯圣诞市场很棒对访客来说,是的. 但我过去四个小时一直在做香肠摊子我需要一些休息.",
+      "audio": "audio/164774081c4fdb23.mp3"
+    },
+    {
+      "id": "4.74-3",
+      "track": "4.74",
+      "line": 3,
+      "text": "Ist es so schlimm? ▲ Ja schon. Schau mal: Karussell fahren ist ja super. Aber das Karussell bedienen? Da steht man stundenlang und hat kalte Füße.",
+      "en": "Is it that bad? - Yes, I do. Look, driving a carousel is great. But to use the carousel? You stand there for hours and you have cold feet.",
+      "zh": "有那么糟吗? 是的看,坐旋转木马很棒但操作旋转木马? 你站在那里好几个小时脚都冷了",
+      "audio": "audio/385d222102a978ff.mp3"
+    },
+    {
+      "id": "4.74-4",
+      "track": "4.74",
+      "line": 4,
+      "text": "Ja, gar nicht schön. ▲ Und Würstchen essen, super. Aber Würstchen braten? Man riecht noch tagelang nach Würstchen. Schmuck kaufen, super. Aber Schmuck verkaufen? Da kommt vielleicht niemand und es ist total langweilig.",
+      "en": "Yeah, it's not nice. And eat sausages, great. But fry sausages? You smell like sausages for days. Buy jewelry, great. But sell jewelry? Maybe no one's coming and it's totally boring.",
+      "zh": "是啊,不太好. 吃香肠,很好但是烤香肠? 几天后你就能闻到香肠味了买首饰,超棒的但卖珠宝? 也许没人来而且很无聊",
+      "audio": "audio/1397909851b22596.mp3"
+    },
+    {
+      "id": "4.74-5",
+      "track": "4.74",
+      "line": 5,
+      "text": "Stopp, stopp. Aber als Weihnachtsmann arbeiten ist doch bestimmt schön. ▲ Ja, da hast du recht. Das macht Spaß!",
+      "en": "Stop, stop. But working as Santa Claus is certainly beautiful. - Yes, you're right. It's fun!",
+      "zh": "停,停,停但做圣诞老人一定很棒对,你说得对很好玩的!",
+      "audio": "audio/64a3262bded784ac.mp3"
+    },
+    {
+      "id": "4.74-6",
+      "track": "4.74",
+      "line": 6,
+      "text": "Und wir Besucher geben Geld aus. Und du nimmst Geld ein. Das ist doch auch nicht schlecht. ▲ Das ist supergut! Übrigens: Sucht jemand von euch einen Job? Ich brauche eine Aushilfe am Würstchenstand.",
+      "en": "And we visitors spend money. And you take money. That's not bad either. - That's super good! By the way, is any of you looking for a job? I need an assistant at the sausage stand.",
+      "zh": "而且我们探访者花的钱也不少而你却拿了钱 And you're taking money. 这也不算太糟这太棒了! 顺便说一句,你们谁想找工作? 我需要人帮我清理香肠摊",
+      "audio": "audio/ced6fec90d27cfe6.mp3"
+    },
+    {
+      "id": "4.74-7",
+      "track": "4.74",
+      "line": 7,
+      "text": "Nein, nein danke. Ich will nicht tagelang nach Würstchen riechen.",
+      "en": "No, no, thanks. I don't want to smell like sausage for days.",
+      "zh": "不用了,谢谢我不想在几天内闻到香肠味",
+      "audio": "audio/c2b7068891220fa2.mp3"
+    },
+    {
+      "id": "4.74-8",
+      "track": "4.74",
+      "line": 8,
+      "text": "Mama. Können wir jetzt endlich ein Würstchen essen?",
+      "en": "Mom. Can we have a sausage now?",
+      "zh": "妈妈我们终于可以吃香肠了吗?",
+      "audio": "audio/849df2db27bb2e7d.mp3"
+    },
+    {
+      "id": "4.75-1",
       "track": "4.75",
+      "line": 1,
       "text": "Du hast ja schon alles gegessen.",
-      "en": "You've already eaten everything.",
       "zh": "你什么都吃了",
+      "en": "You've already eaten everything.",
       "audio": "audio/728584ef35bd77c1.mp3"
     },
     {
+      "id": "4.75-2",
+      "track": "4.75",
+      "line": 2,
+      "text": "Ja, ich hatte großen Hunger.",
+      "en": "Yes, I was very hungry.",
+      "zh": "是的,我饿了.",
+      "audio": "audio/8c8102c70e9812bd.mp3"
+    },
+    {
+      "id": "4.75-3",
+      "track": "4.75",
+      "line": 3,
+      "text": "Willst du noch etwas?",
+      "en": "Do you want anything else?",
+      "zh": "还需要什么吗?",
+      "audio": "audio/3aabd25027c40589.mp3"
+    },
+    {
+      "id": "4.75-4",
+      "track": "4.75",
+      "line": 4,
+      "text": "Nein, danke, ich bin satt. Ich will nichts mehr.",
+      "en": "No, thank you, I'm tired. I don't want anything anymore.",
+      "zh": "不用了,谢谢,我饱了我什麼都不要了",
+      "audio": "audio/7e23eaf7daa98ace.mp3"
+    },
+    {
+      "id": "4.76-0",
       "track": "4.76",
+      "line": 0,
       "text": "Du hast ja noch etwas auf deinem Teller. Willst du das nicht mehr essen?",
-      "en": "There's something else on your plate. Don't you want to eat that anymore?",
       "zh": "你盘子上还有东西你不想再吃这个了吗?",
+      "en": "There's something else on your plate. Don't you want to eat that anymore?",
       "audio": "audio/756fbbd97c364f9a.mp3"
     },
     {
+      "id": "4.76-1",
+      "track": "4.76",
+      "line": 1,
+      "text": "Nein.",
+      "en": "Nope.",
+      "zh": "不",
+      "audio": "audio/e5a9d22863505671.mp3"
+    },
+    {
+      "id": "4.76-2",
+      "track": "4.76",
+      "line": 2,
+      "text": "Warum? Schmeckt es nicht?",
+      "en": "Why? Doesn't it taste good?",
+      "zh": "为什么? 味道不好吗?",
+      "audio": "audio/4afa22ce45ef4fc5.mp3"
+    },
+    {
+      "id": "4.76-3",
+      "track": "4.76",
+      "line": 3,
+      "text": "Doch, es ist sehr lecker, aber ich kann nichts mehr essen.",
+      "en": "Yes, it's very tasty, but I can't eat anything.",
+      "zh": "很好吃,但我吃不下了",
+      "audio": "audio/a6b228fe398b11c3.mp3"
+    },
+    {
+      "id": "4.77-0",
       "track": "4.77",
+      "line": 0,
       "text": "Willst du die Bratwurst und die Pommes nicht essen?",
-      "en": "Don't you want to eat the bratwurst and the fries?",
       "zh": "你不想吃香肠和薯条吗?",
+      "en": "Don't you want to eat the bratwurst and the fries?",
       "audio": "audio/33d5d5ef9985db79.mp3"
     },
     {
+      "id": "4.77-1",
+      "track": "4.77",
+      "line": 1,
+      "text": "Nein, ich will nichts. Ich habe Bauchweh.",
+      "en": "No, I don't want anything. I have a stomachache.",
+      "zh": "不,我什么都不要我肚子疼",
+      "audio": "audio/ca42c23758bd2004.mp3"
+    },
+    {
+      "id": "4.77-2",
+      "track": "4.77",
+      "line": 2,
+      "text": "Oh … das kommt sicher vom Karussellfahren.",
+      "en": "Oh... I'm sure it's from carousel driving.",
+      "zh": "哦... 这一定是坐旋转木马造成的",
+      "audio": "audio/c0f3d939eebca621.mp3"
+    },
+    {
+      "id": "4.78-0",
       "track": "4.78",
+      "line": 0,
       "text": "Schau mal, der Stand sieht ja nett aus!",
-      "en": "Look, the stand looks nice!",
       "zh": "看那边,看起来不错!",
+      "en": "Look, the stand looks nice!",
       "audio": "audio/05f789a4eb33568e.mp3"
     },
     {
+      "id": "4.78-1",
+      "track": "4.78",
+      "line": 1,
+      "text": "Oh ja, die Nussknacker, die sind sehr schön und so typisch deutsch.",
+      "en": "Oh, yes, the nutcrackers, they are very beautiful and so typical German.",
+      "zh": "哦,是的,那些碎核桃, 它们非常漂亮,非常典型的德国.",
+      "audio": "audio/a95fec41fbab3cca.mp3"
+    },
+    {
+      "id": "4.78-2",
+      "track": "4.78",
+      "line": 2,
+      "text": "Stimmt, das ist ein schönes Geschenk. Welchen soll ich kaufen?",
+      "en": "That's right, it's a nice gift. Which one should I buy?",
+      "zh": "没错,这礼物不错我该买哪个?",
+      "audio": "audio/10c144cb3d4b5861.mp3"
+    },
+    {
+      "id": "4.78-3",
+      "track": "4.78",
+      "line": 3,
+      "text": "Mir gefällt der rechts ganz gut.",
+      "en": "I like the one on the right.",
+      "zh": "我喜欢右边那个",
+      "audio": "audio/7baff0dc023fde9a.mp3"
+    },
+    {
+      "id": "4.78-4",
+      "track": "4.78",
+      "line": 4,
+      "text": "Ja, der ist schön, aber der in der Mitte ist auch sehr schön. Ich nehme den in der Mitte. Und dann möchte ich noch ein Lebkuchenherz.",
+      "en": "Yeah, it's nice, but the one in the middle is very nice. I'll take that in the middle. And then I want another gingerbread heart.",
+      "zh": "很漂亮,但中间的那个也很漂亮我选中间那个然后我想再要一颗姜饼心",
+      "audio": "audio/97f1d1f14139b360.mp3"
+    },
+    {
+      "id": "4.78-5",
+      "track": "4.78",
+      "line": 5,
+      "text": "Nimm das da oben. Da steht „Du bist der Beste“.",
+      "en": "Take this up there. It says, \"You are the best.\"",
+      "zh": "上面那个给你上面说,你是最好的.",
+      "audio": "audio/ac367e0263b6a8c4.mp3"
+    },
+    {
+      "id": "4.78-6",
+      "track": "4.78",
+      "line": 6,
+      "text": "Nein, das passt nicht, ich brauche ein Lebkuchenherz für eine Frau.",
+      "en": "No, that's not right, I need a gingerbread heart for a woman.",
+      "zh": "不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不.",
+      "audio": "audio/8526e99ca3283c98.mp3"
+    },
+    {
+      "id": "4.78-7",
+      "track": "4.78",
+      "line": 7,
+      "text": "Dann nimm das hier unten.",
+      "en": "Then take this down here.",
+      "zh": "把这个拿下来",
+      "audio": "audio/08e6e1fb532ff95b.mp3"
+    },
+    {
+      "id": "4.78-8",
+      "track": "4.78",
+      "line": 8,
+      "text": "Ja, das passt. Das nehme ich. O.k., dann habe ich alles. Und du? Du willst doch Weihnachtskugeln und eine Kerze kaufen.",
+      "en": "Yeah, that fits. I'll take that. Okay, I'll have it all. And you? You want to buy Christmas balls and a candle?",
+      "zh": "是的,这是正确的. 这个给我好吧,我得到了一切. 你呢? 你想买圣诞球和蜡烛吗?",
+      "audio": "audio/b0e365a7f1601362.mp3"
+    },
+    {
+      "id": "4.78-9",
+      "track": "4.78",
+      "line": 9,
+      "text": "Ja, stimmt.",
+      "en": "Yeah, that's right.",
+      "zh": "对,没错",
+      "audio": "audio/13062e2e1e45f786.mp3"
+    },
+    {
+      "id": "4.78-10",
+      "track": "4.78",
+      "line": 10,
+      "text": "Nimm die Weihnachtskugeln da. Die sind so schön.",
+      "en": "Take the Christmas balls. They're so beautiful.",
+      "zh": "把圣诞球拿过来真漂亮",
+      "audio": "audio/a11de48c07f144f5.mp3"
+    },
+    {
+      "id": "4.78-11",
+      "track": "4.78",
+      "line": 11,
+      "text": "Welche meinst du? Die hier oben?",
+      "en": "What do you mean? This one up here?",
+      "zh": "哪一个? 这张?",
+      "audio": "audio/beebee0b11187bf6.mp3"
+    },
+    {
+      "id": "4.78-12",
+      "track": "4.78",
+      "line": 12,
+      "text": "Nein, die da rechts unten.",
+      "en": "No, that one down there on the right.",
+      "zh": "不,右边那个",
+      "audio": "audio/5986d3968b1f0f87.mp3"
+    },
+    {
+      "id": "4.78-13",
+      "track": "4.78",
+      "line": 13,
+      "text": "Du hast recht. Die sind sehr schön. Die nehm ich.",
+      "en": "You're right. They're very beautiful. I'll take that.",
+      "zh": "你说得对很漂亮我拿这个",
+      "audio": "audio/2f986bed49d1db5f.mp3"
+    },
+    {
+      "id": "4.78-14",
+      "track": "4.78",
+      "line": 14,
+      "text": "Und jetzt noch eine Kerze. Schau mal, die hier ist toll.",
+      "en": "And now another candle. Look, this one's great.",
+      "zh": "再来一根蜡烛看,这个很棒",
+      "audio": "audio/ef77f2f2d3badf96.mp3"
+    },
+    {
+      "id": "4.78-15",
+      "track": "4.78",
+      "line": 15,
+      "text": "Meinst du die da links?",
+      "en": "You mean that one on the left?",
+      "zh": "你是说左边那个吗?",
+      "audio": "audio/01c803e3053f2bec.mp3"
+    },
+    {
+      "id": "4.78-16",
+      "track": "4.78",
+      "line": 16,
+      "text": "Ja, genau die.",
+      "en": "Yeah, that's the one.",
+      "zh": "对,就是他们",
+      "audio": "audio/3486f96f0dd941ce.mp3"
+    },
+    {
+      "id": "4.78-17",
+      "track": "4.78",
+      "line": 17,
+      "text": "Oh nein, die ist viel zu bunt. Mir gefällt die da rechts. ▲ Kann ich helfen?",
+      "en": "Oh, no, it's way too colorful. I like that one on the right. - Can I help you?",
+      "zh": "哦,不,太彩色了我喜欢右边那个有什么事吗?",
+      "audio": "audio/72666e291a4225ee.mp3"
+    },
+    {
+      "id": "4.78-18",
+      "track": "4.78",
+      "line": 18,
+      "text": "Ja, also ich möchte den Nussknacker da …",
+      "en": "Yeah, so I want the nutcracker there...",
+      "zh": "是的,我要那根坚果...",
+      "audio": "audio/3af6e7ecbc42da30.mp3"
+    },
+    {
+      "id": "4.79-0",
       "track": "4.79",
+      "line": 0,
       "text": "Hallo Mareike. Wie geht‘s?",
-      "en": "Hello Mareike. How's it going?",
       "zh": "你好,马崔克你好吗?",
+      "en": "Hello Mareike. How's it going?",
       "audio": "audio/db6815180ae3d2dc.mp3"
     },
     {
+      "id": "4.79-1",
+      "track": "4.79",
+      "line": 1,
+      "text": "Alles gut. Und dir?",
+      "en": "It's all right. How are you?",
+      "zh": "一切都好你呢?",
+      "audio": "audio/e4ba41402d96cea9.mp3"
+    },
+    {
+      "id": "4.79-2",
+      "track": "4.79",
+      "line": 2,
+      "text": "Auch alles gut. Hast du schon Geschenke für Weihnachten gekauft?",
+      "en": "Everything's fine, too. Have you bought presents for Christmas?",
+      "zh": "一切都好你买圣诞礼物了吗?",
+      "audio": "audio/ba71d1489566c583.mp3"
+    },
+    {
+      "id": "4.79-3",
+      "track": "4.79",
+      "line": 3,
+      "text": "Ja, ich war gestern auf dem Weihnachtsmarkt und habe ein paar Geschenke gekauft.",
+      "en": "Yeah, I went to the Christmas market yesterday and I bought some presents.",
+      "zh": "是的,我昨天去了圣诞市场买了些礼物",
+      "audio": "audio/3df3f017a5774339.mp3"
+    },
+    {
+      "id": "4.79-4",
+      "track": "4.79",
+      "line": 4,
+      "text": "Was hast du denn gekauft?",
+      "en": "What did you buy?",
+      "zh": "你买了什么?",
+      "audio": "audio/6c1232ca40720d0d.mp3"
+    },
+    {
+      "id": "4.79-5",
+      "track": "4.79",
+      "line": 5,
+      "text": "Mein Mann isst so gerne Nüsse. Ich habe einen Nussknacker für ihn gekauft.",
+      "en": "My husband likes to eat nuts. I bought him a nutcracker.",
+      "zh": "我丈夫很喜欢吃坚果我给他买了个胡桃切片",
+      "audio": "audio/cb2d3fa3be2e0d28.mp3"
+    },
+    {
+      "id": "4.79-6",
+      "track": "4.79",
+      "line": 6,
+      "text": "Gute Idee. Und was noch?",
+      "en": "Good idea. What else?",
+      "zh": "好主意还有呢?",
+      "audio": "audio/bab8905123cfa0a2.mp3"
+    },
+    {
+      "id": "4.79-7",
+      "track": "4.79",
+      "line": 7,
+      "text": "Ein Lebkuchenherz für meine Tante Tina.",
+      "en": "A gingerbread heart for my Aunt Tina.",
+      "zh": "我阿姨蒂娜的生饼心",
+      "audio": "audio/233a4e7da3311059.mp3"
+    },
+    {
+      "id": "4.79-8",
+      "track": "4.79",
+      "line": 8,
+      "text": "Und für deine Eltern?",
+      "en": "And for your parents?",
+      "zh": "你父母呢?",
+      "audio": "audio/ae9c75266f761952.mp3"
+    },
+    {
+      "id": "4.79-9",
+      "track": "4.79",
+      "line": 9,
+      "text": "Für meine Eltern habe ich leider nichts gefunden. Und du? Hast du schon ein Geschenk für deine Eltern?",
+      "en": "I'm afraid I haven't found anything for my parents. And you? Have you got a gift for your parents yet?",
+      "zh": "我父母没给我找到什么你呢? 你给父母准备了礼物吗?",
+      "audio": "audio/4e1215368250e759.mp3"
+    },
+    {
+      "id": "4.79-10",
+      "track": "4.79",
+      "line": 10,
+      "text": "Ja, ich schenke ihnen Konzertkarten.",
+      "en": "Yeah, I'll give them concert tickets.",
+      "zh": "对,我给他们看音乐会的门票",
+      "audio": "audio/8fd9caef450bc0bc.mp3"
+    },
+    {
+      "id": "4.79-11",
+      "track": "4.79",
+      "line": 11,
+      "text": "Und für welches Konzert?",
+      "en": "And for what concert?",
+      "zh": "- 音乐会?",
+      "audio": "audio/84451956310bbb35.mp3"
+    },
+    {
+      "id": "4.79-12",
+      "track": "4.79",
+      "line": 12,
+      "text": "Für das Neujahrskonzert.",
+      "en": "For the New Year's concert.",
+      "zh": "为新年音乐会准备的",
+      "audio": "audio/22795bfaac0b158b.mp3"
+    },
+    {
+      "id": "4.79-13",
+      "track": "4.79",
+      "line": 13,
+      "text": "Und ich habe Kleidung für das Baby von Alina und Jens gekauft.",
+      "en": "And I bought clothes for the baby from Alina and Jens.",
+      "zh": "我还买了阿琳娜和延斯的孩子的衣服",
+      "audio": "audio/d80a975ce7fc22e3.mp3"
+    },
+    {
+      "id": "4.79-14",
+      "track": "4.79",
+      "line": 14,
+      "text": "Ach, wie süß. Was soll ich meinen Eltern schenken?",
+      "en": "Oh, how sweet. What do you want me to give my parents?",
+      "zh": "真可爱我要送父母什么礼物?",
+      "audio": "audio/ff1f1a1e14ae7dec.mp3"
+    },
+    {
+      "id": "4.79-15",
+      "track": "4.79",
+      "line": 15,
+      "text": "Vielleicht einen …",
+      "en": "Maybe a...",
+      "zh": "也许... ...",
+      "audio": "audio/91c4045e285b5fcd.mp3"
+    },
+    {
+      "id": "4.85-0",
       "track": "4.85",
+      "line": 0,
+      "text": "Hallo Fariba.",
+      "en": "Hello, Fariba.",
+      "zh": "你好法利巴",
+      "audio": "audio/a52d3984ae24d35f.mp3"
+    },
+    {
+      "id": "4.85-1",
+      "track": "4.85",
+      "line": 1,
       "text": "Hallo Mareike, schön dich zu sprechen. Wie geht es dir?",
-      "en": "Hello Mareike, nice to see you. How are you?",
       "zh": "你好,马崔克,很高兴见到你你好吗?",
+      "en": "Hello Mareike, nice to see you. How are you?",
       "audio": "audio/ab1ae6955edb751f.mp3"
     },
     {
+      "id": "4.85-2",
+      "track": "4.85",
+      "line": 2,
+      "text": "Ach, es geht so. Ich habe beim Fest vielleicht ein bisschen viel Wein getrunken. Mein Kopf tut heute weh.",
+      "en": "Oh, it's okay. I might have had a little bit of wine at the party. My head hurts today.",
+      "zh": "啊,就这样. 宴会上我可能喝了不少酒我今天头疼",
+      "audio": "audio/2066693aa5e68b57.mp3"
+    },
+    {
+      "id": "4.85-3",
+      "track": "4.85",
+      "line": 3,
+      "text": "Oh je, du Arme. Gute Besserung!",
+      "en": "Oh, my God, poor man. Get better!",
+      "zh": "哦,可怜的人. 早日康复!",
+      "audio": "audio/be6185b296caaef9.mp3"
+    },
+    {
+      "id": "4.85-4",
+      "track": "4.85",
+      "line": 4,
+      "text": "Danke, es geht schon! Ich trinke ab sofort keinen Wein mehr, höchstens mal ein Gläschen … Wie war denn euer Fest?",
+      "en": "Thank you, I'm fine! I don't drink any more wine from now on, at best a glass of wine... How was your party?",
+      "zh": "谢谢,我没事从现在起,我不喝酒,只喝一杯... 你们的宴会怎么样?",
+      "audio": "audio/a441639528790371.mp3"
+    },
+    {
+      "id": "4.85-5",
+      "track": "4.85",
+      "line": 5,
+      "text": "Oh, das war sehr schön und das Essen war so lecker. Ich habe sehr viel gegessen. Vielleicht ein bisschen zu viel.",
+      "en": "Oh, that was very nice and the food was so delicious. I ate a lot. Maybe a little too much.",
+      "zh": "晚餐也很好吃我吃了很多. 也许有点过头了",
+      "audio": "audio/123db190c6fe0987.mp3"
+    },
+    {
+      "id": "4.85-6",
+      "track": "4.85",
+      "line": 6,
+      "text": "Ich auch. Also, ab morgen möchte ich auch weniger essen.",
+      "en": "Me too. Well, from tomorrow, I'd like to eat less.",
+      "zh": "我也是明天开始,我也想吃少一点",
+      "audio": "audio/8b175afac1637a61.mp3"
+    },
+    {
+      "id": "4.85-7",
+      "track": "4.85",
+      "line": 7,
+      "text": "Du, ich möchte auch abnehmen. Wollen wir vielleicht mal zusammen etwas Leckeres kochen? Also, etwas Gesundes meine ich natürlich, mit viel Gemüse.",
+      "en": "You, I want to lose weight, too. Do you want to cook something delicious together? Well, I mean something healthy, of course, with lots of vegetables.",
+      "zh": "你,我也想减肥要不要一起做点好吃的? 当然,我是说健康的东西有很多蔬菜",
+      "audio": "audio/b2fd90b5e61c9f2b.mp3"
+    },
+    {
+      "id": "4.85-8",
+      "track": "4.85",
+      "line": 8,
+      "text": "Au ja. Vielleicht etwas Persisches? Du hast doch so leckere Rezepte.",
+      "en": "Oh, yeah. Maybe something Persian? You have such delicious recipes.",
+      "zh": "哦,是的. 波斯语? 你处方很美味的",
+      "audio": "audio/7b786b0c8e3a4c8a.mp3"
+    },
+    {
+      "id": "4.85-9",
+      "track": "4.85",
+      "line": 9,
+      "text": "Ja, das können wir sehr gerne machen.",
+      "en": "Yeah, we're very happy to do that.",
+      "zh": "是的,我们很乐意这样做.",
+      "audio": "audio/0cbf11e017d34725.mp3"
+    },
+    {
+      "id": "4.85-10",
+      "track": "4.85",
+      "line": 10,
+      "text": "Wenn du möchtest, können wir auch bei mir kochen.",
+      "en": "If you want, we can cook at my place.",
+      "zh": "如果你愿意我们可以在我家煮",
+      "audio": "audio/5d6bfdf472ca8b72.mp3"
+    },
+    {
+      "id": "4.86-2",
       "track": "4.86",
+      "line": 2,
       "text": "Ich möchte die Paprika, bitte.",
-      "en": "I want the peppers, please.",
       "zh": "我要红辣椒,谢谢",
+      "en": "I want the peppers, please.",
       "audio": "audio/ea3b9beae32d129f.mp3"
     },
     {
+      "id": "4.86-3",
+      "track": "4.86",
+      "line": 3,
+      "text": "Gerne. Noch etwas?",
+      "en": "Sure. Anything else?",
+      "zh": "乐意之至还有别的吗?",
+      "audio": "audio/b2c0ee669adc3a2c.mp3"
+    },
+    {
+      "id": "4.86-4",
+      "track": "4.86",
+      "line": 4,
+      "text": "Ja, einen Salat.",
+      "en": "Yeah, lettuce.",
+      "zh": "是的,一份沙拉.",
+      "audio": "audio/c3f04455998d6348.mp3"
+    },
+    {
+      "id": "4.86-5",
+      "track": "4.86",
+      "line": 5,
+      "text": "Möchten Sie den hier?",
+      "en": "Would you like this one?",
+      "zh": "你要这个吗?",
+      "audio": "audio/20e88787c6d99500.mp3"
+    },
+    {
+      "id": "4.86-6",
+      "track": "4.86",
+      "line": 6,
+      "text": "Nein, lieber den da, bitte.",
+      "en": "No, no, no, no, no, no, no, no, no, no, no, no, no.",
+      "zh": "不,请选这个",
+      "audio": "audio/bb56acd22518d5d6.mp3"
+    },
+    {
+      "id": "4.86-7",
+      "track": "4.86",
+      "line": 7,
+      "text": "Ist das alles?",
+      "en": "Is that all?",
+      "zh": "就这些?",
+      "audio": "audio/84e51367aea86ce6.mp3"
+    },
+    {
+      "id": "4.86-8",
+      "track": "4.86",
+      "line": 8,
+      "text": "Ich hätte auch gerne noch vier Tomaten.",
+      "en": "I'd like four more tomatoes.",
+      "zh": "我要四片西红柿",
+      "audio": "audio/529097212cb975f1.mp3"
+    },
+    {
+      "id": "4.86-9",
+      "track": "4.86",
+      "line": 9,
+      "text": "Welche Tomaten möchten Sie?",
+      "en": "Which tomatoes do you want?",
+      "zh": "你要什么番茄?",
+      "audio": "audio/dbcfd0b7bae98aaf.mp3"
+    },
+    {
+      "id": "4.86-10",
+      "track": "4.86",
+      "line": 10,
+      "text": "Die da. Das ist dann alles.",
+      "en": "This one. That's all.",
+      "zh": "那邊那個就这样了",
+      "audio": "audio/3bec0c495f76706f.mp3"
+    },
+    {
+      "id": "4.87-0",
       "track": "4.87",
+      "line": 0,
       "text": "Was hätten Sie gerne?",
-      "en": "What would you like?",
       "zh": "你要什么?",
+      "en": "What would you like?",
       "audio": "audio/30705dacded0237d.mp3"
     },
     {
+      "id": "4.87-1",
+      "track": "4.87",
+      "line": 1,
+      "text": "Einen Kuchen, bitte.",
+      "en": "A cake, please.",
+      "zh": "请给我一块蛋糕",
+      "audio": "audio/e684000c44d6cd2e.mp3"
+    },
+    {
+      "id": "4.87-2",
+      "track": "4.87",
+      "line": 2,
+      "text": "Welchen Kuchen möchten Sie?",
+      "en": "Which cake do you want?",
+      "zh": "你要什么派?",
+      "audio": "audio/47647560c8babd8d.mp3"
+    },
+    {
+      "id": "4.87-3",
+      "track": "4.87",
+      "line": 3,
+      "text": "Den da.",
+      "en": "That one.",
+      "zh": "那个人",
+      "audio": "audio/69a2a8395ba0f506.mp3"
+    },
+    {
+      "id": "4.87-4",
+      "track": "4.87",
+      "line": 4,
+      "text": "Noch etwas?",
+      "en": "Anything else?",
+      "zh": "还有别的吗?",
+      "audio": "audio/483e7f20407de9ac.mp3"
+    },
+    {
+      "id": "4.87-5",
+      "track": "4.87",
+      "line": 5,
+      "text": "Ja, ein Brot bitte.",
+      "en": "Yes, a bread, please.",
+      "zh": "麻烦给我一块面包",
+      "audio": "audio/19b76ab5e883c5a7.mp3"
+    },
+    {
+      "id": "4.87-6",
+      "track": "4.87",
+      "line": 6,
+      "text": "Das hier?",
+      "en": "This?",
+      "zh": "这个?",
+      "audio": "audio/d98a4900249f5bdd.mp3"
+    },
+    {
+      "id": "4.87-7",
+      "track": "4.87",
+      "line": 7,
+      "text": "Nein, das da. Das ist dann alles.",
+      "en": "No, that one. That's all.",
+      "zh": "不,那个. 就这样了",
+      "audio": "audio/266bacb8b9cf1508.mp3"
+    },
+    {
+      "id": "4.87-8",
+      "track": "4.87",
+      "line": 8,
+      "text": "Das macht 8,50 Euro, bitte.",
+      "en": "That's 8.50 euros, please.",
+      "zh": "8.50欧元,谢谢",
+      "audio": "audio/37c7fec4ffdf1130.mp3"
+    },
+    {
+      "id": "4.88-1",
       "track": "4.88",
+      "line": 1,
       "text": "Die Sachen sind toll. Da kaufe ich etwas für meine Schwester.",
-      "en": "These things are great. I'll buy something for my sister.",
       "zh": "这些东西真好看买点东西给我妹妹",
+      "en": "These things are great. I'll buy something for my sister.",
       "audio": "audio/d1a261bb52e01150.mp3"
     },
     {
+      "id": "4.88-2",
+      "track": "4.88",
+      "line": 2,
+      "text": "Du hast gesagt, du möchtest ihr eine Tasche kaufen, aber hier gibt es keine Taschen.",
+      "en": "You said you wanted to buy her a bag, but there are no bags here.",
+      "zh": "你说你想给她买包包但这里没有包包",
+      "audio": "audio/526eea1458206d4f.mp3"
+    },
+    {
+      "id": "4.88-3",
+      "track": "4.88",
+      "line": 3,
+      "text": "Schau mal, wie gefällt dir der Ring?",
+      "en": "Look, how do you like the ring?",
+      "zh": "戒指怎么样?",
+      "audio": "audio/ef5b3f7e5bb4242c.mp3"
+    },
+    {
+      "id": "4.88-4",
+      "track": "4.88",
+      "line": 4,
+      "text": "Es geht, aber der ist nichts für deine Schwester.",
+      "en": "It's okay, but it's not for your sister.",
+      "zh": "还可以,但不是你姐姐的",
+      "audio": "audio/ec702727a7bdec02.mp3"
+    },
+    {
+      "id": "4.88-5",
+      "track": "4.88",
+      "line": 5,
+      "text": "Hm, stimmt. Die Ketten hier sind auch sehr schön. Welche Kette gefällt dir? Diese hier oder diese da?",
+      "en": "That's right. The chains here are also very nice. What necklace do you like? This one or this one?",
+      "zh": "嗯,是的. 这里的铁链也很漂亮你喜欢哪个项链? 这个还是这个?",
+      "audio": "audio/1e4f7953f36a12cd.mp3"
+    },
+    {
+      "id": "4.88-6",
+      "track": "4.88",
+      "line": 6,
+      "text": "Diese ist sehr schön.",
+      "en": "This one is very beautiful.",
+      "zh": "这件很漂亮",
+      "audio": "audio/3cc94e03cec2a3d1.mp3"
+    },
+    {
+      "id": "4.88-7",
+      "track": "4.88",
+      "line": 7,
+      "text": "Ja, die ist wirklich wunderschön, die kaufe ich.",
+      "en": "Yeah, it's really beautiful, I'll buy it.",
+      "zh": "是的,它真的很漂亮,我要买它",
+      "audio": "audio/964d804d828b03bc.mp3"
+    },
+    {
+      "id": "4.88-8",
+      "track": "4.88",
+      "line": 8,
+      "text": "Also keine Tasche?",
+      "en": "So no bag?",
+      "zh": "所以没有包了?",
+      "audio": "audio/4aa2ed24375d21ec.mp3"
+    },
+    {
+      "id": "4.88-9",
+      "track": "4.88",
+      "line": 9,
+      "text": "Nein, eine Kette.",
+      "en": "No, a necklace.",
+      "zh": "不,是一条项链",
+      "audio": "audio/15dee092113f2248.mp3"
+    },
+    {
+      "id": "4.89-0",
       "track": "4.89",
+      "line": 0,
       "text": "Das riecht gut.",
-      "en": "That smells good.",
       "zh": "聞起來真香",
+      "en": "That smells good.",
       "audio": "audio/26320e0c3efa6cb3.mp3"
     },
     {
+      "id": "4.89-1",
+      "track": "4.89",
+      "line": 1,
+      "text": "Für wen ist das Parfüm? Für dich?",
+      "en": "Who's the perfume for? For you?",
+      "zh": "这香水是给谁的? 给你的?",
+      "audio": "audio/bdf2c339196459fb.mp3"
+    },
+    {
+      "id": "4.89-2",
+      "track": "4.89",
+      "line": 2,
+      "text": "Nein, nicht für mich.",
+      "en": "No, not for me.",
+      "zh": "不,不是我",
+      "audio": "audio/bbf635e580369156.mp3"
+    },
+    {
+      "id": "4.89-3",
+      "track": "4.89",
+      "line": 3,
+      "text": "Für deinen Vater?",
+      "en": "For your father?",
+      "zh": "为你父亲?",
+      "audio": "audio/e04b6c88cef0b642.mp3"
+    },
+    {
+      "id": "4.89-4",
+      "track": "4.89",
+      "line": 4,
+      "text": "Nein, mein Vater mag kein Parfüm.",
+      "en": "No, my father doesn't like perfume.",
+      "zh": "不,我父亲不喜欢香水",
+      "audio": "audio/ab0e86737979d1e8.mp3"
+    },
+    {
+      "id": "4.89-5",
+      "track": "4.89",
+      "line": 5,
+      "text": "Dann ist es bestimmt für deinen Opa Willi! Er benutzt doch immer ein Parfüm.",
+      "en": "Then it's for your grandpa Willi! He always uses a perfume.",
+      "zh": "定是给你爷爷威利的他总用香水",
+      "audio": "audio/5b9c49326bd3482a.mp3"
+    },
+    {
+      "id": "4.89-6",
+      "track": "4.89",
+      "line": 6,
+      "text": "Das stimmt. Aber das hier ist für meinen Bruder. Er hat in zwei Wochen Geburtstag.",
+      "en": "That's right. But this is for my brother. It's his birthday in two weeks.",
+      "zh": "没错 That's right. 但这是给我哥哥的两周后是他生日",
+      "audio": "audio/672ebf6e857c1e61.mp3"
+    },
+    {
+      "id": "4.90-0",
       "track": "4.90",
+      "line": 0,
       "text": "Ich möchte etwas für das Baby von Lina und Oskar kaufen.",
-      "en": "I want to buy something for the baby from Lina and Oskar.",
       "zh": "我想买点小东西给琳娜和奥斯卡",
+      "en": "I want to buy something for the baby from Lina and Oskar.",
       "audio": "audio/62edf1eef8020ce1.mp3"
     },
     {
+      "id": "4.90-1",
+      "track": "4.90",
+      "line": 1,
+      "text": "Aber was?",
+      "en": "But what?",
+      "zh": "但是什么?",
+      "audio": "audio/9e1832d82c552a65.mp3"
+    },
+    {
+      "id": "4.90-2",
+      "track": "4.90",
+      "line": 2,
+      "text": "Hier gibt es Babykleidung. Schau mal, wie süß!",
+      "en": "There's baby clothes here. Look how cute!",
+      "zh": "这里有婴儿服看,多可爱啊!",
+      "audio": "audio/ff30a6b3fc5680d1.mp3"
+    },
+    {
+      "id": "4.90-3",
+      "track": "4.90",
+      "line": 3,
+      "text": "Ich weiß nicht. Ich glaube, sie haben schon sehr viel Babykleidung.",
+      "en": "I don't know. I think they already have a lot of baby clothes.",
+      "zh": "我不知道我觉得他们已经有很多婴儿衣服了",
+      "audio": "audio/1632ad2f086826f0.mp3"
+    },
+    {
+      "id": "4.90-4",
+      "track": "4.90",
+      "line": 4,
+      "text": "Hm, dann vielleicht Schuhe oder einen Gutschein?",
+      "en": "Well, maybe shoes or a voucher?",
+      "zh": "鞋子或优惠券?",
+      "audio": "audio/1bd63aac02525316.mp3"
+    },
+    {
+      "id": "4.90-5",
+      "track": "4.90",
+      "line": 5,
+      "text": "Schuhe finde ich nicht so gut. Nehmen wir lieber einen Gutschein.",
+      "en": "I don't like shoes. Let's take a coupon.",
+      "zh": "我不喜欢鞋子我们最好选一张折扣券",
+      "audio": "audio/5deac4bb9a197304.mp3"
+    },
+    {
+      "id": "4.90-6",
+      "track": "4.90",
+      "line": 6,
+      "text": "O.k., dann machen wir es so.",
+      "en": "Okay, let's do this.",
+      "zh": "好吧,那就这样吧",
+      "audio": "audio/3bec985eee62dd35.mp3"
+    },
+    {
+      "id": "4.92-0",
       "track": "4.92",
+      "line": 0,
       "text": "Leb|ku|chen|herz – Lebkuchenherz",
-      "en": "Gingerbreadheart – Gingerbreadheart – Gingerbreadheart – Gingerbreadheart – Gingerbreadheart – Gingerbreadheart – Gingerbreadheart – Gingerbreadheart – Gingerbreadheart – Gingerbreadheart – Gingerbreadheart – Gingerbreadheart – Gingerbreadheart – Gingerbreadheart – Gingerbreadheart – Gingerbreadheart – Gingerbreadheart – Gingerbreadheart – Gingerbreadhear – Gingerbreadhear – Gingerbreadhear – Gingerbreadhear – Gingerbreadhear – Gingerb",
       "zh": "烤饼心肝儿",
+      "en": "Gingerbreadheart – Gingerbreadheart – Gingerbreadheart – Gingerbreadheart – Gingerbreadheart – Gingerbreadheart – Gingerbreadheart – Gingerbreadheart – Gingerbreadheart – Gingerbreadheart – Gingerbreadheart – Gingerbreadheart – Gingerbreadheart – Gingerbreadheart – Gingerbreadheart – Gingerbreadheart – Gingerbreadheart – Gingerbreadheart – Gingerbreadhear – Gingerbreadhear – Gingerbreadhear – Gingerbreadhear – Gingerbreadhear – Gingerb",
       "audio": "audio/262d8fe2d8b6a9f5.mp3"
     },
     {
+      "id": "4.92-1",
+      "track": "4.92",
+      "line": 1,
+      "text": "Weih|nachts|markt – Weihnachtsmarkt",
+      "en": "Christmas Market – Christmas Market",
+      "zh": "圣诞节的市场和圣诞市场",
+      "audio": "audio/58c98aa87ca7d8ab.mp3"
+    },
+    {
+      "id": "4.92-2",
+      "track": "4.92",
+      "line": 2,
+      "text": "Kunst|hand|werk – Kunsthandwerk",
+      "en": "Arts and crafts – Crafts and crafts",
+      "zh": "艺术手工艺品店",
+      "audio": "audio/2cab5f0c43911176.mp3"
+    },
+    {
+      "id": "4.92-3",
+      "track": "4.92",
+      "line": 3,
+      "text": "Glüh|wein – Glühwein",
+      "en": "Mulled wine – mulled wine",
+      "zh": "火烈酒和烈酒",
+      "audio": "audio/acdd4f81fa5928a4.mp3"
+    },
+    {
+      "id": "4.92-4",
+      "track": "4.92",
+      "line": 4,
+      "text": "Brat|wurst – Bratwurst",
+      "en": "Breadwurst – Breadwurst",
+      "zh": "香肠香肠香肠",
+      "audio": "audio/3a4b6d8ac0970fcd.mp3"
+    },
+    {
+      "id": "4.92-5",
+      "track": "4.92",
+      "line": 5,
+      "text": "Zu|cker|wat|te – Zuckerwatte",
+      "en": "Sugar watt – cotton candy",
+      "zh": "棉花糖加糖",
+      "audio": "audio/15a8c20a904e69d0.mp3"
+    },
+    {
+      "id": "4.92-6",
+      "track": "4.92",
+      "line": 6,
+      "text": "Kar|tof|fel|puf|fer – Kartoffelpuffer",
+      "en": "Kartof-fel-puf-fer – potato buffer",
+      "zh": "土豆饼",
+      "audio": "audio/de16ce8f5c7d73c7.mp3"
+    },
+    {
+      "id": "4.92-7",
+      "track": "4.92",
+      "line": 7,
+      "text": "Nuss|kna|cker – Nussknacker",
+      "en": "Nutcracker – Nutcracker",
+      "zh": "坚果饼干和坚果饼干",
+      "audio": "audio/a509950431bb4dcd.mp3"
+    },
+    {
+      "id": "4.92-8",
+      "track": "4.92",
+      "line": 8,
+      "text": "Ge|burts|tag – Geburtstag",
+      "en": "Birth Day – Birthday",
+      "zh": "生日那天是生日",
+      "audio": "audio/b996c29394890ff4.mp3"
+    },
+    {
+      "id": "4.92-9",
+      "track": "4.92",
+      "line": 9,
+      "text": "Spiel|zeug – Spielzeug",
+      "en": "Toys – toys",
+      "zh": "玩玩具的玩具",
+      "audio": "audio/1ab5234ae206a6b8.mp3"
+    },
+    {
+      "id": "4.92-10",
+      "track": "4.92",
+      "line": 10,
+      "text": "Kon|zert|kar|te – Konzertkarte",
+      "en": "Kon-zert-kar-te – concert ticket",
+      "zh": "音乐会卡卡票",
+      "audio": "audio/38eed19249dcc1db.mp3"
+    },
+    {
+      "id": "4.92-11",
+      "track": "4.92",
+      "line": 11,
+      "text": "Ka|rus|sell – Karussell",
+      "en": "Carousel – Carousel",
+      "zh": "旋转木马,卡罗斯",
+      "audio": "audio/45ce14bfde54d312.mp3"
+    },
+    {
+      "id": "4.93-0",
+      "track": "4.93",
+      "line": 0,
+      "text": "Hallo. Ich bin Moritz Bayer. Ich habe im Sommer mein Studium in Leipzig beendet. Jetzt arbeite ich in Frankfurt als Wirtschaftsingenieur. Die Arbeit gefällt mir, aber meine Freundin wohnt in Leipzig. Ich suche dort eine neue Stelle. Ich möchte im nächsten Jahr gern wieder mehr mit meiner Freundin zusammen sein. Jetzt sehen wir",
+      "en": "Hello. I'm Moritz Bayer. I finished my studies in Leipzig this summer. Now I work in Frankfurt as an industrial engineer. I like the work, but my girlfriend lives in Leipzig. I'm looking for a new job there. I'd like to be with my girlfriend again next year. Now we see",
+      "zh": "你好我是莫里茨·贝尔我夏天在莱比锡完成学业现在我在法兰克福当商业工程师我喜欢这工作,但我女朋友住在莱比锡我在那里找个新工作我想明年再和我女朋友在一起现在看吧",
+      "audio": "audio/f3dee7953296a1ae.mp3"
+    },
+    {
+      "id": "4.94-0",
+      "track": "4.94",
+      "line": 0,
+      "text": "Ich bin Georg Lehmann und arbeite seit 45 Jahren in einem Supermarkt. Im Mai höre ich auf zu arbeiten. Endlich! Dann bin ich Rentner und habe viel Zeit für meine Familie. Ich möchte jeden Tag mit meiner Frau spazieren gehen, viel Fahrrad fahren und mehr mit meinen Enkelkindern spielen. Und jeden Samstag mit meinen Freunden Fußball spielen!",
+      "en": "I'm Georg Lehmann and I've been working at a supermarket for 45 years. In May, I stop working. Finally! Then I'm a retired man and I have a lot of time for my family. I want to walk with my wife every day, ride a lot of bikes and play more with my grandchildren. And play football with my friends every Saturday!",
+      "zh": "我是格奧爾格·雷曼我在一家超市工作了45年我5月份就不再工作了终于! 我退休后会有很多时间陪家人我想每天跟我妻子散步骑很多自行车和孙子玩多一点每周六和我的朋友一起踢足球",
+      "audio": "audio/5ee9c2f007a80994.mp3"
+    },
+    {
+      "id": "4.95-0",
+      "track": "4.95",
+      "line": 0,
+      "text": "Also, ich bin Alina. Ich habe gerade eine Ausbildung als Physiotherapeutin gemacht. Mit Menschen arbeiten macht mir Spaß. Jetzt will ich in einer Praxis arbeiten und Geld verdienen. In meiner Freizeit möchte ich wieder mehr für meine Gesundheit machen, denn ohne Gesundheit geht es nicht. Nächste Woche melde ich mich im Fitnessstudio an. Ich möchte mindestens zweimal pro Woche trainieren.",
+      "en": "Well, I'm Alina. I've just been trained as a physiotherapist. I enjoy working with people. Now I want to work in a practice and make money. In my free time I want to do more for my health again, because without health it is not possible. I'll call the gym next week. I want to train at least twice a week.",
+      "zh": "我是艾琳娜我刚接受过理疗训练和人一起工作很有趣现在我想在诊所工作赚钱空闲时间里,我想做更多健康的事因为没有健康是不行的我下周要去健身房报到我想每周至少训练两次",
+      "audio": "audio/ca87f9c22de8c1d8.mp3"
+    },
+    {
+      "id": "4.96-0",
       "track": "4.96",
+      "line": 0,
+      "text": "b",
+      "en": "b",
+      "zh": "读作：b.",
+      "audio": "audio/660405da65d46df5.mp3"
+    },
+    {
+      "id": "4.96-1",
+      "track": "4.96",
+      "line": 1,
       "text": "Alina fährt im März mit ihrem Mann zum Jahrmarkt. Märkte gefallen ihr sehr.",
-      "en": "Alina and her husband will go to the fair in March. She likes markets very much.",
       "zh": "艾琳娜三月带她丈夫去嘉年华她非常喜欢市场",
+      "en": "Alina and her husband will go to the fair in March. She likes markets very much.",
       "audio": "audio/a5d7e7dde5c6c743.mp3"
     },
     {
+      "id": "4.96-2",
+      "track": "4.96",
+      "line": 2,
+      "text": "Sie fahren jeden Samstag mit ihren Fahrrädern zum Wochenmarkt und kaufen Äpfel.",
+      "en": "Every Saturday they ride their bicycles to the weekly market and buy apples.",
+      "zh": "他们每周六都骑自行车去周边市场买苹果",
+      "audio": "audio/491e548f61fa96a7.mp3"
+    },
+    {
+      "id": "4.96-3",
+      "track": "4.96",
+      "line": 3,
+      "text": "Zu unserer Hochzeit kommen Gäste aus Deutschland, Rumänien und vielen anderen Ländern.",
+      "en": "Our wedding is attended by guests from Germany, Romania and many other countries.",
+      "zh": "我们的婚礼上有来自德国,罗马尼亚和许多其他国家的客人",
+      "audio": "audio/42e635c038c9ef2b.mp3"
+    },
+    {
+      "id": "4.96-4",
+      "track": "4.96",
+      "line": 4,
+      "text": "Hannes arbeitet auf dem Weihnachtsmarkt. Er brät täglich Würstchen am Würstchenstand.",
+      "en": "Hannes works at the Christmas market. He cooks sausages at the sausage stand every day.",
+      "zh": "汉内斯在圣诞市场工作他每天在香肠摊上烤香肠",
+      "audio": "audio/d44df2d5c72bea40.mp3"
+    },
+    {
+      "id": "4.97-0",
       "track": "4.97",
+      "line": 0,
+      "text": "Station 5",
+      "en": "Station 5",
+      "zh": "5号站台",
+      "audio": "audio/16d532e3a652898c.mp3"
+    },
+    {
+      "id": "4.97-1",
+      "track": "4.97",
+      "line": 1,
       "text": "Praxis Dr. Hauff, guten Tag.",
-      "en": "Practice Dr. Hauff, hello.",
       "zh": "医生办公室哈夫,你好",
+      "en": "Practice Dr. Hauff, hello.",
       "audio": "audio/d1f226febafcead0.mp3"
+    },
+    {
+      "id": "4.97-2",
+      "track": "4.97",
+      "line": 2,
+      "text": "Guten Tag, mein Name ist Moll, ich brauche heute einen Termin, bitte.",
+      "en": "Hello, my name is Moll, I need an appointment today, please.",
+      "zh": "你好,我叫莫勒,今天需要预约",
+      "audio": "audio/e963ecbbc9a96853.mp3"
+    },
+    {
+      "id": "4.97-3",
+      "track": "4.97",
+      "line": 3,
+      "text": "Das geht leider nicht. Aber am Freitagvormittag um 11 Uhr ist ein Termin frei.",
+      "en": "I'm afraid I can't. But on Friday morning at 11 a.m., an appointment is open.",
+      "zh": "恐怕不行但周五上午11点有个约会",
+      "audio": "audio/0bd2fe96a61a9b0e.mp3"
+    },
+    {
+      "id": "4.97-4",
+      "track": "4.97",
+      "line": 4,
+      "text": "Aber ich habe Schmerzen. Mein Knie tut sehr weh.",
+      "en": "But I'm in pain. My knee hurts a lot.",
+      "zh": "但我很痛苦我膝盖疼死了",
+      "audio": "audio/a1fe06092242022e.mp3"
+    },
+    {
+      "id": "4.97-5",
+      "track": "4.97",
+      "line": 5,
+      "text": "Gut, dann kommen Sie heute um 16 Uhr. Aber Sie müssen dann warten.",
+      "en": "All right, come here at 4:00 this morning. But you'll have to wait.",
+      "zh": "好,那你下午四点来但你得等等",
+      "audio": "audio/655ad29c1d04fefb.mp3"
+    },
+    {
+      "id": "4.97-6",
+      "track": "4.97",
+      "line": 6,
+      "text": "Ja, kein Problem.",
+      "en": "Yeah, no problem.",
+      "zh": "是的,没问题.",
+      "audio": "audio/9ebb9956f948e96f.mp3"
+    },
+    {
+      "id": "4.97-7",
+      "track": "4.97",
+      "line": 7,
+      "text": "Waren Sie schon einmal hier in der Praxis?",
+      "en": "Have you ever been here in practice?",
+      "zh": "你以前来过这里吗?",
+      "audio": "audio/464c1c51401e9f22.mp3"
+    },
+    {
+      "id": "4.97-8",
+      "track": "4.97",
+      "line": 8,
+      "text": "Ja, vor zwei Monaten.",
+      "en": "Yeah, two months ago.",
+      "zh": "对,两个月前",
+      "audio": "audio/b54352243ac87708.mp3"
+    },
+    {
+      "id": "4.97-9",
+      "track": "4.97",
+      "line": 9,
+      "text": "Gut. Dann bis später.",
+      "en": "Good. See you later.",
+      "zh": "很好待会见",
+      "audio": "audio/7a912c9d2fe4deb5.mp3"
+    },
+    {
+      "id": "4.97-10",
+      "track": "4.97",
+      "line": 10,
+      "text": "Danke und auf Wiederhören.",
+      "en": "Thank you and goodbye.",
+      "zh": "谢谢,再见",
+      "audio": "audio/7d08efc6b7e5af03.mp3"
     }
   ]
 }

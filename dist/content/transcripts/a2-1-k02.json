@@ -65,67 +65,985 @@
   ],
   "speakingQuests": [
     {
+      "id": "1.27-1",
       "track": "1.27",
+      "line": 1,
+      "text": "… und stellen alles auf die Straße.",
+      "en": "... and put everything on the street.",
+      "zh": "... 把所有东西都放在街上",
+      "audio": "audio/b1df6b79b6c2d2f0.mp3"
+    },
+    {
+      "id": "1.27-2",
+      "track": "1.27",
+      "line": 2,
+      "text": "Leute, es ist so toll von euch, dass Ihr die Sachen runtertragt. Danke.",
+      "en": "Guys, it's so great of you to carry these things down. Thank you.",
+      "zh": "各位,你们能拿这些东西真是太厉害了谢谢",
+      "audio": "audio/fa0e262da8dd2dab.mp3"
+    },
+    {
+      "id": "1.27-3",
+      "track": "1.27",
+      "line": 3,
       "text": "Alles gut. Machen wir doch gerne.",
       "zh": "没关系，我们很乐意帮忙。",
       "en": "No problem. We're happy to do it.",
       "audio": "audio/847eac5fbe3e5266.mp3"
     },
     {
+      "id": "1.27-4",
+      "track": "1.27",
+      "line": 4,
+      "text": "Valeri, wir nehmen erst den Schrank und das Bett, dann die Kartons.",
+      "en": "Valeri, we'll take the closet and the bed first, then the boxes.",
+      "zh": "瓦列里,我们先拿衣橱和床再拿箱子",
+      "audio": "audio/681141e568d18028.mp3"
+    },
+    {
+      "id": "1.27-5",
+      "track": "1.27",
+      "line": 5,
+      "text": "Ja, gut, Davi. Laura, können wir den Schrank schon auf die Straße bringen?",
+      "en": "Yeah, good, Davi. Laura, can we get the closet out on the street yet?",
+      "zh": "好的,大卫萝拉,我们把壁橱搬到街上去好吗?",
+      "audio": "audio/7bb608ad19f51603.mp3"
+    },
+    {
+      "id": "1.27-6",
+      "track": "1.27",
+      "line": 6,
+      "text": "Ja. Es gibt leider keinen Aufzug. Schafft ihr das?",
+      "en": "Yeah. There's no elevator. Can you do it?",
+      "zh": "是的很遗憾,没有电梯你们能搞定吗?",
+      "audio": "audio/9333db08d5b840db.mp3"
+    },
+    {
+      "id": "1.27-7",
+      "track": "1.27",
+      "line": 7,
+      "text": "Klar. Zu zweit geht das schon. Irgendwie.",
+      "en": "Sure. There's a couple of them. Kind of.",
+      "zh": "当然. 两个人都没问题某种意义上来说",
+      "audio": "audio/496703a8dabfb48d.mp3"
+    },
+    {
+      "id": "1.27-8",
+      "track": "1.27",
+      "line": 8,
+      "text": "Und wir packen die letzten Kartons zusammen, ja?",
+      "en": "And we're packing up the last boxes, right?",
+      "zh": "最后几个箱子我们一起收拾好吗?",
+      "audio": "audio/fe3b4a876ed02f11.mp3"
+    },
+    {
+      "id": "1.27-9",
+      "track": "1.27",
+      "line": 9,
+      "text": "Ja. Danke! Das ist so lieb von euch!",
+      "en": "Yeah. Thank you! That's so sweet of you!",
+      "zh": "是的谢谢! 你真好",
+      "audio": "audio/5d039cff556fbfab.mp3"
+    },
+    {
+      "id": "1.27-10",
+      "track": "1.27",
+      "line": 10,
+      "text": "Ist doch klar! Ich rolle mal den Teppich auf. Der kommt doch mit, oder?",
+      "en": "I get it! I'll roll up the carpet. He's coming, isn't he?",
+      "zh": "- 当然啦! 我去铺地毯他也会去的,对吧?",
+      "audio": "audio/5a5052e07a9195ad.mp3"
+    },
+    {
+      "id": "1.27-11",
+      "track": "1.27",
+      "line": 11,
+      "text": "Ja, der gehört mir.",
+      "en": "Yeah, it's mine.",
+      "zh": "是的,那是我的.",
+      "audio": "audio/746d9b0e667e8735.mp3"
+    },
+    {
+      "id": "1.27-12",
+      "track": "1.27",
+      "line": 12,
+      "text": "Und kommt der Spiegel im Flur auch mit? Den finde ich schön.",
+      "en": "And does the mirror in the hallway come along? I think it's nice.",
+      "zh": "走廊里的镜子也跟着来吗? 我喜欢它.",
+      "audio": "audio/52a04cb8fba46398.mp3"
+    },
+    {
+      "id": "1.27-13",
+      "track": "1.27",
+      "line": 13,
+      "text": "Nein, der bleibt hier. Du Selina, heute Abend wohnen wir zusammen.",
+      "en": "No, he stays here. You Selina, tonight we're living together.",
+      "zh": "不,他留下瑟琳娜,今晚我们住在一起",
+      "audio": "audio/e05abcdfb4440472.mp3"
+    },
+    {
+      "id": "1.27-14",
+      "track": "1.27",
+      "line": 14,
+      "text": "Ja, du, Davi und ich. Und Valeri besucht uns immer. Ich finde das super. Ich glaube, du passt richtig gut in unsere WG!",
+      "en": "Yeah, you, Davi and me. And Valeri always visits us. I think it's great. I think you're a good fit for our WG!",
+      "zh": "对,你,我和戴维瓦列里总是来看我们我觉得很棒我觉得你很适合我们的公司",
+      "audio": "audio/b8ca073083186b3b.mp3"
+    },
+    {
+      "id": "1.27-15",
+      "track": "1.27",
+      "line": 15,
+      "text": "Ich freue mich! Ich habe hier gerne gewohnt, aber jetzt möchte ich nicht mehr allein wohnen. Morgen putze ich hier noch die Wohnung und gebe dann den Schlüssel ab.",
+      "en": "I'm happy! I'd love to live here, but now I don't want to live alone. Tomorrow I'll clean the apartment and then give the key.",
+      "zh": "真高兴见到你! 我喜欢住在这,但现在我不想再一个人了明天我会打扫这里,然后把钥匙交出来",
+      "audio": "audio/95859b8cad274e5a.mp3"
+    },
+    {
+      "id": "1.27-16",
+      "track": "1.27",
+      "line": 16,
+      "text": "Und Minka, du kommst auch mit. Du kriegst ein neues Zuhause. Ich finde sie so süß. Ich wollte schon immer eine Katze.",
+      "en": "And Minka, you're coming too. You'll get a new home. I think she's so cute. I've always wanted a cat.",
+      "zh": "敏卡,你也一起去你会有个新家我觉得她很可爱我一直想养只猫",
+      "audio": "audio/6a1fe64cc0628cb1.mp3"
+    },
+    {
+      "id": "1.27-17",
+      "track": "1.27",
+      "line": 17,
+      "text": "Du kannst sie ruhig auf den Arm nehmen.",
+      "en": "You can be kidding her.",
+      "zh": "开玩笑的吧",
+      "audio": "audio/6192b5eea8349760.mp3"
+    },
+    {
+      "id": "1.27-18",
+      "track": "1.27",
+      "line": 18,
+      "text": "Also, ich bin mir sicher: Du passt super in unsere WG!",
+      "en": "Well, I'm sure you'll fit into our WG!",
+      "zh": "我敢肯定,你非常适合我们.",
+      "audio": "audio/0ddd6e9ca8dd7a3b.mp3"
+    },
+    {
+      "id": "1.28-0",
       "track": "1.28",
+      "line": 0,
       "text": "Bin ich kaputt!",
-      "en": "I'm broken!",
       "zh": "我累死了!",
+      "en": "I'm broken!",
       "audio": "audio/686887bfe6301e08.mp3"
     },
     {
+      "id": "1.28-1",
+      "track": "1.28",
+      "line": 1,
+      "text": "Wisst ihr was? Ich mache uns einen Cappuccino.",
+      "en": "You know what? I'll make us a cappuccino.",
+      "zh": "你知道吗? 我去弄杯卡布奇诺",
+      "audio": "audio/f2e67088af7c319d.mp3"
+    },
+    {
+      "id": "1.28-2",
+      "track": "1.28",
+      "line": 2,
+      "text": "Tolle Idee! Eine Kaffeepause ist jetzt das Richtige.",
+      "en": "Great idea! A coffee break is the right thing to do now.",
+      "zh": "好主意! 咖啡休息时间是最佳时机",
+      "audio": "audio/8fedd4b7e246decc.mp3"
+    },
+    {
+      "id": "1.28-3",
+      "track": "1.28",
+      "line": 3,
+      "text": "Sag mal, Laura. Wo ist eigentlich Minka?",
+      "en": "Tell me, Laura. Where's Minka, anyway?",
+      "zh": "告诉我,劳拉敏卡呢?",
+      "audio": "audio/d9536a573ff95c0a.mp3"
+    },
+    {
+      "id": "1.28-4",
+      "track": "1.28",
+      "line": 4,
+      "text": "Was sagst du?",
+      "en": "What do you say?",
+      "zh": "你怎么说?",
+      "audio": "audio/c70c0000c0e06af9.mp3"
+    },
+    {
+      "id": "1.28-5",
+      "track": "1.28",
+      "line": 5,
+      "text": "Wo ist Minka, ich sehe sie nicht. Hey Leute, hat jemand Minka gesehen?",
+      "en": "Where's Minka, I don't see her. Hey, guys, has anyone seen Minka?",
+      "zh": "明卡在哪? 我看不到她嘿,伙计们,有没有人看到明卡?",
+      "audio": "audio/5da203272786d71c.mp3"
+    },
+    {
+      "id": "1.28-6",
+      "track": "1.28",
+      "line": 6,
+      "text": "Nein, ich nicht.",
+      "en": "No, I'm not.",
+      "zh": "不,我不.",
+      "audio": "audio/d43ad9151482d4ef.mp3"
+    },
+    {
+      "id": "1.28-7",
+      "track": "1.28",
+      "line": 7,
+      "text": "Ich auch nicht.",
+      "en": "Me neither.",
+      "zh": "我也是",
+      "audio": "audio/b2b166bce7e0762e.mp3"
+    },
+    {
+      "id": "1.29-0",
       "track": "1.29",
+      "line": 0,
       "text": "Minka, Minka …! Selina, schau mal, liegt sie da in dem Karton und schläft?",
-      "en": "Minka, Minka ...! Selina, look, is she in that box sleeping?",
       "zh": "Minka,Minka... 瑟琳娜,看,她躺在盒子里睡觉吗?",
+      "en": "Minka, Minka ...! Selina, look, is she in that box sleeping?",
       "audio": "audio/9d7d497d6509af91.mp3"
     },
     {
+      "id": "1.29-1",
+      "track": "1.29",
+      "line": 1,
+      "text": "In welchem Karton? In dem hier?",
+      "en": "In what box? In this one?",
+      "zh": "哪個盒子? 这张?",
+      "audio": "audio/555b05a0db70bb83.mp3"
+    },
+    {
+      "id": "1.29-2",
+      "track": "1.29",
+      "line": 2,
+      "text": "Nein, in dem Karton vor dem Spiegel.",
+      "en": "No, in the box in front of the mirror.",
+      "zh": "不,在镜子前面的盒子里",
+      "audio": "audio/a3185a97d6980349.mp3"
+    },
+    {
+      "id": "1.29-3",
+      "track": "1.29",
+      "line": 3,
+      "text": "Das ist doch nicht die Katze. Das ist ein Kissen.",
+      "en": "That's not the cat. It's a pillow.",
+      "zh": "这不是猫这是枕头",
+      "audio": "audio/81e8b186a24d4e73.mp3"
+    },
+    {
+      "id": "1.29-4",
+      "track": "1.29",
+      "line": 4,
+      "text": "Vielleicht sitzt sie neben dem Sessel. Nein, auch nicht. Oder liegt sie da am Fenster?",
+      "en": "Maybe she's sitting next to the chair. No, neither. Or is she by the window?",
+      "zh": "也许她坐在椅子上不,也不是. 还是她躺在窗边?",
+      "audio": "audio/b21383de2f297aaf.mp3"
+    },
+    {
+      "id": "1.29-5",
+      "track": "1.29",
+      "line": 5,
+      "text": "Nein, das sind nur Bücher.",
+      "en": "No, they're just books.",
+      "zh": "不,这些只是书",
+      "audio": "audio/b1bf41099a3e1f14.mp3"
+    },
+    {
+      "id": "1.29-6",
+      "track": "1.29",
+      "line": 6,
+      "text": "Vielleicht schläft sie hier auf dem Stuhl unter dem Tisch … Nein. Ich hab´s! Minka liegt bestimmt hinter dem Schrank.",
+      "en": "Maybe she's sleeping here on the chair under the table... Nope. I got it! Minka must be behind the closet.",
+      "zh": "也许她睡在桌子底下的椅子上不我拿到了! 敏卡應該在衣櫃後面",
+      "audio": "audio/bee7fcafcdaf5d61.mp3"
+    },
+    {
+      "id": "1.29-7",
+      "track": "1.29",
+      "line": 7,
+      "text": "Ich glaube, ich habe sie gefunden. Hier schläft sie zwischen den Kartons. Ach nein … Wo ist eigentlich Davi?",
+      "en": "I think I found her. She's sleeping between the boxes here. Oh, no, no, no. Where's Davi, anyway?",
+      "zh": "我想我找到她了她睡在这里,在盒子之间. 哦,不... 戴维呢?",
+      "audio": "audio/dafeb30020e7689e.mp3"
+    },
+    {
+      "id": "1.29-8",
+      "track": "1.29",
+      "line": 8,
+      "text": "Hier bin ich. Kommt und schaut mal, wen ich gefunden habe …",
+      "en": "Here I am. Come and see who I found...",
+      "zh": "我在这儿来看我找到谁了",
+      "audio": "audio/3da3ae0665a6589a.mp3"
+    },
+    {
+      "id": "1.29-9",
+      "track": "1.29",
+      "line": 9,
+      "text": "In deinem Zimmer? Wo ist sie denn?",
+      "en": "In your room? Where is she?",
+      "zh": "在你的房间里? 她在哪里?",
+      "audio": "audio/d3774dd1d69f531e.mp3"
+    },
+    {
+      "id": "1.29-10",
+      "track": "1.29",
+      "line": 10,
+      "text": "Schaut mal, wer da ist. Minka schläft auf dem Regal direkt über der Heizung. Hier ist es schön warm.",
+      "en": "Look who's here. Minka sleeps on the shelf directly above the heating. It's warm here.",
+      "zh": "看看谁来了 Minka睡在暖氣架上这里很暖和",
+      "audio": "audio/e5fef5d2cd57ee94.mp3"
+    },
+    {
+      "id": "1.29-11",
+      "track": "1.29",
+      "line": 11,
+      "text": "Davi, ich glaube, du hast eine neue Freundin.",
+      "en": "Davi, I think you have a new girlfriend.",
+      "zh": "戴维,我觉得你交了新朋友",
+      "audio": "audio/342500af03d2ab41.mp3"
+    },
+    {
+      "id": "1.30-0",
       "track": "1.30",
+      "line": 0,
       "text": "Hallo Leute! Gibt es noch Apfelsaft? Ja, ich bin soo durstig.",
-      "en": "Hey, guys! Is there any more apple juice? Yeah, I'm so thirsty.",
       "zh": "嗨,伙计们! 还有苹果汁吗? 是的,我好渴",
+      "en": "Hey, guys! Is there any more apple juice? Yeah, I'm so thirsty.",
       "audio": "audio/67777b4fcf62466a.mp3"
     },
     {
+      "id": "1.30-1",
+      "track": "1.30",
+      "line": 1,
+      "text": "Ja, klar. Im Kühlschrank.",
+      "en": "Yeah, sure. In the fridge.",
+      "zh": "当然,当然. 在冰箱里",
+      "audio": "audio/b6e6d5a51e51c39f.mp3"
+    },
+    {
+      "id": "1.30-2",
+      "track": "1.30",
+      "line": 2,
+      "text": "Davi, die Spülmaschine ist fertig. Ich koche gerade. Kannst du die Spülmaschine ausräumen?",
+      "en": "Davi, the dishwasher's ready. I'm cooking. Can you clean out the dishwasher?",
+      "zh": "戴维,洗碗机准备好了我在煮饭你能清理一下洗碗机吗?",
+      "audio": "audio/68d97b58526975d5.mp3"
+    },
+    {
+      "id": "1.30-3",
+      "track": "1.30",
+      "line": 3,
+      "text": "Ich räume immer die Spülmaschine aus.",
+      "en": "I always clean out the dishwasher.",
+      "zh": "我经常清理洗碗机",
+      "audio": "audio/59606ab5b394d29b.mp3"
+    },
+    {
+      "id": "1.30-4",
+      "track": "1.30",
+      "line": 4,
+      "text": "Was? … Du, Davi, wir haben doch mal diesen Plan gemacht.",
+      "en": "What? ... You, Davi, we made this plan once.",
+      "zh": "什么? ... 你,戴维,我们曾经做过这个计划",
+      "audio": "audio/c5a45f283f3f8366.mp3"
+    },
+    {
+      "id": "1.30-5",
+      "track": "1.30",
+      "line": 5,
+      "text": "Welchen Plan?",
+      "en": "What plan?",
+      "zh": "什么计划?",
+      "audio": "audio/013173399ce6ed16.mp3"
+    },
+    {
+      "id": "1.30-6",
+      "track": "1.30",
+      "line": 6,
+      "text": "Den Plan, was wir im Haushalt machen müssen. Ich hab ihn hier.",
+      "en": "The plan we have to do in the budget. I got him here.",
+      "zh": "家务事的计划在这儿呢",
+      "audio": "audio/4dea87bd17027153.mp3"
+    },
+    {
+      "id": "1.30-7",
+      "track": "1.30",
+      "line": 7,
+      "text": "Ah ja … Wir können ja erst mal besprechen, wer was nächste Woche macht.",
+      "en": "Ah, yes... We can talk about who's doing what next week.",
+      "zh": "哦,是的. 我们先谈谈下星期谁该做什么吧",
+      "audio": "audio/84da8591f3a949df.mp3"
+    },
+    {
+      "id": "1.30-8",
+      "track": "1.30",
+      "line": 8,
+      "text": "O.k., ich schreibe.",
+      "en": "Okay, I'm writing.",
+      "zh": "好吧,我在写.",
+      "audio": "audio/daaf7e6a2921c477.mp3"
+    },
+    {
+      "id": "1.30-9",
+      "track": "1.30",
+      "line": 9,
+      "text": "Also, nehmen wir erst mal die Küche. Wir müssen einkaufen und kochen.",
+      "en": "Well, let's take the kitchen first. We have to go shopping and cook.",
+      "zh": "我们先从厨房开始我们得买东西煮饭",
+      "audio": "audio/ad7f1e87d5c1cea1.mp3"
+    },
+    {
+      "id": "1.30-10",
+      "track": "1.30",
+      "line": 10,
+      "text": "Gehen wir zusammen einkaufen?",
+      "en": "Shall we go shopping together?",
+      "zh": "一起去逛街怎么样?",
+      "audio": "audio/10135c2be82ac753.mp3"
+    },
+    {
+      "id": "1.30-11",
+      "track": "1.30",
+      "line": 11,
+      "text": "Nein, Laura. Das müssen wir nicht zu dritt machen. Nur zwei von uns gehen zusammen einkaufen.",
+      "en": "No, Laura. We don't have to do three of them. Only two of us go shopping together.",
+      "zh": "不,劳拉我们不必三个人一起做只有我们两个一起去购物",
+      "audio": "audio/b22088f61dada87d.mp3"
+    },
+    {
+      "id": "1.30-12",
+      "track": "1.30",
+      "line": 12,
+      "text": "Also, wer geht einkaufen?",
+      "en": "So who's going shopping?",
+      "zh": "那么,谁去购物?",
+      "audio": "audio/a78c493fde7277a7.mp3"
+    },
+    {
+      "id": "1.30-13",
+      "track": "1.30",
+      "line": 13,
+      "text": "Ich gehe mit Laura. Und dann kochen wir alle zusammen.",
+      "en": "I'm going with Laura. And then we all cook together.",
+      "zh": "我要和劳拉一起去然后我们一起做饭",
+      "audio": "audio/e661e4afeb7aa785.mp3"
+    },
+    {
+      "id": "1.30-14",
+      "track": "1.30",
+      "line": 14,
+      "text": "Alle zusammen kochen ist eine gute Idee.",
+      "en": "Cooking together is a good idea.",
+      "zh": "大家一起做饭是好主意",
+      "audio": "audio/6bcd290f00cbb44c.mp3"
+    },
+    {
+      "id": "1.30-15",
+      "track": "1.30",
+      "line": 15,
+      "text": "Also, ich kann nächste Woche nach dem Essen die Küche aufräumen.",
+      "en": "Well, I can clean up the kitchen next week after dinner.",
+      "zh": "下星期晚餐后,我可以打扫厨房",
+      "audio": "audio/3ea10fe45c0fdb04.mp3"
+    },
+    {
+      "id": "1.30-16",
+      "track": "1.30",
+      "line": 16,
+      "text": "Das ist toll, Laura. Und ich räume die Spülmaschine aus.",
+      "en": "That's great, Laura. And I'll clean out the dishwasher.",
+      "zh": "太好了,劳拉我去清理洗碗机",
+      "audio": "audio/9b6109fd7bde6adb.mp3"
+    },
+    {
+      "id": "1.30-17",
+      "track": "1.30",
+      "line": 17,
+      "text": "Und ich bringe den Müll weg.",
+      "en": "And I'll take the garbage away.",
+      "zh": "我会把垃圾拿出去",
+      "audio": "audio/8483328752809739.mp3"
+    },
+    {
+      "id": "1.30-18",
+      "track": "1.30",
+      "line": 18,
+      "text": "Super. Und am Samstag putzen wir das Bad.",
+      "en": "Great. And on Saturday, we'll clean the bathroom.",
+      "zh": "真棒. 星期六我们打扫浴室",
+      "audio": "audio/c6317b316cfed167.mp3"
+    },
+    {
+      "id": "1.30-19",
+      "track": "1.30",
+      "line": 19,
+      "text": "Ich putze nächste Woche die Toilette.",
+      "en": "I'll clean the bathroom next week.",
+      "zh": "下周我打扫厕所",
+      "audio": "audio/4437b6353a9e3066.mp3"
+    },
+    {
+      "id": "1.30-20",
+      "track": "1.30",
+      "line": 20,
+      "text": "Du bist ein Schatz, Laura! Ich wische den Boden.",
+      "en": "You're a sweetheart, Laura! I'm wiping the floor.",
+      "zh": "你真好,劳拉! 我去擦地板",
+      "audio": "audio/c20ed93613888e1a.mp3"
+    },
+    {
+      "id": "1.30-21",
+      "track": "1.30",
+      "line": 21,
+      "text": "Oh, Selina, das ist toll. Das mache ich nicht gerne. Und was müssen wir im Wohnzimmer machen?",
+      "en": "Oh, Selina, that's great. I don't like doing that. And what do we have to do in the living room?",
+      "zh": "哦,瑟琳娜,太好了我不喜欢这样做那我们在客厅里做什么?",
+      "audio": "audio/b95391dea2ba29c0.mp3"
+    },
+    {
+      "id": "1.30-22",
+      "track": "1.30",
+      "line": 22,
+      "text": "Staubsaugen.",
+      "en": "Dust suction.",
+      "zh": "吸尘器",
+      "audio": "audio/889f6381143c5652.mp3"
+    },
+    {
+      "id": "1.30-23",
+      "track": "1.30",
+      "line": 23,
+      "text": "Ich kann nächste Woche staubsaugen. Und ich gieße die Pflanzen. Das mache ich immer. Bei euch gehen die Pflanzen kaputt.",
+      "en": "I can vacuum next week. And I'm watering the plants. I always do. You're gonna break the plants.",
+      "zh": "下周我可以吸尘了我负责浇灌植物我一向如此你们的植物会坏掉",
+      "audio": "audio/c93cf40caa5996a8.mp3"
+    },
+    {
+      "id": "1.30-24",
+      "track": "1.30",
+      "line": 24,
+      "text": "Dann werfe ich die alten Zeitungen weg.",
+      "en": "Then I'll throw away the old papers.",
+      "zh": "然后把旧报纸扔了",
+      "audio": "audio/28190cb32f40f06d.mp3"
+    },
+    {
+      "id": "1.30-25",
+      "track": "1.30",
+      "line": 25,
+      "text": "Super, Selina. Hm, haben wir etwas vergessen?",
+      "en": "Great, Selina. Um, have we forgotten something?",
+      "zh": "太好了 Selina 我们是不是忘了什么?",
+      "audio": "audio/5d2c03b857f3ac3e.mp3"
+    },
+    {
+      "id": "1.30-26",
+      "track": "1.30",
+      "line": 26,
+      "text": "Und was ist mit der Katzentoilette?",
+      "en": "And what about the cat toilet?",
+      "zh": "那猫卫生间呢?",
+      "audio": "audio/1e9663bda3d243d2.mp3"
+    },
+    {
+      "id": "1.30-27",
+      "track": "1.30",
+      "line": 27,
+      "text": "Das mache ich schon. Das ist meine Aufgabe. Nicht nur nächste Woche.",
+      "en": "I'll do it. That's my job. Not just next week.",
+      "zh": "我会处理的这是我的工作不只是下周",
+      "audio": "audio/aabc994dea47119f.mp3"
+    },
+    {
+      "id": "1.30-28",
+      "track": "1.30",
+      "line": 28,
+      "text": "Danke, Laura.",
+      "en": "Thank you, Laura.",
+      "zh": "谢谢你,劳拉",
+      "audio": "audio/075b75cf85571adb.mp3"
+    },
+    {
+      "id": "1.32-2",
       "track": "1.32",
+      "line": 2,
       "text": "Dein Wohnzimmer ist ja toll. Ist das Sofa neu?",
-      "en": "Your living room is great. Is the sofa new?",
       "zh": "你的客厅真不错沙发是新的吗?",
+      "en": "Your living room is great. Is the sofa new?",
       "audio": "audio/b33e583f0b53086c.mp3"
     },
     {
+      "id": "1.32-3",
+      "track": "1.32",
+      "line": 3,
+      "text": "Nein, das Sofa habe ich schon lange. Aber schau mal die Sessel. Die gefallen mir nicht mehr. Ich möchte mir neue kaufen.",
+      "en": "No, I've had the sofa for a long time. But look at the chairs. I don't like them anymore. I want to buy new ones.",
+      "zh": "不,我睡沙发很久了但看看这些椅子我再也不喜欢了我想买新的",
+      "audio": "audio/0b405499129e9e07.mp3"
+    },
+    {
+      "id": "1.32-4",
+      "track": "1.32",
+      "line": 4,
+      "text": "Ich finde sie schön. Und der Tisch passt gut dazu. Der gefällt mir.",
+      "en": "I think she's beautiful. And the table fits well. I like it.",
+      "zh": "我觉得她很漂亮这张桌子很配我喜欢他.",
+      "audio": "audio/c6b866898f7e0da4.mp3"
+    },
+    {
+      "id": "1.32-5",
+      "track": "1.32",
+      "line": 5,
+      "text": "Den habe ich letzte Woche gekauft. Der war gar nicht teuer.",
+      "en": "I bought it last week. It wasn't expensive.",
+      "zh": "上周买的并不贵",
+      "audio": "audio/f8bf5217aa611faa.mp3"
+    },
+    {
+      "id": "1.33-0",
       "track": "1.33",
+      "line": 0,
       "text": "Guten Tag, kann ich Ihnen helfen?",
-      "en": "Hello, can I help you?",
       "zh": "下午好有什么可以效劳的吗?",
+      "en": "Hello, can I help you?",
       "audio": "audio/0331b9b56597f8a9.mp3"
     },
     {
+      "id": "1.33-1",
+      "track": "1.33",
+      "line": 1,
+      "text": "Ja, ich suche ein Regal für Bücher.",
+      "en": "Yeah, I'm looking for a shelf for books.",
+      "zh": "是的,我在找书架",
+      "audio": "audio/54658bd8d81179a9.mp3"
+    },
+    {
+      "id": "1.33-2",
+      "track": "1.33",
+      "line": 2,
+      "text": "Schauen Sie hier. Das braune Regal ist im Angebot. Es kostet nur 39 Euro.",
+      "en": "Look here. The brown shelf is on offer. It costs only 39 euros.",
+      "zh": "看这里褐色的架子出价了只要39欧元",
+      "audio": "audio/ec4878a710414718.mp3"
+    },
+    {
+      "id": "1.33-3",
+      "track": "1.33",
+      "line": 3,
+      "text": "Nein, das ist zu klein. Das Regal muss größer sein.",
+      "en": "No, it's too small. The shelf must be bigger.",
+      "zh": "不,太小了架子必须大一点",
+      "audio": "audio/30737c906aef75d5.mp3"
+    },
+    {
+      "id": "1.33-4",
+      "track": "1.33",
+      "line": 4,
+      "text": "Das hier ist größer. Es hat drei Teile.",
+      "en": "This is bigger. It has three parts.",
+      "zh": "这个更大它有三部分.",
+      "audio": "audio/e1b167ba3b81397f.mp3"
+    },
+    {
+      "id": "1.33-5",
+      "track": "1.33",
+      "line": 5,
+      "text": "Haben Sie eine andere Farbe? Schwarz passt nicht.",
+      "en": "Do you have a different color? Black doesn't fit.",
+      "zh": "你有别的颜色吗? 黑色的不合适",
+      "audio": "audio/3c51552c44f321f8.mp3"
+    },
+    {
+      "id": "1.33-6",
+      "track": "1.33",
+      "line": 6,
+      "text": "Nein, das gibt es nur in Schwarz. Aber dort hinten ist ein großes Regal in Weiß.",
+      "en": "No, it's only black. But there's a big shelf in white back there.",
+      "zh": "不,只有黑色的但后面有个白色的大架架子",
+      "audio": "audio/2886de12921c0a48.mp3"
+    },
+    {
+      "id": "1.33-7",
+      "track": "1.33",
+      "line": 7,
+      "text": "Mmh. Ja, groß ist es. Das ist nicht schlecht. Das",
+      "en": "Mmh. Yeah, it's big. That's not bad. The",
+      "zh": "嗯 Mm. 是的,它很大这还不算太糟这个...",
+      "audio": "audio/c944db37c6897703.mp3"
+    },
+    {
+      "id": "1.34-0",
       "track": "1.34",
+      "line": 0,
       "text": "Guten Tag, Hausmeisterservice.",
-      "en": "Hello, janitor service.",
       "zh": "你好清洁工",
+      "en": "Hello, janitor service.",
       "audio": "audio/c9da4e326ebf023d.mp3"
     },
     {
+      "id": "1.34-1",
+      "track": "1.34",
+      "line": 1,
+      "text": "Hallo Herr Lehmann. Hier ist Frau Dupond aus dem dritten Stock.",
+      "en": "Hello, Mr. Lehmann. This is Mrs. Dupond from the third floor.",
+      "zh": "你好,雷曼先生我是三楼的杜邦太太",
+      "audio": "audio/be7feac96eb960da.mp3"
+    },
+    {
+      "id": "1.34-2",
+      "track": "1.34",
+      "line": 2,
+      "text": "Guten Tag Frau Dupond. Brauchen Sie Hilfe?",
+      "en": "Hello, Mrs. Dupond. Do you need help?",
+      "zh": "你好,杜邦夫人需要帮忙吗?",
+      "audio": "audio/3fc8b7252233e355.mp3"
+    },
+    {
+      "id": "1.34-3",
+      "track": "1.34",
+      "line": 3,
+      "text": "Ich rufe wegen den Reparaturen an.",
+      "en": "I'm calling about the repairs.",
+      "zh": "我打电话是因为修理的事",
+      "audio": "audio/7fd909f8cef4ff1d.mp3"
+    },
+    {
+      "id": "1.34-4",
+      "track": "1.34",
+      "line": 4,
+      "text": "Ach ja, mein Kollege hat mir gesagt, dass Sie gestern angerufen haben. Der Mechaniker hat den Aufzug gestern repariert und die Lampe am Hauseingang funktioniert auch wieder.",
+      "en": "Oh, yes, my colleague told me you called yesterday. The mechanic fixed the elevator yesterday and the lamp at the entrance works again.",
+      "zh": "哦,我同事告诉我你昨天打电话来了机械师昨天修好了电梯门口的灯也修好了",
+      "audio": "audio/e5faca1043dbea11.mp3"
+    },
+    {
+      "id": "1.34-5",
+      "track": "1.34",
+      "line": 5,
+      "text": "Gut, aber meine Heizung funktioniert nicht. Meine Wohnung ist kalt.",
+      "en": "Okay, but my heater's not working. My apartment is cold.",
+      "zh": "好,但我的暖气坏了我的公寓很冷",
+      "audio": "audio/9dad5a10427c887d.mp3"
+    },
+    {
+      "id": "1.34-6",
+      "track": "1.34",
+      "line": 6,
+      "text": "Ich komme gleich vorbei und sehe mir das an.",
+      "en": "I'll be right over and check this out.",
+      "zh": "我一会儿过来看看",
+      "audio": "audio/d892811bfdc1074a.mp3"
+    },
+    {
+      "id": "1.35-0",
       "track": "1.35",
+      "line": 0,
       "text": "Hallo Frau Meyer, wir bringen die Möbel.",
-      "en": "Hello, Mrs. Meyer, we bring the furniture.",
       "zh": "你好,梅耶太太,我们把家具带来了",
+      "en": "Hello, Mrs. Meyer, we bring the furniture.",
       "audio": "audio/dcc9abdcf40b90a3.mp3"
     },
     {
+      "id": "1.35-1",
+      "track": "1.35",
+      "line": 1,
+      "text": "Ja, kommen Sie bitte rein. Bringen Sie alle Möbel?",
+      "en": "Yes, come in, please. Can you bring all the furniture?",
+      "zh": "是的,请进你把所有家具都带来了吗?",
+      "audio": "audio/5df959f1b04ba2a9.mp3"
+    },
+    {
+      "id": "1.35-2",
+      "track": "1.35",
+      "line": 2,
+      "text": "Ja, einen Schrank, ein Sofa und zwei Sessel. Wohin kommen die Möbel?",
+      "en": "Yes, a closet, a sofa and two armchairs. Where are the furniture coming from?",
+      "zh": "对,一个衣橱,一个沙发,两个椅子家具要放哪?",
+      "audio": "audio/69bf9b65277c1dad.mp3"
+    },
+    {
+      "id": "1.35-3",
+      "track": "1.35",
+      "line": 3,
+      "text": "Also das Sofa und die Sessel kommen hier ins Wohnzimmer. Das Sofa kommt an die Wand, die Sessel an den Tisch.",
+      "en": "So the sofa and the armchairs come into the living room. The sofa comes to the wall, the armchairs to the table.",
+      "zh": "沙发和椅子会搬到这里来客厅沙发贴在墙上椅子贴在桌上",
+      "audio": "audio/6896f9c265a870bd.mp3"
+    },
+    {
+      "id": "1.35-4",
+      "track": "1.35",
+      "line": 4,
+      "text": "Und der Schrank?",
+      "en": "What about the closet?",
+      "zh": "壁橱呢?",
+      "audio": "audio/4774ed2d823af9c7.mp3"
+    },
+    {
+      "id": "1.35-5",
+      "track": "1.35",
+      "line": 5,
+      "text": "Den stellen wir hier ins Kinderzimmer.",
+      "en": "Let's put it in the nursery.",
+      "zh": "我们把他放在婴儿房",
+      "audio": "audio/948745a8b39c46c6.mp3"
+    },
+    {
+      "id": "1.35-6",
+      "track": "1.35",
+      "line": 6,
+      "text": "Aber das geht nicht. Er ist zu groß. Er passt nicht in das Zimmer.",
+      "en": "But I can't. He's too big. He doesn't fit in the room.",
+      "zh": "但我做不到太高了他不适合房间",
+      "audio": "audio/1e583191599666c4.mp3"
+    },
+    {
+      "id": "1.35-7",
+      "track": "1.35",
+      "line": 7,
+      "text": "Dann müssen wir ihn ins Schlafzimmer stellen. Am besten gleich neben das Fenster. Da ist noch viel Platz.",
+      "en": "Then we have to put him in the bedroom. It's best next to the window. There's plenty of room.",
+      "zh": "那我们得把他放在卧室里窗边最靠近的地方就是还有很多地方",
+      "audio": "audio/adf7403221e8c876.mp3"
+    },
+    {
+      "id": "1.35-8",
+      "track": "1.35",
+      "line": 8,
+      "text": "Gut, das geht.",
+      "en": "All right, that's fine.",
+      "zh": "好,可以了",
+      "audio": "audio/edf8b55ebe9e31e8.mp3"
+    },
+    {
+      "id": "1.36-0",
       "track": "1.36",
+      "line": 0,
+      "text": "Behrmann!",
+      "en": "Behrmann!",
+      "zh": "贝曼!",
+      "audio": "audio/86bac5eecb98f151.mp3"
+    },
+    {
+      "id": "1.36-1",
+      "track": "1.36",
+      "line": 1,
       "text": "Guten Morgen, Klengel. Ich habe gelesen, Sie verkaufen ein Sofa.",
-      "en": "Good morning, Klengel. I read you're selling a sofa.",
       "zh": "早安,小叮当我读到你们在卖沙发",
+      "en": "Good morning, Klengel. I read you're selling a sofa.",
       "audio": "audio/c9f912b677435e19.mp3"
+    },
+    {
+      "id": "1.36-2",
+      "track": "1.36",
+      "line": 2,
+      "text": "Ja, mach ich.",
+      "en": "Yeah, I will.",
+      "zh": "好的,我会的",
+      "audio": "audio/facadbc4f8416358.mp3"
+    },
+    {
+      "id": "1.36-3",
+      "track": "1.36",
+      "line": 3,
+      "text": "Kostet das Sofa wirklich 250 Euro?",
+      "en": "Does the sofa really cost 250 euros?",
+      "zh": "这沙发真的需要250欧元吗?",
+      "audio": "audio/ee73c57ee73d782f.mp3"
+    },
+    {
+      "id": "1.36-4",
+      "track": "1.36",
+      "line": 4,
+      "text": "Ja, ich möchte 250 Euro für das Sofa.",
+      "en": "Yes, I want 250 euros for the sofa.",
+      "zh": "是的,我要250欧元买沙发",
+      "audio": "audio/3b8675149dee62da.mp3"
+    },
+    {
+      "id": "1.36-5",
+      "track": "1.36",
+      "line": 5,
+      "text": "Das ist viel zu teuer.",
+      "en": "That's way too expensive.",
+      "zh": "太贵了",
+      "audio": "audio/cb24e8501b5d148b.mp3"
+    },
+    {
+      "id": "1.36-6",
+      "track": "1.36",
+      "line": 6,
+      "text": "Teuer? Das ist doch ein Schnäppchen.",
+      "en": "Expensive? That's a bargain.",
+      "zh": "贵不贵? 便宜货",
+      "audio": "audio/ea9318daa2155449.mp3"
+    },
+    {
+      "id": "1.36-7",
+      "track": "1.36",
+      "line": 7,
+      "text": "Für 150 Euro nehme ich es.",
+      "en": "I'll take it for 150 euros.",
+      "zh": "150欧元,我要这个",
+      "audio": "audio/6e3229cdf90582b5.mp3"
+    },
+    {
+      "id": "1.36-8",
+      "track": "1.36",
+      "line": 8,
+      "text": "Euro? Das kann ich nicht akzeptieren.",
+      "en": "Euro? I can't accept that.",
+      "zh": "欧元? 我不能接受",
+      "audio": "audio/ea8c16623b2fb511.mp3"
+    },
+    {
+      "id": "1.36-9",
+      "track": "1.36",
+      "line": 9,
+      "text": "Aber das Sofa ist doch schon gebraucht.",
+      "en": "But the sofa is already needed.",
+      "zh": "沙发已经用光了",
+      "audio": "audio/8ea59aa54346a5ff.mp3"
+    },
+    {
+      "id": "1.36-10",
+      "track": "1.36",
+      "line": 10,
+      "text": "Es sieht aber wie neu aus.",
+      "en": "But it looks like new.",
+      "zh": "但看起来还是新的",
+      "audio": "audio/7adcba202b410472.mp3"
+    },
+    {
+      "id": "1.36-11",
+      "track": "1.36",
+      "line": 11,
+      "text": "Ich gebe Ihnen 180 Euro dafür.",
+      "en": "I'll give you 180 euros for this.",
+      "zh": "我给你180欧元",
+      "audio": "audio/de5637dd596f13b3.mp3"
+    },
+    {
+      "id": "1.36-12",
+      "track": "1.36",
+      "line": 12,
+      "text": "Na gut, Sie bekommen es für 200 Euro, o.k.?",
+      "en": "All right, you get it for 200 euros, okay?",
+      "zh": "好吧, 200歐元, 好麼?",
+      "audio": "audio/d96ef9c177cfd0c5.mp3"
+    },
+    {
+      "id": "1.36-13",
+      "track": "1.36",
+      "line": 13,
+      "text": "Einverstanden.",
+      "en": "Agreed.",
+      "zh": "同意",
+      "audio": "audio/38476a2222b9b9b6.mp3"
     }
   ]
 }

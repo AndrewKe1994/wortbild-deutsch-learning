@@ -13,7 +13,7 @@ async def main():
         texts.extend(item['text'] for item in pack.get('speakingQuests', []))
     dest = ROOT / 'dist/audio'
     dest.mkdir(exist_ok=True)
-    limit = asyncio.Semaphore(3)
+    limit = asyncio.Semaphore(8)
     async def generate(text):
         name = hashlib.sha256((VOICE + text).encode()).hexdigest()[:16] + '.mp3'
         target = dest / name

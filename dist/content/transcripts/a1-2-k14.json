@@ -120,109 +120,922 @@
   ],
   "speakingQuests": [
     {
+      "id": "4.24-2",
       "track": "4.24",
+      "line": 2,
       "text": "Kommt unser Essen bald? Wir warten schon eine halbe Stunde und haben es eilig.",
-      "en": "Is our dinner coming soon? We've been waiting for half an hour and we're in a hurry.",
       "zh": "我们的食物快来了吗? 我们已经等了半小时,而且很赶时间",
+      "en": "Is our dinner coming soon? We've been waiting for half an hour and we're in a hurry.",
       "audio": "audio/47e01093e5c939c3.mp3"
     },
     {
+      "id": "4.24-3",
+      "track": "4.24",
+      "line": 3,
+      "text": "Entschuldigung, wir hatten ein Problem in der Küche.",
+      "en": "Sorry, we had a problem in the kitchen.",
+      "zh": "抱歉,厨房出了点问题",
+      "audio": "audio/ed81bc1427413430.mp3"
+    },
+    {
+      "id": "4.25-0",
       "track": "4.25",
+      "line": 0,
       "text": "Wir haben eine Reservierung für die Firma Digipak.",
       "zh": "我们以 Digipak 公司的名义预订了。",
       "en": "We have a reservation under the name of the company Digipak.",
       "audio": "audio/b305b0792d7e8fc9.mp3"
     },
     {
+      "id": "4.25-1",
+      "track": "4.25",
+      "line": 1,
+      "text": "Drei Übernachtungen mit Frühstück, ist das richtig?",
+      "en": "Three nights with breakfast, is that right?",
+      "zh": "早餐三夜,对吗?",
+      "audio": "audio/d729a3a3b4a23aef.mp3"
+    },
+    {
+      "id": "4.26-0",
       "track": "4.26",
+      "line": 0,
       "text": "Katja, ist der Nachtisch für Tisch 9 schon fertig?",
-      "en": "Katja, is the dessert for table 9 ready yet?",
       "zh": "Katja,9号桌的甜点准备好了吗?",
+      "en": "Katja, is the dessert for table 9 ready yet?",
       "audio": "audio/534f290effabc5ae.mp3"
     },
     {
+      "id": "4.26-1",
+      "track": "4.26",
+      "line": 1,
+      "text": "In ein paar Sekunden ist er fertig.",
+      "en": "He'll be ready in a few seconds.",
+      "zh": "几秒钟后就完工了",
+      "audio": "audio/395d96d163bf3c38.mp3"
+    },
+    {
+      "id": "4.27-0",
       "track": "4.27",
+      "line": 0,
       "text": "Haben Sie Bier ohne Alkohol?",
-      "en": "Do you have any beer without alcohol?",
       "zh": "你有不含酒精的啤酒吗?",
+      "en": "Do you have any beer without alcohol?",
       "audio": "audio/bd81777af3e8a466.mp3"
     },
     {
+      "id": "4.27-1",
+      "track": "4.27",
+      "line": 1,
+      "text": "Ja klar. Möchten Sie Pils oder lieber Weizen?",
+      "en": "Yeah, sure. Would you like Pils or wheat?",
+      "zh": "当然. 你想吃黄油还是麦片?",
+      "audio": "audio/825863699b62f083.mp3"
+    },
+    {
+      "id": "4.28-0",
       "track": "4.28",
+      "line": 0,
+      "text": "Telefongespräch 1",
+      "en": "Telephone call 1",
+      "zh": "电话1号",
+      "audio": "audio/5aaf200137958af7.mp3"
+    },
+    {
+      "id": "4.28-1",
+      "track": "4.28",
+      "line": 1,
       "text": "Digipak GmbH, Sie sprechen mit Mila Kovač. Was kann ich für Sie tun?",
-      "en": "Digipak GmbH, you're talking to Mila Kovač. What can I do for you?",
       "zh": "迪皮克GmbH,你在和米拉·科瓦拉斯通话有什么事吗?",
+      "en": "Digipak GmbH, you're talking to Mila Kovač. What can I do for you?",
       "audio": "audio/5e201352bf685c1f.mp3"
     },
     {
+      "id": "4.28-2",
+      "track": "4.28",
+      "line": 2,
+      "text": "Guten Tag, Hotel Radimon Leipzig, mein Name ist Zarah Nuri. Ich rufe wegen Ihrer Buchung an.",
+      "en": "Hello, Hotel Radimon Leipzig, my name is Zarah Nuri. I'll call you about your reservation.",
+      "zh": "下午好拉迪莫恩·莱比锡酒店我叫扎拉·努里我打电话是关于你的订单.",
+      "audio": "audio/70e05f5550150455.mp3"
+    },
+    {
+      "id": "4.28-3",
+      "track": "4.28",
+      "line": 3,
+      "text": "Guten Tag Frau Nuri. Ist die Reservierung für Digipak o.k.? Ich habe noch keine Antwort von Ihnen bekommen.",
+      "en": "Hello, Mrs. Nuri. Is the reservation for Digipak ok? I haven't received an answer from you yet.",
+      "zh": "你好,努里夫人迪皮克的订位是? 你还没有回答我的问题",
+      "audio": "audio/c4955d43e5f99b98.mp3"
+    },
+    {
+      "id": "4.28-4",
+      "track": "4.28",
+      "line": 4,
+      "text": "Deshalb rufe ich an. Die Reservierung von den Zimmern ist o.k., aber wir haben ein Problem.",
+      "en": "That's why I'm calling. The reservation from the rooms is ok, but we have a problem.",
+      "zh": "所以我才会打电话房间的预订是可以的,但我们遇到麻烦了",
+      "audio": "audio/d88c2c43451998a3.mp3"
+    },
+    {
+      "id": "4.28-5",
+      "track": "4.28",
+      "line": 5,
+      "text": "Was ist das Problem?",
+      "en": "What's the problem?",
+      "zh": "有什么问题吗?",
+      "audio": "audio/cbce257bd81ffe6a.mp3"
+    },
+    {
+      "id": "4.28-6",
+      "track": "4.28",
+      "line": 6,
+      "text": "Wir haben leider Probleme mit dem Internet. Wir haben Internet im Business Center, aber das Internet auf den Zimmern funktioniert im Moment nicht immer.",
+      "en": "Unfortunately, we have problems with the Internet. We have internet in the business center, but the internet in the rooms doesn't always work right now.",
+      "zh": "抱歉,网络上出了点问题我们在商业中心有互联网,但房间的网络并不总是正常运作",
+      "audio": "audio/82cd0f8543fee701.mp3"
+    },
+    {
+      "id": "4.28-7",
+      "track": "4.28",
+      "line": 7,
+      "text": "Hm, das ist schlecht. Mein Chef, Herr Keser, braucht aber Internet. Er ist gerade nicht da. Ich muss ihn fragen. Ich rufe Sie später an.",
+      "en": "Hmm, that's bad. My boss, Mr. Keser, needs the Internet. He's not here right now. I have to ask him. I'll call you later.",
+      "zh": "嗯,这不好. 我老板Kesser先生需要上网他现在不在我得问问他我晚点打给你",
+      "audio": "audio/6540e3d477ffd70e.mp3"
+    },
+    {
+      "id": "4.28-8",
+      "track": "4.28",
+      "line": 8,
+      "text": "Gut. Wir reservieren das Zimmer bis zum 18.6. um 18 Uhr.",
+      "en": "Good. We reserve the room until 18.6. At 6:00 p.m.",
+      "zh": "很好我们预订房间到186号下午6点",
+      "audio": "audio/1d2085cc45898dc8.mp3"
+    },
+    {
+      "id": "4.28-9",
+      "track": "4.28",
+      "line": 9,
+      "text": "O.k. Ich spreche mit Herrn Keser und rufe Sie spätestens morgen früh zurück.",
+      "en": "Okay. I'll talk to Mr. Keser and call you back in the morning at the latest.",
+      "zh": "好的我会和Kesser先生谈谈明天早上再打给你",
+      "audio": "audio/29ef7cee71961e30.mp3"
+    },
+    {
+      "id": "4.29-0",
       "track": "4.29",
+      "line": 0,
       "text": "Rezeption, mein Name ist Zarah Nuri.",
-      "en": "Reception, my name is Zarah Nuri.",
       "zh": "前台,我叫扎拉·努里",
+      "en": "Reception, my name is Zarah Nuri.",
       "audio": "audio/e30f2049e6d86e20.mp3"
     },
     {
+      "id": "4.29-1",
+      "track": "4.29",
+      "line": 1,
+      "text": "Guten Morgen, Georg Uch, Zimmer 723. Mein Internet funktioniert wieder nicht.",
+      "en": "Good morning, Georg Uch, room 723. My Internet isn't working again.",
+      "zh": "早上好,格奧爾格·烏奇,723號房我的互联网又坏了",
+      "audio": "audio/a96fd0bea756c7ab.mp3"
+    },
+    {
+      "id": "4.29-2",
+      "track": "4.29",
+      "line": 2,
+      "text": "Guten Morgen Herr Uch, das tut mir leid. Ich verbinde Sie mit der Haustechnik.",
+      "en": "Good morning, Mr. Uch, I'm sorry. I'll connect you to the building technology.",
+      "zh": "早上好,先生,我很抱歉. 我幫你接家用技術部",
+      "audio": "audio/587e9f3dd1d8dae4.mp3"
+    },
+    {
+      "id": "4.29-3",
+      "track": "4.29",
+      "line": 3,
+      "text": "Haustechnik, Paul Throm.",
+      "en": "Building technology, Paul Throm.",
+      "zh": "家用技术保罗·施罗姆",
+      "audio": "audio/e9a39f82d29d651f.mp3"
+    },
+    {
+      "id": "4.29-4",
+      "track": "4.29",
+      "line": 4,
+      "text": "Uch, Zimmer 723. Mein Internet funktioniert nicht.",
+      "en": "Uh, room 723. My Internet isn't working.",
+      "zh": "哦,723号房间我的互联网没有用",
+      "audio": "audio/3a82a5b8996588c0.mp3"
+    },
+    {
+      "id": "4.29-5",
+      "track": "4.29",
+      "line": 5,
+      "text": "Ja, wir reparieren gerade die Telefonanlage.",
+      "en": "Yeah, we're fixing the phone system right now.",
+      "zh": "是的,我们正在修理电话系统",
+      "audio": "audio/c559a3babf3d8a31.mp3"
+    },
+    {
+      "id": "4.29-6",
+      "track": "4.29",
+      "line": 6,
+      "text": "Und was mache ich jetzt?",
+      "en": "So what do I do now?",
+      "zh": "我该怎么办?",
+      "audio": "audio/9716cf9479c2bf46.mp3"
+    },
+    {
+      "id": "4.29-7",
+      "track": "4.29",
+      "line": 7,
+      "text": "Die Verbindung im Business Center funktioniert.",
+      "en": "The connection in the business center works.",
+      "zh": "在商务中心的通讯正常",
+      "audio": "audio/dc3a06772d6a37fe.mp3"
+    },
+    {
+      "id": "4.29-8",
+      "track": "4.29",
+      "line": 8,
+      "text": "Das ist aber sehr ärgerlich. Ich habe gleich mehrere Online-Besprechungen.",
+      "en": "That's very annoying. I have several online meetings.",
+      "zh": "这真让人心烦我准备了一系列在线讨论",
+      "audio": "audio/314522197aef88e1.mp3"
+    },
+    {
+      "id": "4.29-9",
+      "track": "4.29",
+      "line": 9,
+      "text": "In einer halben Stunde funktioniert alles wieder.",
+      "en": "In half an hour, everything will work again.",
+      "zh": "半小时后一切就会恢复正常了",
+      "audio": "audio/5290480332423a1c.mp3"
+    },
+    {
+      "id": "4.29-10",
+      "track": "4.29",
+      "line": 10,
+      "text": "Sicher?",
+      "en": "Are you sure?",
+      "zh": "你确定?",
+      "audio": "audio/0c0664cd5a64285c.mp3"
+    },
+    {
+      "id": "4.29-11",
+      "track": "4.29",
+      "line": 11,
+      "text": "Ganz bestimmt.",
+      "en": "I'm sure.",
+      "zh": "我敢肯定.",
+      "audio": "audio/5f8ca8ebe12feb0a.mp3"
+    },
+    {
+      "id": "4.29-12",
+      "track": "4.29",
+      "line": 12,
+      "text": "Na, dann hoffen wir mal.",
+      "en": "Well, let's hope so.",
+      "zh": "那就希望吧",
+      "audio": "audio/3198f331747b44ce.mp3"
+    },
+    {
+      "id": "4.30-0",
       "track": "4.30",
+      "line": 0,
       "text": "Guten Tag. Wir haben eine Reservierung für die Firma Digipak.",
-      "en": "Hello. We have a reservation for the company Digipak.",
       "zh": "午安我们替迪皮克公司订了位",
+      "en": "Hello. We have a reservation for the company Digipak.",
       "audio": "audio/a081044735515184.mp3"
     },
     {
+      "id": "4.30-1",
+      "track": "4.30",
+      "line": 1,
+      "text": "Wie sind Ihre Namen?",
+      "en": "What are your names?",
+      "zh": "你叫什麼名字?",
+      "audio": "audio/64e9a10e853e798f.mp3"
+    },
+    {
+      "id": "4.30-2",
+      "track": "4.30",
+      "line": 2,
+      "text": "Bülent Keser und Alex Zorn.",
+      "en": "Bülent Keser and Alex Zorn.",
+      "zh": "比伦特·凯瑟和艾丽克丝·愤怒",
+      "audio": "audio/0882274a889b2f68.mp3"
+    },
+    {
+      "id": "4.30-3",
+      "track": "4.30",
+      "line": 3,
+      "text": "Ich habe hier ein Doppelzimmer für drei Nächte ohne Frühstück, ist das richtig?",
+      "en": "I have a double room here for three nights without breakfast, is that right?",
+      "zh": "我有一间三晚不吃早餐的双人房,对吗?",
+      "audio": "audio/87008d5559865005.mp3"
+    },
+    {
+      "id": "4.30-4",
+      "track": "4.30",
+      "line": 4,
+      "text": "Nein, zwei Einzelzimmer mit Frühstück.",
+      "en": "No, two single rooms with breakfast.",
+      "zh": "不,两间有早餐的单人房",
+      "audio": "audio/d56f53ffef6a8202.mp3"
+    },
+    {
+      "id": "4.30-5",
+      "track": "4.30",
+      "line": 5,
+      "text": "Oh, einen Moment bitte. Kein Problem. Wir haben zwei Zimmer für Sie. Unterschreiben Sie bitte noch das Formular.",
+      "en": "Oh, just a moment, please. No problem. We have two rooms for you. Please sign the form.",
+      "zh": "哦,请等一下没问题我们有两个房间给你. 请在表格上签名",
+      "audio": "audio/c98426272156e23f.mp3"
+    },
+    {
+      "id": "4.35-0",
       "track": "4.35",
+      "line": 0,
       "text": "Radio Leipzig: Arbeitswelt Zahra Nuri",
-      "en": "Radio Leipzig: Working world Zahra Nuri",
       "zh": "莱比锡电台: 工作界Zahra Norri",
+      "en": "Radio Leipzig: Working world Zahra Nuri",
       "audio": "audio/f3c3c3fe49cfac76.mp3"
     },
     {
+      "id": "4.35-1",
+      "track": "4.35",
+      "line": 1,
+      "text": "Guten Tag liebe Zuhörerinnen und Zuhörer, schön, dass Sie wieder dabei sind. Unser Thema heute ist die Arbeit im Hotel. Ich begrüße im Studio Zahra Nuri und Paul Throm vom Hotel Radimon in Leipzig. Frau Nuri, Sie arbeiten seit zwei Jahren im Hotel Radimon. Wie gefällt Ihnen Ihre Arbeit?",
+      "en": "Good day, dear listeners, it's nice to see you again. Our topic today is the work in the hotel. I welcome you to Studio Zahra Nuri and Paul Throm from Hotel Radimon in Leipzig. Mrs. Nuri, you've been working at Hotel Radimon for two years. How do you like your work?",
+      "zh": "各位好,各位听众,很高兴你们能回来今天的主题是酒店的工作欢迎光临Sahra Norli和Paul Throm 来自莱比锡的Radimin酒店努里女士你在拉迪莫恩酒店工作了两年工作怎么样?",
+      "audio": "audio/de3d2a278b4ca6c7.mp3"
+    },
+    {
+      "id": "4.35-2",
+      "track": "4.35",
+      "line": 2,
+      "text": "Sie ist anstrengend, aber sie macht viel Spaß. Ich habe Kontakt zu vielen Menschen und es ist nie langweilig.",
+      "en": "She's exhausting, but she's having a lot of fun. I have contact with many people and it's never boring.",
+      "zh": "她很辛苦,但她很开心我接触过很多人从不无聊",
+      "audio": "audio/4f9506561a56139c.mp3"
+    },
+    {
+      "id": "4.35-3",
+      "track": "4.35",
+      "line": 3,
+      "text": "Woher kommen die Gäste?",
+      "en": "Where do the guests come from?",
+      "zh": "客人来自哪里?",
+      "audio": "audio/0e1d2dce1f21f818.mp3"
+    },
+    {
+      "id": "4.35-4",
+      "track": "4.35",
+      "line": 4,
+      "text": "Aus der ganzen Welt, aber die meisten kommen doch aus Europa.",
+      "en": "From all over the world, but most of them come from Europe.",
+      "zh": "世界各地,但大部分来自欧洲",
+      "audio": "audio/56c60f548607d082.mp3"
+    },
+    {
+      "id": "4.35-5",
+      "track": "4.35",
+      "line": 5,
+      "text": "Sprechen Sie mehrere Sprachen?",
+      "en": "Do you speak several languages?",
+      "zh": "你会说多种语言吗?",
+      "audio": "audio/ff8038ed5e2f3995.mp3"
+    },
+    {
+      "id": "4.35-6",
+      "track": "4.35",
+      "line": 6,
+      "text": "Ja, das ist ganz wichtig für die Arbeit an der Rezeption. Ich spreche natürlich Deutsch, in der Schule habe ich Englisch gelernt. Und ich spreche auch Farsi, meine Muttersprache.",
+      "en": "Yes, it's very important for the reception. I speak German, of course, at school I learned English. And I also speak Farsi, my mother tongue.",
+      "zh": "对,这对前台的工作非常重要当然,我会说德语,我在学校学过英语我也会说波斯语我的母语",
+      "audio": "audio/ddfd69e9eea3b9ba.mp3"
+    },
+    {
+      "id": "4.35-7",
+      "track": "4.35",
+      "line": 7,
+      "text": "Wie haben Sie die Arbeitsstelle gefunden?",
+      "en": "How did you find the job?",
+      "zh": "你怎么找到工作岗位的?",
+      "audio": "audio/891246cfa6827fc6.mp3"
+    },
+    {
+      "id": "4.35-8",
+      "track": "4.35",
+      "line": 8,
+      "text": "Ich habe in Kabul Hotelkauffrau gelernt. In Deutschland habe ich mithilfe einer Freundin zuerst eine Stelle als Mitarbeiterin im Zimmerservice bekommen. Im Zimmerservice habe ich dann zwei Jahre gearbeitet. Ja, und dann habe ich die Anzeige vom Hotel Radimon im Internet gesehen. Ich habe das Job-Interview gemacht und ich habe die Stelle bekommen. Da war ich sehr glücklich und ich bin es heute noch.",
+      "en": "I've been studying in Kabul hotel clerk. In Germany, I first got a job as a room service employee with the help of a friend. I worked in room service for two years. Yeah, and then I saw the ad from Hotel Radimon on the Internet. I did the job interview and I got the job. I was very happy and still am.",
+      "zh": "我在喀布尔学过酒店女招待在德国,我得到一个服务服务处员工职位需要朋友帮忙我在客房服务里工作了两年是的,然后我看了雷迪昂酒店的广告我采访了工作,我得到了工作. 那时候我很开心,现在还是",
+      "audio": "audio/11b0972e0deec5a3.mp3"
+    },
+    {
+      "id": "4.36-0",
       "track": "4.36",
+      "line": 0,
       "text": "Herr Throm, Sie sind Elektroniker von Beruf, ist das richtig?",
-      "en": "Mr. Throm, you're an electronician by profession, is that right?",
       "zh": "斯洛姆先生,你是一个电子商务家,对吗?",
+      "en": "Mr. Throm, you're an electronician by profession, is that right?",
       "audio": "audio/4d244fb4af0e567a.mp3"
     },
     {
+      "id": "4.36-1",
+      "track": "4.36",
+      "line": 1,
+      "text": "Ja, ich habe in Görlitz Elektroniker gelernt.",
+      "en": "Yes, I learned electronics in Görlitz.",
+      "zh": "是的,我在戈利茨电子商学院学习.",
+      "audio": "audio/f6f7b53362a4b76c.mp3"
+    },
+    {
+      "id": "4.36-2",
+      "track": "4.36",
+      "line": 2,
+      "text": "Sie leben jetzt in Leipzig. Arbeiten Sie da auch als Elektroniker?",
+      "en": "They now live in Leipzig. Are you also an electronics technician?",
+      "zh": "你现在住在莱比锡你也在那里做电子工作吗?",
+      "audio": "audio/5a34099ff26fb338.mp3"
+    },
+    {
+      "id": "4.36-3",
+      "track": "4.36",
+      "line": 3,
+      "text": "Na ja. Das ist ein Teil meiner Arbeit im Sachen. Ich arbeite in der Haustechnik. Da mache ich alles, was notwendig ist, damit die Hoteltechnik funktioniert.",
+      "en": "Well. That's part of my work on things. I work in building technology. I'll do whatever it takes to make the hotel technology work.",
+      "zh": "嗯... 这是我工作的一部分我从事家用技术工作我会不惜一切代价让酒店技术生效",
+      "audio": "audio/ce8b5d3de5400166.mp3"
+    },
+    {
+      "id": "4.36-4",
+      "track": "4.36",
+      "line": 4,
+      "text": "Und was genau machen Sie da?",
+      "en": "And what exactly are you doing?",
+      "zh": "那你到底在做什么?",
+      "audio": "audio/9ea51f481e7d3dd8.mp3"
+    },
+    {
+      "id": "4.36-5",
+      "track": "4.36",
+      "line": 5,
+      "text": "Alles. Ich repariere Lampen, Türen, Fenster …",
+      "en": "Everything. I fix lamps, doors, windows...",
+      "zh": "任何事. 我修灯,门,窗...",
+      "audio": "audio/3c48cf06e7a27c10.mp3"
+    },
+    {
+      "id": "4.36-6",
+      "track": "4.36",
+      "line": 6,
+      "text": "Wie gefällt Ihnen die Arbeit?",
+      "en": "How do you like the work?",
+      "zh": "工作怎么样?",
+      "audio": "audio/463945ff64e15119.mp3"
+    },
+    {
+      "id": "4.36-7",
+      "track": "4.36",
+      "line": 7,
+      "text": "Am Anfang war sie ganz schön kompliziert. Ich habe viel Neues lernen müssen. Die Arbeit macht mir Spaß und die Kollegen sind nett. Aber ich möchte später gerne Informatik studieren.",
+      "en": "At first, she was quite complicated. I've had to learn a lot of new things. I enjoy the work and the colleagues are nice. But I'd like to study computer science later.",
+      "zh": "一开始她有点复杂我有很多新东西要学工作愉快,同事也很好但我以后想研究计算机",
+      "audio": "audio/e95ff9565b357c3a.mp3"
+    },
+    {
+      "id": "4.36-8",
+      "track": "4.36",
+      "line": 8,
+      "text": "Haben Sie schon einen Studienplatz?",
+      "en": "Do you have a place to study yet?",
+      "zh": "你上学了吗?",
+      "audio": "audio/e6f463b2cb9b6f4e.mp3"
+    },
+    {
+      "id": "4.36-9",
+      "track": "4.36",
+      "line": 9,
+      "text": "Nein, aber ab September mache ich sechs Monate ein Praktikum bei einer Softwarefirma.",
+      "en": "No, but from September, I'm doing an internship at a software company for six months.",
+      "zh": "不,但从九月起,我将在一家软件公司实习六个月",
+      "audio": "audio/a266f7eefd560d7e.mp3"
+    },
+    {
+      "id": "4.36-10",
+      "track": "4.36",
+      "line": 10,
+      "text": "Herzlichen Glückwunsch! Wie haben Sie den Praktikumsplatz gefunden?",
+      "en": "Happy birthday! How did you find the internship?",
+      "zh": "生日快乐! 你怎么找到实习广场的?",
+      "audio": "audio/667a139b78cc5de8.mp3"
+    },
+    {
+      "id": "4.36-11",
+      "track": "4.36",
+      "line": 11,
+      "text": "Ich habe lange im Internet gesucht, aber ich habe nichts gefunden. Dann hatte ich Glück. Ein Freund von mir arbeitet bei Softel. Die Firma entwickelt Software für Hotels und Gaststätten und hat einen Praktikanten gesucht. Er hat mir das gesagt und ich habe sofort angerufen. Dann bin ich zum Job-Interview gefahren. Meine Erfahrungen im Hotel finden die Leute dort interessant. Seit vorgestern weiß ich: Ich habe den Praktikumsplatz. Danach sehe ich dann weiter. Vielleicht gehe ich auch an eine Duale Hochschule. Da kann ich dann gleichzeitig arbeiten und studieren.",
+      "en": "I've been looking on the Internet for a long time, but I haven't found anything. Then I was lucky. A friend of mine works at Softel. The company develops software for hotels and restaurants and has been looking for an intern. He told me that, and I called right away. Then I went to the job interview. My experiences in the hotel are interesting for people there. Since the day before yesterday I know: I have the internship place. Then I'll see what I can do. Maybe I'll go to a dual school. I can then work and study at the same time.",
+      "zh": "我上网找了很久,但什么都没找到我运气好我有个朋友在软管公司工作公司正在为酒店和旅馆开发软件寻找实习生他告诉我的,我马上打给他然后我去面试了我在酒店的经历让人感兴趣前天我就知道了,我有实习广场之后我会继续调查也许我该去二流大学这样我就能同时工作和学习",
+      "audio": "audio/10d91c35e9029317.mp3"
+    },
+    {
+      "id": "4.36-12",
+      "track": "4.36",
+      "line": 12,
+      "text": "Frau Nuri, Herr Throm, vielen Dank bis hierhin, wir sprechen nach der Musik weiter.",
+      "en": "Mrs Nuri, Mr Throm, thank you so much to this point, we will continue to speak after the music.",
+      "zh": "努里夫人,谢谢你,索姆先生到这里之前,我们等音乐结束再继续",
+      "audio": "audio/90e35c027322de43.mp3"
+    },
+    {
+      "id": "4.38-0",
       "track": "4.38",
+      "line": 0,
       "text": "Ich will später Spanisch studieren.",
-      "en": "I want to study Spanish later.",
       "zh": "晚些时候我要学西班牙文",
+      "en": "I want to study Spanish later.",
       "audio": "audio/ea3f0918c4e308bc.mp3"
     },
     {
+      "id": "4.38-1",
+      "track": "4.38",
+      "line": 1,
+      "text": "Magst du deinen Arbeitsplatz?",
+      "en": "Do you like your job?",
+      "zh": "你喜欢工作场所吗?",
+      "audio": "audio/40ff19db28168ada.mp3"
+    },
+    {
+      "id": "4.38-2",
+      "track": "4.38",
+      "line": 2,
+      "text": "Die Stelle macht Spaß.",
+      "en": "This place is fun.",
+      "zh": "这工作很有趣",
+      "audio": "audio/a78e62bde2c5fcd4.mp3"
+    },
+    {
+      "id": "4.38-3",
+      "track": "4.38",
+      "line": 3,
+      "text": "Mein Arbeitstag ist acht Stunden lang.",
+      "en": "My working day is eight hours long.",
+      "zh": "我工作8小时",
+      "audio": "audio/ce8892624aad813d.mp3"
+    },
+    {
+      "id": "4.39-2",
       "track": "4.39",
+      "line": 2,
       "text": "Ist alles in Ordnung?",
-      "en": "Are you all right?",
       "zh": "你没事吧?",
+      "en": "Are you all right?",
       "audio": "audio/2b9f9d597713f1c8.mp3"
     },
     {
+      "id": "4.39-3",
+      "track": "4.39",
+      "line": 3,
+      "text": "Ja, das Essen hat gut geschmeckt. Danke!",
+      "en": "Yeah, the food tasted good. Thank you!",
+      "zh": "是的,食物很美味谢谢!",
+      "audio": "audio/8b6dc48c1356b32b.mp3"
+    },
+    {
+      "id": "4.39-4",
+      "track": "4.39",
+      "line": 4,
+      "text": "Möchten Sie noch einen Nachtisch oder einen Kaffee?",
+      "en": "Would you like some more dessert or coffee?",
+      "zh": "要再来点甜点还是咖啡?",
+      "audio": "audio/0536b9fa671e2304.mp3"
+    },
+    {
+      "id": "4.39-5",
+      "track": "4.39",
+      "line": 5,
+      "text": "Nein danke, heute nicht. Zahlen, bitte.",
+      "en": "No thanks, not today. Pay, please.",
+      "zh": "不,谢谢,今天不行请给我钱",
+      "audio": "audio/db915bc3a9642f01.mp3"
+    },
+    {
+      "id": "4.39-6",
+      "track": "4.39",
+      "line": 6,
+      "text": "Natürlich. Das macht 18 Euro 90, bitte.",
+      "en": "Of course. That's 18 euros 90, please.",
+      "zh": "当然 Of course. 18欧元,请.",
+      "audio": "audio/d56fd9197557e634.mp3"
+    },
+    {
+      "id": "4.40-0",
       "track": "4.40",
+      "line": 0,
       "text": "Hallo Frau Meyer.",
-      "en": "Hello, Mrs. Meyer.",
       "zh": "你好,梅耶太太",
+      "en": "Hello, Mrs. Meyer.",
       "audio": "audio/5c7a11212e5589ca.mp3"
     },
     {
+      "id": "4.40-1",
+      "track": "4.40",
+      "line": 1,
+      "text": "Guten Tag Frau Reichenbach.",
+      "en": "Good afternoon, Mrs. Reichenbach.",
+      "zh": "你好,莱纳巴赫夫人",
+      "audio": "audio/396dbe101dd0f1d7.mp3"
+    },
+    {
+      "id": "4.40-2",
+      "track": "4.40",
+      "line": 2,
+      "text": "Frau Meyer, können Sie am Wochenende arbeiten?",
+      "en": "Mrs. Meyer, can you work this weekend?",
+      "zh": "迈耶女士,你周末能工作吗?",
+      "audio": "audio/f0a957b2f27b48f9.mp3"
+    },
+    {
+      "id": "4.40-3",
+      "track": "4.40",
+      "line": 3,
+      "text": "Dieses Wochenende? Das tut mir leid, da kann ich nicht. Meine Tochter Lisa hat Geburtstag und wir feiern.",
+      "en": "This weekend? I'm sorry, I can't. My daughter Lisa's birthday and we're celebrating.",
+      "zh": "这个周末? 抱歉,我不能去今天是我女儿丽萨的生日我们在庆祝",
+      "audio": "audio/bb7fd798c1397143.mp3"
+    },
+    {
+      "id": "4.40-4",
+      "track": "4.40",
+      "line": 4,
+      "text": "Und wie ist es am Montagabend? Können Sie",
+      "en": "And what about Monday night? If you can",
+      "zh": "周一晚上怎么样? 你能... ...",
+      "audio": "audio/d44122bd20e8e3c3.mp3"
+    },
+    {
+      "id": "4.40-5",
+      "track": "4.40",
+      "line": 5,
+      "text": "Montagabend? Ja, das geht. Ich hole Lisa um",
+      "en": "Monday night? Yeah, I can do that. I'm gonna get Lisa.",
+      "zh": "星期一晚上? 可以的我要去找莉莎",
+      "audio": "audio/c073d0e27a7b7c0f.mp3"
+    },
+    {
+      "id": "4.40-6",
+      "track": "4.40",
+      "line": 6,
+      "text": "Uhr von der Kita ab. Um 18 Uhr kann ich hier sein.",
+      "en": "Clock off from the daycare center. I can be here at 6:00.",
+      "zh": "从基塔开始时钟我可以六点到",
+      "audio": "audio/7386ab3abc27b829.mp3"
+    },
+    {
+      "id": "4.40-7",
+      "track": "4.40",
+      "line": 7,
+      "text": "Vielen Dank, Frau Meyer!",
+      "en": "Thank you very much, Mrs Meyer.",
+      "zh": "谢谢你,梅耶太太!",
+      "audio": "audio/32afaedbdee27c73.mp3"
+    },
+    {
+      "id": "4.41-0",
       "track": "4.41",
+      "line": 0,
       "text": "Guten Morgen, Nuri, Rezeption.",
-      "en": "Good morning, Nuri, reception.",
       "zh": "早上好努里前台",
+      "en": "Good morning, Nuri, reception.",
       "audio": "audio/9ec63108177a7e53.mp3"
     },
     {
+      "id": "4.41-1",
+      "track": "4.41",
+      "line": 1,
+      "text": "Guten Morgen, hier spricht Anke Schulz. Ich habe ein Problem.",
+      "en": "Good morning, this is Anke Schulz. I have a problem.",
+      "zh": "早安,我是安克·舒尔茨我有麻烦了",
+      "audio": "audio/cc3260128d4fbeab.mp3"
+    },
+    {
+      "id": "4.41-2",
+      "track": "4.41",
+      "line": 2,
+      "text": "Was ist denn das Problem? Ist Ihr Zimmer zu laut?",
+      "en": "What's the problem? Is your room too loud?",
+      "zh": "有什么问题吗? 你的房间太吵了吗?",
+      "audio": "audio/12350daa14c88cbe.mp3"
+    },
+    {
+      "id": "4.41-3",
+      "track": "4.41",
+      "line": 3,
+      "text": "Nein, ich kann nicht duschen. Das Wasser ist kalt.",
+      "en": "No, I can't take a shower. The water is cold.",
+      "zh": "不,我不能洗澡水是冷的",
+      "audio": "audio/0494944ff198dd68.mp3"
+    },
+    {
+      "id": "4.41-4",
+      "track": "4.41",
+      "line": 4,
+      "text": "Oh, das tut mir leid. Ich rufe sofort den Haustechniker.",
+      "en": "Oh, I'm sorry about that. I'll call the building technician right away.",
+      "zh": "哦,我很抱歉. 我马上叫工匠来",
+      "audio": "audio/146e14a5eafed532.mp3"
+    },
+    {
+      "id": "4.41-5",
+      "track": "4.41",
+      "line": 5,
+      "text": "Und wann kommt er?",
+      "en": "And when is he coming?",
+      "zh": "他什么时候来?",
+      "audio": "audio/5218f50df7975dbc.mp3"
+    },
+    {
+      "id": "4.41-6",
+      "track": "4.41",
+      "line": 6,
+      "text": "Herr Throm ist in 15 Minuten bei Ihnen.",
+      "en": "Mr Throm will be with you in 15 minutes.",
+      "zh": "瑟罗姆先生15分钟后到",
+      "audio": "audio/565beb3d5d95e598.mp3"
+    },
+    {
+      "id": "4.41-7",
+      "track": "4.41",
+      "line": 7,
+      "text": "Gut, dann gehe ich zuerst frühstücken und dusche später.",
+      "en": "Well, then I'll have breakfast first and shower later.",
+      "zh": "好吧,那我先吃早餐然后洗个澡",
+      "audio": "audio/8b03ea2f4febde90.mp3"
+    },
+    {
+      "id": "4.42-0",
       "track": "4.42",
+      "line": 0,
       "text": "Rezeption, Koukidis. Guten Morgen.",
-      "en": "Reception, Koukidis. Good morning.",
       "zh": "前台库基底斯早上好",
+      "en": "Reception, Koukidis. Good morning.",
       "audio": "audio/31877a52f05a1722.mp3"
     },
     {
+      "id": "4.42-1",
+      "track": "4.42",
+      "line": 1,
+      "text": "Miriam Hertel, guten Morgen.",
+      "en": "Miriam Hertel, good morning.",
+      "zh": "米里亚姆·赫特尔早上好",
+      "audio": "audio/d03799d96417a242.mp3"
+    },
+    {
+      "id": "4.42-2",
+      "track": "4.42",
+      "line": 2,
+      "text": "Guten Morgen Frau Hertel, wie kann ich Ihnen helfen?",
+      "en": "Good morning, Mrs. Hertel, how can I help you?",
+      "zh": "早上好赫特尔夫人有什么可以为您效劳的吗",
+      "audio": "audio/8168519293a75d45.mp3"
+    },
+    {
+      "id": "4.42-3",
+      "track": "4.42",
+      "line": 3,
+      "text": "Ich habe ein Problem. Mein Zimmer ist sehr laut und ich kann nicht schlafen.",
+      "en": "I have a problem. My room is very loud and I can't sleep.",
+      "zh": "我有麻烦了我的房间很吵,我睡不着",
+      "audio": "audio/dff49398be5a3358.mp3"
+    },
+    {
+      "id": "4.42-4",
+      "track": "4.42",
+      "line": 4,
+      "text": "Sie haben Zimmer 218, richtig?",
+      "en": "You have room 218, right?",
+      "zh": "你有218房间,对吗?",
+      "audio": "audio/608f5bec4e36b82d.mp3"
+    },
+    {
+      "id": "4.42-5",
+      "track": "4.42",
+      "line": 5,
+      "text": "Ja, Zimmer 218 ist zur Straße und sehr laut. Haben Sie ein anderes Zimmer?",
+      "en": "Yes, room 218 is to the street and very noisy. Do you have another room?",
+      "zh": "对,218房间在街边,很吵你有别的房间吗?",
+      "audio": "audio/893287655ecc0e7d.mp3"
+    },
+    {
+      "id": "4.42-6",
+      "track": "4.42",
+      "line": 6,
+      "text": "Einen Moment, bitte, ich sehe nach … Ja, Zimmer 301 ist ab heute Mittag frei. Das Zimmer ist sehr ruhig.",
+      "en": "One moment, please, I'll check... Yes, room 301 is free from noon. The room is very quiet.",
+      "zh": "请稍等,我去看看... 是的,301号房今天中午开始开放房间很安静",
+      "audio": "audio/48d94a69e7e2d2c9.mp3"
+    },
+    {
+      "id": "4.42-7",
+      "track": "4.42",
+      "line": 7,
+      "text": "Das ist gut. Wann kann ich das Zimmer haben?",
+      "en": "That's good. When can I have the room?",
+      "zh": "很好 That's good. 我什么时候能住进那个房间?",
+      "audio": "audio/3a22758a56c6037c.mp3"
+    },
+    {
+      "id": "4.42-8",
+      "track": "4.42",
+      "line": 8,
+      "text": "Kommen Sie bitte nach 13 Uhr zur Rezeption.",
+      "en": "Please come to the reception after 1 pm.",
+      "zh": "下午1点前到前台来",
+      "audio": "audio/797155934352cbb1.mp3"
+    },
+    {
+      "id": "4.43-0",
       "track": "4.43",
+      "line": 0,
       "text": "Guten Tag, ich habe ein Zimmer reserviert.",
-      "en": "Hello, I've booked a room.",
       "zh": "你好,我预订了一间房间",
+      "en": "Hello, I've booked a room.",
       "audio": "audio/6d2d2478d1cb785b.mp3"
+    },
+    {
+      "id": "4.43-1",
+      "track": "4.43",
+      "line": 1,
+      "text": "Ich möchte ein Doppelzimmer reservieren.",
+      "en": "I'd like to reserve a double room.",
+      "zh": "我想预订一间双人房",
+      "audio": "audio/c0efd2190f126b32.mp3"
+    },
+    {
+      "id": "4.43-2",
+      "track": "4.43",
+      "line": 2,
+      "text": "Wie weit ist es vom Hotel zum Bahnhof?",
+      "en": "How far is it from the hotel to the train station?",
+      "zh": "从酒店到火车站有多远?",
+      "audio": "audio/08a0508613daa173.mp3"
+    },
+    {
+      "id": "4.43-3",
+      "track": "4.43",
+      "line": 3,
+      "text": "Ich komme mit dem Auto. Wo kann ich parken?",
+      "en": "I'm coming by car. Where can I park?",
+      "zh": "我开车过来我可以停在哪里?",
+      "audio": "audio/53fad28d99606c33.mp3"
+    },
+    {
+      "id": "4.46-0",
+      "track": "4.46",
+      "line": 0,
+      "text": "Fragesätze Hallo Lea, ich habe gerade deine Nachricht gehört und möchte dir kurz antworten. PUNKT Wo fange ich an? FRAGEZEICHEN Mir geht es sehr gut in Lissabon. PUNKT Du fragst: Kannst du die Sprache schon gut? FRAGEZEICHEN Was heißt gut? FRAGEZEICHEN Ich kann einkaufen und ich kann ein wenig online Nachrichten lesen. PUNKT Aber ich lerne jeden Tag mehr. PUNKT Mein Studium macht mir Spaß. PUNKT Die Kurse sind auf Englisch. PUNKT Und wie geht es dir? FRAGEZEICHEN Viele Grüße Alex",
+      "en": "Question sets Hello Lea, I just heard your message and would like to answer you briefly. POINT Where do I start? QUESTION MARKS I am very well in Lisbon. PUNKT You ask: Can you speak the language well? QUESTION MARKS What does good mean? QUESTION I can shop and I can read a little online news. PUNKT But I learn more every day. I enjoy my studies. PUNKT The courses are in English. How are you doing? QUESTION MARKS Greetings Alex",
+      "zh": "嗨莉亚我刚听到你的留言我想给你回个话我从哪里开始? 我在里斯本很好你问,你会说英文吗? - \"好\"是什么意思? 我可以买东西,也可以看点网上新闻但我每天都能学到更多我喜欢学习. 课程是用英语写的潘多拉,你好吗? 致以阿历克斯的问候",
+      "audio": "audio/d889b31ab7ae5d16.mp3"
+    },
+    {
+      "id": "4.48-0",
+      "track": "4.48",
+      "line": 0,
+      "text": "Donnerstag, um 11 Uhr einen Termin. Die Ärztin ist leider krank und kann nicht arbeiten. Ich kann Ihnen nächste Woche, Dienstag, 9 Uhr, einen neuen Termin geben. Bitte rufen Sie uns an, danke!",
+      "en": "Thursday, 11 a.m. an appointment. Unfortunately, the doctor is ill and can't work. I can give you a new appointment next week, Tuesday, 9 a.m. Please call us, thank you!",
+      "zh": "星期四11点有预约医生病了,不能工作下星期,星期二,9点,我可以给你订个日期请致电我们谢谢",
+      "audio": "audio/e09e692479f7d1a3.mp3"
+    },
+    {
+      "id": "4.49-0",
+      "track": "4.49",
+      "line": 0,
+      "text": "fährt ein Zug durch. Er hält nicht in diesem Bahnhof. Bitte steigen Sie nicht ein! Die nächste U-Bahn der Linie 3 kommt um 18:10 Uhr. Wir wünschen Ihnen eine gute Fahrt!",
+      "en": "A train passes through. He's not stopping at this station. Please don't get in the car! The nearest subway line 3 will arrive at 6:10 p.m. We wish you a good trip!",
+      "zh": "火车经过了他停不下来请不要上车! 3线最近的地铁6点10分到祝您旅途愉快",
+      "audio": "audio/701e69917d0a8b28.mp3"
+    },
+    {
+      "id": "4.50-0",
+      "track": "4.50",
+      "line": 0,
+      "text": "für Fernando Giménez, gelandet mit dem Flug AES 1245 aus Madrid. Bitte kommen Sie sofort zu Ausgang 4, Ihre Tochter wartet dort auf Sie. Herr Giménez zu Ausgang 4, bitte!",
+      "en": "for Fernando Giménez, landed on flight AES 1245 from Madrid. Please come to exit 4, your daughter is waiting for you there. Mr Giménez to Exit 4, please!",
+      "zh": "AES 1245航班从马德里降落请立即到4号出口来你女儿正在等你吉米内斯先生请到4号出口",
+      "audio": "audio/c6f02cf901e886fc.mp3"
+    },
+    {
+      "id": "4.51-0",
+      "track": "4.51",
+      "line": 0,
+      "text": "Fahrgäste im ICE von Berlin nach Stuttgart. Unser nächster planmäßiger Halt ist Göttingen. Aufgrund technischer Probleme gibt es heute in unserem Restaurant leider nur Getränke. Wir wünschen Ihnen eine gute Fahrt.",
+      "en": "Passengers in the ICE from Berlin to Stuttgart. Our next scheduled stop is Göttingen. Due to technical problems there are unfortunately only drinks in our restaurant today. We wish you a good trip.",
+      "zh": "从柏林到斯图加特的乘客下一站是女神山由于技术上的问题我们今天餐馆里只有饮料祝您旅途愉快",
+      "audio": "audio/ef495aef39aec3fc.mp3"
     }
   ]
 }

@@ -130,144 +130,1165 @@
   ],
   "speakingQuests": [
     {
+      "id": "1.02-2",
       "track": "1.02",
+      "line": 2,
+      "text": "Morgen, Herr Kramarić.",
+      "en": "Tomorrow, Mr. Kramarić.",
+      "zh": "早安, 克林贡先生.",
+      "audio": "audio/e501d027a17b1b6f.mp3"
+    },
+    {
+      "id": "1.02-3",
+      "track": "1.02",
+      "line": 3,
+      "text": "Guten Morgen, Frau Weber.",
+      "en": "Good morning, Mrs Weber.",
+      "zh": "早安,韦伯女士",
+      "audio": "audio/00f24939f2a10bfd.mp3"
+    },
+    {
+      "id": "1.02-4",
+      "track": "1.02",
+      "line": 4,
+      "text": "Herr Kramarić, das ist Herr Boyko. Er ist der neue Fahrer und fängt heute bei uns an. Erklären Sie ihm bitte die Arbeit. Und bringen Sie ihn dann ins Personalbüro.",
+      "en": "Mr. Kramarić, this is Mr. Boyko. He's the new driver and he's starting with us today. Please explain the work to him. And then take him to the personnel office.",
+      "zh": "扎卡里先生,这位是博科先生他是新司机,今天开始上班请解释他的工作. 然后把他带到人事办公室",
+      "audio": "audio/403e2a8ed0daea6a.mp3"
+    },
+    {
+      "id": "1.02-5",
+      "track": "1.02",
+      "line": 5,
+      "text": "Ja, das mach ich gern, Frau Weber. Tschüss. Hallo. Entschuldigung, wie ist der Name?",
+      "en": "Yes, I'm happy to do that, Mrs Weber. Bye. Hello. Excuse me, what's the name?",
+      "zh": "是的,我很乐意,韦伯夫人再见你好抱歉,你叫什么名字?",
+      "audio": "audio/c7b62902944e20c7.mp3"
+    },
+    {
+      "id": "1.02-6",
+      "track": "1.02",
+      "line": 6,
+      "text": "Ivan Boyko.",
+      "en": "Ivan Boyko.",
+      "zh": "伊凡·博科",
+      "audio": "audio/5b7493c29ddee739.mp3"
+    },
+    {
+      "id": "1.02-7",
+      "track": "1.02",
+      "line": 7,
       "text": "Und ich bin Tim, Tim Kramarić. Unter Kollegen sagen wir hier „du“.",
       "zh": "我是 Tim，Tim Kramarić。同事之间，我们都用非正式的“du”相称。",
       "en": "And I'm Tim, Tim Kramarić. Among colleagues, we use the informal “du” here.",
       "audio": "audio/c5b35a4f77604464.mp3"
     },
     {
+      "id": "1.02-8",
+      "track": "1.02",
+      "line": 8,
+      "text": "Ah, das ist nett. Ich bin Ivan.",
+      "en": "Ah, that's nice. I'm Ivan.",
+      "zh": "啊,你真好. 我是伊凡",
+      "audio": "audio/ba2f1a47fb2f5150.mp3"
+    },
+    {
+      "id": "1.02-9",
+      "track": "1.02",
+      "line": 9,
+      "text": "Komm mit, Ivan, ich zeige dir die Firma.",
+      "en": "Come on, Ivan, I'll show you the company.",
+      "zh": "来吧,伊万,我带你去看看公司",
+      "audio": "audio/f0b1335ce1184b53.mp3"
+    },
+    {
+      "id": "1.03-0",
       "track": "1.03",
+      "line": 0,
       "text": "Möchtest du noch Kaffee?",
-      "en": "Would you like some more coffee?",
       "zh": "还要咖啡吗?",
+      "en": "Would you like some more coffee?",
       "audio": "audio/e0e145e42c1c6f4d.mp3"
     },
     {
+      "id": "1.03-1",
+      "track": "1.03",
+      "line": 1,
+      "text": "Ja gern, danke.",
+      "en": "Yes, thank you.",
+      "zh": "好的,谢谢",
+      "audio": "audio/150d06bd71628e50.mp3"
+    },
+    {
+      "id": "1.03-2",
+      "track": "1.03",
+      "line": 2,
+      "text": "Ah, da kommt Tim. Tim, wir sind draußen. Wir haben Besuch.",
+      "en": "Ah, here comes Tim. Tim, we're out. We have visitors.",
+      "zh": "蒂姆来了蒂姆,我们出来了有访客",
+      "audio": "audio/6757888b816b26db.mp3"
+    },
+    {
+      "id": "1.03-3",
+      "track": "1.03",
+      "line": 3,
+      "text": "Oh, hallo.",
+      "en": "Oh, hello.",
+      "zh": "哦,你好.",
+      "audio": "audio/07685ebd533b711b.mp3"
+    },
+    {
+      "id": "1.03-4",
+      "track": "1.03",
+      "line": 4,
+      "text": "Kennt ihr euch?",
+      "en": "Do you know each other?",
+      "zh": "你们认识吗?",
+      "audio": "audio/27a190b17f3e8aea.mp3"
+    },
+    {
+      "id": "1.03-5",
+      "track": "1.03",
+      "line": 5,
+      "text": "Noch nicht. Ich bin Tim.",
+      "en": "Not yet. I'm Tim.",
+      "zh": "暂时没有我是蒂姆",
+      "audio": "audio/f7af6bbbefb85a71.mp3"
+    },
+    {
+      "id": "1.03-6",
+      "track": "1.03",
+      "line": 6,
+      "text": "Das ist Betty. Sie arbeitet mit mir zusammen.",
+      "en": "This is Betty. She's working with me.",
+      "zh": "这是贝蒂她和我一起工作",
+      "audio": "audio/0dcdce0165c90d89.mp3"
+    },
+    {
+      "id": "1.03-7",
+      "track": "1.03",
+      "line": 7,
+      "text": "Hallo Tim. Freut mich. Endlich lerne ich dich kennen. Celia hat mir schon von dir erzählt.",
+      "en": "Hello, Tim. Nice to meet you. I finally meet you. Celia already told me about you.",
+      "zh": "你好,蒂姆. 幸會我终于见到你了西莉亞已經跟我說過你了",
+      "audio": "audio/56ade77ae95c93be.mp3"
+    },
+    {
+      "id": "1.03-8",
+      "track": "1.03",
+      "line": 8,
+      "text": "Trinkst du auch einen Kaffee mit uns?",
+      "en": "Would you like to have some coffee with us?",
+      "zh": "跟我们一起喝杯咖啡吧?",
+      "audio": "audio/48178c2d7bc23e52.mp3"
+    },
+    {
+      "id": "1.03-9",
+      "track": "1.03",
+      "line": 9,
+      "text": "Ja, gern.",
+      "en": "Yeah, I'd love to.",
+      "zh": "好的,我很乐意.",
+      "audio": "audio/b7fb8e9767200703.mp3"
+    },
+    {
+      "id": "1.04-0",
       "track": "1.04",
+      "line": 0,
+      "text": "Guten Morgen.",
+      "en": "Good morning.",
+      "zh": "早上好",
+      "audio": "audio/ce47a5cafe2b9cde.mp3"
+    },
+    {
+      "id": "1.04-1",
+      "track": "1.04",
+      "line": 1,
       "text": "Guten Morgen. Was kann ich für Sie tun?",
-      "en": "Good morning. What can I do for you?",
       "zh": "早上好有什么事吗?",
+      "en": "Good morning. What can I do for you?",
       "audio": "audio/0e3c1506cae63a36.mp3"
     },
     {
+      "id": "1.04-2",
+      "track": "1.04",
+      "line": 2,
+      "text": "Mein Name ist Casas. Es geht um mein Konto.",
+      "en": "My name is Casas. It's about my account.",
+      "zh": "我叫卡萨关于我的账户.",
+      "audio": "audio/7c4f90f1dde23e29.mp3"
+    },
+    {
+      "id": "1.04-3",
+      "track": "1.04",
+      "line": 3,
+      "text": "Einen Moment bitte, Frau Casas. Das macht Frau Schmid. Ich hole sie.",
+      "en": "One moment, Mrs. Casas. That's what Mrs. Schmid does. I'll get it.",
+      "zh": "卡萨斯太太,请稍等施密德太太就是这么做的我去拿",
+      "audio": "audio/df1d5662b384fb3b.mp3"
+    },
+    {
+      "id": "1.04-4",
+      "track": "1.04",
+      "line": 4,
+      "text": "Ja, danke.",
+      "en": "Yes, thank you.",
+      "zh": "是的,谢谢.",
+      "audio": "audio/82bd765d6249453a.mp3"
+    },
+    {
+      "id": "1.04-5",
+      "track": "1.04",
+      "line": 5,
+      "text": "Frau Schmid, können Sie bitte zum Schalter kommen?",
+      "en": "Mrs Schmid, can you come to the counter, please?",
+      "zh": "施密德小姐,你能到柜台来一趟吗?",
+      "audio": "audio/494ed38b1b92526a.mp3"
+    },
+    {
+      "id": "1.04-6",
+      "track": "1.04",
+      "line": 6,
+      "text": "Guten Tag, mein Name ist Lenka Schmid. Was kann ich für Sie tun?",
+      "en": "Hello, my name is Lenka Schmid. What can I do for you?",
+      "zh": "下午好,我是Felka Schmid. 有什么事吗?",
+      "audio": "audio/b0fda1fc001727f5.mp3"
+    },
+    {
+      "id": "1.04-7",
+      "track": "1.04",
+      "line": 7,
+      "text": "Guten Tag Frau Schmid. Es geht um mein Konto.",
+      "en": "Hello, Mrs. Schmid. It's about my account.",
+      "zh": "你好,施密德夫人关于我的账户.",
+      "audio": "audio/2c999d58df2804e7.mp3"
+    },
+    {
+      "id": "1.05-1",
       "track": "1.05",
+      "line": 1,
       "text": "Erzähl mal was von dir, Ivan. Was hast du denn bisher schon gemacht?",
-      "en": "Tell me about yourself, Ivan. What have you done so far?",
       "zh": "说说你自己吧,伊万你之前做过什么?",
+      "en": "Tell me about yourself, Ivan. What have you done so far?",
       "audio": "audio/22a7107b3db3b44b.mp3"
     },
     {
+      "id": "1.05-2",
+      "track": "1.05",
+      "line": 2,
+      "text": "Wo fange ich an? Nach der Schule habe ich zuerst eine Ausbildung gemacht, eine Ausbildung als Techniker. Aber das hat mir nicht so gefallen, ich habe die Ausbildung nicht fertig gemacht. Dann hatte ich verschiedene Jobs und habe auch den Führerschein gemacht: Ich habe dann viele Jahre auf Baustellen gearbeitet und bin Lkws und andere Maschinen gefahren. Und du, Tim?",
+      "en": "Where do I start? After school, I first did an apprenticeship, an apprenticeship as a technician. But I didn't like that, I didn't finish my training. Then I had different jobs and also got my driver's license: I worked on construction sites for many years and drove trucks and other machines. And you, Tim?",
+      "zh": "从何说起? 毕业后,我开始接受训练成为一名技术人员但我不喜欢这样,我没完成训练后来我做了不同的工作,我做了驾驶执照: 我在工地工作多年,开卡车和其他机器你呢,蒂姆?",
+      "audio": "audio/972cd1af7d3a3ebe.mp3"
+    },
+    {
+      "id": "1.05-3",
+      "track": "1.05",
+      "line": 3,
+      "text": "Ich habe ein Studium angefangen, aber ich habe nur ein Jahr lang studiert. Dann habe ich eine Arbeit gesucht und war zwei Jahre lang Lkw-Fahrer, wie du.",
+      "en": "I started studying, but I only studied for a year. Then I was looking for a job and was a truck driver for two years, like you.",
+      "zh": "我大学毕业,只念了一年然后我找了份工作跟你一样当了两年卡车司机",
+      "audio": "audio/fda7320a7a20b1a9.mp3"
+    },
+    {
+      "id": "1.05-4",
+      "track": "1.05",
+      "line": 4,
+      "text": "Warst du hier in der Firma Fahrer, Tim?",
+      "en": "Were you at the company driver, Tim?",
+      "zh": "蒂姆,你在公司工作过吗?",
+      "audio": "audio/5e92cb209b02eaee.mp3"
+    },
+    {
+      "id": "1.05-5",
+      "track": "1.05",
+      "line": 5,
+      "text": "Nein, ich bin erst vor zwei Jahren nach Düsseldorf gekommen. Meine Frau hat hier eine gute Stelle gefunden. Und wie bist du zu uns gekommen, Ivan?",
+      "en": "No, I only came to Düsseldorf two years ago. My wife found a good job here. And how did you get to us, Ivan?",
+      "zh": "不,我两年前才到杜塞尔多夫我妻子在这里找到了好位置你是怎么找到我们的,伊万?",
+      "audio": "audio/fbf56c326ad96951.mp3"
+    },
+    {
+      "id": "1.05-6",
+      "track": "1.05",
+      "line": 6,
+      "text": "Ganz einfach. Meine Freundin wohnt schon lange hier in Düsseldorf. Vor kurzem haben wir geheiratet. Und jetzt bin ich hier. Gefällt es dir hier?",
+      "en": "It's simple. My girlfriend has been living here in Düsseldorf for a long time. We got married recently. And now I'm here. Do you like it here?",
+      "zh": "很简单我朋友住在杜塞尔多夫很久了我们不久前结婚现在我来了你喜欢这里吗?",
+      "audio": "audio/2a8ec4e40c3b728a.mp3"
+    },
+    {
+      "id": "1.06-0",
       "track": "1.06",
+      "line": 0,
       "text": "Noch einen Kaffee für dich, Betty?",
-      "en": "Another coffee for you, Betty?",
       "zh": "贝蒂,你还要咖啡吗?",
+      "en": "Another coffee for you, Betty?",
       "audio": "audio/e9fe199ae323db1c.mp3"
     },
     {
+      "id": "1.06-1",
+      "track": "1.06",
+      "line": 1,
+      "text": "Ja, gern! Danke. Wohnst du schon lange hier, Celia?",
+      "en": "Yes, I'm happy to. Thank you. Have you lived here long, Celia?",
+      "zh": "好啊! 谢谢你住这里很久了吗西莉亚",
+      "audio": "audio/ec071d64f6ee7a45.mp3"
+    },
+    {
+      "id": "1.06-2",
+      "track": "1.06",
+      "line": 2,
+      "text": "Ja, schon fünf Jahre. Vorher habe ich in Greifswald gelebt.",
+      "en": "Yeah, five years. Before, I lived in Greifswald.",
+      "zh": "是的,五年了我以前住过斯特拉茨瓦德",
+      "audio": "audio/7b7f71f019e8a976.mp3"
+    },
+    {
+      "id": "1.06-3",
+      "track": "1.06",
+      "line": 3,
+      "text": "Warum bist du nach Düsseldorf gekommen?",
+      "en": "Why did you come to Düsseldorf?",
+      "zh": "你为什么来杜塞尔多夫?",
+      "audio": "audio/4772db2dfd6a8307.mp3"
+    },
+    {
+      "id": "1.06-4",
+      "track": "1.06",
+      "line": 4,
+      "text": "In Greifswald hat es nur wenig Jobs gegeben, ich war kurz arbeitslos. Und dann habe ich hier eine Stelle gefunden und zum Glück auch gleich eine Wohnung. Da bin ich umgezogen.",
+      "en": "In Greifswald there were only few jobs, I was unemployed for a short time. And then I found a job here and fortunately I found an apartment. That's where I moved.",
+      "zh": "斯特拉斯瓦尔德的工作很少,我刚刚失业幸亏我找到了这个工作和公寓一样我搬家了",
+      "audio": "audio/0e789fbd7e9a22fd.mp3"
+    },
+    {
+      "id": "1.06-5",
+      "track": "1.06",
+      "line": 5,
+      "text": "Und wie gefällt dir die Arbeit?",
+      "en": "And how do you like the work?",
+      "zh": "工作怎么样?",
+      "audio": "audio/475184726caf1bf5.mp3"
+    },
+    {
+      "id": "1.06-6",
+      "track": "1.06",
+      "line": 6,
+      "text": "Es geht so. Aber ich kann flexibel arbeiten, und das ist gut. Unsere Kleine ist ja noch in der Kita. Was hast du denn so gemacht, Betty?",
+      "en": "It's okay. But I can work flexibly, and that's good. Our little girl's still in the daycare center. What did you do, Betty?",
+      "zh": "像这样. 但我可以灵活工作,这很好我们的孩子还在\"京都议院\"呢你是做什么的,贝蒂?",
+      "audio": "audio/23b14125187aedec.mp3"
+    },
+    {
+      "id": "1.06-7",
+      "track": "1.06",
+      "line": 7,
+      "text": "Ich habe eine Zeit lang studiert und auch im Kino gearbeitet.",
+      "en": "I studied for a while and also worked in the cinema.",
+      "zh": "我读了一段时间书,在电影院工作",
+      "audio": "audio/a4b2df7be27045b3.mp3"
+    },
+    {
+      "id": "1.06-8",
+      "track": "1.06",
+      "line": 8,
+      "text": "Dann hast du ja viele Filme gesehen?",
+      "en": "So you've seen a lot of movies?",
+      "zh": "你看过很多电影?",
+      "audio": "audio/af468c1c205d6841.mp3"
+    },
+    {
+      "id": "1.06-9",
+      "track": "1.06",
+      "line": 9,
+      "text": "Leider nein. Ich habe die Tickets kontrolliert und sauber gemacht. Später habe ich ein Praktikum in einem Altenheim gemacht. Aber das hat mir nicht so gut gefallen.",
+      "en": "I'm afraid not. I checked the tickets and cleaned them up. Later I did an internship in an old people's home. But I didn't like it so much.",
+      "zh": "很不幸,没有我检查了票清理过了后来我在养老院当实习生但我不喜欢这样",
+      "audio": "audio/965684113afb54ce.mp3"
+    },
+    {
+      "id": "1.06-10",
+      "track": "1.06",
+      "line": 10,
+      "text": "Studierst du eigentlich noch?",
+      "en": "Are you still studying?",
+      "zh": "你還在念書嗎?",
+      "audio": "audio/ad51f95ff45178e3.mp3"
+    },
+    {
+      "id": "1.06-11",
+      "track": "1.06",
+      "line": 11,
+      "text": "Nein, nicht mehr. Ich bin froh, dass ich jetzt hier einen Job gefunden habe.",
+      "en": "No, not anymore. I'm glad I found a job here now.",
+      "zh": "不,不再是了我很高兴我在这里找到了工作",
+      "audio": "audio/dd5cd6ce8ff7ccbe.mp3"
+    },
+    {
+      "id": "1.08-0",
       "track": "1.08",
+      "line": 0,
       "text": "Können Sie mir bitte helfen? Kannst du mir helfen? Kann ich bezahlen? Kannst du bitte das Fenster schließen?",
-      "en": "Can you help me, please? Can you help me? Can I pay? Can you please close the window?",
       "zh": "你能帮帮我吗? 你能帮帮我吗? 我能付钱吗? 你能关上窗户吗?",
+      "en": "Can you help me, please? Can you help me? Can I pay? Can you please close the window?",
       "audio": "audio/d3426e4c4eb472f0.mp3"
     },
     {
+      "id": "1.09-1",
       "track": "1.09",
+      "line": 1,
       "text": "Waren Sie heute schon im Personalbüro, Herr Boyko?",
-      "en": "Have you been to the personnel office today, Mr Boyko?",
       "zh": "你今天去过人事部吗,博科先生?",
+      "en": "Have you been to the personnel office today, Mr Boyko?",
       "audio": "audio/c9e0339d5f0e0f62.mp3"
     },
     {
+      "id": "1.09-2",
+      "track": "1.09",
+      "line": 2,
+      "text": "Nein. Gibt es ein Problem?",
+      "en": "Nope. Is there a problem?",
+      "zh": "不有什么问题吗?",
+      "audio": "audio/01043bb84903221d.mp3"
+    },
+    {
+      "id": "1.09-3",
+      "track": "1.09",
+      "line": 3,
+      "text": "Nein, kein Problem. Es fehlt nur noch eine Unterschrift auf einem Formular.",
+      "en": "No, no problem. There's only one signature left on a form.",
+      "zh": "不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不. 就差一张表格上的签名了",
+      "audio": "audio/75afb9c1bce9aa68.mp3"
+    },
+    {
+      "id": "1.09-4",
+      "track": "1.09",
+      "line": 4,
+      "text": "Oje, das habe ich wohl vergessen. Dann gehe ich gleich ins Personalbüro und unterschreibe.",
+      "en": "Oh, my God, I must have forgotten. Then I'll go straight to the staff office and sign.",
+      "zh": "哦,天啊,我忘了那我现在就去人事部签约",
+      "audio": "audio/f7f8965e47ec89fb.mp3"
+    },
+    {
+      "id": "1.09-5",
+      "track": "1.09",
+      "line": 5,
+      "text": "Übrigens, haben Sie schon den Schlüssel für den Mitarbeiterraum bekommen?",
+      "en": "By the way, did you get the key to the staff room yet?",
+      "zh": "对了,你拿到员工房的钥匙了吗?",
+      "audio": "audio/32ccdd9f7cf6d847.mp3"
+    },
+    {
+      "id": "1.09-6",
+      "track": "1.09",
+      "line": 6,
+      "text": "Ja, der Hausmeister hat mir den Schlüssel gegeben. Da habe ich auch ein Formular ausgefüllt.",
+      "en": "Yeah, the janitor gave me the key. I also filled out a form.",
+      "zh": "是的,看门人给了我钥匙我在那里填了一份表格",
+      "audio": "audio/ba2dfca6e711ea79.mp3"
+    },
+    {
+      "id": "1.10-0",
       "track": "1.10",
+      "line": 0,
       "text": "Hallo Tim. Da sind die Dokumente von gestern, von der Firma Kowald. Ich bin gestern erst spät zurückgekommen.",
-      "en": "Hello, Tim. There are the documents from yesterday, from Kowald. I came back late yesterday.",
       "zh": "你好,蒂姆. 这是昨天 Kowald公司的文件昨天我回来晚了",
+      "en": "Hello, Tim. There are the documents from yesterday, from Kowald. I came back late yesterday.",
       "audio": "audio/d30bda29cf3b27de.mp3"
     },
     {
+      "id": "1.10-1",
+      "track": "1.10",
+      "line": 1,
+      "text": "Was war los? Hattest du ein Problem mit dem Lkw? Oder hattest du auf der Straße Probleme? War zu viel Verkehr?",
+      "en": "What happened? Did you have a problem with the truck? Or did you have problems on the street? Was there too much traffic?",
+      "zh": "怎么了? 卡车有问题吗? 还是你在街上遇到麻烦了? 路上堵车太多了吗?",
+      "audio": "audio/6fc3c69cb083633d.mp3"
+    },
+    {
+      "id": "1.10-2",
+      "track": "1.10",
+      "line": 2,
+      "text": "Nein, nein, es ist alles gut. Aber ich bin nicht direkt zur Firma Kowald gefahren. Ich habe zuerst noch Waren zur Firma Jais gebracht. Das hat lange gedauert.",
+      "en": "No, no, it's all right. But I didn't go directly to Kowald. I brought some goods to Jais first. It took a long time.",
+      "zh": "不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不,不. 但我没有直接去科瓦尔德公司我先去杰斯公司送货花了我很长时间",
+      "audio": "audio/7a26434752854092.mp3"
+    },
+    {
+      "id": "1.10-3",
+      "track": "1.10",
+      "line": 3,
+      "text": "Ja, stimmt. Da war auch ein Auftrag für die Firma Jais. Das habe ich ganz vergessen.",
+      "en": "Yeah, that's right. There was also an order for the company Jais. I forgot about that.",
+      "zh": "对,没错杰斯公司也有任务我差点忘了",
+      "audio": "audio/947b1563330ddf2a.mp3"
+    },
+    {
+      "id": "1.11-0",
       "track": "1.11",
+      "line": 0,
+      "text": "Guten Appetit!",
+      "en": "Enjoy!",
+      "zh": "祝胃口好!",
+      "audio": "audio/5a8a1d742100d8d6.mp3"
+    },
+    {
+      "id": "1.11-1",
+      "track": "1.11",
+      "line": 1,
       "text": "Danke, ebenso! Wie gefällt es dir bei uns?",
-      "en": "Thank you, too! How do you like it with us?",
       "zh": "谢谢,也谢谢你你喜欢我们这儿吗?",
+      "en": "Thank you, too! How do you like it with us?",
       "audio": "audio/2a2fe1a6b3eb54bd.mp3"
     },
     {
+      "id": "1.11-2",
+      "track": "1.11",
+      "line": 2,
+      "text": "Gut, es ist alles o.k.",
+      "en": "All right, it's all right.",
+      "zh": "好了,没事了",
+      "audio": "audio/103c07bfc656f778.mp3"
+    },
+    {
+      "id": "1.11-3",
+      "track": "1.11",
+      "line": 3,
+      "text": "Das Essen in der Kantine auch?",
+      "en": "The food in the canteen, too?",
+      "zh": "食堂的食物呢?",
+      "audio": "audio/9a1a9299cb8cbb7a.mp3"
+    },
+    {
+      "id": "1.11-4",
+      "track": "1.11",
+      "line": 4,
+      "text": "Ich weiß nicht, ich bin heute zum ersten Mal hier.",
+      "en": "I don't know, I'm here for the first time today.",
+      "zh": "我不知道,这是我第一次来这里",
+      "audio": "audio/36ecd0637048ef04.mp3"
+    },
+    {
+      "id": "1.11-5",
+      "track": "1.11",
+      "line": 5,
+      "text": "Isst du nicht immer zu Mittag?",
+      "en": "Aren't you always eating lunch?",
+      "zh": "你不是经常吃午饭吗?",
+      "audio": "audio/949fe7419987f043.mp3"
+    },
+    {
+      "id": "1.11-6",
+      "track": "1.11",
+      "line": 6,
+      "text": "Doch, aber meistens esse ich im Lkw. Und gestern bin ich schnell in ein Autobahn- Restaurant gegangen. Aber das dauert lang und ist auch teuer.",
+      "en": "I do, but mostly I eat in the truck. And yesterday, I quickly went to a freeway restaurant. But it takes a long time and it's expensive.",
+      "zh": "大多数时候我都在卡车里吃饭昨天我去了一家高速公路餐馆但要花很長時間,而且很貴",
+      "audio": "audio/0bb455510338a0a9.mp3"
+    },
+    {
+      "id": "1.11-7",
+      "track": "1.11",
+      "line": 7,
+      "text": "Aha, deshalb habe ich dich hier noch nie gesehen. Übrigens, wann feierst du Einstand?",
+      "en": "Oh, that's why I've never seen you here. By the way, when are you celebrating your debut?",
+      "zh": "啊哈,这就是我从未在这里见过你的原因对了,你什么时候要办入场仪式?",
+      "audio": "audio/9495740adddcd2f1.mp3"
+    },
+    {
+      "id": "1.11-8",
+      "track": "1.11",
+      "line": 8,
+      "text": "Einstand feiern? Was ist denn das?",
+      "en": "Celebrate your stand? What's that?",
+      "zh": "庆祝一下? 那是什么?",
+      "audio": "audio/e1ce359103b5abf5.mp3"
+    },
+    {
+      "id": "1.12-2",
       "track": "1.12",
+      "line": 2,
       "text": "Hallo! Sind Sie neu hier?",
-      "en": "Hello! Are you new here?",
       "zh": "你好! 你是新来的吗?",
+      "en": "Hello! Are you new here?",
       "audio": "audio/5bb3aff31d8da62a.mp3"
     },
     {
+      "id": "1.12-3",
+      "track": "1.12",
+      "line": 3,
+      "text": "Ja, ich habe gestern angefangen. Mein Name ist Lenka Schmid.",
+      "en": "Yeah, I started yesterday. My name is Lenka Schmid.",
+      "zh": "是的,我昨天才开始的我叫Felka Schmid",
+      "audio": "audio/044053bd7fb179f6.mp3"
+    },
+    {
+      "id": "1.12-4",
+      "track": "1.12",
+      "line": 4,
+      "text": "Freut mich. Ich heiße Mara Fischer.",
+      "en": "Nice to meet you. My name is Mara Fischer.",
+      "zh": "幸會我叫玛拉·费舍尔",
+      "audio": "audio/6aa55291cb88511a.mp3"
+    },
+    {
+      "id": "1.13-0",
       "track": "1.13",
+      "line": 0,
       "text": "Hallo Mario. Kennst du unsere neue Kollegin? Das ist Eva, Eva Kowal.",
-      "en": "Hello, Mario. Do you know our new colleague? This is Eva, Eva Kowal.",
       "zh": "你好,马里奥. 你认识我们的新同事吗? 这是伊娃,伊娃·科瓦尔.",
+      "en": "Hello, Mario. Do you know our new colleague? This is Eva, Eva Kowal.",
       "audio": "audio/4da9a64199098d91.mp3"
     },
     {
+      "id": "1.13-1",
+      "track": "1.13",
+      "line": 1,
+      "text": "Hallo Eva, ich bin Mario.",
+      "en": "Hello Eva, I'm Mario.",
+      "zh": "你好,伊娃,我是马里奥",
+      "audio": "audio/16807691e620ebcf.mp3"
+    },
+    {
+      "id": "1.13-2",
+      "track": "1.13",
+      "line": 2,
+      "text": "Freut mich. Was machst du hier in der Firma, Mario?",
+      "en": "Nice to meet you. What are you doing here at the company, Mario?",
+      "zh": "幸會你来公司干什么,马里奥?",
+      "audio": "audio/0c52e63d0a8d8116.mp3"
+    },
+    {
+      "id": "1.13-3",
+      "track": "1.13",
+      "line": 3,
+      "text": "Ich arbeite in der Werkstatt.",
+      "en": "I work in the workshop.",
+      "zh": "我在修车厂工作",
+      "audio": "audio/3956d35e04556903.mp3"
+    },
+    {
+      "id": "1.14-0",
       "track": "1.14",
+      "line": 0,
       "text": "Guten Tag. Ich heiße Felix Meißner.",
-      "en": "Hello. My name is Felix Meißner.",
       "zh": "午安我叫菲利克斯·麦什纳",
+      "en": "Hello. My name is Felix Meißner.",
       "audio": "audio/22a6081d01790690.mp3"
     },
     {
+      "id": "1.14-1",
+      "track": "1.14",
+      "line": 1,
+      "text": "Ich bin Yvonne Ringer. Aber in unserem Kurs sagen wir alle „du“. Ist das o.k.?",
+      "en": "I'm Yvonne Ringer. But in our course, we all say \"you.\" Is that okay?",
+      "zh": "我是伊冯娜·林格但是在课堂上,我们说\"你\" 这样好吗?",
+      "audio": "audio/0ed11c72f2a75438.mp3"
+    },
+    {
+      "id": "1.14-2",
+      "track": "1.14",
+      "line": 2,
+      "text": "Ja klar, Yvonne. Ich bin Felix.",
+      "en": "Yeah, sure, Yvonne. I'm Felix.",
+      "zh": "当然伊冯娜我叫菲利克斯",
+      "audio": "audio/b3c1e5f758d03a47.mp3"
+    },
+    {
+      "id": "1.15-0",
       "track": "1.15",
+      "line": 0,
       "text": "Leandro, ich möchte dir unsere neue Kollegin vorstellen. Das ist Hanna Palmer.",
-      "en": "Leandro, I'd like you to meet our new colleague. This is Hanna Palmer.",
       "zh": "莱安乔,见见我们的新同事这是汉娜・帕尔默",
+      "en": "Leandro, I'd like you to meet our new colleague. This is Hanna Palmer.",
       "audio": "audio/c1d125f44b67c297.mp3"
     },
     {
+      "id": "1.15-1",
+      "track": "1.15",
+      "line": 1,
+      "text": "Freut mich, Frau Palmer. Ich heiße Leandro Koller. Wie gefällt es Ihnen hier?",
+      "en": "Nice to meet you, Mrs. Palmer. My name is Leandro Koller. How do you like it here?",
+      "zh": "很高兴见到你,帕尔默太太我叫莱安乔·科勒喜欢这里吗?",
+      "audio": "audio/38bd8fa450158eae.mp3"
+    },
+    {
+      "id": "1.15-2",
+      "track": "1.15",
+      "line": 2,
+      "text": "Sehr gut, danke. Was machen Sie?",
+      "en": "Very good, thank you. What are you doing?",
+      "zh": "很好,谢谢你在干什么?",
+      "audio": "audio/ccc4d68c6e0c2a0a.mp3"
+    },
+    {
+      "id": "1.15-3",
+      "track": "1.15",
+      "line": 3,
+      "text": "Ich bin der Haustechniker. Und Sie?",
+      "en": "I'm the building technician. And you?",
+      "zh": "我是家用工程师你呢?",
+      "audio": "audio/51fac93a01d18760.mp3"
+    },
+    {
+      "id": "1.15-4",
+      "track": "1.15",
+      "line": 4,
+      "text": "Ich bin die Assistentin von Frau Aschauer im Personalbüro.",
+      "en": "I'm Mrs. Aschauer's assistant at the staff office.",
+      "zh": "我是阿夏尔太太的助理在人事部工作",
+      "audio": "audio/4baaede81f55fb79.mp3"
+    },
+    {
+      "id": "1.15-5",
+      "track": "1.15",
+      "line": 5,
+      "text": "Oh, mein Telefon. Ich muss zurück ins Büro. Bis später.",
+      "en": "Oh, my phone. I have to get back to the office. See you later.",
+      "zh": "哦,我的电话我得回办公室了待会见",
+      "audio": "audio/f53cc44b68f4dbc1.mp3"
+    },
+    {
+      "id": "1.16-1",
       "track": "1.16",
+      "line": 1,
       "text": "Hallo Celia. Ich mache Mittagspause. Kommst du mit zum Bäcker?",
-      "en": "Hello, Celia. I'm on lunch break. Are you coming to the baker's?",
       "zh": "你好西莉亚我午休时间呢跟我一起去面包店吗?",
+      "en": "Hello, Celia. I'm on lunch break. Are you coming to the baker's?",
       "audio": "audio/b7f522c0b4b7def5.mp3"
     },
     {
+      "id": "1.16-2",
+      "track": "1.16",
+      "line": 2,
+      "text": "Nein, heute nicht, Betty.",
+      "en": "No, not today, Betty.",
+      "zh": "不,今天不行,贝蒂",
+      "audio": "audio/c8069db4d371be80.mp3"
+    },
+    {
+      "id": "1.16-3",
+      "track": "1.16",
+      "line": 3,
+      "text": "Hast du keinen Hunger?",
+      "en": "Aren't you hungry?",
+      "zh": "你不饿吗?",
+      "audio": "audio/e8212d3412fc5b2d.mp3"
+    },
+    {
+      "id": "1.16-4",
+      "track": "1.16",
+      "line": 4,
+      "text": "Doch, schon. Aber ich esse heute einen Salat.",
+      "en": "Yes, I do. But I'm eating a salad today.",
+      "zh": "- 是的,是的,是的. 但我今天想吃沙拉",
+      "audio": "audio/c089f233ebabeca2.mp3"
+    },
+    {
+      "id": "1.16-5",
+      "track": "1.16",
+      "line": 5,
+      "text": "Ach so. Dann bis gleich.",
+      "en": "Oh, that's right. See you later.",
+      "zh": "哦,是吗? 一会儿见",
+      "audio": "audio/058d2f31333c8a29.mp3"
+    },
+    {
+      "id": "1.16-6",
+      "track": "1.16",
+      "line": 6,
+      "text": "Kannst du mir bitte ein Stück Kuchen mitbringen? Ich habe bestimmt später …",
+      "en": "Can you bring me a piece of cake, please? I'll bet I did later...",
+      "zh": "你能带块蛋糕过来吗? 过会儿我会...",
+      "audio": "audio/a6b42c7d134cef52.mp3"
+    },
+    {
+      "id": "1.17-0",
       "track": "1.17",
+      "line": 0,
       "text": "So, da bin ich wieder. Hier ist dein Kuchen, Celia.",
-      "en": "Here I am again. Here's your cake, Celia.",
       "zh": "我回来了这是你的蛋糕西莉亚",
+      "en": "Here I am again. Here's your cake, Celia.",
       "audio": "audio/ccd17107a83f8c75.mp3"
     },
     {
+      "id": "1.17-1",
+      "track": "1.17",
+      "line": 1,
+      "text": "Der sieht lecker aus. Wie viel hat er gekostet?",
+      "en": "It looks delicious. How much did it cost?",
+      "zh": "看起来很好吃他花了多少钱?",
+      "audio": "audio/993e029b1623c76a.mp3"
+    },
+    {
+      "id": "1.17-2",
+      "track": "1.17",
+      "line": 2,
+      "text": "Zwei Euro 70.",
+      "en": "Two euros 70.",
+      "zh": "2欧元70.",
+      "audio": "audio/f3dea8c4d7c16985.mp3"
+    },
+    {
+      "id": "1.17-3",
+      "track": "1.17",
+      "line": 3,
+      "text": "Moment, hier. Danke.",
+      "en": "Wait, here. Thank you.",
+      "zh": "等等,这里谢谢",
+      "audio": "audio/75ebb175e7787a31.mp3"
+    },
+    {
+      "id": "1.17-4",
+      "track": "1.17",
+      "line": 4,
+      "text": "Gern. Tut mir leid, dass ich so lange weg war. Es waren so viele Leute in der Bäckerei.",
+      "en": "Sure. I'm sorry I've been gone so long. There were so many people in the bakery.",
+      "zh": "乐意之至抱歉我离开这么久面包店的人太多了",
+      "audio": "audio/688da7664f7ac8f4.mp3"
+    },
+    {
+      "id": "1.17-5",
+      "track": "1.17",
+      "line": 5,
+      "text": "Ach ja, klar. Morgen ist die Bäckerei geschlossen. Es ist Feiertag und alle kaufen heute noch ein.",
+      "en": "Oh, yeah, sure. The bakery will be closed tomorrow. It's a holiday and everyone's still buying it.",
+      "zh": "哦,是的,当然. 明天面包店就要关门了今天是节日大家都在购物",
+      "audio": "audio/e19092bf5a85dd44.mp3"
+    },
+    {
+      "id": "1.18-0",
       "track": "1.18",
+      "line": 0,
       "text": "Was machst du morgen?",
-      "en": "What are you doing tomorrow?",
       "zh": "你明天做什么?",
+      "en": "What are you doing tomorrow?",
       "audio": "audio/0b953f161ba3ca5e.mp3"
     },
     {
+      "id": "1.18-1",
+      "track": "1.18",
+      "line": 1,
+      "text": "Ich weiß es noch nicht genau. Ich will lange schlafen. Das ist sicher.",
+      "en": "I don't know yet. I want to sleep long. That's for sure.",
+      "zh": "我还不知道我想睡很久安全起见",
+      "audio": "audio/17fa6841036cbd05.mp3"
+    },
+    {
+      "id": "1.18-2",
+      "track": "1.18",
+      "line": 2,
+      "text": "Du hast es gut. Aber ich muss früh aufstehen.",
+      "en": "You're good. But I have to get up early.",
+      "zh": "你做得很好但我得早起",
+      "audio": "audio/e0c6d277ec5e7384.mp3"
+    },
+    {
+      "id": "1.18-3",
+      "track": "1.18",
+      "line": 3,
+      "text": "Aber morgen musst du doch nicht arbeiten.",
+      "en": "But you don't have to work tomorrow.",
+      "zh": "但你明天不用上班了",
+      "audio": "audio/2e0148575e24c11c.mp3"
+    },
+    {
+      "id": "1.18-4",
+      "track": "1.18",
+      "line": 4,
+      "text": "Nein, das nicht. Aber ich fahre zu einer Freundin nach Hamburg. Sie hat mich zum Geburtstag eingeladen. Ich habe sie schon lange nicht mehr gesehen. Und du weißt ja, wie das ist …",
+      "en": "No, not that. But I'm going to see a friend in Hamburg. She invited me for my birthday. I haven't seen her in a long time. And you know what that's like...",
+      "zh": "不,不是这个但我要去汉堡找朋友她邀请我过生日我好久没见过她了你知道那是什么感觉...",
+      "audio": "audio/0ccb7dbafcf3038e.mp3"
+    },
+    {
+      "id": "1.19-0",
       "track": "1.19",
+      "line": 0,
       "text": "Wie war dein Besuch in Hamburg?",
-      "en": "How was your visit to Hamburg?",
       "zh": "你到汉堡去得如何?",
+      "en": "How was your visit to Hamburg?",
       "audio": "audio/4eaa144413091f8b.mp3"
     },
     {
+      "id": "1.19-1",
+      "track": "1.19",
+      "line": 1,
+      "text": "Ach, schön, aber viel zu kurz. Und was machst du am Sonntag?",
+      "en": "Oh, fine, but way too short. And what are you doing on Sunday?",
+      "zh": "好吧,但太短了星期天你做什么?",
+      "audio": "audio/9248ce00622c5df1.mp3"
+    },
+    {
+      "id": "1.19-2",
+      "track": "1.19",
+      "line": 2,
+      "text": "Tim und ich machen am Nachmittag einen Spaziergang. Am Abend gehe ich ins Kino.",
+      "en": "Tim and I are taking a walk in the afternoon. In the evening, I go to the movies.",
+      "zh": "我和蒂姆下午去散步晚上我去看电影",
+      "audio": "audio/f0385d0109fa1d44.mp3"
+    },
+    {
+      "id": "1.19-3",
+      "track": "1.19",
+      "line": 3,
+      "text": "Kommt Tim mit ins Kino?",
+      "en": "Is Tim coming to the movies?",
+      "zh": "蒂姆会去看电影吗?",
+      "audio": "audio/168c216eb589df88.mp3"
+    },
+    {
+      "id": "1.19-4",
+      "track": "1.19",
+      "line": 4,
+      "text": "Nein.",
+      "en": "Nope.",
+      "zh": "不",
+      "audio": "audio/e5a9d22863505671.mp3"
+    },
+    {
+      "id": "1.19-5",
+      "track": "1.19",
+      "line": 5,
+      "text": "Geht er nicht gern ins Kino?",
+      "en": "He doesn't like going to the movies?",
+      "zh": "他不喜欢看电影?",
+      "audio": "audio/7f37897f65e05379.mp3"
+    },
+    {
+      "id": "1.19-6",
+      "track": "1.19",
+      "line": 6,
+      "text": "Doch, aber er trifft ein paar Freunde. Er hat den Film schon gesehen. Möchtest du mitkommen? Der Film ist für dich bestimmt auch …",
+      "en": "Yeah, but he's meeting some friends. He's already seen the movie. Would you like to come with me? The movie is for you too...",
+      "zh": "认识,但他认识一些朋友他看过这部电影了你想和我一起去吗? 这部电影一定也适合你",
+      "audio": "audio/438fcc8c06e659f3.mp3"
+    },
+    {
+      "id": "1.21-0",
       "track": "1.21",
+      "line": 0,
       "text": "Wann rufst du mich an? Was ist los? Warum kommst du nicht mit?",
-      "en": "When are you gonna call me? What's going on? Why don't you come with me?",
       "zh": "你什么时候给我打电话? 怎么了? 你为什么不跟我一起去?",
+      "en": "When are you gonna call me? What's going on? Why don't you come with me?",
       "audio": "audio/f0efae4fec55a080.mp3"
     },
     {
+      "id": "1.22-0",
       "track": "1.22",
+      "line": 0,
       "text": "Hey, hallo Ines!",
-      "en": "Hey, hello, Ines!",
       "zh": "嗨,你好,伊内斯!",
+      "en": "Hey, hello, Ines!",
       "audio": "audio/044aac25b711ffd8.mp3"
     },
     {
+      "id": "1.22-1",
+      "track": "1.22",
+      "line": 1,
+      "text": "Hi Jan. Wie geht’s? Ich habe gehört, du bist umgezogen. Wo wohnst du jetzt?",
+      "en": "Hi, Jan. How's it going? I heard you moved. Where do you live now?",
+      "zh": "嗨,杨怎么样了? 我听说你搬家了你现在住哪?",
+      "audio": "audio/1ad42ced20e3aeb4.mp3"
+    },
+    {
+      "id": "1.22-2",
+      "track": "1.22",
+      "line": 2,
+      "text": "In der Elisenstraße. Maia und ich haben dort eine Wohnung gefunden. Ziemlich klein, aber schön und mit Balkon.",
+      "en": "In Elisenstrasse. Maia and I found an apartment there. Pretty small, but nice and with balcony.",
+      "zh": "在伊利斯街我和梅雅在那里找到公寓很小,但很漂亮,有阳台",
+      "audio": "audio/9dd267f2d8bac90b.mp3"
+    },
+    {
+      "id": "1.22-3",
+      "track": "1.22",
+      "line": 3,
+      "text": "Hast du nette Nachbarn?",
+      "en": "Do you have nice neighbors?",
+      "zh": "你邻居好吗?",
+      "audio": "audio/56c4d20c1eb9a2f7.mp3"
+    },
+    {
+      "id": "1.22-4",
+      "track": "1.22",
+      "line": 4,
+      "text": "Das weiß ich noch nicht. Ich habe erst einen Mann im Erdgeschoss kennengelernt. Wir sind im zweiten Stock.",
+      "en": "I don't know yet. I just met a man on the ground floor. We're on the second floor.",
+      "zh": "还不知道我在一楼认识了一个人我们在二楼",
+      "audio": "audio/e632d5f00d9b2a7c.mp3"
+    },
+    {
+      "id": "1.22-5",
+      "track": "1.22",
+      "line": 5,
+      "text": "Wie viele Wohnungen gibt es in eurem Stock?",
+      "en": "How many apartments are there on your floor?",
+      "zh": "你们的楼层有多少公寓?",
+      "audio": "audio/9c5ce8a4a47493e6.mp3"
+    },
+    {
+      "id": "1.22-6",
+      "track": "1.22",
+      "line": 6,
+      "text": "Bei uns im zweiten Stock sind noch drei andere Wohnungen. Maia und ich möchten unsere Nachbarn gern kennenlernen. Wie machen wir das am besten? Was hast du gemacht, Ines?",
+      "en": "We have three other apartments on the second floor. Maia and I would like to meet our neighbors. How do we do that? What did you do, Ines?",
+      "zh": "二楼还有三间公寓我和梅阿想见见邻居们我们怎么才能做到最好? 你做了什么,伊内斯?",
+      "audio": "audio/86bc8c7ccf96ecae.mp3"
+    },
+    {
+      "id": "1.22-7",
+      "track": "1.22",
+      "line": 7,
+      "text": "Ich bin zu den Nachbarn gegangen und habe mich vorgestellt. Und die Frau direkt gegenüber habe ich zum Kaffee eingeladen. Sie hat einen Kuchen mitgebracht. Das war nett, wir haben viel geredet.",
+      "en": "I went to the neighbors and introduced myself. And the woman right across the street I invited for coffee. She brought a cake. That was nice, we talked a lot.",
+      "zh": "我去邻居家自我介绍我请了那个女人去喝咖啡她带了蛋糕来真是太好了我们聊了很多",
+      "audio": "audio/bd7be019be781631.mp3"
+    },
+    {
+      "id": "1.22-8",
+      "track": "1.22",
+      "line": 8,
+      "text": "Ich glaube, das machen wir auch. Maia findet das bestimmt auch gut.",
+      "en": "I think we'll do the same. I'm sure Maia likes it too.",
+      "zh": "我想我们也这样做了. 我想梅阿也觉得这样很好",
+      "audio": "audio/0feea4ac9a8e7ea0.mp3"
+    },
+    {
+      "id": "1.22-9",
+      "track": "1.22",
+      "line": 9,
+      "text": "Bei uns gibt es im Sommer auch immer ein kleines Fest draußen im Hof. Ein Nachbar grillt, andere bringen Getränke und Kuchen. Das ist immer schön, da kann man mit allen reden.",
+      "en": "There is always a small party out in the yard in the summer. A neighbor grills, others bring drinks and cakes. That's always nice, you can talk to everyone.",
+      "zh": "夏天在院子里有个小派对一个邻居烧烤,另一个带饮料和蛋糕来一向都很美好,你可以跟任何人聊天",
+      "audio": "audio/bc92141796a33963.mp3"
+    },
+    {
+      "id": "1.22-10",
+      "track": "1.22",
+      "line": 10,
+      "text": "Das mache ich nicht so gern, die Nachbarn müssen nicht alles wissen.",
+      "en": "I don't like to do that. Neighbors don't have to know everything.",
+      "zh": "我不喜欢这样邻居不需要知道一切",
+      "audio": "audio/7c06efa369bf3ac6.mp3"
+    },
+    {
+      "id": "1.22-11",
+      "track": "1.22",
+      "line": 11,
+      "text": "Du musst auch nicht so viel erzählen. Aber du willst doch die Leute besser kennenlernen.",
+      "en": "You don't have to tell me that much. But you want to get to know people better.",
+      "zh": "你也不用多说但你想多了解别人",
+      "audio": "audio/5fa5d1a885d5f6b0.mp3"
+    },
+    {
+      "id": "1.22-12",
+      "track": "1.22",
+      "line": 12,
+      "text": "Ja, ja, da hast du recht. Wir machen das so und …",
+      "en": "Yeah, yeah, you're right. We do it like this and...",
+      "zh": "是的,是的,你是对的. 我们这样做,然后...",
+      "audio": "audio/cdf174bf22f22ef3.mp3"
+    },
+    {
+      "id": "1.23-0",
+      "track": "1.23",
+      "line": 0,
+      "text": "Nachricht 1 Hier ist Lilli Zeller aus der Nebenwohnung. Liebe Nachbarn, danke für die Einladung. Das ist sehr nett von Ihnen und ich möchte gern kommen. Es gibt nur ein kleines Problem. Ich arbeite am Samstag immer bis vier und komme erst gegen halb fünf nach Hause. Vielleicht sind Sie dann noch da. Ich hoffe, es klappt am Samstag.",
+      "en": "Message 1 This is Lilli Zeller from the apartment next door. Dear neighbors, thank you for inviting me. That's very kind of you and I'd like to come. There's only one small problem. I always work until 4:00 on Saturday and come home at about 5:30. Maybe you'll still be there. I hope it works on Saturday.",
+      "zh": "我是隔壁公寓的莉莉·格列勒亲爱的邻居们,谢谢你的邀请你人真好,我想去只有一个小问题我周六工作到四点半,五点半才回家也许你还会在这里希望星期六能成功",
+      "audio": "audio/ea2748ecbe747316.mp3"
+    },
+    {
+      "id": "1.24-0",
+      "track": "1.24",
+      "line": 0,
+      "text": "Hallo, hier ist Branco Simić. Meine Frau und ich sind am Samstag leider nicht da, wir besuchen unseren Sohn und seine Familie. Aber wir möchten Sie gern kennenlernen. Haben Sie am Sonntag Zeit? Am Abend, so um sechs? Dann kommen Sie zu uns. Geben Sie uns doch kurz Bescheid: 0891/98675423. Hoffentlich bis Sonntag.",
+      "en": "Hello, it's Branco Simić. My wife and I are not here on Saturday, we visit our son and his family. But we'd like to meet you. Do you have time on Sunday? In the evening, at six? Then come to us. Let us know briefly: 0891/98675423. I hope until Sunday.",
+      "zh": "你好,我是布兰科西米星期六我和我妻子不在我们去看望我们的儿子和家人但我们想见见你星期天有空吗? 下午六点左右? 那就来我们这吧给我们一点提示,0891/98675423 希望到星期天吧",
+      "audio": "audio/9bdf10d4a36d3883.mp3"
+    },
+    {
+      "id": "1.25-0",
+      "track": "1.25",
+      "line": 0,
+      "text": "Danke für die Einladung, ich komme gern. Ich habe nur eine Frage: Ich habe zwei kleine Kinder und einen Hund. Können wir alle zusammen kommen? Die Kinder kann ich nicht allein lassen. Wenn der Hund ein Problem ist, rufen Sie mich doch bitte zurück. Wir sehen uns aber vielleicht auch mal im Treppenhaus. Bis dann, Xenia Holzer.",
+      "en": "Thank you for inviting me. I'd love to come. I just have one question: I have two small children and one dog. Can we all get together? I can't leave the kids alone. If the dog is a problem, please call me back. I'll see you in the stairwell. See you, Xenia Holzer.",
+      "zh": "谢谢你的邀请,我很乐意来我只有一个问题,我有两个小孩和一只狗我们能不能一起去? 我不能丢下孩子不管如果狗有问题请回电但也许以后在楼梯间见再见克尼娅·霍克勒",
+      "audio": "audio/6d0a138c218f9a92.mp3"
+    },
+    {
+      "id": "1.26-0",
       "track": "1.26",
+      "line": 0,
+      "text": "Für alle, die jetzt langsam müde werden: Wir sind gleich fertig. Zum Schluss noch eine wichtige Information für alle: Im Sommer gibt es ein Fest, ein großes Sommerfest. Wir feiern",
+      "en": "For those who are getting tired now, we're almost done. Finally, an important information for everyone: in summer there is a festival, a big summer festival. ♪ We're celebrating ♪",
+      "zh": "累得要死的人,我们快结束了最后,对于大家来说,最重要的是... ...夏季有个盛宴,一个盛夏的盛宴我们庆祝一下",
+      "audio": "audio/7168335f0c2ec06a.mp3"
+    },
+    {
+      "id": "1.26-1",
+      "track": "1.26",
+      "line": 1,
       "text": "Jahre Firma Köhne und Co. In der nächsten Woche gibt es genaue Informationen.",
-      "en": "Years Company Köhne and Co. There'll be detailed information next week.",
       "zh": "科恩公司和公司多年之久下星期就会得到准确的信息",
+      "en": "Years Company Köhne and Co. There'll be detailed information next week.",
       "audio": "audio/2c1d435d0e0bdadd.mp3"
+    },
+    {
+      "id": "1.26-2",
+      "track": "1.26",
+      "line": 2,
+      "text": "Wann ist denn das Fest? Gibt es schon ein Datum?",
+      "en": "When's the party? Is there a date yet?",
+      "zh": "节日是几点? 有日期吗?",
+      "audio": "audio/6ace52badac34d8d.mp3"
+    },
+    {
+      "id": "1.26-3",
+      "track": "1.26",
+      "line": 3,
+      "text": "Ja, das Sommerfest ist am Freitag, dem 9. Juli. Das Fest beginnt am Nachmittag um 16:00 Uhr.",
+      "en": "Yes, the summer festival is on Friday, the 9th. July. The festival starts at 16:00 in the afternoon.",
+      "zh": "是的,夏季节是9号星期五七月. 下午四点开幕",
+      "audio": "audio/2e4ea62e349a20e1.mp3"
+    },
+    {
+      "id": "1.26-4",
+      "track": "1.26",
+      "line": 4,
+      "text": "Und wo ist das Fest? Gibt es schon einen Ort?",
+      "en": "And where's the party? Is there a place yet?",
+      "zh": "派对在哪里? 有地方可去吗?",
+      "audio": "audio/ef50893d26adffb2.mp3"
+    },
+    {
+      "id": "1.26-5",
+      "track": "1.26",
+      "line": 5,
+      "text": "Das Fest ist im Seepark, im Restaurant Eden. Da kann man sehr gut essen und trinken. Wichtig: Man muss sich anmelden, die Firma muss das Fest planen. Bis zum 18. Juni muss man sich anmelden.",
+      "en": "The festival is in the lake park, in the restaurant Eden. You can eat and drink very well. Important: You have to register, the company has to plan the party. ==References== June you have to register.",
+      "zh": "节日就在伊甸园的湖边公园里吃喝自如重要的是,你得登记,公司要计划宴会到18号为止 6月必须登记.",
+      "audio": "audio/77e56fa4dfd0b179.mp3"
+    },
+    {
+      "id": "1.26-6",
+      "track": "1.26",
+      "line": 6,
+      "text": "Bis wann muss man sich anmelden? Das habe ich nicht verstanden.",
+      "en": "Until when do you have to register? I didn't understand.",
+      "zh": "登机时间是几点? 我不明白",
+      "audio": "audio/0c884d32c3c3f496.mp3"
+    },
+    {
+      "id": "1.26-7",
+      "track": "1.26",
+      "line": 7,
+      "text": "Bis zum 18. Juni. Die Anmeldung ist im Personalbüro bei Frau Aschauer. Und noch etwas: Auch die Partnerinnen und Partner sind eingeladen. Nächste Woche gibt es genaue Informationen. Sie bekommen alle noch eine E-Mail …",
+      "en": "==References== ==References== The registration is in the personnel office with Mrs. Aschauer. And one more thing: the partners are also invited. There'll be detailed information next week. You'll all get an e-mail...",
+      "zh": "到18号为止六月登记在阿夏尔女士的人力资源办公室还有一件事,请合伙人和合伙人参加下星期会提供准确的信息他们都会收到一封邮件...",
+      "audio": "audio/ea2d5e962bd85018.mp3"
     }
   ]
 }

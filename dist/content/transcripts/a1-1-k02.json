@@ -125,122 +125,858 @@
   ],
   "speakingQuests": [
     {
+      "id": "1.30-2",
       "track": "1.30",
+      "line": 2,
       "text": "Willkommen bei Digipak, Frau Bitok! Und alles Gute für das Praktikum!",
-      "en": "Welcome to Digipak, Mrs. Bitok! And all the best for the internship!",
       "zh": "欢迎光临迪波克,比特克夫人! 祝你实习顺利",
+      "en": "Welcome to Digipak, Mrs. Bitok! And all the best for the internship!",
       "audio": "audio/f8bdf0bc455ec2ab.mp3"
     },
     {
+      "id": "1.30-3",
+      "track": "1.30",
+      "line": 3,
+      "text": "Danke!",
+      "en": "Thank you!",
+      "zh": "谢谢!",
+      "audio": "audio/917b4c92f2319297.mp3"
+    },
+    {
+      "id": "1.30-4",
+      "track": "1.30",
+      "line": 4,
+      "text": "Wir machen jetzt die Anmeldung. Wie ist Ihre Handynummer, bitte?",
+      "zh": "我们现在开始登记了你的手机号是多少?",
+      "en": "We'll do the registration now. What's your phone number, please?",
+      "audio": "audio/9699e77c3e4878da.mp3"
+    },
+    {
+      "id": "1.30-5",
+      "track": "1.30",
+      "line": 5,
+      "text": "0175 98 76 54 32.",
+      "en": "Read as: 0175 98 76 54 32.",
+      "zh": "读作：0175 987765432",
+      "audio": "audio/36ec3805cf1232c8.mp3"
+    },
+    {
+      "id": "1.30-6",
+      "track": "1.30",
+      "line": 6,
+      "text": "Entschuldigung, wie ist die Nummer?",
+      "en": "Excuse me, what's the number?",
+      "zh": "不好意思,电话是多少?",
+      "audio": "audio/82f529c5ac7564b5.mp3"
+    },
+    {
+      "id": "1.30-8",
+      "track": "1.30",
+      "line": 8,
+      "text": "Vielen Dank.",
+      "en": "Thank you.",
+      "zh": "谢谢",
+      "audio": "audio/16c48d3be01c19bf.mp3"
+    },
+    {
+      "id": "1.31-0",
       "track": "1.31",
+      "line": 0,
       "text": "Wie ist deine E-Mail-Adresse?",
       "zh": "你的电子邮箱地址是什么？",
       "en": "What is your email address?",
       "audio": "audio/ade7ee601ee079af.mp3"
     },
     {
+      "id": "1.31-1",
+      "track": "1.31",
+      "line": 1,
+      "text": "artem-melnik@postel.de.",
+      "en": "artem-melnik@postel.de.",
+      "zh": "读作：artem-melnik@ postel. kde.",
+      "audio": "audio/f982dc5bd84d4a0e.mp3"
+    },
+    {
+      "id": "1.31-2",
+      "track": "1.31",
+      "line": 2,
+      "text": "Wie bitte? Bitte noch einmal langsam!",
+      "en": "Excuse me? Take it easy, please.",
+      "zh": "什么? 请再慢一点!",
+      "audio": "audio/522f88572fc1b99f.mp3"
+    },
+    {
+      "id": "1.32-0",
       "track": "1.32",
+      "line": 0,
       "text": "Wie heißt deine Tochter?",
-      "en": "What's your daughter's name?",
       "zh": "你女儿叫什么名字?",
+      "en": "What's your daughter's name?",
       "audio": "audio/aaccad63238d846c.mp3"
     },
     {
+      "id": "1.32-1",
+      "track": "1.32",
+      "line": 1,
+      "text": "Hanna.",
+      "en": "Hanna.",
+      "zh": "漢娜.",
+      "audio": "audio/f3574e0e619db72f.mp3"
+    },
+    {
+      "id": "1.32-2",
+      "track": "1.32",
+      "line": 2,
+      "text": "Wie bitte?",
+      "en": "Excuse me?",
+      "zh": "什么?",
+      "audio": "audio/c2245272341c69eb.mp3"
+    },
+    {
+      "id": "1.32-3",
+      "track": "1.32",
+      "line": 3,
+      "text": "Hanna. Und wie heißt er?",
+      "en": "Hanna. What's his name?",
+      "zh": "漢娜. 他叫什么名字?",
+      "audio": "audio/471f991e29dd5ba2.mp3"
+    },
+    {
+      "id": "1.32-4",
+      "track": "1.32",
+      "line": 4,
+      "text": "Dennis.",
+      "en": "Dennis.",
+      "zh": "丹尼斯",
+      "audio": "audio/e76ef3f02f1e2db9.mp3"
+    },
+    {
+      "id": "1.33-0",
       "track": "1.33",
+      "line": 0,
       "text": "Und, wie ist Kroatien?",
-      "en": "So, what's Croatia like?",
       "zh": "克罗地亚怎么样?",
+      "en": "So, what's Croatia like?",
       "audio": "audio/9cecc91e1010ca2c.mp3"
     },
     {
+      "id": "1.33-1",
+      "track": "1.33",
+      "line": 1,
+      "text": "Super! Du, eine Frage: Wie ist die Adresse von dem Restaurant?",
+      "en": "Great! You, one question: What's the address of the restaurant?",
+      "zh": "太好了! 我问你,餐厅的地址是什么?",
+      "audio": "audio/986305a5102fd90c.mp3"
+    },
+    {
+      "id": "1.33-2",
+      "track": "1.33",
+      "line": 2,
+      "text": "Oh, hmm …, Moment bitte! … Glavna ulica 8, Hauptstraße 8.",
+      "en": "Oh, hmm... wait a minute! ... Glavna ulica 8, main street 8.",
+      "zh": "哦,嗯,等一下! ... 格拉夫那·乌里卡8号,主干道8号",
+      "audio": "audio/e252c499a3cdf1f3.mp3"
+    },
+    {
+      "id": "1.33-3",
+      "track": "1.33",
+      "line": 3,
+      "text": "Danke, alles klar!",
+      "en": "Thank you, all right!",
+      "zh": "谢谢,没问题!",
+      "audio": "audio/4fd3e7f29620160a.mp3"
+    },
+    {
+      "id": "1.34-0",
       "track": "1.34",
+      "line": 0,
       "text": "h Minus w Unterstrich kurrer at info Punkt com",
-      "en": "h, hyphen, w, underscore, kurrer, at, info, dot, com",
       "zh": "h、连字符、w、下划线、kurrer、at、info、点、com",
+      "en": "h, hyphen, w, underscore, kurrer, at, info, dot, com",
       "audio": "audio/bd34deaaceeac2b2.mp3"
     },
     {
+      "id": "1.35-2",
       "track": "1.35",
+      "line": 2,
       "text": "artem Minus melnik at postel Punkt de",
-      "en": "artem, hyphen, melnik, at, postel, dot, de",
       "zh": "artem、连字符、melnik、at、postel、点、de",
+      "en": "artem, hyphen, melnik, at, postel, dot, de",
       "audio": "audio/3f49ffa0cfa1944f.mp3"
     },
     {
+      "id": "1.35-3",
+      "track": "1.35",
+      "line": 3,
+      "text": "Bitte noch einmal langsam!",
+      "en": "Take it easy, please.",
+      "zh": "请再慢一点!",
+      "audio": "audio/8abe65d5297293cd.mp3"
+    },
+    {
+      "id": "1.36-0",
       "track": "1.36",
+      "line": 0,
       "text": "Wie ist Ihre E-Mail-Adresse?",
-      "en": "What is your e-mail address?",
       "zh": "你的电子邮件地址是什么?",
+      "en": "What is your e-mail address?",
       "audio": "audio/82288318f0c5625b.mp3"
     },
     {
+      "id": "1.36-1",
+      "track": "1.36",
+      "line": 1,
+      "text": "herr Unterstrich soltani at gagglemail Punkt com",
+      "en": "underscore soltani at gagglemail point com",
+      "zh": "下划线下划线",
+      "audio": "audio/6d0d7aaf12c4e5aa.mp3"
+    },
+    {
+      "id": "1.37-1",
       "track": "1.37",
+      "line": 1,
       "text": "bella Minus morante at wupp Punkt it",
-      "en": "bella, hyphen, morante, at, wupp, dot, it",
       "zh": "bella、连字符、morante、at、wupp、点、it",
+      "en": "bella, hyphen, morante, at, wupp, dot, it",
       "audio": "audio/57da0cab55298207.mp3"
     },
     {
+      "id": "1.38-0",
       "track": "1.38",
+      "line": 0,
       "text": "Hi Adita, wo bist du? Alle sind schon da!",
-      "en": "Hi Adita, where are you? Everybody's already here!",
       "zh": "嗨,阿迪塔,你在哪里? 大家都到齐了!",
+      "en": "Hi Adita, where are you? Everybody's already here!",
       "audio": "audio/3da65563510f1528.mp3"
     },
     {
+      "id": "1.38-1",
+      "track": "1.38",
+      "line": 1,
+      "text": "Ja, ich komme! Entschuldigung, wie ist deine",
+      "en": "Yes, I'm coming! Excuse me, how's your",
+      "zh": "是的,我来了! 抱歉,你的呢?",
+      "audio": "audio/63cbc00beca2c225.mp3"
+    },
+    {
+      "id": "1.38-2",
+      "track": "1.38",
+      "line": 2,
+      "text": "Hauptstraße 36.",
+      "en": "Main street 36.",
+      "zh": "36号公路",
+      "audio": "audio/50cb271ac6efc9ee.mp3"
+    },
+    {
+      "id": "1.38-3",
+      "track": "1.38",
+      "line": 3,
+      "text": "Ah, 36, nicht 63!! Ich bin sofort da!",
+      "en": "Oh, 36, not 63!! I'll be right there!",
+      "zh": "36,不是63! 我马上过去!",
+      "audio": "audio/4fb4d3e47db51463.mp3"
+    },
+    {
+      "id": "1.38-4",
+      "track": "1.38",
+      "line": 4,
+      "text": "Alles klar!",
+      "en": "All right!",
+      "zh": "安全!",
+      "audio": "audio/7fad05b0a4ac38f0.mp3"
+    },
+    {
+      "id": "1.40-0",
+      "track": "1.40",
+      "line": 0,
+      "text": "1 30",
+      "en": "Read as: 1 30",
+      "zh": "读作：130",
+      "audio": "audio/683363b690f03cef.mp3"
+    },
+    {
+      "id": "1.40-1",
+      "track": "1.40",
+      "line": 1,
+      "text": "2 25",
+      "en": "Read as: 2 25",
+      "zh": "读作：225",
+      "audio": "audio/33b87427ac735ba7.mp3"
+    },
+    {
+      "id": "1.40-2",
+      "track": "1.40",
+      "line": 2,
+      "text": "3 16",
+      "en": "Read as: 3 16",
+      "zh": "读作：3 16",
+      "audio": "audio/3e2c0f95edd03810.mp3"
+    },
+    {
+      "id": "1.40-3",
+      "track": "1.40",
+      "line": 3,
+      "text": "4 91",
+      "en": "Read as: 4 91",
+      "zh": "4191年",
+      "audio": "audio/4b7cad28784b69d6.mp3"
+    },
+    {
+      "id": "1.40-4",
+      "track": "1.40",
+      "line": 4,
+      "text": "5 56",
+      "en": "Read as: 5 56",
+      "zh": "读作：556",
+      "audio": "audio/ea615fafe28fa7d7.mp3"
+    },
+    {
+      "id": "1.40-5",
+      "track": "1.40",
+      "line": 5,
+      "text": "6 80",
+      "en": "Read as: 6 80",
+      "zh": "读作：680",
+      "audio": "audio/40fc072fc13c1678.mp3"
+    },
+    {
+      "id": "1.42-1",
       "track": "1.42",
+      "line": 1,
+      "text": "Hallo Abbas.",
+      "en": "Hello, Abbas.",
+      "zh": "你好,阿巴斯",
+      "audio": "audio/3013b895b845d361.mp3"
+    },
+    {
+      "id": "1.42-2",
+      "track": "1.42",
+      "line": 2,
       "text": "Guten Abend Bella.",
-      "en": "Good evening, Bella.",
       "zh": "晚上好 Bella",
+      "en": "Good evening, Bella.",
       "audio": "audio/c1c5ca6b46d34f6c.mp3"
     },
     {
+      "id": "1.42-3",
+      "track": "1.42",
+      "line": 3,
+      "text": "Wie geht’s?",
+      "en": "How's it going?",
+      "zh": "怎么样了?",
+      "audio": "audio/3d7b22cfcfcabdc9.mp3"
+    },
+    {
+      "id": "1.42-4",
+      "track": "1.42",
+      "line": 4,
+      "text": "Gut. Ich mache heute Abend Fotos.",
+      "en": "Good. I'm taking pictures tonight.",
+      "zh": "很好我今晚要拍照",
+      "audio": "audio/db484597e688ef5a.mp3"
+    },
+    {
+      "id": "1.42-5",
+      "track": "1.42",
+      "line": 5,
+      "text": "Toll! Schickst du die Fotos?",
+      "en": "Great! Will you send the photos?",
+      "zh": "太好了! 你发照片了吗?",
+      "audio": "audio/88b1db12193adfa8.mp3"
+    },
+    {
+      "id": "1.42-6",
+      "track": "1.42",
+      "line": 6,
+      "text": "Ja, klar! Bist du bei Facebook?",
+      "en": "Yeah, sure! Are you on Facebook?",
+      "zh": "当然! 你在Facebook上吗?",
+      "audio": "audio/61ad545269f517e1.mp3"
+    },
+    {
+      "id": "1.42-7",
+      "track": "1.42",
+      "line": 7,
+      "text": "Nein.",
+      "en": "Nope.",
+      "zh": "不",
+      "audio": "audio/e5a9d22863505671.mp3"
+    },
+    {
+      "id": "1.42-8",
+      "track": "1.42",
+      "line": 8,
+      "text": "Hast du E-Mail?",
+      "en": "You got an e-mail?",
+      "zh": "你有邮件吗?",
+      "audio": "audio/07995f8e8959f708.mp3"
+    },
+    {
+      "id": "1.42-9",
+      "track": "1.42",
+      "line": 9,
+      "text": "Ja, meine E-Mail-Adresse ist: bella-morante@wupp.it",
+      "en": "Yes, my email address is: bella-morante@wupp.it",
+      "zh": "是的,我的电子邮件地址是: bella-morturn@ wip.it",
+      "audio": "audio/9aa8373c46e45b30.mp3"
+    },
+    {
+      "id": "1.43-0",
       "track": "1.43",
+      "line": 0,
       "text": "Sag mal, Abbas, ist Pavlos bei Facebook?",
-      "en": "Tell me, Abbas, is Pavlos on Facebook?",
       "zh": "告诉我,阿巴斯,帕沃斯在脸书吗?",
+      "en": "Tell me, Abbas, is Pavlos on Facebook?",
       "audio": "audio/a54bdbd4dd1f20d2.mp3"
     },
     {
-      "track": "1.50",
-      "text": "Wir machen jetzt die Anmeldung. Wie ist Ihre Handynummer, bitte?",
-      "en": "We'll do the registration now. What's your phone number, please?",
-      "zh": "我们现在开始登记了你的手机号是多少?",
-      "audio": "audio/9699e77c3e4878da.mp3"
+      "id": "1.43-1",
+      "track": "1.43",
+      "line": 1,
+      "text": "Nein, er hat nur Signal und Instagram.",
+      "en": "No, he just has signal and Instagram.",
+      "zh": "不,他只有信息和信号",
+      "audio": "audio/50b7516d1c5fc8cf.mp3"
     },
     {
+      "id": "1.43-2",
+      "track": "1.43",
+      "line": 2,
+      "text": "Wie ist sein Instagram-Name?",
+      "en": "What's his Instagram name?",
+      "zh": "他的Instagram名字是什么?",
+      "audio": "audio/1d174e1f04a2ac01.mp3"
+    },
+    {
+      "id": "1.43-3",
+      "track": "1.43",
+      "line": 3,
+      "text": "Äh, Moment … pavlosdrei, ein Wort.",
+      "en": "Uh, wait a minute. Pavlosdrei, a word.",
+      "zh": "呃,等一下... 三个字,一个词",
+      "audio": "audio/8e8cd8a05936cd94.mp3"
+    },
+    {
+      "id": "1.43-4",
+      "track": "1.43",
+      "line": 4,
+      "text": "Super, danke.",
+      "en": "Great, thank you.",
+      "zh": "很好,谢谢",
+      "audio": "audio/d690f046d850ea8f.mp3"
+    },
+    {
+      "id": "1.49-0",
+      "track": "1.49",
+      "line": 0,
+      "text": "K inder und Traumberufe – das ist immer ein interessantes Thema. Hier die Berufe, die Kinder lieben: Bei den Mädchen ist die Nummer 1 Tierärztin. Ja, klar. Kinder lieben Tiere! Und der Traumberuf von sehr vielen Mädchen ist Tierärztin. Die Nummer 2 ist Krankenschwester. Und die Nummer 3 bei den Mädchen ist Lehrerin. Bei den Jungen ist es ganz anders, da ist die",
+      "en": "K inder and dream jobs – this is always an interesting topic. Here are the professions that children love: In girls the number one veterinarian is. Yeah, sure. Kids love animals! And the dream job of a lot of girls is a veterinarian. Number two is a nurse. And number three in the girls is a teacher. It's different with the boys, there's the",
+      "zh": "这总是一个有趣的主题孩子们喜欢的职业是: 女孩是兽医的头号医生当然,当然. 孩子们喜欢动物! 有很多女孩的梦境是兽医二号是护士女生的第三个是老师男孩们不一样,他们...",
+      "audio": "audio/074c0811245b982a.mp3"
+    },
+    {
+      "id": "1.51-0",
+      "track": "1.51",
+      "line": 0,
+      "text": "1 k_maus@p-online.eu",
+      "en": "1 k_maus@p-online.eu",
+      "zh": "读作：1 k_ dome@ p-online. eu",
+      "audio": "audio/867bdfb90f121a19.mp3"
+    },
+    {
+      "id": "1.51-1",
+      "track": "1.51",
+      "line": 1,
+      "text": "2 familie-maler@postel.de",
+      "en": "2 familie-maler@postel.de",
+      "zh": "读作：franklin at goodhorse dot idv dot tw",
+      "audio": "audio/da9cc6db5dbfcb7c.mp3"
+    },
+    {
+      "id": "1.51-2",
+      "track": "1.51",
+      "line": 2,
+      "text": "3 post_anna@wupp.it",
+      "en": "3 post_anna@wupp.it",
+      "zh": "3个之后, 3个之后, 3个, 3个, 3个, 4个, 3个, 3个, 3个, 3个, 3个, 4个, 3个, 3个, 3个, 3个, 3个, 3个, 3个, 4个, 3个, 3个, 3个, 3个, 3个, 4个, 3个, 3个, 3个, 3个, 3个, 3个, 3个, 3个, 3个, 3个, 3个, 3个, 4个, 3个, 3个, 3个, 3个, 3个, 3个, 3个, 3个, 3个, 3个, 3个, 3个, 3个, 3个, 3个, 3个, 3个, 3个, 和 3个",
+      "audio": "audio/6379dbaa971eb443.mp3"
+    },
+    {
+      "id": "1.51-3",
+      "track": "1.51",
+      "line": 3,
+      "text": "4 info@abc-service.com",
+      "en": "4 info@abc-service.com",
+      "zh": "读作：4 @ abc-service. com",
+      "audio": "audio/0a7296bf4bbdb959.mp3"
+    },
+    {
+      "id": "1.52-0",
       "track": "1.52",
+      "line": 0,
       "text": "Hallo Abbas, wo bist du?",
-      "en": "Hello Abbas, where are you?",
       "zh": "你好,阿巴斯,你在哪里?",
+      "en": "Hello Abbas, where are you?",
       "audio": "audio/e8670afa40c01d1b.mp3"
     },
     {
+      "id": "1.52-1",
+      "track": "1.52",
+      "line": 1,
+      "text": "Äh, Moment. Ich bin in der Birkenstraße.",
+      "en": "Uh, wait a minute. I'm on Birkenstraße.",
+      "zh": "呃,等一下. 我在伯肯街",
+      "audio": "audio/91e15148c27afeea.mp3"
+    },
+    {
+      "id": "1.52-2",
+      "track": "1.52",
+      "line": 2,
+      "text": "Super! Wie ist die Hausnummer?",
+      "en": "Great! What's the number?",
+      "zh": "太好了! 房间号码是多少?",
+      "audio": "audio/01dd209de1a445b7.mp3"
+    },
+    {
+      "id": "1.52-3",
+      "track": "1.52",
+      "line": 3,
+      "text": "21. Wohnst du hier?",
+      "en": "21. Do you live here?",
+      "zh": "21点你住这里吗?",
+      "audio": "audio/09030bfdf3c3fae7.mp3"
+    },
+    {
+      "id": "1.52-4",
+      "track": "1.52",
+      "line": 4,
+      "text": "Nein, die Adresse ist Birkenstraße 12!",
+      "en": "No, the address is Birkenstraße 12!",
+      "zh": "不,地址是柏肯街12号",
+      "audio": "audio/5476851e02aedfce.mp3"
+    },
+    {
+      "id": "1.52-5",
+      "track": "1.52",
+      "line": 5,
+      "text": "Ah, o.k., Birkenstraße 12, nicht 21!",
+      "en": "Okay, Birkenstraße 12, not 21!",
+      "zh": "好吧,Birken街12号,不是21号!",
+      "audio": "audio/3df6ac00b44211f7.mp3"
+    },
+    {
+      "id": "1.52-6",
+      "track": "1.52",
+      "line": 6,
+      "text": "Ja, genau, 12!",
+      "en": "Yeah, right, 12!",
+      "zh": "没错,12号!",
+      "audio": "audio/fa88d16a3cfe140c.mp3"
+    },
+    {
+      "id": "1.52-7",
+      "track": "1.52",
+      "line": 7,
+      "text": "Ich komme!",
+      "en": "I'm coming!",
+      "zh": "我来了!",
+      "audio": "audio/e593a9e10e53d7ed.mp3"
+    },
+    {
+      "id": "1.53-0",
+      "track": "1.53",
+      "line": 0,
+      "text": "1 12",
+      "en": "Read as: 1 12",
+      "zh": "读作：112",
+      "audio": "audio/e47fc801f28e6a14.mp3"
+    },
+    {
+      "id": "1.53-1",
+      "track": "1.53",
+      "line": 1,
+      "text": "2 50",
+      "en": "Read as: 2 50",
+      "zh": "250元",
+      "audio": "audio/9eca338c036de0c7.mp3"
+    },
+    {
+      "id": "1.53-3",
+      "track": "1.53",
+      "line": 3,
+      "text": "4 17",
+      "en": "Read as: 4 17",
+      "zh": "4个17个",
+      "audio": "audio/05d379e3d6149b6c.mp3"
+    },
+    {
+      "id": "1.53-4",
+      "track": "1.53",
+      "line": 4,
+      "text": "5 80",
+      "en": "Read as: 5 80",
+      "zh": "读作：580",
+      "audio": "audio/d5830bab2131535d.mp3"
+    },
+    {
+      "id": "1.53-5",
+      "track": "1.53",
+      "line": 5,
+      "text": "6 90",
+      "en": "Read as: 6 90",
+      "zh": "690年",
+      "audio": "audio/b68516e4f9103b24.mp3"
+    },
+    {
+      "id": "1.53-6",
+      "track": "1.53",
+      "line": 6,
+      "text": "7 13",
+      "en": "Read as: 7 13",
+      "zh": "读作：7 -7 -7",
+      "audio": "audio/b4722227a8075958.mp3"
+    },
+    {
+      "id": "1.53-7",
+      "track": "1.53",
+      "line": 7,
+      "text": "8 40",
+      "en": "Read as: 8 40",
+      "zh": "读作：8 -4 -8",
+      "audio": "audio/cf9e13727ef1329b.mp3"
+    },
+    {
+      "id": "1.53-8",
+      "track": "1.53",
+      "line": 8,
+      "text": "9 99",
+      "en": "Read as: 9 99",
+      "zh": "999年",
+      "audio": "audio/3bbad233d1ab2a0f.mp3"
+    },
+    {
+      "id": "1.53-9",
+      "track": "1.53",
+      "line": 9,
+      "text": "10 30",
+      "en": "Read as: 10 30",
+      "zh": "读作：10,30...",
+      "audio": "audio/73dc7d4d1e50d271.mp3"
+    },
+    {
+      "id": "1.53-10",
+      "track": "1.53",
+      "line": 10,
+      "text": "11 14",
+      "en": "Read as: 11 14",
+      "zh": "11号,14号",
+      "audio": "audio/1a326710c0a6dfab.mp3"
+    },
+    {
+      "id": "1.53-11",
+      "track": "1.53",
+      "line": 11,
+      "text": "12 60",
+      "en": "Read as: 12 60",
+      "zh": "读作：1260",
+      "audio": "audio/8ad360c0529f53e3.mp3"
+    },
+    {
+      "id": "1.55-0",
+      "track": "1.55",
+      "line": 0,
+      "text": "1 16 99 19",
+      "en": "Read as: 1 16 99 19",
+      "zh": "11699年,19年",
+      "audio": "audio/4a08b01071074662.mp3"
+    },
+    {
+      "id": "1.55-1",
+      "track": "1.55",
+      "line": 1,
+      "text": "2 44 17 80",
+      "en": "Read as: 2 44 17 80",
+      "zh": "读作：22441780",
+      "audio": "audio/04e964060419b8d8.mp3"
+    },
+    {
+      "id": "1.55-2",
+      "track": "1.55",
+      "line": 2,
+      "text": "3 60 30 15",
+      "en": "Read as: 3 60 30 15",
+      "zh": "读作：36015",
+      "audio": "audio/84b48fc9924ea8c3.mp3"
+    },
+    {
+      "id": "1.55-3",
+      "track": "1.55",
+      "line": 3,
+      "text": "4 11 18 12",
+      "en": "Read as: 4 11 18 12",
+      "zh": "读作：4,11,18,12",
+      "audio": "audio/f7669e7370fbc077.mp3"
+    },
+    {
+      "id": "1.56-0",
       "track": "1.56",
+      "line": 0,
       "text": "Haben Sie WhatsApp?",
-      "en": "Do you have WhatsApp?",
       "zh": "你有WhetsApp吗?",
+      "en": "Do you have WhatsApp?",
       "audio": "audio/075b3e0dfe6fe846.mp3"
     },
     {
+      "id": "1.56-1",
+      "track": "1.56",
+      "line": 1,
+      "text": "Ja, ich habe WhatsApp.",
+      "en": "Yeah, I got WhatsApp.",
+      "zh": "是的,我得到了什么应用程序.",
+      "audio": "audio/ce19a2d270fe864f.mp3"
+    },
+    {
+      "id": "1.56-2",
+      "track": "1.56",
+      "line": 2,
+      "text": "Bist du bei Facebook?",
+      "en": "Are you on Facebook?",
+      "zh": "你在Facebook上吗?",
+      "audio": "audio/ab88bb81bda6bd9f.mp3"
+    },
+    {
+      "id": "1.56-3",
+      "track": "1.56",
+      "line": 3,
+      "text": "Nein, ich bin nicht bei Facebook.",
+      "en": "No, I'm not on Facebook.",
+      "zh": "不,我不在Facebook上",
+      "audio": "audio/831bf3d5d60f4854.mp3"
+    },
+    {
+      "id": "1.57-0",
       "track": "1.57",
+      "line": 0,
       "text": "Ich heiße Halina. Ich komme aus Polen und wohne in Deutschland. Ich spreche Englisch und Polnisch.",
-      "en": "My name is Halina. I come from Poland and live in Germany. I speak English and Polish.",
       "zh": "我叫哈琳娜我是波兰人,住在德国我会说英语和波兰语",
+      "en": "My name is Halina. I come from Poland and live in Germany. I speak English and Polish.",
       "audio": "audio/77720e2d714965d2.mp3"
     },
     {
+      "id": "1.57-1",
+      "track": "1.57",
+      "line": 1,
+      "text": "Salut. Ich bin Jean Martin. Ich komme aus Frankreich. Jean ist der Vorname, und Martin ist der Familienname.",
+      "en": "Salute. I'm Jean Martin. I'm from France. Jean is the first name, and Martin is the last name.",
+      "zh": "- 乾杯我是尚·马丁我来自法国 Jean是名字马丁是家族姓氏",
+      "audio": "audio/cccea104641d0de9.mp3"
+    },
+    {
+      "id": "1.57-2",
+      "track": "1.57",
+      "line": 2,
+      "text": "Hallo, ich bin Lola. Ich komme aus Köln und wohne in Dresden.",
+      "en": "Hello, I'm Lola. I come from Cologne and live in Dresden.",
+      "zh": "你好,我是罗拉我来自科隆,住在德累斯顿",
+      "audio": "audio/b0284903e12514b2.mp3"
+    },
+    {
+      "id": "1.57-3",
+      "track": "1.57",
+      "line": 3,
+      "text": "Ich bin Cem. Ich komme aus der Türkei und spreche Türkisch. Ich lerne jetzt Deutsch.",
+      "en": "I'm Cem. I come from Turkey and speak Turkish. I'm learning German now.",
+      "zh": "我是Cem. 我是土耳其人,会说土耳其语我学德文了",
+      "audio": "audio/7020a6cd63d37586.mp3"
+    },
+    {
+      "id": "1.57-4",
+      "track": "1.57",
+      "line": 4,
+      "text": "Ich heiße Arif. Ich komme aus dem Irak. Ich spreche Arabisch und Englisch. Ich lerne hier Deutsch.",
+      "en": "My name is Arif. I'm from Iraq. I speak Arabic and English. I'm learning German here.",
+      "zh": "我叫阿里夫我是伊拉克人我会说阿拉伯语和英文我在这儿学德语",
+      "audio": "audio/44bd895b0d94405e.mp3"
+    },
+    {
+      "id": "1.58-0",
       "track": "1.58",
+      "line": 0,
       "text": "1 ● Ah, Aua, Ah …",
-      "en": "1 ● Ah, Aua, Ah ...",
       "zh": "啊,啊,啊...",
+      "en": "1 ● Ah, Aua, Ah ...",
       "audio": "audio/63afab827f69d87e.mp3"
     },
     {
+      "id": "1.58-1",
+      "track": "1.58",
+      "line": 1,
+      "text": "Ja, ja. Gleich ist alles wieder gut!",
+      "en": "Yeah, yeah. Everything's gonna be all right!",
+      "zh": "是的,是的. 很快就没事了!",
+      "audio": "audio/cf6a93b115ae43de.mp3"
+    },
+    {
+      "id": "1.58-2",
+      "track": "1.58",
+      "line": 2,
+      "text": "O.k., wir starten in zwei Minuten!",
+      "en": "Okay, we'll be off in two minutes.",
+      "zh": "好,两分钟后起飞",
+      "audio": "audio/c197df3311e0de77.mp3"
+    },
+    {
+      "id": "1.58-3",
+      "track": "1.58",
+      "line": 3,
+      "text": "3 ● Sein oder nicht sein – das ist hier die Frage!",
+      "en": "3 ● To be or not to be – that is the question!",
+      "zh": "问题就在这里",
+      "audio": "audio/c3f82b4645f38ac1.mp3"
+    },
+    {
+      "id": "1.58-4",
+      "track": "1.58",
+      "line": 4,
+      "text": "Noch einmal! Lauter! Und mehr Power, bitte!",
+      "en": "One more time! Loud! And more power, please!",
+      "zh": "再来一次! 大声点! 再加点能量",
+      "audio": "audio/2fe04d84b2de3287.mp3"
+    },
+    {
+      "id": "1.58-5",
+      "track": "1.58",
+      "line": 5,
+      "text": "Hm, hier stimmt was nicht. Moment … Ah, ja, jetzt ist es richtig … So, der Computer ist wieder o.k.!",
+      "en": "Something's wrong here. Wait a minute... Ah, yes, now it's right... Well, the computer's okay again!",
+      "zh": "这里不太对劲等等... 哦,是的,这是正确的. 电脑又坏了!",
+      "audio": "audio/83991070b20781c5.mp3"
+    },
+    {
+      "id": "1.58-6",
+      "track": "1.58",
+      "line": 6,
+      "text": "5 ● Hilfe! Kommen Sie bitte schnell! Hier ist eine fremde Person in meiner Wohnung!",
+      "en": "5 ● Help! Come quickly, please! There's a stranger in my apartment!",
+      "zh": "救命! 请快点过来我公寓里有个陌生人!",
+      "audio": "audio/a28a9d346aa00778.mp3"
+    },
+    {
+      "id": "1.58-7",
+      "track": "1.58",
+      "line": 7,
+      "text": "Kein Problem, wir sind sofort da! – Wo wohnen Sie?",
+      "en": "No problem, we'll be right there! - Where do you live?",
+      "zh": "没问题,我们马上就到你住在哪里?",
+      "audio": "audio/6225ed9ac58283e6.mp3"
+    },
+    {
+      "id": "1.60-0",
       "track": "1.60",
+      "line": 0,
       "text": "spielen – ein – wie – nein – Griechisch – Auf Wiedersehen!",
-      "en": "play – a – how – no – Greek – Goodbye!",
       "zh": "弹奏\"不,希腊语再见\"吧!",
+      "en": "play – a – how – no – Greek – Goodbye!",
       "audio": "audio/1ce102ef09b0d21f.mp3"
     }
   ]

@@ -85,81 +85,688 @@
   ],
   "speakingQuests": [
     {
+      "id": "3.69-1",
       "track": "3.69",
+      "line": 1,
+      "text": "Hallo Pavlos!",
+      "en": "Hello Pavlos!",
+      "zh": "你好,帕夫洛斯!",
+      "audio": "audio/e47a5716d9098948.mp3"
+    },
+    {
+      "id": "3.69-2",
+      "track": "3.69",
+      "line": 2,
+      "text": "Hallo Luis!",
+      "en": "Hello Luis!",
+      "zh": "你好,路易斯!",
+      "audio": "audio/90aeb60c61f9c81e.mp3"
+    },
+    {
+      "id": "3.69-3",
+      "track": "3.69",
+      "line": 3,
+      "text": "Pavlos, das ist ja super! Du kommst nach Bremen.",
+      "en": "Pavlos, that's great! You're coming to Bremen.",
+      "zh": "帕洛斯,太棒了! 你要到布來梅來",
+      "audio": "audio/a5120f765e698b1c.mp3"
+    },
+    {
+      "id": "3.69-4",
+      "track": "3.69",
+      "line": 4,
+      "text": "Ja, ich freue mich auch total. Und ich kann bei dir übernachten, klasse!",
+      "en": "Yeah, I'm really happy, too. And I can stay at your place, great!",
+      "zh": "我也很高兴我可以住你家,太好了!",
+      "audio": "audio/9efb3dc453e170ab.mp3"
+    },
+    {
+      "id": "3.69-5",
+      "track": "3.69",
+      "line": 5,
+      "text": "Ja, klar. Kein Problem! Wann kommst du?",
+      "en": "Yeah, sure. No problem! When are you coming?",
+      "zh": "当然,当然. 没问题! 你什麼時候來?",
+      "audio": "audio/8344bb6b5318690d.mp3"
+    },
+    {
+      "id": "3.69-6",
+      "track": "3.69",
+      "line": 6,
+      "text": "Also, das Konzert ist am Samstag. Ich möchte Freitagnachmittag kommen und Sonntag wieder zurückfahren. Passt das?",
+      "en": "Well, the concert's Saturday. I'd like to come back Friday afternoon and go back Sunday. Is that right?",
+      "zh": "音乐会星期六举行我想周五下午过来周日回家合身吗?",
+      "audio": "audio/7b21522f53ccb362.mp3"
+    },
+    {
+      "id": "3.69-7",
+      "track": "3.69",
+      "line": 7,
       "text": "Ja, das passt gut! Kommst du mit dem Zug oder mit dem Bus?",
       "zh": "对，这样很合适！你坐火车来还是坐公交车来？",
       "en": "Yes, that's a good fit! Are you coming by train or bus?",
       "audio": "audio/eb2920dc3b5c9f9e.mp3"
     },
     {
+      "id": "3.69-8",
+      "track": "3.69",
+      "line": 8,
+      "text": "Ich nehme den Zug. Aber ich habe die Fahrkarte noch nicht gekauft.",
+      "en": "I'll take the train. But I haven't bought the ticket yet.",
+      "zh": "我坐火车去但我还没买票呢",
+      "audio": "audio/bb077c1144130e28.mp3"
+    },
+    {
+      "id": "3.69-9",
+      "track": "3.69",
+      "line": 9,
+      "text": "O.k., schick mir einfach eine Nachricht. Vielleicht kann ich dich vom Bahnhof abholen. Mein Büro ist ganz in der Nähe.",
+      "en": "Okay, just send me a message. Maybe I can pick you up from the station. My office is close by.",
+      "zh": "好吧,给我发条信息也许我可以去车站接你我的办公室就在附近",
+      "audio": "audio/770967a70c976c87.mp3"
+    },
+    {
+      "id": "3.69-10",
+      "track": "3.69",
+      "line": 10,
+      "text": "Mach ich! Möchtest du eine Eintrittskarte für das Konzert?",
+      "en": "I will! Would you like a ticket to the concert?",
+      "zh": "我会的! 想听音乐会的票吗?",
+      "audio": "audio/8b6352c0c8aa952c.mp3"
+    },
+    {
+      "id": "3.69-11",
+      "track": "3.69",
+      "line": 11,
+      "text": "Oh ja, gern!",
+      "en": "Oh, yes, I'd love to.",
+      "zh": "哦,是的,是的.",
+      "audio": "audio/65e287d06e4cc73c.mp3"
+    },
+    {
+      "id": "3.69-12",
+      "track": "3.69",
+      "line": 12,
+      "text": "Dann bis Freitag!",
+      "en": "See you on Friday.",
+      "zh": "周五见",
+      "audio": "audio/8b3364656caa774a.mp3"
+    },
+    {
+      "id": "3.69-13",
+      "track": "3.69",
+      "line": 13,
+      "text": "Bis Freitag, ich freu mich!",
+      "en": "See you on Friday.",
+      "zh": "周五见,我很开心",
+      "audio": "audio/2f6b0e82b53b82ba.mp3"
+    },
+    {
+      "id": "3.69-14",
+      "track": "3.69",
+      "line": 14,
+      "text": "Ich mich auch. Tschüss!",
+      "en": "Me too. Bye!",
+      "zh": "我也是再见!",
+      "audio": "audio/51c5bef1d2de0a2a.mp3"
+    },
+    {
+      "id": "3.76-0",
       "track": "3.76",
+      "line": 0,
       "text": "Bella, am Freitag fahre ich nach Bremen! Ich habe da ein Konzert und besuche einen Freund.",
-      "en": "Bella, I'm going to Bremen on Friday! I have a concert and I'm visiting a friend.",
       "zh": "Bella 我星期五要去Breemen! 我在那儿有场音乐会去见一个朋友",
+      "en": "Bella, I'm going to Bremen on Friday! I have a concert and I'm visiting a friend.",
       "audio": "audio/1e45d5a103b8c597.mp3"
     },
     {
+      "id": "3.76-1",
+      "track": "3.76",
+      "line": 1,
+      "text": "Oh super! Und wie kommst du nach Bremen? Fährst du mit dem Auto?",
+      "en": "Oh, great! And how did you get to Bremen? Are you driving a car?",
+      "zh": "哦,太好了! 那你怎么到布鲁明的? 你开车吗?",
+      "audio": "audio/cebb34d30d864de8.mp3"
+    },
+    {
+      "id": "3.76-2",
+      "track": "3.76",
+      "line": 2,
+      "text": "Nein, ich habe kein Auto. Ich will mit dem Zug von Köln nach Bremen fahren.",
+      "en": "No, I don't have a car. I want to take the train from Cologne to Bremen.",
+      "zh": "不,我没有车我想搭火车从科伦到布鲁明",
+      "audio": "audio/6a5a1a87247fc6ea.mp3"
+    },
+    {
+      "id": "3.76-3",
+      "track": "3.76",
+      "line": 3,
+      "text": "Um wie viel Uhr willst du denn fahren?",
+      "en": "What time do you want to drive?",
+      "zh": "你几点出发?",
+      "audio": "audio/903730868339b129.mp3"
+    },
+    {
+      "id": "3.76-4",
+      "track": "3.76",
+      "line": 4,
+      "text": "Am Nachmittag. Am Vormittag haben wir ja Deutschunterricht. Ich kann also erst ab",
+      "en": "In the afternoon. In the morning we have German lessons. So I can't leave until now.",
+      "zh": "下午早上我们还要上德文课所以,我得先走",
+      "audio": "audio/db07efc6ce59e5da.mp3"
+    },
+    {
+      "id": "3.76-5",
+      "track": "3.76",
+      "line": 5,
+      "text": "Uhr fahren.",
+      "en": "Clock.",
+      "zh": "时钟是开着的",
+      "audio": "audio/12a15712cbae8f19.mp3"
+    },
+    {
+      "id": "3.76-6",
+      "track": "3.76",
+      "line": 6,
+      "text": "Ich habe die DB-App. Wir schauen mal. Es gibt einen Zug um 13:09 Uhr. Der ist um 16:15 Uhr in Bremen.",
+      "en": "I have the DB app. Let's see. There's a train at 13:09. It's at 4:15 in Bremen.",
+      "zh": "我有DB应用程序我们看看下午1: 09有班火车下午4: 15在Bremeen.",
+      "audio": "audio/66080445b545608b.mp3"
+    },
+    {
+      "id": "3.76-7",
+      "track": "3.76",
+      "line": 7,
+      "text": "Das ist zu früh. Ich muss ja erst zum Bahnhof kommen.",
+      "en": "It's too soon. I have to get to the station first.",
+      "zh": "太早了我得先赶去火车站",
+      "audio": "audio/a1e84512af3ec129.mp3"
+    },
+    {
+      "id": "3.76-8",
+      "track": "3.76",
+      "line": 8,
+      "text": "Um 14:11 Uhr fährt der nächste Zug. Dann bist du um 17:15 Uhr in Bremen.",
+      "en": "At 2:11 p.m., the next train leaves. Then you'll be in Bremen at 5:15.",
+      "zh": "2: 11 下一班火车将在2: 11开动那你5: 15到Bremen.",
+      "audio": "audio/993d8d76f43cb8a8.mp3"
+    },
+    {
+      "id": "3.76-9",
+      "track": "3.76",
+      "line": 9,
+      "text": "Und wie kommst du von der Sprachschule zum Bahnhof? Ich kann dich mit dem Auto bringen.",
+      "en": "And how did you get from the language school to the train station? I can take you by car.",
+      "zh": "那你怎么从语言学校到火车站的? 我可以开车送你",
+      "audio": "audio/199e20191a65d17b.mp3"
+    },
+    {
+      "id": "3.76-10",
+      "track": "3.76",
+      "line": 10,
+      "text": "Nein, danke! Das brauchst du nicht. Mit den öffentlichen Verkehrsmitteln bin ich schnell dort. Ich nehme einfach die U-Bahn.",
+      "en": "No, thank you! You don't need that. I'll be there quickly by public transport. I'll just take the subway.",
+      "zh": "不,谢谢! 你不需要这个. 公共交通,我很快就到我坐地铁就好",
+      "audio": "audio/935583100529949c.mp3"
+    },
+    {
+      "id": "3.76-11",
+      "track": "3.76",
+      "line": 11,
+      "text": "Warum fährst du nicht mit dem Bus? Die Haltestelle ist doch gleich hier.",
+      "en": "Why don't you take the bus? The stop's right here.",
+      "zh": "你为什么不坐公交车? 车站就在这边",
+      "audio": "audio/17d59986d2450af4.mp3"
+    },
+    {
+      "id": "3.76-12",
+      "track": "3.76",
+      "line": 12,
+      "text": "Mit dem Bus sind es zwanzig Minuten, mit der U-Bahn brauche ich nur sieben Minuten. Dann habe ich am Bahnhof ein bisschen Zeit und kann noch schnell etwas essen …",
+      "en": "By bus, it's twenty minutes, by subway, I just need seven minutes. Then I have a little time at the station and can eat something quickly ...",
+      "zh": "搭公交车有20分钟搭地铁只要7分钟然后在车站里有时间吃顿饭",
+      "audio": "audio/004896b4087f8414.mp3"
+    },
+    {
+      "id": "3.79-0",
       "track": "3.79",
+      "line": 0,
       "text": "Durchsage 1 Achtung, Reisende nach München: Der ICE 519 von Bremen nach München fährt heute von Gleis",
-      "en": "Average 1 Attention, travellers to Munich: The ICE 519 from Bremen to Munich today runs from track",
       "zh": "请注意,前往慕尼黑的旅行者布里梅的519号列车今天从火车站下车",
+      "en": "Average 1 Attention, travellers to Munich: The ICE 519 from Bremen to Munich today runs from track",
       "audio": "audio/1768765720b58608.mp3"
     },
     {
+      "id": "3.79-1",
+      "track": "3.79",
+      "line": 1,
+      "text": "10 und nicht von Gleis 11 ab. Ich wiederhole: der ICE 519 nach München fährt heute von Gleis 10 ab.",
+      "en": "10 and not from track 11. I repeat: the ICE 519 to Munich departs today from track 10.",
+      "zh": "十号站台,11号站台重复,ISP519号在今天从10号站台出发,前往慕尼黑",
+      "audio": "audio/b7eaa349299f77e8.mp3"
+    },
+    {
+      "id": "3.80-0",
       "track": "3.80",
+      "line": 0,
+      "text": "Achtung an Gleis 9: Der ICE 610 nach Bremen fährt heute circa 10 Minuten später ab. Ich wiederhole: ICE 610 nach Bremen fährt heute um",
+      "en": "Attention on track 9: The ICE 610 to Bremen departs today about 10 minutes later. I repeat: ICE 610 to Bremen today",
+      "zh": "请注意,布來明的610號月台大約在10分鐘後離開重复,下午在布鲁明市610号公路转弯",
+      "audio": "audio/7de81ba6966fff82.mp3"
+    },
+    {
+      "id": "3.80-1",
+      "track": "3.80",
+      "line": 1,
       "text": "14:21 Uhr von Gleis 9 ab.",
-      "en": "2:21 p.m. from track 9.",
       "zh": "下午2: 21从9号站台出发",
+      "en": "2:21 p.m. from track 9.",
       "audio": "audio/8607a06eefd91404.mp3"
     },
     {
+      "id": "3.81-0",
+      "track": "3.81",
+      "line": 0,
+      "text": "Achtung an Gleis 3: Hier fährt in wenigen Minuten der ICE 321 aus Berlin ein. Der Zug endet hier. Bitte steigen Sie nicht ein.",
+      "en": "Attention on track 3: Here the ICE 321 from Berlin arrives in a few minutes. The train ends here. Please don't get in the car.",
+      "zh": "3号站台请注意 3号站台331号站台将在几分钟内从柏林登机火车就停在这里请不要上车",
+      "audio": "audio/19cc75ecb1f66330.mp3"
+    },
+    {
+      "id": "3.82-1",
       "track": "3.82",
+      "line": 1,
       "text": "Und wo treffe ich dich später?",
-      "en": "And where do I meet you later?",
       "zh": "稍后我在哪里见你?",
+      "en": "And where do I meet you later?",
       "audio": "audio/b90bc49452c1ff08.mp3"
     },
     {
+      "id": "3.82-2",
+      "track": "3.82",
+      "line": 2,
+      "text": "Im Café Anton. Das ist am Marktplatz.",
+      "en": "At Café Anton. It's at the marketplace.",
+      "zh": "安东咖啡馆那是在市场广场上",
+      "audio": "audio/0a47d48092e7acc2.mp3"
+    },
+    {
+      "id": "3.82-3",
+      "track": "3.82",
+      "line": 3,
+      "text": "O.k., Café Anton am Marktplatz. Das finde ich sicher.",
+      "en": "Okay, Café Anton at the market place. I'm sure you do.",
+      "zh": "好吧,安东咖啡馆,在市场广场我肯定会的",
+      "audio": "audio/ecf7a45d434f5880.mp3"
+    },
+    {
+      "id": "3.82-4",
+      "track": "3.82",
+      "line": 4,
+      "text": "Ja, das ist ganz leicht. Nimm die Straßenbahn Linie 3. Du steigst an der Haltestelle in der Obernstraße aus. Geh einfach geradeaus. Dann ist da gleich das Rathaus. Dort gehst du links. Dann siehst du schon das Café Anton.",
+      "en": "Yeah, that's easy. Take the tram line 3. You get off at the stop in Obernstraße. Just go straight ahead. Then there's the town hall. There you go to the left. Then you'll see Café Anton.",
+      "zh": "是的,这很简单搭三线电车你从上路的车站下车向前走就行了市政厅就在那边你往左走你可以看到安东咖啡馆了",
+      "audio": "audio/678c5af42464c093.mp3"
+    },
+    {
+      "id": "3.82-5",
+      "track": "3.82",
+      "line": 5,
+      "text": "Alles klar! Bis später!",
+      "en": "All right! See you later!",
+      "zh": "安全! 待会见!",
+      "audio": "audio/97c4b068eaeb4b2a.mp3"
+    },
+    {
+      "id": "3.83-0",
       "track": "3.83",
+      "line": 0,
       "text": "Entschuldigen Sie bitte, wo ist hier ein Post- Shop?",
-      "en": "Excuse me, where's a post shop?",
       "zh": "不好意思,邮局在哪里?",
+      "en": "Excuse me, where's a post shop?",
       "audio": "audio/d96a18231f21a351.mp3"
     },
     {
+      "id": "3.83-1",
+      "track": "3.83",
+      "line": 1,
+      "text": "Ein Post-Shop? Also, wir sind hier am Dom. Jetzt gehen Sie geradeaus und dann rechts. Das ist die Sögestraße. Da ist links ein Post- Shop. Es ist nicht weit.",
+      "en": "A post shop? Well, we're here at the cathedral. Now go straight ahead and then right. This is Sögestraße. There's a post shop on the left. It's not far.",
+      "zh": "邮局? 我们现在在多姆河现在直走,然后右转这是公路. 左边有一家邮局不远了",
+      "audio": "audio/509272733e1dd86e.mp3"
+    },
+    {
+      "id": "3.83-2",
+      "track": "3.83",
+      "line": 2,
+      "text": "O.k. Vielen Dank! Sögestraße, geradeaus und dann rechts …",
+      "en": "Okay. Thank you very much. Sögestraße, straight ahead and then right ...",
+      "zh": "好的谢谢! 沿路直走,然后右转",
+      "audio": "audio/1601ddf7dabe1752.mp3"
+    },
+    {
+      "id": "3.84-1",
+      "track": "3.84",
+      "line": 1,
+      "text": "Können wir Sie kurz etwas fragen, bitte? Wir machen eine Umfrage zum Thema Verkehr und möchten wissen: Welche Verkehrsmittel benutzen Sie oft?",
+      "en": "Can we ask you a question, please? We do a survey on transport and want to know: Which means of transport do you use often?",
+      "zh": "我们能问你一个问题吗? 我们对交通进行调查,想知道你经常用哪一种交通工具?",
+      "audio": "audio/03a5e441feab154a.mp3"
+    },
+    {
+      "id": "3.84-2",
+      "track": "3.84",
+      "line": 2,
+      "text": "Also, ich muss ja jeden Tag zur Arbeit fahren. Ein Auto brauche ich nicht. Ich fahre mit dem Bus. Das sind nur acht Haltestellen. Am Wochenende nehme ich auch das Fahrrad, aber zur Arbeit fahre ich immer mit dem Bus.",
+      "en": "Well, I have to go to work every day. I don't need a car. I'll take the bus. It's only eight stops. I also take the bike on weekends, but I always take the bus to work.",
+      "zh": "我每天都得去上班我不需要车我坐公交车去只有八个站周末我也骑自行车,但工作时总是坐公车",
+      "audio": "audio/5a02aa9a52cd305f.mp3"
+    },
+    {
+      "id": "3.85-0",
       "track": "3.85",
+      "line": 0,
       "text": "Dürfen wir Sie auch kurz etwas fragen?",
-      "en": "Can we ask you a question?",
       "zh": "能问你个问题吗?",
+      "en": "Can we ask you a question?",
       "audio": "audio/82af3297142439fa.mp3"
     },
     {
+      "id": "3.85-1",
+      "track": "3.85",
+      "line": 1,
+      "text": "Ja, aber nur kurz. Ich habe wenig Zeit. Mein Zug fährt gleich.",
+      "en": "Yeah, but just for a second. I don't have much time. My train's about to leave.",
+      "zh": "是的,但只是短暂的. 我时间不多了火车要开了",
+      "audio": "audio/279c54247b345f51.mp3"
+    },
+    {
+      "id": "3.85-2",
+      "track": "3.85",
+      "line": 2,
+      "text": "Ah, das ist interessant. Das ist genau unsere Frage: Welche Verkehrsmittel benutzen Sie oft?",
+      "en": "Ah, that's interesting. This is precisely our question: Which means of transport do you use often?",
+      "zh": "啊,这很有趣. 这个问题正是我们的问题,你经常用哪一种交通工具?",
+      "audio": "audio/685f7d6d33109154.mp3"
+    },
+    {
+      "id": "3.85-3",
+      "track": "3.85",
+      "line": 3,
+      "text": "Heute bin ich mit dem Zug unterwegs. Aber ich fahre nur selten Zug. Ich nehme fast immer das Auto.",
+      "en": "Today I'm on the train. But I rarely ride a train. I almost always take the car.",
+      "zh": "我今天坐火车去但我很少坐火车我通常都会开车",
+      "audio": "audio/eb604616ff58b000.mp3"
+    },
+    {
+      "id": "3.85-4",
+      "track": "3.85",
+      "line": 4,
+      "text": "Vielen Dank.",
+      "en": "Thank you.",
+      "zh": "谢谢",
+      "audio": "audio/16c48d3be01c19bf.mp3"
+    },
+    {
+      "id": "3.86-0",
       "track": "3.86",
+      "line": 0,
       "text": "Und Sie? Welche Verkehrsmittel benutzen Sie oft?",
-      "en": "And you? Which means of transport do you use often?",
       "zh": "你呢? 你经常用哪一种交通工具?",
+      "en": "And you? Which means of transport do you use often?",
       "audio": "audio/ecc369d1e4eb11b9.mp3"
     },
     {
+      "id": "3.86-1",
+      "track": "3.86",
+      "line": 1,
+      "text": "Ich? Ich fahre nie mit dem Auto. Aber ich fahre sehr oft mit dem Fahrrad. Dann mache ich Sport und bin draußen.",
+      "en": "Me? I never drive a car. But I often ride a bike. Then I'll do sports and I'll be outside.",
+      "zh": "我? 我从来不开车但我经常骑自行车然后做运动,然后退出",
+      "audio": "audio/b09ea0ffbf1cb498.mp3"
+    },
+    {
+      "id": "3.86-2",
+      "track": "3.86",
+      "line": 2,
+      "text": "Gehen Sie auch gern zu Fuß?",
+      "en": "Do you like walking?",
+      "zh": "你喜欢走路吗?",
+      "audio": "audio/f33b5e46186476b8.mp3"
+    },
+    {
+      "id": "3.86-3",
+      "track": "3.86",
+      "line": 3,
+      "text": "Ja, schon. Aber ich liebe mein Fahrrad!",
+      "en": "Yeah, I do. But I love my bike!",
+      "zh": "是的,是的. 但我爱我的自行车!",
+      "audio": "audio/5412178ad59c0ea4.mp3"
+    },
+    {
+      "id": "3.90-0",
       "track": "3.90",
+      "line": 0,
       "text": "Guten Tag! Was kann ich für Sie tun?",
-      "en": "Hello! What can I do for you?",
       "zh": "午安! 有什么事吗?",
+      "en": "Hello! What can I do for you?",
       "audio": "audio/55449899c5340328.mp3"
     },
     {
+      "id": "3.90-1",
+      "track": "3.90",
+      "line": 1,
+      "text": "Guten Tag, ich möchte von München nach Berlin fahren.",
+      "en": "Hello, I would like to go from Munich to Berlin.",
+      "zh": "你好,我想开车从慕尼黑到柏林",
+      "audio": "audio/b19e561b7e33bacb.mp3"
+    },
+    {
+      "id": "3.90-2",
+      "track": "3.90",
+      "line": 2,
+      "text": "Wann wollen Sie fahren?",
+      "en": "When do you want to drive?",
+      "zh": "你打算什么时候走?",
+      "audio": "audio/324a983074217017.mp3"
+    },
+    {
+      "id": "3.90-3",
+      "track": "3.90",
+      "line": 3,
+      "text": "Am Freitagabend, den 3.6., ab 19 Uhr oder am Samstagmorgen, den 4.6., sehr früh.",
+      "en": "On Friday evening, June 3rd, from 7 pm or on Saturday morning, 4.6., very early.",
+      "zh": "周五晚上3点6分从7点开始或星期六早上4点6分非常早",
+      "audio": "audio/f91e89c471bbefd9.mp3"
+    },
+    {
+      "id": "3.90-4",
+      "track": "3.90",
+      "line": 4,
+      "text": "Am Freitagabend fährt ein ICE um 19:56 Uhr. Sie sind dann um 00:31 Uhr in Berlin.",
+      "en": "On Friday evening, an ICE will leave at 7:56 p.m. You'll be in Berlin at 00:31.",
+      "zh": "周五晚上7: 56有辆I. T. 00: 31到柏林",
+      "audio": "audio/617b59f2a43457f7.mp3"
+    },
+    {
+      "id": "3.90-5",
+      "track": "3.90",
+      "line": 5,
+      "text": "Hm, die Ankunft ist mir zu spät. Dann fahre ich am Samstagmorgen. Also am 4. Juni, so ab",
+      "en": "Well, I'm late for arrival. Then I'll leave on Saturday morning. ==References== June, as from",
+      "zh": "到达已经太迟了然后周六早上我就走那么,4号... 六月的六月,如此低落",
+      "audio": "audio/7b848cde4627333f.mp3"
+    },
+    {
+      "id": "3.90-6",
+      "track": "3.90",
+      "line": 6,
+      "text": "Uhr.",
+      "en": "Clock.",
+      "zh": "表.",
+      "audio": "audio/427fe5c7a493b066.mp3"
+    },
+    {
+      "id": "3.90-7",
+      "track": "3.90",
+      "line": 7,
+      "text": "Da fährt ein Zug um 7:13 Uhr.",
+      "en": "There's a train at 7:13.",
+      "zh": "有辆火车7: 13开过来",
+      "audio": "audio/c7f46d5ada685858.mp3"
+    },
+    {
+      "id": "3.90-8",
+      "track": "3.90",
+      "line": 8,
+      "text": "O.k., dann Samstagmorgen hin und am Dienstag, den 7. Juni, fahre ich zurück.",
+      "en": "Okay, then Saturday morning and Tuesday, the 7th. June, I'm going back.",
+      "zh": "好吧,星期六早上再过去星期二早上7点六月,我要回去",
+      "audio": "audio/49899193d05a7eed.mp3"
+    },
+    {
+      "id": "3.90-9",
+      "track": "3.90",
+      "line": 9,
+      "text": "Dienstagmorgen?",
+      "en": "Tuesday morning?",
+      "zh": "星期二早上?",
+      "audio": "audio/fd5448abfa21cf76.mp3"
+    },
+    {
+      "id": "3.90-10",
+      "track": "3.90",
+      "line": 10,
+      "text": "Nein, Dienstagabend.",
+      "en": "No, Tuesday night.",
+      "zh": "不星期二晚上",
+      "audio": "audio/5d5283d18bf3a68a.mp3"
+    },
+    {
+      "id": "3.90-11",
+      "track": "3.90",
+      "line": 11,
+      "text": "Es gibt einen Zug um 20:06 Uhr, und Sie sind um 00:01 Uhr in München.",
+      "en": "There's a train at 8:06 p.m., and you're in Munich at 9:00 p.m.",
+      "zh": "八点六分有班火车你正赶12点01分到慕尼黑",
+      "audio": "audio/92e161f3925c3494.mp3"
+    },
+    {
+      "id": "3.90-12",
+      "track": "3.90",
+      "line": 12,
+      "text": "Perfekt. Samstagmorgen hin und Dienstagnacht bin ich dann zurück.",
+      "en": "Perfect. Saturday morning and Tuesday night I'll be back.",
+      "zh": "完美. 周六早上到,星期二晚上我回来",
+      "audio": "audio/484ddbb36421b45c.mp3"
+    },
+    {
+      "id": "3.91-0",
       "track": "3.91",
+      "line": 0,
       "text": "1 ● Entschuldigung, ich suche die U-Bahn.",
-      "en": "1 ● Sorry, I'm looking for the subway.",
       "zh": "对不起,我在找地铁",
+      "en": "1 ● Sorry, I'm looking for the subway.",
       "audio": "audio/c4b220aa7a4f5258.mp3"
     },
     {
+      "id": "3.91-1",
+      "track": "3.91",
+      "line": 1,
+      "text": "Das ist einfach. Gehen Sie hier zuerst rechts. Dann an der zweiten Kreuzung links und dann 200 Meter geradeaus bis zur U-Bahn-Haltestelle.",
+      "en": "That's easy. Go right here first. Then turn left at the second intersection and then 200 meters straight to the subway stop.",
+      "zh": "很简单你先往右走然后左转第二个路口然后直走200码到地铁站",
+      "audio": "audio/c2e079c9110bfd14.mp3"
+    },
+    {
+      "id": "3.92-0",
+      "track": "3.92",
+      "line": 0,
+      "text": "Einen Moment … also … ja, gehen Sie hier geradeaus. An der zweiten Kreuzung links und die erste Straße rechts. Da sehen Sie schon die Bank.",
+      "en": "Just a moment... So... Yeah, go straight ahead. At the second intersection left and the first street right. You'll see the bank.",
+      "zh": "等一下所以... 是的,直走. 第二个路口左转,右边第一个街口你看,银行.",
+      "audio": "audio/db2261a893e880c5.mp3"
+    },
+    {
+      "id": "3.93-1",
       "track": "3.93",
+      "line": 1,
       "text": "Ich habe ein Ticket reserviert auf den Namen Bahrinipour.",
-      "en": "I have reserved a ticket in the name Bahrinipour.",
       "zh": "我预订了一张巴林普尔的票",
+      "en": "I have reserved a ticket in the name Bahrinipour.",
       "audio": "audio/d88d3237fde1a5a8.mp3"
+    },
+    {
+      "id": "3.93-2",
+      "track": "3.93",
+      "line": 2,
+      "text": "Wie war der Name, bitte?",
+      "en": "What was the name, please?",
+      "zh": "请问你叫什么名字?",
+      "audio": "audio/19af79f90ca843e3.mp3"
+    },
+    {
+      "id": "3.93-3",
+      "track": "3.93",
+      "line": 3,
+      "text": "Bahrinipour.",
+      "en": "Bahrinipour.",
+      "zh": "读作：Bahrinpour.",
+      "audio": "audio/7605400ba1a351d7.mp3"
+    },
+    {
+      "id": "3.93-4",
+      "track": "3.93",
+      "line": 4,
+      "text": "Buchstabieren Sie bitte.",
+      "en": "Spell, please.",
+      "zh": "请拼写",
+      "audio": "audio/2f1c3d913783cd87.mp3"
+    },
+    {
+      "id": "3.93-5",
+      "track": "3.93",
+      "line": 5,
+      "text": "Bwie Berlin, A wie Aachen, H wie Hamburg, R wie Rostock, I wie Ingelheim, N wie Nürnberg, I wie Ingelheim, P wie Potsdam, O wie Offenbach, U wie Unna, R wie Rostock.",
+      "en": "Bwie Berlin, A wie Aachen, H wie Hamburg, R wie Rostock, I wie Ingelheim, N wie Nürnberg, I wie Ingelheim, P wie Potsdam, O wie Offenbach, U wie Unna, R wie Rostock.",
+      "zh": "如柏林,阿奇根,阿齐根,阿齐森,罗斯托克,I如英格尔海姆,N如纽伦堡,I如英格尔海姆,波茨达姆,O如奥芬巴赫,U如恩纳,R如罗斯托克",
+      "audio": "audio/f4e134e5ac439d23.mp3"
+    },
+    {
+      "id": "3.93-7",
+      "track": "3.93",
+      "line": 7,
+      "text": "Ja, richtig. Brauchen Sie auch den Vornamen?",
+      "en": "Yeah, right. Do you need your first name?",
+      "zh": "对,没错您需要名字吗?",
+      "audio": "audio/9e8fe4e0139c0b33.mp3"
+    },
+    {
+      "id": "3.93-8",
+      "track": "3.93",
+      "line": 8,
+      "text": "Ja, gerne.",
+      "en": "Yeah, I'd love to.",
+      "zh": "好的,我很乐意.",
+      "audio": "audio/897982e69c160ff5.mp3"
+    },
+    {
+      "id": "3.93-9",
+      "track": "3.93",
+      "line": 9,
+      "text": "Ich buchstabiere: Nariman. N wie Nürnberg, A wie Aachen, R wie Rostock, I wie Ingelheim, M wie München, A wie Aachen, N wie Nürnberg.",
+      "en": "I spell: Nariman. N like Nuremberg, A like Aachen, R like Rostock, I like Ingelheim, M like Munich, A like Aachen, N like Nuremberg.",
+      "zh": "我拼写: 纳利曼 N是纽伦堡,A是阿奇根,R是罗斯托克,I是英格尔海姆,M是慕尼黑,A是阿肯,N是纽伦堡",
+      "audio": "audio/6ffe27dafde2b75f.mp3"
+    },
+    {
+      "id": "3.93-10",
+      "track": "3.93",
+      "line": 10,
+      "text": "Danke. Hier ist Ihr Ticket.",
+      "en": "Thank you. Here's your ticket.",
+      "zh": "谢谢这是你的票",
+      "audio": "audio/2401a3a1ebaa2f99.mp3"
     }
   ]
 }

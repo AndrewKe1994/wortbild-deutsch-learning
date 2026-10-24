@@ -95,81 +95,886 @@
   ],
   "speakingQuests": [
     {
+      "id": "2.69-1",
       "track": "2.69",
+      "line": 1,
+      "text": "Hallo Davi. Hallo Lilly.",
+      "en": "Hello, Davi. Hello, Lilly.",
+      "zh": "你好,戴维. 你好,莉莉",
+      "audio": "audio/3942121d815d5cd3.mp3"
+    },
+    {
+      "id": "2.69-2",
+      "track": "2.69",
+      "line": 2,
+      "text": "Hallo Selina.",
+      "en": "Hello, Selina.",
+      "zh": "你好 Selina",
+      "audio": "audio/7ce6c3cfa5bb5147.mp3"
+    },
+    {
+      "id": "2.69-3",
+      "track": "2.69",
+      "line": 3,
+      "text": "Hi Selina.",
+      "en": "Hi Selina.",
+      "zh": "嗨 Selina",
+      "audio": "audio/808d4fb49b37a738.mp3"
+    },
+    {
+      "id": "2.69-4",
+      "track": "2.69",
+      "line": 4,
       "text": "Kommt rein. Das ist meine Mama. Und das ist mein Papa.",
       "zh": "进来，这是我妈妈。这是我爸爸。",
       "en": "Come in. This is my mom. And this is my dad.",
       "audio": "audio/e471b88c668c4354.mp3"
     },
     {
+      "id": "2.69-5",
+      "track": "2.69",
+      "line": 5,
+      "text": "Guten Tag.",
+      "en": "Hello.",
+      "zh": "你好",
+      "audio": "audio/631a435cac6254ed.mp3"
+    },
+    {
+      "id": "2.69-6",
+      "track": "2.69",
+      "line": 6,
+      "text": "Hallo.",
+      "en": "Hello.",
+      "zh": "你好",
+      "audio": "audio/9ecf4aa01be56f1d.mp3"
+    },
+    {
+      "id": "2.69-7",
+      "track": "2.69",
+      "line": 7,
+      "text": "Das sind Lilly und Davi. Ihr wisst ja: Wir wollen eine Wohnung suchen und zusammenwohnen.",
+      "en": "This is Lilly and Davi. You know, we want to find an apartment and live together.",
+      "zh": "这是莉莉和戴维你知道,我们要找房子住一起",
+      "audio": "audio/579ae0dbea5cb8ac.mp3"
+    },
+    {
+      "id": "2.69-8",
+      "track": "2.69",
+      "line": 8,
+      "text": "Hallo, herzlich willkommen. ▲ Hallo. …",
+      "en": "Hello, welcome. Hello. ...",
+      "zh": "欢迎光临你好. ...",
+      "audio": "audio/3efe3c4f15e9ff34.mp3"
+    },
+    {
+      "id": "2.69-9",
+      "track": "2.69",
+      "line": 9,
+      "text": "Und jetzt zeige ich euch die Wohnung.",
+      "en": "Now I'll show you the apartment.",
+      "zh": "现在,我带你们参观公寓",
+      "audio": "audio/923bf4c6218ae7e4.mp3"
+    },
+    {
+      "id": "2.69-10",
+      "track": "2.69",
+      "line": 10,
+      "text": "Hier, das ist das Arbeitszimmer. Hier arbeitet meine Mutter.",
+      "en": "Here, this is the study. This is where my mother works.",
+      "zh": "这是书房我母亲在这里工作",
+      "audio": "audio/9cac822bd0e644ec.mp3"
+    },
+    {
+      "id": "2.69-11",
+      "track": "2.69",
+      "line": 11,
+      "text": "Und wer wohnt hier?",
+      "en": "And who lives here?",
+      "zh": "谁住在这里?",
+      "audio": "audio/31154f164171dadb.mp3"
+    },
+    {
+      "id": "2.69-12",
+      "track": "2.69",
+      "line": 12,
+      "text": "Das ist das Kinderzimmer. Hier schlafen mein Bruder Leon und ich. – Leon räumt nicht so gerne auf!! – Aber bald wohne ich ja mit euch und habe wieder ein Zimmer für mich allein …",
+      "en": "This is the nursery. This is where my brother Leon and I sleep. – Leon doesn't like cleaning up!! – But soon I live with you and have a room for myself again ...",
+      "zh": "这是婴儿房我哥哥里昂和我睡在这里里昂不喜欢收拾东西! 但很快我就会和你们住在一起自己一个人住...",
+      "audio": "audio/7cfcd2fb170b67a0.mp3"
+    },
+    {
+      "id": "2.69-13",
+      "track": "2.69",
+      "line": 13,
+      "text": "Daneben ist das Schlafzimmer von meinen Eltern.",
+      "en": "Next to it is my parents' bedroom.",
+      "zh": "我父母的卧室没打中",
+      "audio": "audio/78647402b4079eba.mp3"
+    },
+    {
+      "id": "2.69-14",
+      "track": "2.69",
+      "line": 14,
+      "text": "Schön!",
+      "en": "Fine!",
+      "zh": "好!",
+      "audio": "audio/5b4e698de3c6384e.mp3"
+    },
+    {
+      "id": "2.69-15",
+      "track": "2.69",
+      "line": 15,
+      "text": "Und hier ist das Bad.",
+      "en": "And here's the bathroom.",
+      "zh": "浴室在这里",
+      "audio": "audio/6c696eac0a801de0.mp3"
+    },
+    {
+      "id": "2.69-16",
+      "track": "2.69",
+      "line": 16,
+      "text": "Mit Dusche und Badewanne, super.",
+      "en": "With shower and bathtub, great.",
+      "zh": "有淋浴和浴缸的很棒",
+      "audio": "audio/245756332c337226.mp3"
+    },
+    {
+      "id": "2.69-17",
+      "track": "2.69",
+      "line": 17,
+      "text": "Und hier ist das Wohnzimmer.",
+      "en": "And here's the living room.",
+      "zh": "这是客厅",
+      "audio": "audio/3b95766827ea7ae5.mp3"
+    },
+    {
+      "id": "2.69-18",
+      "track": "2.69",
+      "line": 18,
+      "text": "Oh, es ist wirklich schön und hell und ihr habt einen Balkon! Das finde ich toll!",
+      "en": "Oh, it's really nice and bright and you have a balcony! That's great!",
+      "zh": "很美,又亮,你们有阳台我喜欢!",
+      "audio": "audio/f671a76bfdac2fb2.mp3"
+    },
+    {
+      "id": "2.69-19",
+      "track": "2.69",
+      "line": 19,
+      "text": "Selina, kommt bitte! Der Kaffee ist fertig … und es gibt deinen Lieblingskuchen: Käsekuchen …",
+      "en": "Selina, come on! The coffee is ready ... and there's your favorite cake: cheesecake ...",
+      "zh": "瑟琳娜,快来! 咖啡煮好了还有你最爱的芝士蛋糕...",
+      "audio": "audio/1738e68ee8683568.mp3"
+    },
+    {
+      "id": "2.70-0",
       "track": "2.70",
+      "line": 0,
       "text": "Kommt, wir gehen auf den Balkon.",
-      "en": "Come on, let's go to the balcony.",
       "zh": "来吧,我们去阳台",
+      "en": "Come on, let's go to the balcony.",
       "audio": "audio/666e7611b5a0f2de.mp3"
     },
     {
+      "id": "2.70-1",
+      "track": "2.70",
+      "line": 1,
+      "text": "Ja, gern.",
+      "en": "Yeah, I'd love to.",
+      "zh": "好的,我很乐意.",
+      "audio": "audio/b7fb8e9767200703.mp3"
+    },
+    {
+      "id": "2.70-2",
+      "track": "2.70",
+      "line": 2,
+      "text": "Eure Wohnung ist sehr schön.",
+      "en": "Your apartment is very nice.",
+      "zh": "你的公寓很漂亮",
+      "audio": "audio/bcdf0b18767745fe.mp3"
+    },
+    {
+      "id": "2.70-3",
+      "track": "2.70",
+      "line": 3,
+      "text": "Das finde ich auch, und eure Küche ist sehr groß und hell. Das ist toll!",
+      "en": "That's what I think, and your kitchen is very large and bright. That's great!",
+      "zh": "我也是,你们的厨房又大又亮太好了!",
+      "audio": "audio/2d6e8be837d864a1.mp3"
+    },
+    {
+      "id": "2.70-4",
+      "track": "2.70",
+      "line": 4,
+      "text": "Und ihr habt einen Balkon. Das finde ich super.",
+      "en": "And you have a balcony. I think that's great.",
+      "zh": "而且你们有阳台很棒吧?",
+      "audio": "audio/c2f365a8e308c405.mp3"
+    },
+    {
+      "id": "2.70-5",
+      "track": "2.70",
+      "line": 5,
+      "text": "Ja, unser Balkon ist sehr schön.",
+      "en": "Yes, our balcony is very nice.",
+      "zh": "是的,我们的阳台很漂亮",
+      "audio": "audio/2932a8fb0d5a49bd.mp3"
+    },
+    {
+      "id": "2.70-6",
+      "track": "2.70",
+      "line": 6,
+      "text": "Und warum möchtest du dann mit uns zusammenwohnen und nicht hierbleiben?",
+      "en": "Then why would you want to live with us and not stay here?",
+      "zh": "那你干嘛想跟我们住在一起不留下来?",
+      "audio": "audio/75904d5863809bcf.mp3"
+    },
+    {
+      "id": "2.70-7",
+      "track": "2.70",
+      "line": 7,
+      "text": "Ich will nicht mehr bei meinen Eltern wohnen und habe kein Geld für eine Wohnung. Mit euch in einer WG wohnen … das ist sicher schön. Und vielleicht finden wir eine Wohnung mit Balkon …",
+      "en": "I don't want to live with my parents anymore and I don't have any money for an apartment. Living with you in a flat ... I'm sure that's nice. And maybe we'll find an apartment with a balcony...",
+      "zh": "我不想和我父母住一起也没有钱住公寓和你们住在一个公寓里... 那一定很好也许我们可以找个有阳台的公寓...",
+      "audio": "audio/716d179a4d35e942.mp3"
+    },
+    {
+      "id": "2.71-0",
       "track": "2.71",
+      "line": 0,
       "text": "Dann suchen wir jetzt eine Wohnung. Mach mal den Computer an.",
-      "en": "Let's find an apartment now. Turn on the computer.",
       "zh": "那我们去找个地方住吧把电脑打开",
+      "en": "Let's find an apartment now. Turn on the computer.",
       "audio": "audio/f3894bc3d410b4cc.mp3"
     },
     {
+      "id": "2.71-1",
+      "track": "2.71",
+      "line": 1,
+      "text": "Aber die Frage ist zuerst: Wollen wir eine Wohnung in der Stadt oder auf dem Land suchen?",
+      "en": "But the first question is: Do we want to find an apartment in the city or in the countryside?",
+      "zh": "但首先,我们要在城里还是在乡下找个公寓?",
+      "audio": "audio/86c01c1b36b081a7.mp3"
+    },
+    {
+      "id": "2.71-2",
+      "track": "2.71",
+      "line": 2,
+      "text": "Nicht auf dem Land. Das ist langweilig.",
+      "en": "Not in the country. That's boring.",
+      "zh": "在乡下不行太无聊了",
+      "audio": "audio/31cc65ec668461ac.mp3"
+    },
+    {
+      "id": "2.71-3",
+      "track": "2.71",
+      "line": 3,
+      "text": "Aber in der Stadt sind die Wohnungen sehr teuer.",
+      "en": "But in the city apartments are very expensive.",
+      "zh": "但城市里的公寓很贵",
+      "audio": "audio/725de93efbeb1be3.mp3"
+    },
+    {
+      "id": "2.71-4",
+      "track": "2.71",
+      "line": 4,
+      "text": "Ja, aber auf dem Land brauchen wir ein Auto und das ist auch teuer.",
+      "en": "Yeah, but we need a car in the country, and that's expensive.",
+      "zh": "是的,但在乡下我们需要一辆车,而且很贵",
+      "audio": "audio/c31fb6d575bd304c.mp3"
+    },
+    {
+      "id": "2.71-5",
+      "track": "2.71",
+      "line": 5,
+      "text": "Das stimmt auch.",
+      "en": "That's true.",
+      "zh": "这是真的.",
+      "audio": "audio/9b32c33b363cd842.mp3"
+    },
+    {
+      "id": "2.71-6",
+      "track": "2.71",
+      "line": 6,
+      "text": "Also suchen wir eine Wohnung in der Stadt. O.k.?",
+      "en": "So we're looking for an apartment in town. Okay?",
+      "zh": "所以我们要在城里找个公寓好吧?",
+      "audio": "audio/ceb401638eb4c685.mp3"
+    },
+    {
+      "id": "2.71-7",
+      "track": "2.71",
+      "line": 7,
+      "text": "O.k.",
+      "en": "Okay.",
+      "zh": "好的",
+      "audio": "audio/2172ca4f8910210f.mp3"
+    },
+    {
+      "id": "2.72-0",
       "track": "2.72",
+      "line": 0,
       "text": "Und was für eine Wohnung willst du, Davi?",
-      "en": "And what kind of apartment do you want, Davi?",
       "zh": "戴维,你想住哪间公寓?",
+      "en": "And what kind of apartment do you want, Davi?",
       "audio": "audio/0692d70129219756.mp3"
     },
     {
+      "id": "2.72-1",
+      "track": "2.72",
+      "line": 1,
+      "text": "Ich will nicht im Zentrum wohnen. Da ist es zu laut.",
+      "en": "I don't want to live in the center. It's too loud.",
+      "zh": "我不想住在中心太吵了",
+      "audio": "audio/b4e72db57f772078.mp3"
+    },
+    {
+      "id": "2.72-2",
+      "track": "2.72",
+      "line": 2,
+      "text": "Ein Balkon ist wichtig. Ich will einen Balkon haben.",
+      "en": "A balcony is important. I want a balcony.",
+      "zh": "阳台很重要我要一个阳台",
+      "audio": "audio/891eea2e5215118d.mp3"
+    },
+    {
+      "id": "2.72-3",
+      "track": "2.72",
+      "line": 3,
+      "text": "Ja, auf jeden Fall.",
+      "en": "Yeah, definitely.",
+      "zh": "是的,当然.",
+      "audio": "audio/8d5bba7bf02f0ab8.mp3"
+    },
+    {
+      "id": "2.72-4",
+      "track": "2.72",
+      "line": 4,
+      "text": "Einen Balkon finde ich auch wichtig.",
+      "en": "I also find a balcony important.",
+      "zh": "我也觉得阳台很重要",
+      "audio": "audio/d63ee383b90d01ad.mp3"
+    },
+    {
+      "id": "2.72-5",
+      "track": "2.72",
+      "line": 5,
+      "text": "Und die Küche muss groß sein, findest du nicht auch, Lilly?",
+      "en": "And the kitchen must be big, don't you think, Lilly?",
+      "zh": "厨房一定很大,你觉得呢,丽丽?",
+      "audio": "audio/188824102c7de7cb.mp3"
+    },
+    {
+      "id": "2.72-6",
+      "track": "2.72",
+      "line": 6,
+      "text": "Das finde ich nicht so wichtig. Die Wohnung muss hell sein. Und ich möchte nicht im Erdgeschoss wohnen.",
+      "en": "I don't think that's so important. The apartment must be bright. And I don't want to live on the ground floor.",
+      "zh": "这不重要公寓一定很亮我不想住在一楼",
+      "audio": "audio/560ea137ddca81fc.mp3"
+    },
+    {
+      "id": "2.72-7",
+      "track": "2.72",
+      "line": 7,
+      "text": "Und wir wollen vor allem sehr billig wohnen.",
+      "en": "And above all, we want to live very cheaply.",
+      "zh": "而且我们想以非常便宜的方式生活",
+      "audio": "audio/5709c858bcb67673.mp3"
+    },
+    {
+      "id": "2.72-8",
+      "track": "2.72",
+      "line": 8,
+      "text": "Oh je, da müssen wir bestimmt lange suchen.",
+      "en": "Oh, my God, we'll have to look for a long time.",
+      "zh": "天啊,我们一定找了很久",
+      "audio": "audio/0bcd28b63cb80f92.mp3"
+    },
+    {
+      "id": "2.73-0",
       "track": "2.73",
+      "line": 0,
       "text": "Schaut mal. Hier sind drei interessante Anzeigen.",
-      "en": "Look. Here are three interesting ads.",
       "zh": "你们看有三份有趣的广告",
+      "en": "Look. Here are three interesting ads.",
       "audio": "audio/dad995153e0109f9.mp3"
     },
     {
-      "track": "2.74",
-      "text": "Aber hier, diese Wohnung ist nicht laut und sie ist auch nicht teuer.",
-      "en": "But here, this apartment isn't loud and it's not expensive either.",
-      "zh": "但这里,这公寓不吵,也不贵",
-      "audio": "audio/b77fafce1847a42f.mp3"
+      "id": "2.73-1",
+      "track": "2.73",
+      "line": 1,
+      "text": "Zeig mal.",
+      "en": "Show me.",
+      "zh": "让我看看",
+      "audio": "audio/dd882a5da0057d75.mp3"
     },
     {
-      "track": "2.75",
-      "text": "Diese Wohnung ist groß genug, 104 Quadrat- meter. Mit Garage und Terrasse.",
-      "en": "This apartment is big enough, 104 square meters. With garage and terrace.",
-      "zh": "这公寓足够大,104平方米还有车库和阳台",
-      "audio": "audio/00cf679750fb0794.mp3"
-    },
-    {
-      "track": "2.76",
+      "id": "2.73-2",
+      "track": "2.73",
+      "line": 2,
       "text": "Eine Vierzimmerwohnung mit Balkon.",
-      "en": "A four-room apartment with balcony.",
       "zh": "一间有阳台的四楼公寓",
+      "en": "A four-room apartment with balcony.",
       "audio": "audio/992c5c88a9e02cab.mp3"
     },
     {
+      "id": "2.73-3",
+      "track": "2.73",
+      "line": 3,
+      "text": "Quadratmeter, 1.380 Euro.",
+      "en": "Square meters, 1,380 euros.",
+      "zh": "平方米,1,380欧元",
+      "audio": "audio/97e60881a718f600.mp3"
+    },
+    {
+      "id": "2.73-4",
+      "track": "2.73",
+      "line": 4,
+      "text": "Das ist doch zu teuer.",
+      "en": "It's too expensive.",
+      "zh": "太贵了",
+      "audio": "audio/2bdd0ec36dfd0642.mp3"
+    },
+    {
+      "id": "2.73-5",
+      "track": "2.73",
+      "line": 5,
+      "text": "Und sie ist im Zentrum!",
+      "en": "And she's in the center!",
+      "zh": "而且在中心!",
+      "audio": "audio/33460ec5da482135.mp3"
+    },
+    {
+      "id": "2.73-6",
+      "track": "2.73",
+      "line": 6,
+      "text": "Ja, dann ist sie auch zu laut!",
+      "en": "Yeah, she's too loud!",
+      "zh": "是啊,那么它也太吵了!",
+      "audio": "audio/41e59f6bf61c3922.mp3"
+    },
+    {
+      "id": "2.73-7",
+      "track": "2.73",
+      "line": 7,
+      "text": "Aber hier, diese Wohnung ist nicht laut und sie ist auch nicht teuer.",
+      "zh": "但这里,这公寓不吵,也不贵",
+      "en": "But here, this apartment isn't loud and it's not expensive either.",
+      "audio": "audio/b77fafce1847a42f.mp3"
+    },
+    {
+      "id": "2.73-8",
+      "track": "2.73",
+      "line": 8,
+      "text": "Aber die Wohnung hat nur 72 Quadratmeter und wir brauchen vier Zimmer. Das ist zu klein.",
+      "en": "But the apartment has only 72 square meters and we need four rooms. That's too small.",
+      "zh": "但公寓只有72平方英尺我们还需要4个房间太小了",
+      "audio": "audio/8a399826c229a5b3.mp3"
+    },
+    {
+      "id": "2.73-9",
+      "track": "2.73",
+      "line": 9,
+      "text": "Stimmt, das ist zu klein.",
+      "en": "That's right, it's too small.",
+      "zh": "没错,太小了",
+      "audio": "audio/c34e54149b951f7b.mp3"
+    },
+    {
+      "id": "2.73-10",
+      "track": "2.73",
+      "line": 10,
+      "text": "Diese Wohnung ist groß genug, 104 Quadrat- meter. Mit Garage und Terrasse.",
+      "zh": "这公寓足够大,104平方米还有车库和阳台",
+      "en": "This apartment is big enough, 104 square meters. With garage and terrace.",
+      "audio": "audio/00cf679750fb0794.mp3"
+    },
+    {
+      "id": "2.73-11",
+      "track": "2.73",
+      "line": 11,
+      "text": "Aber wir haben doch kein Auto … Also brauchen wir auch keine Garage!",
+      "en": "But we don't have a car... So we don't need a garage!",
+      "zh": "但我们没有车... 所以我们也不需要车库!",
+      "audio": "audio/7f782df05d13fcfe.mp3"
+    },
+    {
+      "id": "2.73-12",
+      "track": "2.73",
+      "line": 12,
+      "text": "Und die Wohnung ist im Erdgeschoss. Ich möchte nicht im Erdgeschoss wohnen. Da ist es zu dunkel.",
+      "en": "And the apartment is on the ground floor. I don't want to live on the ground floor. It's too dark.",
+      "zh": "公寓在一楼我不想住在一楼那里太黑了",
+      "audio": "audio/f7612e7add5db943.mp3"
+    },
+    {
+      "id": "2.73-13",
+      "track": "2.73",
+      "line": 13,
+      "text": "Und die Wohnung ist auch viel zu teuer.",
+      "en": "And the apartment is too expensive.",
+      "zh": "公寓也太贵了",
+      "audio": "audio/c78059a0bac2ad03.mp3"
+    },
+    {
+      "id": "2.73-14",
+      "track": "2.73",
+      "line": 14,
+      "text": "1.540 Euro. Das ist zu viel. Wir können zusammen maximal 1.000 Euro bezahlen.",
+      "en": "EUR 1,540. That's too much. We can pay a maximum of 1,000 euros together.",
+      "zh": "1,540欧元. 太过分了我们可以一起支付最多1000欧元.",
+      "audio": "audio/ffa3605cfd24c5cb.mp3"
+    },
+    {
+      "id": "2.73-15",
+      "track": "2.73",
+      "line": 15,
+      "text": "Schade! Dann müssen wir weitersuchen … vielleicht dann doch auf dem Land …",
+      "en": "Too bad! Then we have to keep looking... Maybe then in the countryside ...",
+      "zh": "真可惜! 那我们得继续找... - 也许在乡下...",
+      "audio": "audio/e126c1ffd39a3654.mp3"
+    },
+    {
+      "id": "2.74-0",
+      "track": "2.74",
+      "line": 0,
+      "text": "Wohnung A",
+      "en": "Apartment A",
+      "zh": "A公寓",
+      "audio": "audio/8086f9da57cf6caf.mp3"
+    },
+    {
+      "id": "2.77-0",
       "track": "2.77",
+      "line": 0,
       "text": "neunhundertachtzig – zweiundsiebzig – eintausendfünfhundertvierzig – einhundertvier – eintausenddreihundertachtzig – sechsundneunzig",
-      "en": "nine hundred eighty-two seventy-one-one-five hundred forty-one-one-one-one-thousand three hundred eighty-six ninety-six",
       "zh": "九百八十二十二個,一千五百四十四個,一千五百四十四個,一千三百八十八十二個,九十九個六十六個",
+      "en": "nine hundred eighty-two seventy-one-one-five hundred forty-one-one-one-one-thousand three hundred eighty-six ninety-six",
       "audio": "audio/3d072ad2a979549c.mp3"
     },
     {
+      "id": "2.79-1",
       "track": "2.79",
+      "line": 1,
       "text": "Geräusche aus dem Schlafzimmer",
-      "en": "Noise from the bedroom",
       "zh": "从卧室传来的声音",
+      "en": "Noise from the bedroom",
       "audio": "audio/8d7b637eea1f5f2a.mp3"
     },
     {
+      "id": "2.79-2",
+      "track": "2.79",
+      "line": 2,
+      "text": "Geräusche aus der Küche",
+      "en": "Noise from the kitchen",
+      "zh": "从厨房传来的声音",
+      "audio": "audio/22934eb9eabe6b9e.mp3"
+    },
+    {
+      "id": "2.79-3",
+      "track": "2.79",
+      "line": 3,
+      "text": "Geräusche aus dem Arbeitszimmer",
+      "en": "Noise from the study",
+      "zh": "从书房传来的声音",
+      "audio": "audio/7b5f7fe49b4e6864.mp3"
+    },
+    {
+      "id": "2.79-4",
+      "track": "2.79",
+      "line": 4,
+      "text": "Geräusche aus dem Kinderzimmer",
+      "en": "Noise from the children's room",
+      "zh": "从婴儿房传来的声音",
+      "audio": "audio/c1c3cb4f4b2e4626.mp3"
+    },
+    {
+      "id": "2.79-5",
+      "track": "2.79",
+      "line": 5,
+      "text": "Geräusche aus dem Wohnzimmer",
+      "en": "Noise from the living room",
+      "zh": "从客厅传来的声音",
+      "audio": "audio/fa86bb6bd14d814d.mp3"
+    },
+    {
+      "id": "2.79-6",
+      "track": "2.79",
+      "line": 6,
+      "text": "Geräusche aus dem Bad",
+      "en": "Noise from the bathroom",
+      "zh": "浴室裡有聲音",
+      "audio": "audio/27e0c9e71f6b76b4.mp3"
+    },
+    {
+      "id": "2.80-0",
+      "track": "2.80",
+      "line": 0,
+      "text": "Meine Wohnung ist groß und ruhig. Sie hat vier Zimmer: ein Wohnzimmer, ein Arbeitszimmer, ein Kinderzimmer und ein Schlafzimmer. Das Schlafzimmer ist klein. Das Kinderzimmer ist aber groß. Die Küche ist neu und modern. Dort koche ich gerne. Mein Arbeitszimmer ist hell. Nur der Flur ist dunkel. Und Ihre Wohnung?",
+      "en": "My apartment is big and quiet. It has four rooms: a living room, a study, a children's room and a bedroom. The bedroom is small. The children's room is big. The kitchen is new and modern. I like to cook there. My study is bright. Only the hallway is dark. And your apartment?",
+      "zh": "我的公寓又大又安静她有四个房间: 一个客厅,一个书房,一个婴儿房和一个卧室卧室很小这婴儿房真大厨房是新的,也是现代的我喜欢在那里做饭我的书房很亮只有走廊很暗那你的公寓呢?",
+      "audio": "audio/7618267f9f5ebbcc.mp3"
+    },
+    {
+      "id": "2.81-0",
       "track": "2.81",
+      "line": 0,
       "text": "Wie findest du die Wohnung?",
-      "en": "What do you think of the apartment?",
       "zh": "你觉得这公寓怎么样?",
+      "en": "What do you think of the apartment?",
       "audio": "audio/c3a755594f012888.mp3"
+    },
+    {
+      "id": "2.81-1",
+      "track": "2.81",
+      "line": 1,
+      "text": "Ich finde die Wohnung toll. Aber 950 Euro ist zu teuer.",
+      "en": "I love the apartment. But 950 euros is too expensive.",
+      "zh": "我喜欢这公寓但950欧元太贵了",
+      "audio": "audio/688d8aef14ac674f.mp3"
+    },
+    {
+      "id": "2.81-2",
+      "track": "2.81",
+      "line": 2,
+      "text": "Zu teuer? Es gibt zwei Kinderzimmer und die Küche ist modern.",
+      "en": "Too expensive? There are two children's rooms and the kitchen is modern.",
+      "zh": "太贵了? 有两个婴儿房厨房很现代",
+      "audio": "audio/f3ff0e354a257437.mp3"
+    },
+    {
+      "id": "2.81-3",
+      "track": "2.81",
+      "line": 3,
+      "text": "Nein, die Küche ist unmodern und viel zu klein.",
+      "en": "No, the kitchen is unmodern and much too small.",
+      "zh": "不,厨房不现代化,太小了",
+      "audio": "audio/2aafe9b22e108c62.mp3"
+    },
+    {
+      "id": "2.81-4",
+      "track": "2.81",
+      "line": 4,
+      "text": "Und wie findest du das Wohnzimmer?",
+      "en": "And how do you like the living room?",
+      "zh": "你觉得客厅怎么样?",
+      "audio": "audio/a7397c46970452c4.mp3"
+    },
+    {
+      "id": "2.81-5",
+      "track": "2.81",
+      "line": 5,
+      "text": "Das Wohnzimmer ist groß, aber es ist sehr",
+      "en": "The living room is large, but it is very",
+      "zh": "客厅很大,但非常大",
+      "audio": "audio/5273e52ae33829b0.mp3"
+    },
+    {
+      "id": "2.81-6",
+      "track": "2.81",
+      "line": 6,
+      "text": "Und den Balkon?",
+      "en": "And the balcony?",
+      "zh": "阳台呢?",
+      "audio": "audio/132f6805594f9b97.mp3"
+    },
+    {
+      "id": "2.81-7",
+      "track": "2.81",
+      "line": 7,
+      "text": "Der Balkon ist zu klein!",
+      "en": "The balcony is too small!",
+      "zh": "阳台太小了!",
+      "audio": "audio/ff410212cc7e765b.mp3"
+    },
+    {
+      "id": "2.81-8",
+      "track": "2.81",
+      "line": 8,
+      "text": "Also willst du die Wohnung nicht?",
+      "en": "So you don't want the apartment?",
+      "zh": "所以你不想要这间公寓了?",
+      "audio": "audio/561740cdff94a5f0.mp3"
+    },
+    {
+      "id": "2.81-9",
+      "track": "2.81",
+      "line": 9,
+      "text": "Nein. Aber die Anzeige hier ist interessant: Drei-Zimmer-Wohnung für 800 Euro, …",
+      "en": "Nope. But the ad here is interesting: three-room apartment for 800 euros, ...",
+      "zh": "不但这个广告很有趣: 800欧元的三间房公寓...",
+      "audio": "audio/9fd8859e8c2af139.mp3"
+    },
+    {
+      "id": "2.82-0",
+      "track": "2.82",
+      "line": 0,
+      "text": "1 89",
+      "en": "Read as: 1 89",
+      "zh": "1989年",
+      "audio": "audio/1eb9c9b1339aae69.mp3"
+    },
+    {
+      "id": "2.82-1",
+      "track": "2.82",
+      "line": 1,
+      "text": "2 54",
+      "en": "Read as: 2 54",
+      "zh": "读作：2454",
+      "audio": "audio/351fba1fdb285389.mp3"
+    },
+    {
+      "id": "2.82-2",
+      "track": "2.82",
+      "line": 2,
+      "text": "3 4.500",
+      "en": "Read as: 3 4,500",
+      "zh": "读作：3,4,500,000.",
+      "audio": "audio/39c8f5827338aee2.mp3"
+    },
+    {
+      "id": "2.82-3",
+      "track": "2.82",
+      "line": 3,
+      "text": "4 717",
+      "en": "Read as: 4 717",
+      "zh": "读作：4 717",
+      "audio": "audio/c42c8c1a27c6b567.mp3"
+    },
+    {
+      "id": "2.82-4",
+      "track": "2.82",
+      "line": 4,
+      "text": "5 3.200",
+      "en": "Read as: 5 3,200",
+      "zh": "5200元",
+      "audio": "audio/8c2045078f478b35.mp3"
+    },
+    {
+      "id": "2.82-5",
+      "track": "2.82",
+      "line": 5,
+      "text": "6 30.000",
+      "en": "Read as: 6 30,000",
+      "zh": "6万3千元",
+      "audio": "audio/74aaadc9075e02b8.mp3"
+    },
+    {
+      "id": "2.82-6",
+      "track": "2.82",
+      "line": 6,
+      "text": "7 12.420",
+      "en": "Read as: 7 12,420",
+      "zh": "71420年12月12日",
+      "audio": "audio/9e88aec6e2b3dd3b.mp3"
+    },
+    {
+      "id": "2.82-7",
+      "track": "2.82",
+      "line": 7,
+      "text": "8 1.450",
+      "en": "Read as: 8-1,450",
+      "zh": "读作：1,450,450",
+      "audio": "audio/ac14d7d138e625c9.mp3"
+    },
+    {
+      "id": "2.83-0",
+      "track": "2.83",
+      "line": 0,
+      "text": "A Laura Meine Traumwohnung ist auf dem Land. Einen Balkon oder eine Terrasse brauche ich nicht, aber ich will einen Garten haben und viel Platz. Nette Nachbarn sind auch ganz wichtig für mich. B Martin Ich fahre gern Fahrrad, aber zur Arbeit fahre ich mit dem Auto. Also muss ich eine Garage haben. Ich will nicht jeden Abend einen Parkplatz suchen! Eine ruhige Wohnung ist auch wichtig für mich. Ich wohne allein, arbeite viel und will gut schlafen! C Yana und Sybille Wir wohnen gern in der Stadt. Eigentlich ist unsere Wohnung unsere Traumwohnung. Wir haben alles in der Nähe: Den Spielplatz für unsere Tochter, einen Supermarkt, die U-Bahn! Aber die Wohnung ist ein bisschen zu teuer. Das ist ein Problem.",
+      "en": "A Laura My dream apartment is in the countryside. I don't need a balcony or a terrace, but I want a garden and plenty of space. Nice neighbors are also very important to me. B Martin I like to ride a bike, but I drive to work by car. So I have to have a garage. I don't want to find a parking lot every night! A quiet apartment is also important for me. I live alone, work a lot and want to sleep well! C Yana and Sybille We like to live in town. Actually, our apartment is our dream apartment. We have everything nearby: the playground for our daughter, a supermarket, the subway! But the apartment is a little too expensive. That's a problem.",
+      "zh": "萝拉,我梦寐以求的公寓在乡下我不需要阳台或阳台但我需要花园和空间漂亮的邻居对我也是很重要的 B Martin 我喜欢骑自行车但我会开车去上班所以我得有个车库我不想每晚都找停车位! 平静的公寓对我来说也很重要我一个人住,工作很忙我想好好睡一觉我们喜欢住在城市里事实上,我们的公寓是我们的梦幻公寓我们得到了一切,我们的女儿的游乐场, 一家超市,地铁! 但公寓太贵了这是个问题",
+      "audio": "audio/e66bda31f5d11b9d.mp3"
+    },
+    {
+      "id": "2.84-0",
+      "track": "2.84",
+      "line": 0,
+      "text": "a",
+      "en": "a",
+      "zh": "读作：a.",
+      "audio": "audio/9ec8ba584f7c6d27.mp3"
+    },
+    {
+      "id": "2.84-1",
+      "track": "2.84",
+      "line": 1,
+      "text": "Wäsche",
+      "en": "Laundry",
+      "zh": "洗衣店",
+      "audio": "audio/3c4050aec3e7298b.mp3"
+    },
+    {
+      "id": "2.84-2",
+      "track": "2.84",
+      "line": 2,
+      "text": "2 ich",
+      "en": "2 i",
+      "zh": "我...",
+      "audio": "audio/5023b06cb005725a.mp3"
+    },
+    {
+      "id": "2.84-3",
+      "track": "2.84",
+      "line": 3,
+      "text": "3 schön",
+      "en": "3 beautiful",
+      "zh": "读作：3,2,3,2,2,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1",
+      "audio": "audio/090d065749dbcc40.mp3"
+    },
+    {
+      "id": "2.84-4",
+      "track": "2.84",
+      "line": 4,
+      "text": "4 herzlich",
+      "en": "4 heartily",
+      "zh": "4个热烈的欢迎",
+      "audio": "audio/c8bd304eae2e9ec9.mp3"
+    },
+    {
+      "id": "2.84-5",
+      "track": "2.84",
+      "line": 5,
+      "text": "5 schlafen",
+      "en": "Sleep 5",
+      "zh": "5个睡觉.",
+      "audio": "audio/e09e622c2d567938.mp3"
+    },
+    {
+      "id": "2.84-6",
+      "track": "2.84",
+      "line": 6,
+      "text": "6 wichtig",
+      "en": "6 important",
+      "zh": "6个很重要",
+      "audio": "audio/2cda7a7fafe6b0aa.mp3"
+    },
+    {
+      "id": "2.84-7",
+      "track": "2.84",
+      "line": 7,
+      "text": "7 schreiben",
+      "en": "7 write",
+      "zh": "写七封信",
+      "audio": "audio/09bfe9bb9f452fee.mp3"
+    },
+    {
+      "id": "2.84-8",
+      "track": "2.84",
+      "line": 8,
+      "text": "Küche",
+      "en": "Kitchen",
+      "zh": "厨房里还有厨房呢",
+      "audio": "audio/4aaadc8ea2df703b.mp3"
+    },
+    {
+      "id": "2.85-0",
+      "track": "2.85",
+      "line": 0,
+      "text": "v ielleicht – Flasche – herzlich – München – Schlafzimmer – Tisch – sechzig – sprechen – waschen – Italienisch – schreiben – richtig",
+      "en": "v ielleicht – bottle – warm – Munich – bedroom – table – sixty – speaking – washing – Italian – writing – right",
+      "zh": "慕尼黑的卧室和桌边的卧室六十个房间的桌子和六十个厕所的厕所和意大利菜一起洗意大利菜写对了",
+      "audio": "audio/8f03093effbb63d5.mp3"
     }
   ]
 }

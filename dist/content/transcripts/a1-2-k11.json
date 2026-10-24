@@ -220,242 +220,1255 @@
   ],
   "speakingQuests": [
     {
+      "id": "3.26-2",
       "track": "3.26",
+      "line": 2,
       "text": "Herzlichen Glückwunsch, liebe Frau Bitok!",
       "zh": "衷心祝贺您，亲爱的 Bitok 女士！",
       "en": "Congratulations, dear Ms. Bitok!",
       "audio": "audio/5231e2bf96ebe9ad.mp3"
     },
     {
+      "id": "3.26-3",
+      "track": "3.26",
+      "line": 3,
+      "text": "Alles Gute, Adita!",
+      "en": "Happy birthday, Adita!",
+      "zh": "生日快乐阿迪塔",
+      "audio": "audio/a2e2bc423b6c528b.mp3"
+    },
+    {
+      "id": "3.26-4",
+      "track": "3.26",
+      "line": 4,
+      "text": "Auf dich, liebe Adita, viel Glück und alles Gute! ▲ Hier ist das Geschenk für dich. Es ist von allen hier.",
+      "en": "To you, dear Adita, good luck and all the best! Here's the present for you. It's all over here.",
+      "zh": "敬你,阿迪塔,祝你好运这是给你的礼物这是这里所有人的",
+      "audio": "audio/e6db04005fab6932.mp3"
+    },
+    {
+      "id": "3.26-5",
+      "track": "3.26",
+      "line": 5,
+      "text": "Oh, vielen Dank! Ein Gutschein für ein Restaurant, super! △ Ja, du isst doch gerne indisch.",
+      "en": "Oh, thank you very much. A voucher for a restaurant, great! - Yes, you like Indian food.",
+      "zh": "哦,谢谢! 餐厅的优惠券,太棒了! 是啊,你喜欢吃印度菜",
+      "audio": "audio/6deca9e58f554df0.mp3"
+    },
+    {
+      "id": "3.26-6",
+      "track": "3.26",
+      "line": 6,
+      "text": "Ja, das stimmt. Super! Und die Blumen sind so schön! Vielen Dank!",
+      "en": "Yeah, that's right. Great! And the flowers are so beautiful! Thank you very much.",
+      "zh": "是的,是的. 太好了! 花也很美谢谢!",
+      "audio": "audio/0c58c6f7142d07e3.mp3"
+    },
+    {
+      "id": "3.26-7",
+      "track": "3.26",
+      "line": 7,
+      "text": "Nochmal alles Gute. Und Prost!",
+      "en": "Good luck again. Cheers!",
+      "zh": "生日快乐乾杯!",
+      "audio": "audio/d7591408a51b9fdb.mp3"
+    },
+    {
+      "id": "3.27-0",
       "track": "3.27",
+      "line": 0,
       "text": "/□ Happy Birthday to you, Marmelade im Schuh, Aprikose in der Hose und viel Ketchup dazu.",
-      "en": "Happy Birthday to you, jam in your shoe, apricot in your pants and lots of ketchup.",
       "zh": "生日快乐鞋里放着果酱裤子里有杏仁还有番茄酱",
+      "en": "Happy Birthday to you, jam in your shoe, apricot in your pants and lots of ketchup.",
       "audio": "audio/42ccd3a555bdd907.mp3"
     },
     {
+      "id": "3.27-1",
+      "track": "3.27",
+      "line": 1,
+      "text": "Ourania, Elias, wie schön, dass ihr da seid!",
+      "en": "Ourania, Elias, how nice to have you here!",
+      "zh": "乌拉尼亚,以利亚,很高兴你们能来",
+      "audio": "audio/a5b35f64a4706985.mp3"
+    },
+    {
+      "id": "3.27-2",
+      "track": "3.27",
+      "line": 2,
+      "text": "Ja, danke für die Einladung. Herzlichen Glückwunsch, Adita! Hallo Abbas, du bist schon da? ▲ Ja klar, hallo Ourania!",
+      "en": "Yeah, thanks for inviting me. Congratulations, Adita! Hello Abbas, you're here yet? - Yes, yes, hello Ourania!",
+      "zh": "是的,谢谢你的邀请. 生日快乐,阿迪塔! 你好,阿巴斯,你来了? 你好,欧拉尼娅!",
+      "audio": "audio/fae51922f38ff791.mp3"
+    },
+    {
+      "id": "3.27-3",
+      "track": "3.27",
+      "line": 3,
+      "text": "Für dich, Adita!",
+      "en": "For you, Adita!",
+      "zh": "阿迪塔,为你!",
+      "audio": "audio/ed60570059a33f9e.mp3"
+    },
+    {
+      "id": "3.27-4",
+      "track": "3.27",
+      "line": 4,
+      "text": "Danke, Elias, das ist ja schön. Hast du das Bild gemalt?",
+      "en": "Thank you, Elias, that's nice. Did you paint the painting?",
+      "zh": "谢谢你以利亚真是太好了是你画的吗?",
+      "audio": "audio/d6f6ca4c9388f5e9.mp3"
+    },
+    {
+      "id": "3.27-5",
+      "track": "3.27",
+      "line": 5,
+      "text": "Ja. Hier, die sind auch für dich.",
+      "en": "Yeah. Here, they're for you, too.",
+      "zh": "是的这是给你的",
+      "audio": "audio/46b8ca1cf9f267a9.mp3"
+    },
+    {
+      "id": "3.27-6",
+      "track": "3.27",
+      "line": 6,
+      "text": "Luftballons, wie schön, ich liebe Luftballons. Danke, Elias! Kommt doch rein.",
+      "en": "Balloons, how beautiful, I love balloons. Thank you, Elias! Come on in.",
+      "zh": "气球,我喜欢气球谢谢你,以利亚! 進來吧",
+      "audio": "audio/d19f149dd4e29e6a.mp3"
+    },
+    {
+      "id": "3.27-7",
+      "track": "3.27",
+      "line": 7,
+      "text": "Hast du einen Geburtstagskuchen?",
+      "en": "Do you have a birthday cake?",
+      "zh": "你有生日蛋糕吗?",
+      "audio": "audio/43a598c6e0fc4e2c.mp3"
+    },
+    {
+      "id": "3.27-8",
+      "track": "3.27",
+      "line": 8,
+      "text": "Ja klar! Abbas hat einen Schokokuchen gemacht!",
+      "en": "Sure! Abbas made a chocolate cake!",
+      "zh": "当然! 阿巴斯做了巧克力蛋糕!",
+      "audio": "audio/eb50218195d8e5c7.mp3"
+    },
+    {
+      "id": "3.28-0",
       "track": "3.28",
+      "line": 0,
       "text": "Hast du deinem Chef schon gratuliert?",
-      "en": "Have you congratulated your boss yet?",
       "zh": "你祝贺你老板了吗?",
+      "en": "Have you congratulated your boss yet?",
       "audio": "audio/3c9ebb095871bfab.mp3"
     },
     {
+      "id": "3.28-1",
+      "track": "3.28",
+      "line": 1,
+      "text": "Meinem Chef? Warum?",
+      "en": "My boss? Why?",
+      "zh": "我的老板? 为什么?",
+      "audio": "audio/b06f13c53685e220.mp3"
+    },
+    {
+      "id": "3.28-2",
+      "track": "3.28",
+      "line": 2,
+      "text": "Nein, er hat nächste Woche Geburtstag.",
+      "en": "No, it's his birthday next week.",
+      "zh": "不,他下周生日",
+      "audio": "audio/3684e05bf6bce7a1.mp3"
+    },
+    {
+      "id": "3.28-3",
+      "track": "3.28",
+      "line": 3,
+      "text": "Ach ja, stimmt! Aber heute hat doch jemand Geburtstag.",
+      "en": "Oh, yes, it is! But today is someone's birthday.",
+      "zh": "哦,对了! 但今天是某人的生日",
+      "audio": "audio/f37bce3a7ec2bbb9.mp3"
+    },
+    {
+      "id": "3.28-4",
+      "track": "3.28",
+      "line": 4,
+      "text": "Ja, Adita. Und ja, ich habe meiner Kollegin schon gratuliert.",
+      "en": "Yes, Adita. And yes, I congratulated my colleague.",
+      "zh": "是的,Adita. 是的,我祝贺我的同事.",
+      "audio": "audio/1b626b705494b7a4.mp3"
+    },
+    {
+      "id": "3.29-0",
+      "track": "3.29",
+      "line": 0,
+      "text": "Januar, Februar, März, April, der macht ja immer, was er will. Mai, Juni, Juli, August, auf Sommer habe ich große Lust. September, Oktober, November, Dezember. Und nach nem Jahr, dann ist der Januar schon wieder da.",
+      "en": "January, February, March, April, he always does what he wants. May, June, July, August, I have great pleasure in summer. September, October, November, December. And after a year, then January is back.",
+      "zh": "一月二月三月四月他总是随心所欲五月,六月,七月,八月,夏天,我超想的九月,十月,十一月,十二月过了一年之后一月又回来了",
+      "audio": "audio/18cc052231b4f973.mp3"
+    },
+    {
+      "id": "3.31-0",
       "track": "3.31",
+      "line": 0,
       "text": "Adita, wann hast du Geburtstag? Am 5. Mai?",
-      "en": "Adita, when's your birthday? ==References== May?",
       "zh": "阿迪塔,你生日是什么时候? 5月5日五月?",
+      "en": "Adita, when's your birthday? ==References== May?",
       "audio": "audio/851a8998c73c55f9.mp3"
     },
     {
+      "id": "3.31-1",
+      "track": "3.31",
+      "line": 1,
+      "text": "Nein, ich habe am 15. Mai Geburtstag. Das war am letzten Freitag. Und du, Artem?",
+      "en": "No, I was on the 15th. May birthday. That was last Friday. And you, Artem?",
+      "zh": "不,我15号五月生日那是上周五你呢,阿特姆?",
+      "audio": "audio/c5b13df9128fc7c3.mp3"
+    },
+    {
+      "id": "3.31-2",
+      "track": "3.31",
+      "line": 2,
+      "text": "Ich habe am 4. Januar Geburtstag.",
+      "en": "I was born on the 4th of April. January birthday.",
+      "zh": "我4号是4号一月生日",
+      "audio": "audio/24eb602c9ccf252b.mp3"
+    },
+    {
+      "id": "3.31-3",
+      "track": "3.31",
+      "line": 3,
+      "text": "Am 14. Januar?",
+      "en": "==References== January?",
+      "zh": "14号一月?",
+      "audio": "audio/0f8d87274b44d7f1.mp3"
+    },
+    {
+      "id": "3.31-4",
+      "track": "3.31",
+      "line": 4,
+      "text": "Nein, nein. Am 4. Januar. Und du Ourania?",
+      "en": "No, no. ==References== ==References== What about you, Ourania?",
+      "zh": "不,不. 4月4日一月你呢,欧拉尼娅?",
+      "audio": "audio/7b99f19fc2b661e3.mp3"
+    },
+    {
+      "id": "3.31-5",
+      "track": "3.31",
+      "line": 5,
+      "text": "Ich habe im Sommer Geburtstag, am 22. Juli. Und du, Pavlos?",
+      "en": "It's my birthday this summer, on the 22nd. July. And you, Pavlos?",
+      "zh": "我的生日是在夏天,22号七月. 你呢,帕夫洛斯?",
+      "audio": "audio/b813e797495625b9.mp3"
+    },
+    {
+      "id": "3.31-6",
+      "track": "3.31",
+      "line": 6,
+      "text": "Ich habe im Herbst Geburtstag. Am 13. Oktober. Und am 30. Oktober hat meine Schwester Geburtstag.",
+      "en": "It's my birthday this fall. ==References== October. ==References== October is my sister's birthday.",
+      "zh": "今天是我秋天的生日 13号十月 30号也是十月是我妹妹的生日",
+      "audio": "audio/1a3937c366a346d8.mp3"
+    },
+    {
+      "id": "3.32-1",
       "track": "3.32",
+      "line": 1,
+      "text": "Hi Mila.",
+      "en": "Hi, Mila.",
+      "zh": "嗨,米拉.",
+      "audio": "audio/68aa099ae77e4800.mp3"
+    },
+    {
+      "id": "3.32-2",
+      "track": "3.32",
+      "line": 2,
       "text": "Hallo Tom, wie geht’s?",
-      "en": "Hello Tom, how are you?",
       "zh": "汤姆,你好吗?",
+      "en": "Hello Tom, how are you?",
       "audio": "audio/bce529f2afc89eae.mp3"
     },
     {
+      "id": "3.32-3",
+      "track": "3.32",
+      "line": 3,
+      "text": "Danke, ganz o.k. Du, Adita feiert am Samstag ihren Geburtstag. Hast du eine Idee für ein Geschenk?",
+      "en": "Thank you, all right. You, Adita is celebrating her birthday on Saturday. Do you have an idea for a gift?",
+      "zh": "谢谢,谢谢. 阿迪塔周六生日你有礼物的点子吗?",
+      "audio": "audio/018c7dd61b902105.mp3"
+    },
+    {
+      "id": "3.32-4",
+      "track": "3.32",
+      "line": 4,
+      "text": "Puh, ich weiß nicht … hmm … Ja, ich habe eine Idee: Sie fotografiert gerne. Schenk ihr doch ein Buch über Fotografie oder so etwas.",
+      "en": "Oh, I don't know. Hmm... Yes, I have an idea: she likes to photograph. Why don't you give her a book about photography or something?",
+      "zh": "我不知道... 嗯... 是的,我有个主意,她喜欢拍照为什么不给她一本关于摄影什么的的书?",
+      "audio": "audio/8fa6350f50f0785c.mp3"
+    },
+    {
+      "id": "3.32-5",
+      "track": "3.32",
+      "line": 5,
+      "text": "Ein Buch über Fotografie. Das ist eine gute Idee. Das mache ich. Danke dir!",
+      "en": "A book about photography. That's a good idea. I will. Thank you!",
+      "zh": "一本关于摄影的书好主意我会的 I will. 谢谢你!",
+      "audio": "audio/9551ad48d14721c6.mp3"
+    },
+    {
+      "id": "3.32-6",
+      "track": "3.32",
+      "line": 6,
+      "text": "Kein Problem.",
+      "en": "No problem.",
+      "zh": "没问题",
+      "audio": "audio/6c43b45ed4fa56a3.mp3"
+    },
+    {
+      "id": "3.32-7",
+      "track": "3.32",
+      "line": 7,
+      "text": "Und was schenkst du ihr?",
+      "en": "And what are you giving her?",
+      "zh": "你送什么给她?",
+      "audio": "audio/a105aa8b0fb78e26.mp3"
+    },
+    {
+      "id": "3.32-8",
+      "track": "3.32",
+      "line": 8,
+      "text": "Einen Musikgutschein. So kann sie ihre Lieblingsmusik am Handy hören.",
+      "en": "A music voucher. So she can hear her favorite music on the phone.",
+      "zh": "一张音乐券这样她就能听她最爱的音乐了",
+      "audio": "audio/86fd2f19816dd247.mp3"
+    },
+    {
+      "id": "3.33-0",
       "track": "3.33",
+      "line": 0,
+      "text": "Hallo Ines.",
+      "en": "Hello, Ines.",
+      "zh": "你好,伊内斯",
+      "audio": "audio/084ea147dc487e05.mp3"
+    },
+    {
+      "id": "3.33-1",
+      "track": "3.33",
+      "line": 1,
       "text": "Hallo Tarek, alles o.k.?",
-      "en": "Hello Tarek, are you okay?",
       "zh": "你好,Tarek,你还好吧?",
+      "en": "Hello Tarek, are you okay?",
       "audio": "audio/e44fd19ab8965deb.mp3"
     },
     {
+      "id": "3.33-2",
+      "track": "3.33",
+      "line": 2,
+      "text": "Ja, alles gut. Du, Adita feiert doch am Samstag ihren Geburtstag. Ich suche noch ein Geschenk. Weißt du, was ich ihr schenken kann? Mag Sie Schokolade?",
+      "en": "Yeah, I'm fine. You, Adita is celebrating her birthday on Saturday. I'm looking for another gift. You know what I can give her? Do you like chocolate?",
+      "zh": "是的,我很好. 阿迪塔周六生日. 我正在找另一个礼物你知道我能给她什么吗? 她喜欢巧克力吗?",
+      "audio": "audio/27260c6a5786d859.mp3"
+    },
+    {
+      "id": "3.33-3",
+      "track": "3.33",
+      "line": 3,
+      "text": "Ja, sehr. Sie liebt Schokolade. Aber sie muss dunkel sein, mit viel Kakao.",
+      "en": "Yes, very. She loves chocolate. But it must be dark, with plenty of cocoa.",
+      "zh": "是的,非常. 她喜欢巧克力但她一定很黑有很多可可",
+      "audio": "audio/cea8c9e913294038.mp3"
+    },
+    {
+      "id": "3.33-4",
+      "track": "3.33",
+      "line": 4,
+      "text": "Ah, schön! Dann backe ich ihr einen Schokokuchen. Und was schenkst du ihr?",
+      "en": "Ah, fine! Then I'll bake her a chocolate cake. And what are you giving her?",
+      "zh": "啊,好! 那我给她做巧克力蛋糕你送什么给她?",
+      "audio": "audio/67f2c17a90257995.mp3"
+    },
+    {
+      "id": "3.33-5",
+      "track": "3.33",
+      "line": 5,
+      "text": "Eine Pflanze. Ich bringe ihr eine Pflanze, einen Kaktus vielleicht.",
+      "en": "A plant. I'll bring her a plant, maybe a cactus.",
+      "zh": "植物我给她带个植物,仙人掌",
+      "audio": "audio/19854720fae73ce0.mp3"
+    },
+    {
+      "id": "3.33-6",
+      "track": "3.33",
+      "line": 6,
+      "text": "Ja, schöne Idee. Eine Pflanze gefällt ihr bestimmt.",
+      "en": "Yeah, nice idea. I'm sure she likes a plant.",
+      "zh": "对,好主意她一定会喜欢植物的",
+      "audio": "audio/6e0f05568ed4ed21.mp3"
+    },
+    {
+      "id": "3.34-1",
       "track": "3.34",
+      "line": 1,
+      "text": "Das ist Artem Melnik, er ist auch bei mir im Kurs. Artem, das ist Frau Müller. Sie ist meine Nachbarin.",
+      "en": "That's Artem Melnik, he's in my class too. Artem, this is Mrs. Müller. She's my neighbor.",
+      "zh": "这是阿特姆·梅里克他也和我一起上课阿特姆这是穆勒夫人她是我的邻居",
+      "audio": "audio/125ec40c58f4eb2b.mp3"
+    },
+    {
+      "id": "3.34-2",
+      "track": "3.34",
+      "line": 2,
       "text": "Ja, Adita und ich lernen oft zusammen Deutsch.",
-      "en": "Yes, Adita and I often learn German together.",
       "zh": "是的阿迪塔和我经常一起学德语",
+      "en": "Yes, Adita and I often learn German together.",
       "audio": "audio/6c42ec7c44b04121.mp3"
     },
     {
+      "id": "3.34-3",
+      "track": "3.34",
+      "line": 3,
+      "text": "Ach, das ist ja interessant. Was ist Ihre Muttersprache?",
+      "en": "Oh, that's interesting. What is your native language?",
+      "zh": "真有趣你的母语是什么?",
+      "audio": "audio/8409631c0176db12.mp3"
+    },
+    {
+      "id": "3.34-4",
+      "track": "3.34",
+      "line": 4,
+      "text": "Ukrainisch. Aber ich spreche auch Russisch und Englisch.",
+      "en": "Ukrainian. But I also speak Russian and English.",
+      "zh": "烏克蘭語但我会说俄语和英语",
+      "audio": "audio/b7ef1a69b66bce73.mp3"
+    },
+    {
+      "id": "3.34-5",
+      "track": "3.34",
+      "line": 5,
+      "text": "Und Deutsch sprechen Sie auch schon ganz gut.",
+      "en": "And you speak German quite well.",
+      "zh": "德语也讲得很好",
+      "audio": "audio/80cbefd1279e03ba.mp3"
+    },
+    {
+      "id": "3.35-0",
       "track": "3.35",
+      "line": 0,
       "text": "Hallo, ich bin Keli.",
-      "en": "Hello, I'm Keli.",
       "zh": "你好,我是Kelly.",
+      "en": "Hello, I'm Keli.",
       "audio": "audio/0b86a8ee9d10e3a9.mp3"
     },
     {
+      "id": "3.35-1",
+      "track": "3.35",
+      "line": 1,
+      "text": "Hi, ich bin Pavlos.",
+      "en": "Hi, I'm Pavlos.",
+      "zh": "嗨,我是帕夫洛斯",
+      "audio": "audio/ff6e41534e68d263.mp3"
+    },
+    {
+      "id": "3.35-2",
+      "track": "3.35",
+      "line": 2,
+      "text": "Woher kennst du Adita?",
+      "en": "How do you know Adita?",
+      "zh": "你怎么认识Adita的?",
+      "audio": "audio/85630d780c18c9a2.mp3"
+    },
+    {
+      "id": "3.35-3",
+      "track": "3.35",
+      "line": 3,
+      "text": "Wir sind zusammen im Deutschkurs.",
+      "en": "We're in German together.",
+      "zh": "我们是德文班的同学",
+      "audio": "audio/41e123c5c8ee00b9.mp3"
+    },
+    {
+      "id": "3.35-4",
+      "track": "3.35",
+      "line": 4,
+      "text": "Woher kommst du?",
+      "zh": "你是哪里人?",
+      "en": "Where are you from?",
+      "audio": "audio/1f0fecc9a9f597a3.mp3"
+    },
+    {
+      "id": "3.35-5",
+      "track": "3.35",
+      "line": 5,
+      "text": "Aus Griechenland, und du?",
+      "en": "From Greece, and you?",
+      "zh": "你来自希腊,你呢?",
+      "audio": "audio/77587b8bb869286b.mp3"
+    },
+    {
+      "id": "3.35-6",
+      "track": "3.35",
+      "line": 6,
+      "text": "Aus Deutschland.",
+      "en": "From Germany.",
+      "zh": "德国.",
+      "audio": "audio/52bdc9d70ee76af8.mp3"
+    },
+    {
+      "id": "3.35-7",
+      "track": "3.35",
+      "line": 7,
+      "text": "Trinkst du noch etwas?",
+      "en": "Are you having another drink?",
+      "zh": "你要再喝一杯吗?",
+      "audio": "audio/78569f93eeee5a6f.mp3"
+    },
+    {
+      "id": "3.35-8",
+      "track": "3.35",
+      "line": 8,
+      "text": "Ja gerne, ein Wasser bitte.",
+      "en": "Yes, please, a water.",
+      "zh": "好的,请给我一杯水",
+      "audio": "audio/25d17d817ce240da.mp3"
+    },
+    {
+      "id": "3.36-0",
       "track": "3.36",
+      "line": 0,
       "text": "… und an vier Tagen pro Woche arbeite ich.",
-      "en": "… and I work four days a week.",
       "zh": "……而且我每周工作四天。",
+      "en": "… and I work four days a week.",
       "audio": "audio/427ada9c67e1eabe.mp3"
     },
     {
+      "id": "3.36-1",
+      "track": "3.36",
+      "line": 1,
+      "text": "Was machst du?",
+      "en": "What are you doing?",
+      "zh": "你在干什么?",
+      "audio": "audio/282ff40671e8a246.mp3"
+    },
+    {
+      "id": "3.36-2",
+      "track": "3.36",
+      "line": 2,
+      "text": "Ich bin Informatikerin und arbeite mit Adita bei Digipak.",
+      "en": "I'm a computer scientist and I work with Adita at Digipak.",
+      "zh": "我是计算机专家我和Adita在Diipak工作",
+      "audio": "audio/ad4535131b762cb1.mp3"
+    },
+    {
+      "id": "3.36-3",
+      "track": "3.36",
+      "line": 3,
+      "text": "Ist es gut da?",
+      "en": "Is it good there?",
+      "zh": "那里好吗?",
+      "audio": "audio/bf23854a8c73946b.mp3"
+    },
+    {
+      "id": "3.36-4",
+      "track": "3.36",
+      "line": 4,
+      "text": "Na ja, ganz o.k.",
+      "en": "Well, all right.",
+      "zh": "好吧,好吧.",
+      "audio": "audio/1bcb669da4feecaa.mp3"
+    },
+    {
+      "id": "3.36-5",
+      "track": "3.36",
+      "line": 5,
+      "text": "Die Musik ist klasse, oder?",
+      "en": "The music's great, isn't it?",
+      "zh": "音乐很棒吧?",
+      "audio": "audio/2a4b23636aca9912.mp3"
+    },
+    {
+      "id": "3.36-6",
+      "track": "3.36",
+      "line": 6,
+      "text": "Finde ich auch. Wollen wir tanzen?",
+      "en": "I think so, too. Shall we dance?",
+      "zh": "我也这么想想跳舞吗?",
+      "audio": "audio/b8fd056fc77b36fd.mp3"
+    },
+    {
+      "id": "3.36-7",
+      "track": "3.36",
+      "line": 7,
+      "text": "Gerne.",
+      "en": "Sure.",
+      "zh": "乐意之至",
+      "audio": "audio/ea48b822332ca80e.mp3"
+    },
+    {
+      "id": "3.37-1",
       "track": "3.37",
+      "line": 1,
       "text": "Wohnst du schon lange hier?",
-      "en": "Have you lived here long?",
       "zh": "你住这很久了吗?",
+      "en": "Have you lived here long?",
       "audio": "audio/d6a6228a4c3f2d61.mp3"
     },
     {
+      "id": "3.37-2",
+      "track": "3.37",
+      "line": 2,
+      "text": "Nein, erst fünf Monate.",
+      "en": "No, it's only been five months.",
+      "zh": "不,才五个月",
+      "audio": "audio/3c33b250d9409542.mp3"
+    },
+    {
+      "id": "3.38-0",
       "track": "3.38",
+      "line": 0,
       "text": "Sind Sie auch in Aditas Deutschkurs?",
-      "en": "Are you also in Adita's German course?",
       "zh": "你也上阿迪塔的德语课吗?",
+      "en": "Are you also in Adita's German course?",
       "audio": "audio/6c9b0da9d500abdb.mp3"
     },
     {
+      "id": "3.38-1",
+      "track": "3.38",
+      "line": 1,
+      "text": "Nein, ich kenne sie von der Arbeit.",
+      "en": "No, I know her from work.",
+      "zh": "不,我在工作时认识她",
+      "audio": "audio/954a3f23ca7aaa51.mp3"
+    },
+    {
+      "id": "3.39-0",
       "track": "3.39",
+      "line": 0,
       "text": "Schmeckt Ihnen der Salat?",
-      "en": "Do you like the salad?",
       "zh": "你喜欢沙拉吗?",
+      "en": "Do you like the salad?",
       "audio": "audio/fb0affacd7651737.mp3"
     },
     {
+      "id": "3.39-1",
+      "track": "3.39",
+      "line": 1,
+      "text": "Danke. Der ist lecker.",
+      "en": "Thank you. It's delicious.",
+      "zh": "谢谢很好吃的",
+      "audio": "audio/0c8495476d2a557b.mp3"
+    },
+    {
+      "id": "3.40-0",
       "track": "3.40",
+      "line": 0,
       "text": "Wie hast du deine Wohnung gekriegt?",
-      "en": "How did you get your apartment?",
       "zh": "你是怎么找到公寓的?",
+      "en": "How did you get your apartment?",
       "audio": "audio/3b0bdb37b850014d.mp3"
     },
     {
+      "id": "3.40-1",
+      "track": "3.40",
+      "line": 1,
+      "text": "Über eine Anzeige.",
+      "en": "About an ad.",
+      "zh": "关于广告的事",
+      "audio": "audio/34a9705a1116e8e9.mp3"
+    },
+    {
+      "id": "3.41-0",
       "track": "3.41",
+      "line": 0,
       "text": "Wo arbeitest du?",
-      "en": "Where do you work?",
       "zh": "你在哪工作?",
+      "en": "Where do you work?",
       "audio": "audio/566cb649aec28f17.mp3"
     },
     {
+      "id": "3.41-1",
+      "track": "3.41",
+      "line": 1,
+      "text": "Bei Digipak.",
+      "en": "At Digipak's.",
+      "zh": "在迪皮克附近",
+      "audio": "audio/ce363602bf73a7ba.mp3"
+    },
+    {
+      "id": "3.42-0",
       "track": "3.42",
+      "line": 0,
       "text": "Wer ist das da hinten?",
-      "en": "Who's that back there?",
       "zh": "后面那个是谁?",
+      "en": "Who's that back there?",
       "audio": "audio/d98d35f5b8277fa1.mp3"
     },
     {
+      "id": "3.42-1",
+      "track": "3.42",
+      "line": 1,
+      "text": "Das ist Tarek. Er ist auch bei mir im Kurs.",
+      "en": "This is Tarek. He's in class with me, too.",
+      "zh": "这是Tarek. 他跟我同班",
+      "audio": "audio/1db3403db9cfb3f1.mp3"
+    },
+    {
+      "id": "3.43-0",
       "track": "3.43",
+      "line": 0,
       "text": "Kann ich dir noch was anbieten?",
-      "en": "Can I get you anything else?",
       "zh": "还需要别的吗?",
+      "en": "Can I get you anything else?",
       "audio": "audio/e68be6a15d56ab95.mp3"
     },
     {
+      "id": "3.43-1",
+      "track": "3.43",
+      "line": 1,
+      "text": "Oh, gerne, ein Wasser bitte.",
+      "en": "Oh, I'd love a water, please.",
+      "zh": "麻烦给我一杯水",
+      "audio": "audio/60bb51ce57eea5d0.mp3"
+    },
+    {
+      "id": "3.44-0",
       "track": "3.44",
+      "line": 0,
       "text": "Wie findest du die Party?",
-      "en": "What do you think of the party?",
       "zh": "派对怎么样?",
+      "en": "What do you think of the party?",
       "audio": "audio/4e234f6470393dbc.mp3"
     },
     {
+      "id": "3.44-1",
+      "track": "3.44",
+      "line": 1,
+      "text": "Sie ist toll!",
+      "en": "She's great!",
+      "zh": "她很棒!",
+      "audio": "audio/d2e7f22d1bf22fd8.mp3"
+    },
+    {
+      "id": "3.45-0",
       "track": "3.45",
+      "line": 0,
       "text": "Ist heute der neunundzwanzigste Februar?",
-      "en": "Is today the twenty-ninth of February?",
       "zh": "今天是2月9日吗?",
+      "en": "Is today the twenty-ninth of February?",
       "audio": "audio/87de4e6f24786ad6.mp3"
     },
     {
+      "id": "3.45-1",
+      "track": "3.45",
+      "line": 1,
+      "text": "Nein, heute ist der erste März.",
+      "en": "No, today is March 1st.",
+      "zh": "不,今天是3月1日",
+      "audio": "audio/9603f3ec608fea6f.mp3"
+    },
+    {
+      "id": "3.46-2",
       "track": "3.46",
+      "line": 2,
       "text": "Ich finde den Winter langweilig.",
-      "en": "I find winter boring.",
       "zh": "我觉得冬天很无聊",
+      "en": "I find winter boring.",
       "audio": "audio/4531852ba70cc0d0.mp3"
     },
     {
+      "id": "3.46-3",
+      "track": "3.46",
+      "line": 3,
+      "text": "Ich mag den Winter.",
+      "en": "I like winter.",
+      "zh": "我喜欢冬天",
+      "audio": "audio/917ddd9e72473d32.mp3"
+    },
+    {
+      "id": "3.47-0",
       "track": "3.47",
+      "line": 0,
       "text": "Alles Liebe zum Geburtstag!",
-      "en": "Happy birthday!",
       "zh": "生日快乐!",
+      "en": "Happy birthday!",
       "audio": "audio/e392cb397c28b7fe.mp3"
     },
     {
+      "id": "3.47-1",
+      "track": "3.47",
+      "line": 1,
+      "text": "Danke! Die Blumen sind sehr schön.",
+      "en": "Thank you! The flowers are very beautiful.",
+      "zh": "谢谢! 这些花很漂亮",
+      "audio": "audio/4f1644b4c4794f7f.mp3"
+    },
+    {
+      "id": "3.48-0",
       "track": "3.48",
+      "line": 0,
       "text": "Mein Geburtstag ist im Oktober. Wann ist dein Geburtstag?",
-      "en": "My birthday is in October. When's your birthday?",
       "zh": "我的生日是在10月你的生日是什麼時候?",
+      "en": "My birthday is in October. When's your birthday?",
       "audio": "audio/545aad9463f1f22c.mp3"
     },
     {
+      "id": "3.48-1",
+      "track": "3.48",
+      "line": 1,
+      "text": "Mein Geburtstag ist im Mai.",
+      "en": "My birthday's in May.",
+      "zh": "我的生日是在5月",
+      "audio": "audio/2b155a405d3190ee.mp3"
+    },
+    {
+      "id": "3.49-1",
       "track": "3.49",
+      "line": 1,
       "text": "Am Freitag ist Elternabend.",
-      "en": "It's a parents' night on Friday.",
       "zh": "周五有家长会",
+      "en": "It's a parents' night on Friday.",
       "audio": "audio/2a1393da15db4153.mp3"
     },
     {
+      "id": "3.49-2",
+      "track": "3.49",
+      "line": 2,
+      "text": "Diesen Freitag schon?",
+      "en": "Already this Friday?",
+      "zh": "这周五就来?",
+      "audio": "audio/46d6c2b929496b8b.mp3"
+    },
+    {
+      "id": "3.49-3",
+      "track": "3.49",
+      "line": 3,
+      "text": "Ja, hier steht’s: Am 5. Februar.",
+      "en": "Yeah, it says, \"On the 5th. ==References==",
+      "zh": "是的,这里写着5月5日二月",
+      "audio": "audio/2a44e875324a1954.mp3"
+    },
+    {
+      "id": "3.49-4",
+      "track": "3.49",
+      "line": 4,
+      "text": "Das ist ja schon morgen! Da kann ich leider nicht, ich muss lange arbeiten. Kannst du hingehen?",
+      "en": "That's tomorrow! I can't, I have to work a long time. Can you go?",
+      "zh": "已经是明天了抱歉,我不能去,我工作很晚你能去吗?",
+      "audio": "audio/89f2cbd5fdd6e03c.mp3"
+    },
+    {
+      "id": "3.49-5",
+      "track": "3.49",
+      "line": 5,
+      "text": "Ja, okay.",
+      "en": "Yeah, okay.",
+      "zh": "好,好",
+      "audio": "audio/2041f9da991ce390.mp3"
+    },
+    {
+      "id": "3.50-0",
       "track": "3.50",
+      "line": 0,
       "text": "Volkshochschule Bonn, guten Tag. Was kann ich für Sie tun?",
-      "en": "Volkshochschule Bonn, good day. What can I do for you?",
       "zh": "波恩公立学校,午安有什么事吗?",
+      "en": "Volkshochschule Bonn, good day. What can I do for you?",
       "audio": "audio/d1c04265176b5d04.mp3"
     },
     {
+      "id": "3.50-1",
+      "track": "3.50",
+      "line": 1,
+      "text": "Guten Tag, ich möchte mich für einen Englischkurs anmelden. Wann beginnt der nächste Kurs?",
+      "en": "Hello, I would like to register for an English course. When does the next course start?",
+      "zh": "你好,我想去上英文课下一节课什么时候开始?",
+      "audio": "audio/f848f49512bb5eba.mp3"
+    },
+    {
+      "id": "3.50-2",
+      "track": "3.50",
+      "line": 2,
+      "text": "Können Sie schon etwas Englisch sprechen?",
+      "en": "Can you speak some English yet?",
+      "zh": "你会说英语吗?",
+      "audio": "audio/2287a1f89646bdad.mp3"
+    },
+    {
+      "id": "3.50-3",
+      "track": "3.50",
+      "line": 3,
+      "text": "Nein, noch gar nicht.",
+      "en": "No, not yet.",
+      "zh": "不,还没有.",
+      "audio": "audio/49ada5a00c447c36.mp3"
+    },
+    {
+      "id": "3.50-4",
+      "track": "3.50",
+      "line": 4,
+      "text": "Der nächste Anfängerkurs beginnt am",
+      "en": "The next beginner course starts at",
+      "zh": "下一堂新手课开始",
+      "audio": "audio/46b94a2ce55a07d7.mp3"
+    },
+    {
+      "id": "3.50-5",
+      "track": "3.50",
+      "line": 5,
+      "text": "9. Februar und ist immer Dienstagabend von",
+      "en": "9. February and is always Tuesday evening of",
+      "zh": "9号球每周二晚上都是二月",
+      "audio": "audio/7f4718064894cffa.mp3"
+    },
+    {
+      "id": "3.50-6",
+      "track": "3.50",
+      "line": 6,
+      "text": "19 bis 20 Uhr 30.",
+      "en": "7 to 8.30 p.m.",
+      "zh": "7点至8点半",
+      "audio": "audio/84e07a105671cb86.mp3"
+    },
+    {
+      "id": "3.50-7",
+      "track": "3.50",
+      "line": 7,
+      "text": "O.k., das passt gut. Was kostet der Kurs denn …",
+      "en": "Okay, that's good. How much does the course cost?",
+      "zh": "好吧,这很好. 这门课要多少钱?",
+      "audio": "audio/9341a102290bc488.mp3"
+    },
+    {
+      "id": "3.51-0",
       "track": "3.51",
+      "line": 0,
       "text": "Nächste Woche hat Tim Geburtstag.",
-      "en": "It's Tim's birthday next week.",
       "zh": "下星期是蒂姆的生日",
+      "en": "It's Tim's birthday next week.",
       "audio": "audio/6b55a728612cb07b.mp3"
     },
     {
+      "id": "3.51-1",
+      "track": "3.51",
+      "line": 1,
+      "text": "Echt? Nächste Woche schon. Wann denn?",
+      "en": "Really? Next week. When?",
+      "zh": "真的? 下周会的什麼時候?",
+      "audio": "audio/b4a3a4e2f84a5e0e.mp3"
+    },
+    {
+      "id": "3.51-2",
+      "track": "3.51",
+      "line": 2,
+      "text": "Warte, ich schau mal nach. Am 12. Februar.",
+      "en": "Wait, I'll check. ==References== ==References==",
+      "zh": "等等,我去看看 12号二月",
+      "audio": "audio/f8929e7ce76a09b7.mp3"
+    },
+    {
+      "id": "3.51-3",
+      "track": "3.51",
+      "line": 3,
+      "text": "Ah, das ist am Freitag. Hast du schon eine Idee für ein Geschenk?",
+      "en": "Ah, this is Friday. Do you have an idea for a present yet?",
+      "zh": "啊,是星期五你有礼物的点子吗?",
+      "audio": "audio/3bbcfb6f80270725.mp3"
+    },
+    {
+      "id": "3.51-4",
+      "track": "3.51",
+      "line": 4,
+      "text": "Nein, noch nicht, hast du eine Idee?",
+      "en": "No, not yet, do you have an idea?",
+      "zh": "没有,还没有,你有主意吗?",
+      "audio": "audio/2c06787ef208e531.mp3"
+    },
+    {
+      "id": "3.52-0",
       "track": "3.52",
+      "line": 0,
       "text": "Kann ich am Donnerstag Kevin besuchen?",
-      "en": "Can I see Kevin on Thursday?",
       "zh": "我星期四能去看望凯文吗?",
+      "en": "Can I see Kevin on Thursday?",
       "audio": "audio/2308edfea016e5b3.mp3"
     },
     {
+      "id": "3.52-1",
+      "track": "3.52",
+      "line": 1,
+      "text": "Am Donnerstag geht es nicht, da habt ihr doch den Wandertag mit der Klasse.",
+      "en": "On Thursday it's not possible, since you have the hiking day with the class.",
+      "zh": "周四不行,你们有班班的旅行日",
+      "audio": "audio/1cbacebda74207d2.mp3"
+    },
+    {
+      "id": "3.52-2",
+      "track": "3.52",
+      "line": 2,
+      "text": "Diesen Donnerstag?",
+      "en": "This Thursday?",
+      "zh": "这个星期四?",
+      "audio": "audio/782e5cc9c187c4f9.mp3"
+    },
+    {
+      "id": "3.52-3",
+      "track": "3.52",
+      "line": 3,
+      "text": "Ja, schau, am 4. Februar.",
+      "en": "Yeah, look, on the 4th. ==References==",
+      "zh": "是的,看,4号二月",
+      "audio": "audio/22824d3cf4b72069.mp3"
+    },
+    {
+      "id": "3.52-4",
+      "track": "3.52",
+      "line": 4,
+      "text": "Ich will aber viel lieber zu Kevin.",
+      "en": "I'd rather go to Kevin's.",
+      "zh": "但我更想见凯文",
+      "audio": "audio/32e244e02ed037f7.mp3"
+    },
+    {
+      "id": "3.52-5",
+      "track": "3.52",
+      "line": 5,
+      "text": "Tut mir leid, das geht nicht.",
+      "en": "I'm sorry, I can't.",
+      "zh": "对不起,我不能.",
+      "audio": "audio/a2125f4fb1b8950a.mp3"
+    },
+    {
+      "id": "3.53-0",
       "track": "3.53",
+      "line": 0,
       "text": "Wann fahren wir zu Oma?",
-      "en": "When are we going to Grandma's?",
       "zh": "我们什么时候去奶奶家?",
+      "en": "When are we going to Grandma's?",
       "audio": "audio/3aa2340a508d9dd2.mp3"
     },
     {
+      "id": "3.53-1",
+      "track": "3.53",
+      "line": 1,
+      "text": "Nächstes Wochenende, am 13.",
+      "en": "Next weekend, on the 13th.",
+      "zh": "下周末,13号",
+      "audio": "audio/39e3cc98047e59c0.mp3"
+    },
+    {
+      "id": "3.53-2",
+      "track": "3.53",
+      "line": 2,
+      "text": "Und wann kommen wir wieder?",
+      "en": "And when will we be back?",
+      "zh": "我们什么时候回来?",
+      "audio": "audio/e241a96314e9ab89.mp3"
+    },
+    {
+      "id": "3.53-3",
+      "track": "3.53",
+      "line": 3,
+      "text": "Am Sonntag. Wir schlafen einmal bei Oma und dann fahren wir wieder zurück.",
+      "en": "Sunday. We sleep with Grandma once and then we go back.",
+      "zh": "星期天. 我们和奶奶睡一次,然后再回去",
+      "audio": "audio/4bfb19a83e174522.mp3"
+    },
+    {
+      "id": "3.54-0",
       "track": "3.54",
+      "line": 0,
       "text": "1 ● Wann hat Karla Geburtstag?",
-      "en": "1 ● When is Karla's birthday?",
       "zh": "Karla的生日是什麼時候?",
+      "en": "1 ● When is Karla's birthday?",
       "audio": "audio/b18eeae1ee7ee778.mp3"
     },
     {
+      "id": "3.54-1",
+      "track": "3.54",
+      "line": 1,
+      "text": "Ihr Geburtstag ist am 14. März.",
+      "en": "Her birthday's on the 14th. March.",
+      "zh": "你的生日是14号三月.",
+      "audio": "audio/028c9c9da82c185a.mp3"
+    },
+    {
+      "id": "3.55-0",
       "track": "3.55",
+      "line": 0,
       "text": "Am 28. Juli.",
-      "en": "==References== July.",
       "zh": "8月28日七月.",
+      "en": "==References== July.",
       "audio": "audio/3cbee1de8e9ac93f.mp3"
     },
     {
+      "id": "3.56-0",
       "track": "3.56",
+      "line": 0,
       "text": "Er hat am 9. Februar Geburtstag.",
-      "en": "==References== February birthday.",
       "zh": "9月9日他接了电话二月生日",
+      "en": "==References== February birthday.",
       "audio": "audio/37bb7109dd543985.mp3"
     },
     {
+      "id": "3.57-0",
       "track": "3.57",
+      "line": 0,
       "text": "Am 23. Mai.",
-      "en": "==References== May.",
       "zh": "23号五月.",
+      "en": "==References== May.",
       "audio": "audio/9314418b517ab8ab.mp3"
     },
     {
+      "id": "3.58-0",
+      "track": "3.58",
+      "line": 0,
+      "text": "Hallo Monica, hier ist Thomas. Schade, du bist nicht da. Aber vielen Dank für die Einladung! Ich komme gerne und ich bringe einen Kuchen mit. Ich backe wirklich gut! Bis Samstag, ich freu mich. Tschüss!",
+      "en": "Hello Monica, it's Thomas. Too bad you're not here. But thank you for the invitation! I like to come and bring a cake. I bake really well! See you Saturday, I'm happy. Bye!",
+      "zh": "你好,莫妮卡,我是托马斯. 可惜你不在不过谢谢你的邀请我喜欢来,我带蛋糕我做的菜真的很好吃! 周六见,很高兴认识你再见!",
+      "audio": "audio/68d1d3a8faea5203.mp3"
+    },
+    {
+      "id": "3.59-0",
+      "track": "3.59",
+      "line": 0,
+      "text": "Also, vielen Dank für deine Einladung am Samstag. Ich komme und bringe einen Saft und Schokolade für alle mit. O.k.?",
+      "en": "Well, thank you for inviting me on Saturday. I'll come and bring a juice and chocolate for everyone. Okay?",
+      "zh": "谢谢你周六的邀请我来给大家带果汁和巧克力好吧?",
+      "audio": "audio/c63d9840cbaa7dee.mp3"
+    },
+    {
+      "id": "3.60-0",
+      "track": "3.60",
+      "line": 0,
+      "text": "das müssen wir feiern! Aber ich kann am Samstag leider nicht mitkommen, da muss ich arbeiten. Du weißt ja, ich arbeite auch oft am Wochenende. Schade! Hast du nächste Woche am Mittwoch Zeit? Dann lade ich dich ins Café ein.",
+      "en": "We have to celebrate this! But I can't come with you on Saturday, I have to work. You know, I work a lot on weekends. Too bad! Do you have time next week on Wednesday? Then I'll invite you to the café.",
+      "zh": "庆祝一下! 但我周六不能去,我得工作你知道,我周末也经常工作真可惜! 下周周三有空吗? 那我请你去咖啡馆",
+      "audio": "audio/4ed48e1264dccfe7.mp3"
+    },
+    {
+      "id": "3.61-0",
+      "track": "3.61",
+      "line": 0,
+      "text": "Kilometer. Das ist mir viel zu weit. Ich komme einfach später direkt zum Picknick zur Burg. Um wie viel Uhr seid ihr ungefähr da?",
+      "en": "Kilometers. That's way too far. I'll just come straight to the picnic at the castle later. What time are you around?",
+      "zh": "公里. 这对我来说太遥远了我一会儿就到城堡去野餐你们几点到?",
+      "audio": "audio/ffe1d25ad4c52530.mp3"
+    },
+    {
+      "id": "3.62-0",
       "track": "3.62",
+      "line": 0,
       "text": "1 ● Schatz, welches Datum ist heute?",
-      "en": "1 ● Sweetheart, what is the date today?",
       "zh": "亲爱的,今天几号?",
+      "en": "1 ● Sweetheart, what is the date today?",
       "audio": "audio/deda9f1c95952334.mp3"
     },
     {
+      "id": "3.62-1",
+      "track": "3.62",
+      "line": 1,
+      "text": "Heute ist der 25. März.",
+      "en": "Today is the 25th. March.",
+      "zh": "今天是25号,今天是25号三月.",
+      "audio": "audio/b9f67a805507c4a5.mp3"
+    },
+    {
+      "id": "3.62-2",
+      "track": "3.62",
+      "line": 2,
+      "text": "Oh nein! Meine Oma hatte am 23. Geburtstag und ich habe sie nicht angerufen.",
+      "en": "Oh, no! My grandma was born on the 23rd of October. Birthday and I didn't call her.",
+      "zh": "哦,不! 我奶奶23号有我也没有给她打电话",
+      "audio": "audio/74dac7bb23acc8c8.mp3"
+    },
+    {
+      "id": "3.63-0",
       "track": "3.63",
+      "line": 0,
       "text": "Heute ist der 18.05.",
-      "en": "Today is the 18.05.",
       "zh": "今天是18.05日",
+      "en": "Today is the 18.05.",
       "audio": "audio/11cbe6e5a5a00078.mp3"
     },
     {
+      "id": "3.63-1",
+      "track": "3.63",
+      "line": 1,
+      "text": "Okay, dann müssen wir heute das Auto in die Werkstatt zum Reparieren bringen.",
+      "en": "Okay, then we'll have to get the car to the repair shop today.",
+      "zh": "好吧,那我们今晚得把车开到修车厂去",
+      "audio": "audio/22d6def560d63242.mp3"
+    },
+    {
+      "id": "3.64-0",
       "track": "3.64",
+      "line": 0,
+      "text": "heute?",
+      "en": "Today?",
+      "zh": "今天?",
+      "audio": "audio/5a346c8aefa38770.mp3"
+    },
+    {
+      "id": "3.64-1",
+      "track": "3.64",
+      "line": 1,
       "text": "Heute? Heute ist der 13. Oktober.",
-      "en": "Today? Today is the 13th. October.",
       "zh": "今天? 今天是13号十月",
+      "en": "Today? Today is the 13th. October.",
       "audio": "audio/29420eddc24ab0bb.mp3"
     },
     {
+      "id": "3.64-2",
+      "track": "3.64",
+      "line": 2,
+      "text": "Vielen Dank!",
+      "en": "Thank you very much.",
+      "zh": "谢谢!",
+      "audio": "audio/b973f5ca3c1dd287.mp3"
+    },
+    {
+      "id": "3.65-0",
       "track": "3.65",
+      "line": 0,
+      "text": "31.07.?",
+      "en": "Read as: 31.07.?",
+      "zh": "读作：3107?",
+      "audio": "audio/56a06418450e263f.mp3"
+    },
+    {
+      "id": "3.65-1",
+      "track": "3.65",
+      "line": 1,
       "text": "Heute? Das fragst du? Heute ist doch Annas Geburtstag!",
-      "en": "Today? That's what you're asking? It's Anna's birthday.",
       "zh": "今天? 你问这个? 今天是安娜的生日!",
+      "en": "Today? That's what you're asking? It's Anna's birthday.",
       "audio": "audio/bedb0ce40dee78af.mp3"
+    },
+    {
+      "id": "3.65-2",
+      "track": "3.65",
+      "line": 2,
+      "text": "Oh, dann ist heute schon der 31.07.? In den Ferien vergesse ich immer das Datum.",
+      "en": "Oh, so today's the 31st of July? I always forget the date during the holidays.",
+      "zh": "哦,那么今天就是3107日了? 假期的时候,我总是忘记日期",
+      "audio": "audio/c2d86176aae5b2cb.mp3"
+    },
+    {
+      "id": "3.66-0",
+      "track": "3.66",
+      "line": 0,
+      "text": "Hallo Frau Renner, hier ist Eva Schmidt. Heute ist der fünfzehnte Fünfte. Ihr Geburtstag! Herzlichen Glückwunsch! Ich wünsche Ihnen alles Gute im neuen Lebensjahr! Bis morgen dann im Büro!",
+      "en": "Hello, Mrs. Renner, this is Eva Schmidt. Today is the fifteenth fifth. Your birthday! Happy birthday! I wish you all the best in the new year! See you in the office tomorrow.",
+      "zh": "你好 Renner女士我是Eva Schmidt 今天是15号她的生日! 生日快乐! 祝你新年快乐! 明天办公室见",
+      "audio": "audio/ef15e31c0bc83f4b.mp3"
+    },
+    {
+      "id": "3.67-0",
+      "track": "3.67",
+      "line": 0,
+      "text": "gestern Geburtstag und ich möchte dich zum Frühstück einladen, am neunten Juni um 10 Uhr. Ich feiere im Café Sonneneck. Es gibt leckere Brötchen, Getränke, Müsli und Kuchen! Bis dann! Tschüss!",
+      "en": "Yesterday's birthday, and I'd like to invite you for breakfast on June 9th at 10:00. I'm celebrating at Café Sonneneck. There are delicious rolls, drinks, cereals and cakes! See you. Bye!",
+      "zh": "昨天生日,我想请你吃早餐 6月9日,上午10点我在咖啡厅庆祝日光浴有好吃的面包,饮料,麦片和蛋糕! 再见! 再见!",
+      "audio": "audio/c99c533227f7f7a9.mp3"
     }
   ]
 }

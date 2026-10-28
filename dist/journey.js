@@ -5,14 +5,18 @@ state.audioRate ||= 1;
 let playingAudio=null, audioRequest=0;
 const audioReady=fetch('audio/manifest.json').then(r=>{if(!r.ok)throw Error('audio');return r.json()}).catch(()=>({}));
 function stopAudio(){audioRequest++;if(playingAudio){playingAudio.pause();playingAudio.remove();playingAudio=null}if('speechSynthesis'in window)speechSynthesis.cancel()}
+function speechChunks(text,maxLength=180){const source=String(text||'').replace(/\s+/g,' ').trim();if(!source)return[];const sentences=source.match(/[^.!?。！？]+[.!?。！？]*/g)||[source];const chunks=[];let current='';for(const sentence of sentences){const next=current?`${current} ${sentence.trim()}`:sentence.trim();if(current&&next.length>maxLength){chunks.push(current);current=sentence.trim()}else current=next}if(current)chunks.push(current);return chunks}
+function loadSpeechVoices(){if(!('speechSynthesis'in window))return Promise.resolve([]);const existing=speechSynthesis.getVoices();if(existing.length)return Promise.resolve(existing);return new Promise(resolve=>{let done=false;const finish=()=>{if(done)return;done=true;clearTimeout(timer);if(speechSynthesis.removeEventListener)speechSynthesis.removeEventListener('voiceschanged',finish);resolve(speechSynthesis.getVoices())};const timer=setTimeout(finish,900);if(speechSynthesis.addEventListener)speechSynthesis.addEventListener('voiceschanged',finish);if(speechSynthesis.getVoices().length)finish()})}
 speak=async function(text,directSource=''){stopAudio();const request=audioRequest;
  const playBundled=source=>{const a=new Audio(source);a.id="learningAudio";a.preload='auto';document.body.appendChild(a);playingAudio=a;a.playbackRate=state.audioRate;a.preservesPitch=true;const started=a.play();if(started?.catch)started.catch(()=>{if(request===audioRequest)toast('音频未能播放，请再次点击“播放原句”。')});return true};
  if(directSource)return playBundled(directSource);
  const tracks=await audioReady;if(request!==audioRequest)return;
  if(tracks[text])return playBundled(tracks[text]);
- if(!('speechSynthesis'in window)){toast('此内容暂时没有可用的德语音频。');return}
- const voices=speechSynthesis.getVoices().filter(v=>/^de[-_]DE$/i.test(v.lang));if(!voices.length){toast('设备没有德国德语音色，请使用已有示范音频。');return}
- const u=new SpeechSynthesisUtterance(text);u.voice=voices.find(v=>/natural|premium|google/i.test(v.name))||voices[0];u.lang='de-DE';u.rate=state.audioRate;u.onerror=()=>toast('设备朗读失败，请重试。');speechSynthesis.speak(u);
+ if(!('speechSynthesis'in window)||typeof SpeechSynthesisUtterance!=='function'){toast('此设备不支持网页朗读，请使用页面文字练习。');return}
+ const voices=await loadSpeechVoices();if(request!==audioRequest)return;
+ const germanVoice=voices.find(v=>/^de[-_]DE$/i.test(v.lang)&&/natural|premium|google/i.test(v.name))||voices.find(v=>/^de[-_]DE$/i.test(v.lang))||voices.find(v=>/^de[-_]/i.test(v.lang));
+ const chunks=speechChunks(text);if(!chunks.length)return;
+ let cursor=0,failed=false;const playNext=()=>{if(request!==audioRequest||cursor>=chunks.length)return;const u=new SpeechSynthesisUtterance(chunks[cursor++]);if(germanVoice)u.voice=germanVoice;u.lang='de-DE';u.rate=state.audioRate;u.onend=playNext;u.onerror=e=>{if(request===audioRequest&&e.error!=='canceled'&&e.error!=='interrupted'&&!failed){failed=true;toast('设备德语朗读暂时不可用，请再次点击播放；也可以直接阅读正文。')}};speechSynthesis.speak(u)};playNext();
 };
 $('#lesson').addEventListener('close',()=>{stopAudio();$('#lesson').classList.remove('journey-dialog')});
 function audioControls(text,source=''){return `<div class="audio-controls"><button class="secondary audio-play" data-say="${esc(text)}" ${source?`data-audio="${esc(source)}"`:''} aria-label="播放德国标准德语参考音">🔊 播放原句</button><div class="speed-switch" aria-label="朗读速度"><button data-speed="0.6" class="${state.audioRate===.6?'selected':''}" aria-pressed="${state.audioRate===.6}" title="0.6 倍速">超慢 0.6×</button><button data-speed="0.8" class="${state.audioRate===.8?'selected':''}" aria-pressed="${state.audioRate===.8}">慢速</button><button data-speed="1" class="${state.audioRate===1?'selected':''}" aria-pressed="${state.audioRate===1}">正常</button><button data-speed="1.15" class="${state.audioRate===1.15?'selected':''}" aria-pressed="${state.audioRate===1.15}">快速</button></div><small>de-DE · Katja 神经参考音</small></div>`}

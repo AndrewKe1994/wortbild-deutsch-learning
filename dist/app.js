@@ -3,7 +3,7 @@ const cards=[['der Kaffee','咖啡','Ich möchte einen Kaffee, bitte.','我想�
 let state;try{state=JSON.parse(localStorage.getItem('wortbild-v1'))}catch{}state=state&&Array.isArray(state.learned)&&state.memory&&state.daily?state:{learned:[],memory:{},passed:[],daily:{},goal:5,sentenceGoal:2};state.passed||=[];state.goal||=5;state.sentenceGoal||=2;
 let page='home',currentCard=0,reviewMode=false,flipped=false,activeMission=0,recognition=null;
 const today=()=>state.daily[day()]||(state.daily[day()]={words:0,sentences:0,expressions:0});
-const save=()=>{try{localStorage.setItem('wortbild-v1',JSON.stringify(state))}catch{toast('浏览器存储不可用，进度暂存在本次会话中。')}};
+let save=()=>{try{localStorage.setItem('wortbild-v1',JSON.stringify(state))}catch{toast('浏览器存储不可用，进度暂存在本次会话中。')}};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const due=()=>Object.keys(state.memory).map(Number).filter(i=>state.memory[i].due<=Date.now());
 const progress=()=>Math.min(100,Math.round((state.learned.length+state.passed.length*2)/14*100));

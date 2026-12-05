@@ -218,12 +218,11 @@ function dedupeMeanings(list, lang = 'en') {
   }
   return out;
 }
+function compactFive(list) {
+  return (list || []).map(cleanSpace).filter(Boolean).slice(0, TOP_MEANINGS_LIMIT);
+}
 function padFive(list) {
-  const out = [];
-  for (let i = 0; i < TOP_MEANINGS_LIMIT; i++) {
-    out.push(cleanSpace(list?.[i] || ''));
-  }
-  return out;
+  return compactFive(list);
 }
 function splitLegacyMeanings(primary, extras = [], lang = 'en') {
   const pieces = [];
@@ -234,24 +233,25 @@ function splitLegacyMeanings(primary, extras = [], lang = 'en') {
   return dedupeMeanings(pieces, lang);
 }
 function getVocabMeanings(item, lang = 'en') {
-  if (!item) return padFive([]);
+  if (!item) return [];
   const arrKey = lang === 'en' ? 'enList' : 'zhList';
   if (Array.isArray(item[arrKey])) {
-    return padFive(item[arrKey]);
+    return compactFive(item[arrKey]);
   }
   const strKey = lang === 'en' ? 'en' : 'zh';
   const extKey = lang === 'en' ? 'enExtra' : 'zhExtra';
-  return padFive(splitLegacyMeanings(item[strKey], item[extKey], lang));
+  return compactFive(splitLegacyMeanings(item[strKey], item[extKey], lang));
 }
 function formatInlineMeanings(list) {
-  const filled = (list || []).map(cleanSpace).filter(Boolean);
+  const filled = compactFive(list);
   if (!filled.length) return '—';
   return filled.map((m, i) => `${i + 1}. ${m}`).join(' · ');
 }
 function renderMeaningSlotsList(list, lang = 'en') {
-  const slots = padFive(list);
-  return `<ol class="meaning-slots-list" ${lang === 'en' ? 'lang="en"' : ''}>${slots
-    .map((m, idx) => `<li class="${m ? 'filled' : 'empty'}"><i>${idx + 1}</i><span>${m ? esc(m) : ''}</span></li>`)
+  const filled = compactFive(list);
+  if (!filled.length) return `<p class="meaning-slots-empty">—</p>`;
+  return `<ol class="meaning-slots-list" ${lang === 'en' ? 'lang="en"' : ''}>${filled
+    .map((m, idx) => `<li><i>${idx + 1}</i><span>${esc(m)}</span></li>`)
     .join('')}</ol>`;
 }
 
@@ -560,18 +560,15 @@ function providerBadgeText(provider) {
 }
 
 function readDraftListsFromDom() {
-  const enList = [];
-  const zhList = [];
-  for (let i = 0; i < TOP_MEANINGS_LIMIT; i++) {
-    const enInput = $(`#draftEn${i}`);
-    const zhInput = $(`#draftZh${i}`);
-    enList.push(cleanSpace(enInput ? enInput.value : vocabDraft?.enList?.[i] || ''));
-    zhList.push(cleanSpace(zhInput ? zhInput.value : vocabDraft?.zhList?.[i] || ''));
-  }
-  return {
-    enList: padFive(enList.filter(Boolean)),
-    zhList: padFive(zhList.filter(Boolean))
-  };
+  const enInputs = [...document.querySelectorAll('[data-slot-lang="en"]')];
+  const zhInputs = [...document.querySelectorAll('[data-slot-lang="zh"]')];
+  const enList = enInputs.length
+    ? compactFive(enInputs.map(el => el.value))
+    : compactFive(vocabDraft?.enList || []);
+  const zhList = zhInputs.length
+    ? compactFive(zhInputs.map(el => el.value))
+    : compactFive(vocabDraft?.zhList || []);
+  return { enList, zhList };
 }
 
 function saveVocabDraft({ joinGarden = true, clearAfter = true } = {}) {
@@ -780,8 +777,8 @@ function renderVocabDraftCard() {
   if (!vocabDraft) {
     return `<div class="vocab-placeholder">
       <div class="vocab-placeholder-copy">
-        <strong>输入任意德语单词或短语，自动生成前 5 个常用英中翻译</strong>
-        <p>不足 5 个常用释义的槽位会自动留空；支持带冠词输入（如 <code>der Bahnhof</code>）或直接输入动词、名词，也可按需微调后再加入记忆花园。</p>
+        <strong>输入任意德语单词或短语，自动生成最常用的英中翻译</strong>
+        <p>每个词按常用程度最多展示 5 条释义；支持带冠词输入（如 <code>der Bahnhof</code>）或直接输入动词、名词，也可按需微调后再加入记忆花园。</p>
       </div>
       <div class="vocab-samples">
         <span>试试看：</span>
@@ -791,8 +788,8 @@ function renderVocabDraftCard() {
   }
   const existing = vocabDraft.existingId ? state.vocabWords[vocabDraft.existingId] : vocabByText(vocabDraft.de);
   const inGarden = existing && existing.inGarden !== false;
-  const enSlots = padFive(vocabDraft.enList);
-  const zhSlots = padFive(vocabDraft.zhList);
+  const enRows = Array.isArray(vocabDraft.enList) && vocabDraft.enList.length ? vocabDraft.enList.slice(0, TOP_MEANINGS_LIMIT) : [''];
+  const zhRows = Array.isArray(vocabDraft.zhList) && vocabDraft.zhList.length ? vocabDraft.zhList.slice(0, TOP_MEANINGS_LIMIT) : [''];
   return `<div class="vocab-result ready">
     <div class="vocab-result-head">
       <div>
@@ -806,16 +803,18 @@ function renderVocabDraftCard() {
     </div>
     <div class="vocab-fields">
       <div class="vocab-field">
-        <span>English <b>前 5 个常用翻译（不足则留空）</b></span>
+        <span>English <b>常用翻译（最多 5 条）</b></span>
         <div class="meaning-slot-inputs">
-          ${enSlots.map((val, idx) => `<div class="meaning-slot-row"><em>${idx + 1}</em><input id="draftEn${idx}" data-slot-lang="en" data-slot-idx="${idx}" type="text" lang="en" value="${esc(val)}" placeholder="${idx === 0 ? '主要英语释义' : '留空'}"></div>`).join('')}
+          ${enRows.map((val, idx) => `<div class="meaning-slot-row"><em>${idx + 1}</em><input id="draftEn${idx}" data-slot-lang="en" data-slot-idx="${idx}" type="text" lang="en" value="${esc(val)}" placeholder="输入英语翻译"></div>`).join('')}
         </div>
+        ${enRows.length < TOP_MEANINGS_LIMIT ? `<button type="button" class="text-btn meaning-add-btn" data-add-slot="en">+ 补充一条英文</button>` : ''}
       </div>
       <div class="vocab-field">
-        <span>中文 <b>前 5 个常用翻译（不足则留空）</b></span>
+        <span>中文 <b>常用翻译（最多 5 条）</b></span>
         <div class="meaning-slot-inputs">
-          ${zhSlots.map((val, idx) => `<div class="meaning-slot-row"><em>${idx + 1}</em><input id="draftZh${idx}" data-slot-lang="zh" data-slot-idx="${idx}" type="text" lang="zh-CN" value="${esc(val)}" placeholder="${idx === 0 ? '主要中文释义' : '留空'}"></div>`).join('')}
+          ${zhRows.map((val, idx) => `<div class="meaning-slot-row"><em>${idx + 1}</em><input id="draftZh${idx}" data-slot-lang="zh" data-slot-idx="${idx}" type="text" lang="zh-CN" value="${esc(val)}" placeholder="输入中文翻译"></div>`).join('')}
         </div>
+        ${zhRows.length < TOP_MEANINGS_LIMIT ? `<button type="button" class="text-btn meaning-add-btn" data-add-slot="zh">+ 补充一条中文</button>` : ''}
       </div>
     </div>
     <label class="vocab-note-field">
@@ -844,7 +843,7 @@ function renderVocabHome() {
       <div>
         <div class="eyebrow">WORTBUCH · GERMAN WORD STUDIO</div>
         <h1>输入德语单词，自动生成英中翻译。</h1>
-        <p>每个词展示前 5 个最常用翻译（不足 5 个自动留空），听标准德语发音，一键同步进记忆花园。</p>
+        <p>每个词按常用程度展示最多 5 个英语和中文翻译，听标准德语发音，一键同步进记忆花园。</p>
       </div>
       <button class="passport-chip" id="goGardenChip">◷ 记忆花园 <b>${totalDue ? `${totalDue} 条待复习 →` : `${inGarden.length} 个单词在花园`}</b></button>
     </section>
@@ -1043,11 +1042,26 @@ function bindVocabDraft() {
       if (!vocabDraft) return;
       const idx = Number(inp.dataset.slotIdx);
       if (inp.dataset.slotLang === 'en') {
-        vocabDraft.enList ||= padFive([]);
+        vocabDraft.enList = Array.isArray(vocabDraft.enList) && vocabDraft.enList.length ? [...vocabDraft.enList] : [''];
         vocabDraft.enList[idx] = e.target.value;
       } else {
-        vocabDraft.zhList ||= padFive([]);
+        vocabDraft.zhList = Array.isArray(vocabDraft.zhList) && vocabDraft.zhList.length ? [...vocabDraft.zhList] : [''];
         vocabDraft.zhList[idx] = e.target.value;
+      }
+    };
+  });
+  document.querySelectorAll('[data-add-slot]').forEach(btn => {
+    btn.onclick = () => {
+      if (!vocabDraft) return;
+      const key = btn.dataset.addSlot === 'en' ? 'enList' : 'zhList';
+      const list = Array.isArray(vocabDraft[key]) && vocabDraft[key].length ? [...vocabDraft[key]] : [''];
+      if (list.length >= TOP_MEANINGS_LIMIT) return;
+      list.push('');
+      vocabDraft[key] = list;
+      if ($('#vocabResult')) {
+        $('#vocabResult').innerHTML = renderVocabDraftCard();
+        bindVocabDraft();
+        $(`#${key === 'enList' ? 'draftEn' : 'draftZh'}${list.length - 1}`)?.focus();
       }
     };
   });

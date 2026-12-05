@@ -713,13 +713,16 @@
   color: #8b977e;
   text-align: center;
 }
-.meaning-slots-list li.empty i {
-  color: #c6ccb9;
+.meaning-slots-empty {
+  margin: 0;
+  font-size: 12px;
+  color: #a6ae9a;
 }
-.meaning-slots-list li.empty span {
-  display: block;
-  border-bottom: 1px dashed #e4e8dc;
-  height: 11px;
+.meaning-add-btn {
+  align-self: flex-start;
+  padding: 4px 2px 0;
+  font-size: 11px;
+  color: #7c8d6d;
 }
 .vocab-flash-blocks {
   display: grid;

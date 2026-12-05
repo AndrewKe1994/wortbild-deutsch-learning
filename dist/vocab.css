@@ -637,6 +637,124 @@
   font-size: 12px;
 }
 
+/* Top-5 numbered meaning slots */
+.meaning-slot-inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.meaning-slot-row {
+  display: grid;
+  grid-template-columns: 22px minmax(0, 1fr);
+  align-items: center;
+  gap: 7px;
+}
+.meaning-slot-row em {
+  font-style: normal;
+  font-size: 10px;
+  font-weight: 600;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #edf1e5;
+  color: #6d7f60;
+  display: grid;
+  place-items: center;
+}
+.meaning-slot-row input {
+  padding: 8px 11px;
+  font-size: 13px;
+}
+.meaning-slot-row input::placeholder {
+  color: #b7bea9;
+}
+.vocab-card-slots-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  flex: 1;
+}
+.vocab-card-col {
+  min-width: 0;
+  background: #f8f9f3;
+  border: 1px solid #ebeee4;
+  border-radius: 8px;
+  padding: 9px 10px;
+}
+.vocab-col-label {
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.8px;
+  color: #829176;
+  margin-bottom: 6px;
+  text-transform: uppercase;
+}
+.meaning-slots-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.meaning-slots-list li {
+  display: grid;
+  grid-template-columns: 16px minmax(0, 1fr);
+  align-items: baseline;
+  gap: 6px;
+  font-size: 12px;
+  line-height: 1.45;
+  min-height: 18px;
+  color: #364a38;
+}
+.meaning-slots-list li i {
+  font-style: normal;
+  font-size: 9px;
+  color: #8b977e;
+  text-align: center;
+}
+.meaning-slots-list li.empty i {
+  color: #c6ccb9;
+}
+.meaning-slots-list li.empty span {
+  display: block;
+  border-bottom: 1px dashed #e4e8dc;
+  height: 11px;
+}
+.vocab-flash-blocks {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 14px;
+}
+.vocab-flash-block {
+  border: 1px solid #e2e7da;
+  border-radius: 10px;
+  background: #fffef9;
+  padding: 12px;
+}
+.vocab-flash-block-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+.vocab-flash-block-head b {
+  font-size: 10px;
+  color: #7c8b70;
+}
+.flash-hidden-copy {
+  margin: 14px 0;
+  font-size: 12px;
+  text-align: center;
+}
+@media (max-width: 600px) {
+  .vocab-flash-blocks {
+    grid-template-columns: 1fr;
+  }
+}
+
 @media (max-width: 1180px) {
   .vocab-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));

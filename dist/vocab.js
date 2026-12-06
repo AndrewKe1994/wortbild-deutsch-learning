@@ -116,7 +116,25 @@ const LOCAL_DE_DICT = {
   'zusammen': { en: ['together', 'altogether'], zh: ['一起', '总共'], pos: 'adverb' },
   'geradeaus': { en: ['straight ahead'], zh: ['直走', '一直向前'], pos: 'adverb' },
   'links': { en: ['left', 'on the left'], zh: ['向左', '左边'], pos: 'adverb' },
-  'rechts': { en: ['right', 'on the right'], zh: ['向右', '右边'], pos: 'adverb' }
+  'rechts': { en: ['right', 'on the right'], zh: ['向右', '右边'], pos: 'adverb' },
+  'machen': { en: ['to make', 'to do', 'to produce'], zh: ['做', '制作', '干'], pos: 'verb' },
+  'der zug': { en: ['train', 'move', 'draft', 'procession'], zh: ['火车', '列车', '一步（棋）', '气流'], pos: 'noun' },
+  'zug': { en: ['train', 'move', 'draft', 'procession'], zh: ['火车', '列车', '一步（棋）', '气流'], pos: 'noun' },
+  'das schloss': { en: ['castle', 'palace', 'lock'], zh: ['城堡', '宫殿', '锁'], pos: 'noun' },
+  'schloss': { en: ['castle', 'palace', 'lock'], zh: ['城堡', '宫殿', '锁'], pos: 'noun' },
+  'der tisch': { en: ['table', 'desk'], zh: ['桌子', '餐桌', '书桌'], pos: 'noun' },
+  'tisch': { en: ['table', 'desk'], zh: ['桌子', '餐桌', '书桌'], pos: 'noun' },
+  'der kühlschrank': { en: ['refrigerator', 'fridge'], zh: ['冰箱'], pos: 'noun' },
+  'kühlschrank': { en: ['refrigerator', 'fridge'], zh: ['冰箱'], pos: 'noun' },
+  'der schmetterling': { en: ['butterfly'], zh: ['蝴蝶'], pos: 'noun' },
+  'schmetterling': { en: ['butterfly'], zh: ['蝴蝶'], pos: 'noun' },
+  'der regenschirm': { en: ['umbrella'], zh: ['雨伞'], pos: 'noun' },
+  'regenschirm': { en: ['umbrella'], zh: ['雨伞'], pos: 'noun' },
+  'das fahrrad': { en: ['bicycle', 'bike'], zh: ['自行车'], pos: 'noun' },
+  'fahrrad': { en: ['bicycle', 'bike'], zh: ['自行车'], pos: 'noun' },
+  'die möglichkeit': { en: ['possibility', 'opportunity', 'option'], zh: ['可能性', '机会', '选择'], pos: 'noun' },
+  'möglichkeit': { en: ['possibility', 'opportunity', 'option'], zh: ['可能性', '机会', '选择'], pos: 'noun' },
+  'schön': { en: ['beautiful', 'nice', 'lovely', 'pretty'], zh: ['美丽的', '漂亮的', '美好的'], pos: 'adjective' }
 };
 
 const VOCAB_SAMPLES = ['der Bahnhof', 'Schloss', 'aufstehen', 'Kühlschrank'];
@@ -298,19 +316,34 @@ async function queryGoogleTranslate(de, targetLang) {
   return { list: combined.slice(0, TOP_MEANINGS_LIMIT), pos, hasDict: Array.isArray(data?.[1]) && data[1].length > 0 };
 }
 
-function cleanWiktionaryGloss(html) {
-  let s = String(html || '')
+const RARE_WIKT_LABEL_RE = /\b(archaic|obsolete|dated|vulgar|slang|euphemis\w*|rare|dialect\w*|regional|brewing|military|nautical|heraldry|zoology|botany|mining|hunting|fencing|poetic|humorous|derogatory|offensive|jocular|Switzerland|Austria|Bavaria|Southern Germany|Northern Germany|chiefly|sports|anatomy|medicine|chemistry|physics|mathematics|linguistics|grammar|music|architecture|woodworking|carpentry)\b/i;
+const AMBIGUOUS_EN_BRIDGE = new Set(['run', 'train', 'beat', 'bench', 'table', 'make', 'take', 'get', 'go', 'do', 'draw', 'draft', 'pull', 'move', 'work', 'play', 'set', 'stand', 'turn', 'pass', 'fall', 'hold', 'keep', 'leave', 'show', 'mean', 'charge', 'spring', 'match', 'lead', 'light', 'right', 'left', 'fine', 'fair', 'kind', 'well', 'order', 'plant', 'point', 'case', 'form', 'line', 'part', 'place', 'state', 'way', 'function', 'warp']);
+
+function parseWiktionaryDefHtml(html) {
+  // Strip nested sublists (<ol>, <ul>, <dl>) so child senses are never glued onto parent senses.
+  let h = String(html || '').replace(/<(ol|ul|dl)\b[\s\S]*$/i, '').trim();
+  if (!h || /form-of-definition|use-with-mention/i.test(h)) return { terms: [], rare: true };
+  const labelMatch = h.match(/<span[^>]*class="[^"]*usage-label-sense[^"]*"[^>]*>([\s\S]*?)<\/span>/i);
+  const labelText = labelMatch ? labelMatch[1].replace(/<[^>]+>/g, ' ').trim() : '';
+  const hasEmptyUsageSpan = !!labelMatch && !labelText;
+  const rare = (!!labelText && RARE_WIKT_LABEL_RE.test(labelText)) || hasEmptyUsageSpan;
+  h = h.replace(/<span[^>]*class="[^"]*mention-gloss[^"]*"[^>]*>[\s\S]*?<\/span>/gi, ' ');
+  h = h.replace(/<span[^>]*class="[^"]*usage-label[^"]*"[^>]*>[\s\S]*?<\/span>/gi, ' ');
+  const text = h
     .replace(/<[^>]+>/g, ' ')
-    .replace(/\[[^\]]*\]/g, ' ')
     .replace(/\([^)]*\)/g, ' ')
+    .replace(/\[[^\]]*\]/g, ' ')
     .replace(/\s+/g, ' ')
     .trim();
-  if (!s) return [];
-  if (/^(inflection|plural|genitive|dative|accusative|nominative|comparative|superlative|participle|past|present|imperative|subjunctive|alternative|archaic|obsolete|dated|misspelling|eye dialect|ellipsis|short for|clipping|initialism|abbreviation|form of|synonym of)\b/i.test(s)) {
-    return [];
+  if (!text) return { terms: [], rare: true };
+  if (/^(inflection|plural|genitive|dative|accusative|nominative|comparative|superlative|participle|past|present|imperative|subjunctive|alternative|archaic|obsolete|dated|misspelling|eye dialect|ellipsis|short for|clipping|initialism|abbreviation|form of|synonym of|a type of|any of|one who|someone who|something that|similar to|made from|used to|used for|the act of|the state of)\b/i.test(text)) {
+    return { terms: [], rare: true };
   }
-  const parts = s.split(/[;,]/).map(p => cleanSpace(p.replace(/^[:\-–—\s]+/, '').replace(/[.:\s]+$/, '')));
-  return parts.filter(p => p && hasLatin(p) && p.length <= 34 && p.split(/\s+/).length <= 5);
+  const rawParts = text.split(/\s*[;,]\s*/).map(p => cleanSpace(p.replace(/^[:\-–—\s]+/, '').replace(/[.:\s]+$/, '')));
+  const allShort = rawParts.every(p => p && p.split(/\s+/).length <= 3 && p.length <= 24);
+  const terms = (allShort ? rawParts : [rawParts[0]])
+    .filter(p => p && hasLatin(p) && p.length <= 24 && p.split(/\s+/).length <= 3 && !/^(similar to|made from|relating to|pertaining to|having|being|which|that)\b/i.test(p));
+  return { terms, rare };
 }
 
 async function queryWiktionaryEn(de) {
@@ -322,84 +355,93 @@ async function queryWiktionaryEn(de) {
     return Array.isArray(data?.de) && data.de.length ? data.de : null;
   };
   let entries = null;
-  try {
-    entries = await tryWord(head);
-  } catch {}
+  try { entries = await tryWord(head); } catch {}
   if (!entries && head[0] !== head[0].toUpperCase()) {
-    try {
-      entries = await tryWord(head[0].toUpperCase() + head.slice(1));
-    } catch {}
+    try { entries = await tryWord(head[0].toUpperCase() + head.slice(1)); } catch {}
   }
   if (!entries && head[0] !== head[0].toLowerCase()) {
-    try {
-      entries = await tryWord(head.toLowerCase());
-    } catch {}
+    try { entries = await tryWord(head.toLowerCase()); } catch {}
   }
   if (!entries) throw new Error('No de entry');
   const pos = entries[0]?.partOfSpeech || '';
-  const senses = [];
+  const core = [];
+  const fallback = [];
   for (const e of entries) {
     for (const d of e.definitions || []) {
-      const cleaned = cleanWiktionaryGloss(d.definition);
-      for (const item of cleaned) {
-        senses.push(item);
-        if (senses.length >= 12) break;
-      }
-      if (senses.length >= 12) break;
+      const { terms, rare } = parseWiktionaryDefHtml(d.definition);
+      for (const item of terms) (rare ? fallback : core).push(item);
     }
-    if (senses.length >= 12) break;
   }
-  const list = dedupeMeanings(senses, 'en');
+  const list = dedupeMeanings(core.length ? core : fallback.slice(0, 4), 'en');
   if (!list.length) throw new Error('No clean senses');
   return { list, pos };
+}
+
+async function queryDeWiktionary(de) {
+  const head = cleanSpace(de).replace(/^(der|die|das|ein|eine|einen|einem|einer)\s+/i, '');
+  if (!head || /\s/.test(head)) throw new Error('Single word only');
+  const url = `https://de.wiktionary.org/w/api.php?action=parse&page=${encodeURIComponent(head)}&prop=wikitext&format=json&origin=*`;
+  const data = await fetchJsonWithTimeout(url, 4200);
+  const wt = data?.parse?.wikitext?.['*'] || '';
+  if (!wt) throw new Error('No de.wiktionary entry');
+  const enRaw = [];
+  const zhRaw = [];
+  for (const m of wt.matchAll(/\*\{\{en\}\}:([^\n]+)/g)) {
+    for (const u of m[1].matchAll(/\{\{Ü\??\|en\|([^|}]+)/g)) {
+      const t = cleanSpace(u[1]);
+      if (t && hasLatin(t) && t.length <= 24 && t.split(/\s+/).length <= 3) enRaw.push(t);
+    }
+  }
+  for (const m of wt.matchAll(/\*\{\{zh\}\}:([^\n]+)/g)) {
+    for (const u of m[1].matchAll(/\{\{Üt?\??\|zh\|([^|}]+)/g)) {
+      const t = cleanSpace(u[1].replace(/\([^)]*\)/g, '').replace(/[『』「」"']/g, ''));
+      if (t && hasChinese(t) && !/[A-Za-z]/.test(t) && t.length <= 8) zhRaw.push(t);
+    }
+  }
+  return {
+    enList: dedupeMeanings(enRaw, 'en'),
+    zhList: dedupeMeanings(zhRaw, 'zh')
+  };
 }
 
 function cleanMyMemoryTerm(raw, { isZh, singleWord, sourceDe }) {
   let t = cleanSpace(raw);
   if (!t || isLikelyMojibake(t)) return '';
   if (/MYMEMORY WARNING|QUERY LENGTH LIMIT/i.test(t)) return '';
-  // Strip noisy bracketed pinyin like "鎖 锁[suo3]"
-  t = t.replace(/\[[a-z0-9\s]+\]/gi, '').replace(/\([a-z0-9\s]{1,4}\)/gi, '').trim();
+  t = t.replace(/\[[^\]]*\]/g, '').replace(/\([^)]*\)/g, '').replace(/[『』「」"']/g, '').trim();
   if (isZh) {
     const cjkChunks = t.split(/\s+/).filter(p => hasChinese(p));
     if (cjkChunks.length > 1 && cjkChunks.every(p => p.length <= 4)) {
       t = cjkChunks[cjkChunks.length - 1];
     }
   }
-  t = cleanSpace(t.replace(/^\d+[.)、\s]+/, '').replace(/\d+$/, '').replace(/[：:]+$/, ''));
+  t = cleanSpace(t.replace(/^[,，、;；:：\d.)\s]+/, '').replace(/\d+$/, '').replace(/[,，、;；:：]+$/, ''));
   if (!t) return '';
-  if (isZh && !hasChinese(t)) return '';
+  if (isZh && (!hasChinese(t) || /[A-Za-z;；]/.test(t))) return '';
   if (!isZh && !hasLatin(t)) return '';
   const head = cleanSpace(sourceDe).replace(/^(der|die|das|ein|eine)\s+/i, '');
   if (vocabKey(t) === vocabKey(sourceDe) || (head && vocabKey(t) === vocabKey(head))) return '';
   if (singleWord) {
     if (/[?!！？]/.test(t)) return '';
-    if (isZh && t.length > 10) return '';
-    if (!isZh && (t.length > 28 || t.split(/\s+/).length > 4)) return '';
+    if (isZh && t.length > 6) return '';
+    if (!isZh && (t.length > 26 || t.split(/\s+/).length > 4)) return '';
   }
   return t;
 }
 
-async function queryMyMemory(sourceText, sourceLang, targetLang, { singleWord = true } = {}) {
+// Strict MT / primary-only MyMemory query (never pulls noisy crowd-sourced TM matches).
+async function queryMyMemoryPrimary(sourceText, sourceLang, targetLang, { singleWord = true } = {}) {
   const url = `https://api.mymemory.translated.net/get?q=${encodeURIComponent(sourceText)}&langpair=${encodeURIComponent(`${sourceLang}|${targetLang}`)}`;
   const data = await fetchJsonWithTimeout(url, 5500);
   const isZh = targetLang.startsWith('zh');
-  const lang = isZh ? 'zh' : 'en';
-  const scored = [];
-  const main = cleanMyMemoryTerm(data?.responseData?.translatedText, { isZh, singleWord, sourceDe: sourceText });
-  if (main) scored.push({ t: main, score: 100 });
-  for (const m of data?.matches || []) {
-    const matchVal = Number(m?.match) || 0;
-    if (singleWord && matchVal < 0.85) continue;
-    const t = cleanMyMemoryTerm(m?.translation, { isZh, singleWord, sourceDe: sourceText });
-    if (!t) continue;
-    const score = matchVal * 80 + (Number(m.quality) || 0) * 0.2;
-    scored.push({ t, score });
-  }
-  scored.sort((a, b) => b.score - a.score);
-  const list = dedupeMeanings(scored.map(x => x.t), lang);
-  if (!list.length) throw new Error('No valid MyMemory result');
-  return { list };
+  const mtMatch = (data?.matches || []).find(
+    m => m?.['created-by'] === 'MT!' && cleanMyMemoryTerm(m.translation, { isZh, singleWord, sourceDe: sourceText })
+  );
+  const term =
+    cleanMyMemoryTerm(mtMatch?.translation, { isZh, singleWord, sourceDe: sourceText }) ||
+    cleanMyMemoryTerm(data?.responseData?.translatedText, { isZh, singleWord, sourceDe: sourceText });
+  if (!term) throw new Error('No valid MyMemory result');
+  return { list: [term] };
 }
 
 function lookupLocalGerman(de) {
@@ -417,7 +459,7 @@ function cacheTranslation(de, result) {
   const zhFilled = dedupeMeanings(result.zhList || [], 'zh');
   if (!key || (!enFilled.length && !zhFilled.length)) return;
   state.vocabCache[key] = {
-    v: 2,
+    v: 3,
     enList: enFilled,
     zhList: zhFilled,
     pos: result.pos || '',
@@ -457,15 +499,15 @@ async function translateGermanWord(rawDe, { forceRefresh = false } = {}) {
   }
 
   const cached = state.vocabCache[key];
-  if (!forceRefresh && cached?.v === 2 && (cached.enList?.length || cached.zhList?.length)) {
-    const enList = padFive(cached.enList);
-    const zhList = padFive(cached.zhList);
+  if (!forceRefresh && cached?.v === 3 && (cached.enList?.length || cached.zhList?.length)) {
+    const enList = compactFive(cached.enList);
+    const zhList = compactFive(cached.zhList);
     return {
       de,
       enList,
       zhList,
-      en: enList.filter(Boolean).join('; '),
-      zh: zhList.filter(Boolean).join('；'),
+      en: enList.join('; '),
+      zh: zhList.join('；'),
       pos: cached.pos || '',
       note: existing?.note || '',
       provider: cached.provider || 'cache',
@@ -477,45 +519,42 @@ async function translateGermanWord(rawDe, { forceRefresh = false } = {}) {
   const stripped = de.replace(/^(der|die|das|ein|eine|einen|einem|einer)\s+/i, '');
   const isSingleWord = !/\s/.test(stripped);
 
-  const [gEn, gZh, wiktEn] = await Promise.all([
+  const [gEn, gZh, wiktEn, deWikt] = await Promise.all([
     queryGoogleTranslate(de, 'en').catch(() => null),
     queryGoogleTranslate(de, 'zh-CN').catch(() => null),
-    isSingleWord ? queryWiktionaryEn(de).catch(() => null) : Promise.resolve(null)
+    isSingleWord ? queryWiktionaryEn(de).catch(() => null) : Promise.resolve(null),
+    isSingleWord ? queryDeWiktionary(de).catch(() => null) : Promise.resolve(null)
   ]);
 
   let mmEn = null;
   let mmZh = null;
-  if (!gEn?.list?.length && !wiktEn?.list?.length) {
-    mmEn = await queryMyMemory(de, 'de', 'en', { singleWord: isSingleWord }).catch(() => null);
+  const enSoFar = dedupeMeanings([
+    ...(gEn?.list || []),
+    ...(local?.enList || []),
+    ...(wiktEn?.list || []),
+    ...(deWikt?.enList?.slice(0, 2) || [])
+  ], 'en').filter(t => vocabKey(t) !== vocabKey(de) && vocabKey(t) !== vocabKey(stripped));
+  if (!enSoFar.length) {
+    mmEn = await queryMyMemoryPrimary(de, 'de', 'en', { singleWord: isSingleWord }).catch(() => null);
   }
-  if (!gZh?.list?.length) {
-    mmZh = await queryMyMemory(de, 'de', 'zh-CN', { singleWord: isSingleWord }).catch(() => null);
-  }
+  const enMerged = dedupeMeanings([...enSoFar, ...(mmEn?.list || [])], 'en');
 
-  // Merge English top-5 (prefer frequency-ordered Google dict -> Wiktionary human senses -> MyMemory -> local).
-  const enMerged = dedupeMeanings(
-    [
-      ...(gEn?.list || []),
-      ...(wiktEn?.list || []),
-      ...(mmEn?.list || []),
-      ...(local?.enList || [])
-    ],
-    'en'
-  );
-
-  // Merge Chinese top-5. If Google dict was unavailable and Wiktionary gave multiple clean English senses,
-  // bridge those English senses into concise Chinese meanings so polysemous words get matching top-5 ZH too.
-  let zhSeeds = [
+  const zhBase = dedupeMeanings([
     ...(gZh?.list || []),
-    ...(mmZh?.list || []),
-    ...(local?.zhList || [])
-  ];
-  const needZhBridge = !gZh?.hasDict && isSingleWord && enMerged.length > dedupeMeanings(zhSeeds, 'zh').length;
-  if (needZhBridge) {
-    const bridgeTargets = enMerged.slice(0, TOP_MEANINGS_LIMIT);
+    ...(local?.zhList || []),
+    ...(!local?.zhList?.length ? (deWikt?.zhList || []) : [])
+  ], 'zh');
+  if (!gZh?.list?.length && !local?.zhList?.length) {
+    mmZh = await queryMyMemoryPrimary(de, 'de', 'zh-CN', { singleWord: isSingleWord }).catch(() => null);
+  }
+  let zhSeeds = [...zhBase, ...(mmZh?.list || [])];
+  if (!gZh?.hasDict && !local?.zhList?.length && isSingleWord && dedupeMeanings(zhSeeds, 'zh').length < 2 && enMerged.length > 1) {
+    const safeTargets = enMerged
+      .filter(s => !AMBIGUOUS_EN_BRIDGE.has(s.toLowerCase().replace(/^to\s+/, '')))
+      .slice(0, 3);
     const bridged = await Promise.all(
-      bridgeTargets.map(enSense =>
-        queryMyMemory(enSense, 'en', 'zh-CN', { singleWord: true })
+      safeTargets.map(enSense =>
+        queryMyMemoryPrimary(enSense, 'en', 'zh-CN', { singleWord: true })
           .then(r => r.list[0] || '')
           .catch(() => '')
       )
@@ -524,27 +563,28 @@ async function translateGermanWord(rawDe, { forceRefresh = false } = {}) {
   }
   const zhMerged = dedupeMeanings(zhSeeds, 'zh');
 
-  const enList = padFive(enMerged);
-  const zhList = padFive(zhMerged);
+  const enList = compactFive(enMerged);
+  const zhList = compactFive(zhMerged);
   const pos = gEn?.pos || wiktEn?.pos || gZh?.pos || local?.pos || '';
   const providers = [];
   if (gEn || gZh) providers.push('google');
-  if (wiktEn) providers.push('wiktionary');
+  if (local) providers.push('local');
+  if (wiktEn || deWikt) providers.push('wiktionary');
   if (mmEn || mmZh) providers.push('mymemory');
-  const provider = providers.length ? providers.join('+') : (local ? 'local' : 'manual');
+  const provider = providers.length ? providers.join('+') : 'manual';
 
   const result = {
     de,
     enList,
     zhList,
-    en: enMerged.join('; '),
-    zh: zhMerged.join('；'),
+    en: enList.join('; '),
+    zh: zhList.join('；'),
     pos,
     note: existing?.note || '',
     provider,
     existingId: existing?.id || ''
   };
-  if (enMerged.length && zhMerged.length) cacheTranslation(de, result);
+  if (enList.length && zhList.length) cacheTranslation(de, result);
   return result;
 }
 

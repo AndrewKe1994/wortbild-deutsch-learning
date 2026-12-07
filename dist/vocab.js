@@ -1,143 +1,245 @@
-// v5: German word studio with top-5 EN/ZH common translations (empty slots if <5) and Memory Garden SM-2 sync.
+// v8: German word studio with 1-to-1 aligned EN↔ZH senses (max 5), AI dictionary engine, and Memory Garden SM-2 sync.
 state.vocabWords ||= {};
 state.vocabRecycleBin ||= {};
 state.vocabCache ||= {};
 state.vocabReviewMode ||= 'de-to-bi';
 
 const TOP_MEANINGS_LIMIT = 5;
+const AI_STORAGE_KEY = 'wortbild-ai-v1';
 
-const LOCAL_DE_DICT = {
-  'der kaffee': { en: ['coffee'], zh: ['咖啡'], pos: 'noun' },
-  'kaffee': { en: ['coffee'], zh: ['咖啡'], pos: 'noun' },
-  'die milch': { en: ['milk'], zh: ['牛奶'], pos: 'noun' },
-  'milch': { en: ['milk'], zh: ['牛奶'], pos: 'noun' },
-  'der zucker': { en: ['sugar'], zh: ['糖'], pos: 'noun' },
-  'zucker': { en: ['sugar'], zh: ['糖'], pos: 'noun' },
-  'bezahlen': { en: ['to pay', 'to pay for'], zh: ['付款', '支付'], pos: 'verb' },
-  'zum mitnehmen': { en: ['to go', 'takeaway'], zh: ['打包带走', '外带'], pos: 'phrase' },
-  'der bahnhof': { en: ['train station', 'railway station'], zh: ['火车站', '车站'], pos: 'noun' },
-  'bahnhof': { en: ['train station', 'railway station'], zh: ['火车站', '车站'], pos: 'noun' },
-  'der hauptbahnhof': { en: ['central station', 'main station'], zh: ['中央火车站'], pos: 'noun' },
-  'die bäckerei': { en: ['bakery'], zh: ['面包店'], pos: 'noun' },
-  'das brötchen': { en: ['bread roll', 'bun'], zh: ['小面包', '圆面包'], pos: 'noun' },
-  'das brot': { en: ['bread', 'loaf'], zh: ['面包'], pos: 'noun' },
-  'das wasser': { en: ['water'], zh: ['水'], pos: 'noun' },
-  'der tee': { en: ['tea'], zh: ['茶'], pos: 'noun' },
-  'der apfel': { en: ['apple'], zh: ['苹果'], pos: 'noun' },
-  'apfel': { en: ['apple'], zh: ['苹果'], pos: 'noun' },
-  'das buch': { en: ['book'], zh: ['书', '书籍'], pos: 'noun' },
-  'buch': { en: ['book'], zh: ['书', '书籍'], pos: 'noun' },
-  'die zeit': { en: ['time', 'period', 'era'], zh: ['时间', '时期', '时代'], pos: 'noun' },
-  'zeit': { en: ['time', 'period', 'era'], zh: ['时间', '时期', '时代'], pos: 'noun' },
-  'die stadt': { en: ['city', 'town'], zh: ['城市', '城镇'], pos: 'noun' },
-  'stadt': { en: ['city', 'town'], zh: ['城市', '城镇'], pos: 'noun' },
-  'das haus': { en: ['house', 'building', 'home'], zh: ['房子', '住宅', '大楼'], pos: 'noun' },
-  'die wohnung': { en: ['apartment', 'flat'], zh: ['公寓', '住房'], pos: 'noun' },
-  'die straße': { en: ['street', 'road'], zh: ['街道', '马路'], pos: 'noun' },
-  'der freund': { en: ['friend (male)', 'boyfriend'], zh: ['朋友（男）', '男朋友'], pos: 'noun' },
-  'die freundin': { en: ['friend (female)', 'girlfriend'], zh: ['朋友（女）', '女朋友'], pos: 'noun' },
-  'die familie': { en: ['family'], zh: ['家庭', '家人'], pos: 'noun' },
-  'die arbeit': { en: ['work', 'job', 'labor', 'essay'], zh: ['工作', '职业', '劳动', '论文'], pos: 'noun' },
-  'die schule': { en: ['school'], zh: ['学校'], pos: 'noun' },
-  'die sprache': { en: ['language', 'speech'], zh: ['语言', '言语'], pos: 'noun' },
-  'das wort': { en: ['word', 'term'], zh: ['单词', '词语', '话语'], pos: 'noun' },
-  'der satz': { en: ['sentence', 'set', 'rate', 'movement (music)'], zh: ['句子', '一套', '比率', '乐章'], pos: 'noun' },
-  'der tag': { en: ['day', 'daytime'], zh: ['天', '日子', '白天'], pos: 'noun' },
-  'der morgen': { en: ['morning'], zh: ['早晨', '上午'], pos: 'noun' },
-  'der abend': { en: ['evening'], zh: ['晚上', '傍晚'], pos: 'noun' },
-  'die nacht': { en: ['night'], zh: ['夜晚', '夜间'], pos: 'noun' },
-  'die woche': { en: ['week'], zh: ['星期', '周'], pos: 'noun' },
-  'der monat': { en: ['month'], zh: ['月份', '月'], pos: 'noun' },
-  'das jahr': { en: ['year'], zh: ['年', '年份'], pos: 'noun' },
-  'das geld': { en: ['money', 'cash'], zh: ['钱', '货币'], pos: 'noun' },
-  'die karte': { en: ['card', 'ticket', 'map', 'menu'], zh: ['卡片', '票', '地图', '菜单'], pos: 'noun' },
-  'die tüte': { en: ['bag', 'paper bag', 'plastic bag'], zh: ['袋子', '纸袋', '塑料袋'], pos: 'noun' },
-  'die tasche': { en: ['bag', 'pocket', 'handbag'], zh: ['包', '口袋', '手提包'], pos: 'noun' },
-  'das krankenhaus': { en: ['hospital'], zh: ['医院'], pos: 'noun' },
-  'krankenhaus': { en: ['hospital'], zh: ['医院'], pos: 'noun' },
-  'die apotheke': { en: ['pharmacy', 'drugstore'], zh: ['药店', '药房'], pos: 'noun' },
-  'der arzt': { en: ['doctor', 'physician'], zh: ['医生', '医师'], pos: 'noun' },
-  'der termin': { en: ['appointment', 'date', 'deadline'], zh: ['预约', '日程', '截止日期'], pos: 'noun' },
-  'termin': { en: ['appointment', 'date', 'deadline'], zh: ['预约', '日程', '截止日期'], pos: 'noun' },
-  'die erfahrung': { en: ['experience'], zh: ['经验', '经历'], pos: 'noun' },
-  'erfahrung': { en: ['experience'], zh: ['经验', '经历'], pos: 'noun' },
-  'die gewohnheit': { en: ['habit', 'custom'], zh: ['习惯', '惯例'], pos: 'noun' },
-  'die nachbarschaft': { en: ['neighborhood', 'vicinity'], zh: ['邻里', '社区', '附近'], pos: 'noun' },
-  'die bibliothek': { en: ['library'], zh: ['图书馆'], pos: 'noun' },
-  'entschuldigung': { en: ['excuse me', 'sorry', 'apology', 'pardon'], zh: ['不好意思', '对不起', '道歉', '借过'], pos: 'noun' },
-  'danke': { en: ['thank you', 'thanks'], zh: ['谢谢', '感谢'], pos: 'interjection' },
-  'bitte': { en: ['please', 'you are welcome', 'pardon?'], zh: ['请', '不客气', '请再说一遍？'], pos: 'adverb' },
-  'lernen': { en: ['to learn', 'to study'], zh: ['学习', '学会'], pos: 'verb' },
-  'sprechen': { en: ['to speak', 'to talk'], zh: ['说', '讲话', '交谈'], pos: 'verb' },
-  'verstehen': { en: ['to understand', 'to comprehend', 'to get along'], zh: ['理解', '听懂', '明白'], pos: 'verb' },
-  'lesen': { en: ['to read'], zh: ['阅读', '读'], pos: 'verb' },
-  'schreiben': { en: ['to write', 'to spell'], zh: ['写', '写作', '拼写'], pos: 'verb' },
-  'hören': { en: ['to hear', 'to listen'], zh: ['听', '听到', '聆听'], pos: 'verb' },
-  'sehen': { en: ['to see', 'to look', 'to watch'], zh: ['看见', '看', '观看'], pos: 'verb' },
-  'gehen': { en: ['to go', 'to walk', 'to work (function)', 'to leave'], zh: ['走', '去', '运行正常', '离开'], pos: 'verb' },
-  'kommen': { en: ['to come', 'to arrive'], zh: ['来', '到达'], pos: 'verb' },
-  'fahren': { en: ['to drive', 'to ride', 'to travel', 'to go (by vehicle)'], zh: ['驾驶', '乘坐', '行驶', '出行'], pos: 'verb' },
-  'essen': { en: ['to eat', 'to dine'], zh: ['吃', '用餐'], pos: 'verb' },
-  'trinken': { en: ['to drink'], zh: ['喝', '饮用'], pos: 'verb' },
-  'kaufen': { en: ['to buy', 'to purchase'], zh: ['买', '购买'], pos: 'verb' },
-  'bestellen': { en: ['to order', 'to reserve'], zh: ['点单', '订购', '预订'], pos: 'verb' },
-  'arbeiten': { en: ['to work', 'to operate'], zh: ['工作', '运转'], pos: 'verb' },
-  'wohnen': { en: ['to live', 'to reside'], zh: ['居住', '住'], pos: 'verb' },
-  'leben': { en: ['to live', 'to be alive'], zh: ['生活', '生存', '活着'], pos: 'verb' },
-  'schlafen': { en: ['to sleep'], zh: ['睡觉', '睡眠'], pos: 'verb' },
-  'aufstehen': { en: ['to get up', 'to stand up', 'to rise'], zh: ['起床', '站起来', '起立'], pos: 'verb' },
-  'anfangen': { en: ['to begin', 'to start'], zh: ['开始', '着手'], pos: 'verb' },
-  'einkaufen': { en: ['to shop', 'to buy groceries'], zh: ['购物', '采买'], pos: 'verb' },
-  'mitnehmen': { en: ['to take along', 'to take away', 'to pick up'], zh: ['带走', '随身携带', '顺路搭载'], pos: 'verb' },
-  'helfen': { en: ['to help', 'to assist'], zh: ['帮助', '协助'], pos: 'verb' },
-  'fragen': { en: ['to ask', 'to inquire'], zh: ['问', '询问'], pos: 'verb' },
-  'antworten': { en: ['to answer', 'to reply'], zh: ['回答', '回复'], pos: 'verb' },
-  'suchen': { en: ['to look for', 'to search', 'to seek'], zh: ['寻找', '搜索'], pos: 'verb' },
-  'finden': { en: ['to find', 'to think', 'to consider'], zh: ['找到', '发现', '觉得', '认为'], pos: 'verb' },
-  'brauchen': { en: ['to need', 'to require', 'to take (time)'], zh: ['需要', '耗时'], pos: 'verb' },
-  'warten': { en: ['to wait', 'to maintain'], zh: ['等待', '等候', '维护'], pos: 'verb' },
-  'wiederholen': { en: ['to repeat', 'to review'], zh: ['重复', '复习'], pos: 'verb' },
-  'erinnern': { en: ['to remember', 'to remind', 'to recall'], zh: ['记得', '提醒', '回忆起'], pos: 'verb' },
-  'gemütlich': { en: ['cozy', 'comfortable', 'unhurried'], zh: ['舒适的', '惬意的', '悠闲的'], pos: 'adjective' },
-  'freundlich': { en: ['friendly', 'kind', 'bright'], zh: ['友好的', '亲切的', '明亮的'], pos: 'adjective' },
-  'schnell': { en: ['fast', 'quick', 'rapid'], zh: ['快的', '迅速的'], pos: 'adjective' },
-  'langsam': { en: ['slow', 'gradual'], zh: ['慢的', '缓慢的'], pos: 'adjective' },
-  'wichtig': { en: ['important', 'significant'], zh: ['重要的', '关键的'], pos: 'adjective' },
-  'einfach': { en: ['simple', 'easy', 'simply', 'single (ticket)'], zh: ['简单的', '容易的', '简直', '单程的'], pos: 'adjective' },
-  'schwierig': { en: ['difficult', 'hard', 'tricky'], zh: ['困难的', '棘手的'], pos: 'adjective' },
-  'frisch': { en: ['fresh', 'cool', 'chilly'], zh: ['新鲜的', '清新的', '微凉的'], pos: 'adjective' },
-  'ruhig': { en: ['quiet', 'calm', 'peaceful'], zh: ['安静的', '平静的', '放心的'], pos: 'adjective' },
-  'heute': { en: ['today', 'nowadays'], zh: ['今天', '如今'], pos: 'adverb' },
-  'morgen': { en: ['tomorrow'], zh: ['明天'], pos: 'adverb' },
-  'gestern': { en: ['yesterday'], zh: ['昨天'], pos: 'adverb' },
-  'immer': { en: ['always', 'ever'], zh: ['总是', '一直'], pos: 'adverb' },
-  'manchmal': { en: ['sometimes'], zh: ['有时', '有时候'], pos: 'adverb' },
-  'vielleicht': { en: ['maybe', 'perhaps'], zh: ['也许', '可能'], pos: 'adverb' },
-  'zusammen': { en: ['together', 'altogether'], zh: ['一起', '总共'], pos: 'adverb' },
-  'geradeaus': { en: ['straight ahead'], zh: ['直走', '一直向前'], pos: 'adverb' },
-  'links': { en: ['left', 'on the left'], zh: ['向左', '左边'], pos: 'adverb' },
-  'rechts': { en: ['right', 'on the right'], zh: ['向右', '右边'], pos: 'adverb' },
-  'machen': { en: ['to make', 'to do', 'to produce'], zh: ['做', '制作', '干'], pos: 'verb' },
-  'der zug': { en: ['train', 'move', 'draft', 'procession'], zh: ['火车', '列车', '一步（棋）', '气流'], pos: 'noun' },
-  'zug': { en: ['train', 'move', 'draft', 'procession'], zh: ['火车', '列车', '一步（棋）', '气流'], pos: 'noun' },
-  'das schloss': { en: ['castle', 'palace', 'lock'], zh: ['城堡', '宫殿', '锁'], pos: 'noun' },
-  'schloss': { en: ['castle', 'palace', 'lock'], zh: ['城堡', '宫殿', '锁'], pos: 'noun' },
-  'der tisch': { en: ['table', 'desk'], zh: ['桌子', '餐桌', '书桌'], pos: 'noun' },
-  'tisch': { en: ['table', 'desk'], zh: ['桌子', '餐桌', '书桌'], pos: 'noun' },
-  'der kühlschrank': { en: ['refrigerator', 'fridge'], zh: ['冰箱'], pos: 'noun' },
-  'kühlschrank': { en: ['refrigerator', 'fridge'], zh: ['冰箱'], pos: 'noun' },
-  'der schmetterling': { en: ['butterfly'], zh: ['蝴蝶'], pos: 'noun' },
-  'schmetterling': { en: ['butterfly'], zh: ['蝴蝶'], pos: 'noun' },
-  'der regenschirm': { en: ['umbrella'], zh: ['雨伞'], pos: 'noun' },
-  'regenschirm': { en: ['umbrella'], zh: ['雨伞'], pos: 'noun' },
-  'das fahrrad': { en: ['bicycle', 'bike'], zh: ['自行车'], pos: 'noun' },
-  'fahrrad': { en: ['bicycle', 'bike'], zh: ['自行车'], pos: 'noun' },
-  'die möglichkeit': { en: ['possibility', 'opportunity', 'option'], zh: ['可能性', '机会', '选择'], pos: 'noun' },
-  'möglichkeit': { en: ['possibility', 'opportunity', 'option'], zh: ['可能性', '机会', '选择'], pos: 'noun' },
-  'schön': { en: ['beautiful', 'nice', 'lovely', 'pretty'], zh: ['美丽的', '漂亮的', '美好的'], pos: 'adjective' }
+const AI_PRESETS = {
+  deepseek: {
+    name: 'DeepSeek（国内直连 · 德英中精准）',
+    url: 'https://api.deepseek.com/chat/completions',
+    model: 'deepseek-chat',
+    keyUrl: 'https://platform.deepseek.com/api_keys',
+    tip: '德英中释义准确、国内直连无需代理、费用极低（查 1000 词不到 1 元）。'
+  },
+  siliconflow: {
+    name: '硅基流动 SiliconFlow（免费模型 · 国内直连）',
+    url: 'https://api.siliconflow.cn/v1/chat/completions',
+    model: 'Qwen/Qwen2.5-7B-Instruct',
+    keyUrl: 'https://cloud.siliconflow.cn/account/ak',
+    tip: '国内直连无需代理，内置免费 Qwen2.5-7B 模型，注册拿 Key 即可免费使用。'
+  },
+  gemini: {
+    name: 'Google Gemini（免费额度 · 速度极快）',
+    url: 'https://generativelanguage.googleapis.com/v1beta/openai/chat/completions',
+    model: 'gemini-2.5-flash',
+    keyUrl: 'https://aistudio.google.com/apikey',
+    tip: 'Google AI Studio 提供免费 API 额度，德语词典质量极高（需要能访问 Google 的网络）。'
+  },
+  openai: {
+    name: 'OpenAI（GPT-4o-mini）',
+    url: 'https://api.openai.com/v1/chat/completions',
+    model: 'gpt-4o-mini',
+    keyUrl: 'https://platform.openai.com/api-keys',
+    tip: '使用 OpenAI 官方接口（也可在下方选自定义接入任意 OpenAI 兼容中转站）。'
+  },
+  custom: {
+    name: '自定义 OpenAI 兼容接口',
+    url: '',
+    model: '',
+    keyUrl: '',
+    tip: '支持 OpenRouter、Groq、OneAPI、本地 Ollama 等任意 /chat/completions 接口。'
+  }
 };
 
-const VOCAB_SAMPLES = ['der Bahnhof', 'Schloss', 'aufstehen', 'Kühlschrank'];
+function loadAiConfig() {
+  try {
+    const raw = JSON.parse(localStorage.getItem(AI_STORAGE_KEY));
+    if (raw && typeof raw === 'object') {
+      const preset = AI_PRESETS[raw.preset] ? raw.preset : 'deepseek';
+      return {
+        preset,
+        apiKey: String(raw.apiKey || '').trim(),
+        url: String(raw.url || AI_PRESETS[preset].url || '').trim(),
+        model: String(raw.model || AI_PRESETS[preset].model || '').trim(),
+        enabled: !!raw.enabled && !!String(raw.apiKey || '').trim()
+      };
+    }
+  } catch {}
+  return {
+    preset: 'deepseek',
+    apiKey: '',
+    url: AI_PRESETS.deepseek.url,
+    model: AI_PRESETS.deepseek.model,
+    enabled: false
+  };
+}
+
+let aiConfig = loadAiConfig();
+
+function saveAiConfig() {
+  try {
+    localStorage.setItem(AI_STORAGE_KEY, JSON.stringify(aiConfig));
+  } catch {}
+}
+
+// Curated A1-B1 everyday German lexicon with strictly 1-to-1 aligned EN↔ZH senses.
+const LOCAL_DE_DICT = {
+  'kaffee': { lemma: 'der Kaffee', meta: 'm. · 不可数', pos: 'noun', senses: [['coffee', '咖啡']] },
+  'milch': { lemma: 'die Milch', meta: 'f. · 不可数', pos: 'noun', senses: [['milk', '牛奶']] },
+  'zucker': { lemma: 'der Zucker', meta: 'm. · 不可数', pos: 'noun', senses: [['sugar', '糖']] },
+  'wasser': { lemma: 'das Wasser', meta: 'n. · 不可数', pos: 'noun', senses: [['water', '水']] },
+  'tee': { lemma: 'der Tee', meta: 'm. · Pl. die Tees', pos: 'noun', senses: [['tea', '茶']] },
+  'brot': { lemma: 'das Brot', meta: 'n. · Pl. die Brote', pos: 'noun', senses: [['bread; loaf', '面包']] },
+  'brötchen': { lemma: 'das Brötchen', meta: 'n. · Pl. die Brötchen', pos: 'noun', senses: [['bread roll; bun', '小面包；圆面包']] },
+  'apfel': { lemma: 'der Apfel', meta: 'm. · Pl. die Äpfel', pos: 'noun', senses: [['apple', '苹果']] },
+  'bahnhof': { lemma: 'der Bahnhof', meta: 'm. · Pl. die Bahnhöfe', pos: 'noun', senses: [['train station; railway station', '火车站']] },
+  'hauptbahnhof': { lemma: 'der Hauptbahnhof', meta: 'm. · Pl. die Hauptbahnhöfe', pos: 'noun', senses: [['central station; main station', '中央火车站']] },
+  'flughafen': { lemma: 'der Flughafen', meta: 'm. · Pl. die Flughäfen', pos: 'noun', senses: [['airport', '机场']] },
+  'bäckerei': { lemma: 'die Bäckerei', meta: 'f. · Pl. die Bäckereien', pos: 'noun', senses: [['bakery', '面包店']] },
+  'krankenhaus': { lemma: 'das Krankenhaus', meta: 'n. · Pl. die Krankenhäuser', pos: 'noun', senses: [['hospital', '医院']] },
+  'apotheke': { lemma: 'die Apotheke', meta: 'f. · Pl. die Apotheken', pos: 'noun', senses: [['pharmacy; drugstore', '药店；药房']] },
+  'bibliothek': { lemma: 'die Bibliothek', meta: 'f. · Pl. die Bibliotheken', pos: 'noun', senses: [['library', '图书馆']] },
+  'arzt': { lemma: 'der Arzt', meta: 'm. · Pl. die Ärzte', pos: 'noun', senses: [['doctor; physician', '医生']] },
+  'zug': {
+    lemma: 'der Zug',
+    meta: 'm. · Pl. die Züge',
+    pos: 'noun',
+    senses: [
+      ['train', '火车；列车'],
+      ['draft (of air)', '穿堂风；气流'],
+      ['move (in a game)', '（棋类）一步'],
+      ['facial feature; trait', '特征；面部轮廓'],
+      ['sip; puff; pull', '一大口；吸一口；拉拽']
+    ]
+  },
+  'schloss': {
+    lemma: 'das Schloss',
+    meta: 'n. · Pl. die Schlösser',
+    pos: 'noun',
+    senses: [
+      ['castle; palace', '城堡；宫殿'],
+      ['lock', '锁']
+    ]
+  },
+  'kühlschrank': { lemma: 'der Kühlschrank', meta: 'm. · Pl. die Kühlschränke', pos: 'noun', senses: [['refrigerator; fridge', '冰箱']] },
+  'schmetterling': { lemma: 'der Schmetterling', meta: 'm. · Pl. die Schmetterlinge', pos: 'noun', senses: [['butterfly', '蝴蝶']] },
+  'regenschirm': { lemma: 'der Regenschirm', meta: 'm. · Pl. die Regenschirme', pos: 'noun', senses: [['umbrella', '雨伞']] },
+  'fahrrad': { lemma: 'das Fahrrad', meta: 'n. · Pl. die Fahrräder', pos: 'noun', senses: [['bicycle; bike', '自行车']] },
+  'tisch': { lemma: 'der Tisch', meta: 'm. · Pl. die Tische', pos: 'noun', senses: [['table', '桌子；餐桌'], ['desk', '书桌；办公桌']] },
+  'stuhl': { lemma: 'der Stuhl', meta: 'm. · Pl. die Stühle', pos: 'noun', senses: [['chair', '椅子']] },
+  'schlüssel': { lemma: 'der Schlüssel', meta: 'm. · Pl. die Schlüssel', pos: 'noun', senses: [['key', '钥匙'], ['clue; key (to a problem)', '关键；线索']] },
+  'brille': { lemma: 'die Brille', meta: 'f. · Pl. die Brillen', pos: 'noun', senses: [['glasses; spectacles', '眼镜']] },
+  'buch': { lemma: 'das Buch', meta: 'n. · Pl. die Bücher', pos: 'noun', senses: [['book', '书；书籍']] },
+  'zeit': { lemma: 'die Zeit', meta: 'f. · Pl. die Zeiten', pos: 'noun', senses: [['time', '时间'], ['period; era', '时期；时代'], ['tense (grammar)', '（语法）时态']] },
+  'stadt': { lemma: 'die Stadt', meta: 'f. · Pl. die Städte', pos: 'noun', senses: [['city; town', '城市；城镇']] },
+  'haus': { lemma: 'das Haus', meta: 'n. · Pl. die Häuser', pos: 'noun', senses: [['house; building', '房子；大楼'], ['home', '家']] },
+  'wohnung': { lemma: 'die Wohnung', meta: 'f. · Pl. die Wohnungen', pos: 'noun', senses: [['apartment; flat', '公寓；住房']] },
+  'zimmer': { lemma: 'das Zimmer', meta: 'n. · Pl. die Zimmer', pos: 'noun', senses: [['room', '房间']] },
+  'straße': { lemma: 'die Straße', meta: 'f. · Pl. die Straßen', pos: 'noun', senses: [['street; road', '街道；马路']] },
+  'freund': { lemma: 'der Freund', meta: 'm. · Pl. die Freunde', pos: 'noun', senses: [['friend (male)', '朋友（男）'], ['boyfriend', '男朋友']] },
+  'freundin': { lemma: 'die Freundin', meta: 'f. · Pl. die Freundinnen', pos: 'noun', senses: [['friend (female)', '朋友（女）'], ['girlfriend', '女朋友']] },
+  'familie': { lemma: 'die Familie', meta: 'f. · Pl. die Familien', pos: 'noun', senses: [['family', '家庭；家人']] },
+  'arbeit': { lemma: 'die Arbeit', meta: 'f. · Pl. die Arbeiten', pos: 'noun', senses: [['work; labor', '工作；劳动'], ['job; employment', '职业；岗位'], ['paper; exam', '论文；测验']] },
+  'schule': { lemma: 'die Schule', meta: 'f. · Pl. die Schulen', pos: 'noun', senses: [['school', '学校']] },
+  'sprache': { lemma: 'die Sprache', meta: 'f. · Pl. die Sprachen', pos: 'noun', senses: [['language', '语言'], ['speech', '言语；说话能力']] },
+  'wort': { lemma: 'das Wort', meta: 'n. · Pl. die Wörter / Worte', pos: 'noun', senses: [['word', '单词；词语'], ['remark; statement', '话语；发言']] },
+  'satz': { lemma: 'der Satz', meta: 'm. · Pl. die Sätze', pos: 'noun', senses: [['sentence', '句子'], ['set (of items)', '一套；一组'], ['rate (price/tax)', '比率；费率'], ['movement (music); set (sports)', '乐章；（体育）一局']] },
+  'tag': { lemma: 'der Tag', meta: 'm. · Pl. die Tage', pos: 'noun', senses: [['day', '天；日子'], ['daytime', '白天']] },
+  'morgen': { lemma: 'der Morgen / morgen', meta: 'm. / adv.', pos: 'noun', senses: [['morning (der Morgen)', '早晨；上午'], ['tomorrow (morgen)', '明天']] },
+  'abend': { lemma: 'der Abend', meta: 'm. · Pl. die Abende', pos: 'noun', senses: [['evening', '晚上；傍晚']] },
+  'nacht': { lemma: 'die Nacht', meta: 'f. · Pl. die Nächte', pos: 'noun', senses: [['night', '夜晚；夜间']] },
+  'woche': { lemma: 'die Woche', meta: 'f. · Pl. die Wochen', pos: 'noun', senses: [['week', '星期；周']] },
+  'monat': { lemma: 'der Monat', meta: 'm. · Pl. die Monate', pos: 'noun', senses: [['month', '月份']] },
+  'jahr': { lemma: 'das Jahr', meta: 'n. · Pl. die Jahre', pos: 'noun', senses: [['year', '年；年份']] },
+  'geld': { lemma: 'das Geld', meta: 'n. · 不可数', pos: 'noun', senses: [['money', '钱；货币']] },
+  'karte': { lemma: 'die Karte', meta: 'f. · Pl. die Karten', pos: 'noun', senses: [['card (bank/ID/playing)', '卡片；银行卡；扑克牌'], ['ticket', '票；入场券'], ['map', '地图'], ['menu', '菜单']] },
+  'tüte': { lemma: 'die Tüte', meta: 'f. · Pl. die Tüten', pos: 'noun', senses: [['bag; carrier bag', '袋子；购物袋']] },
+  'tasche': { lemma: 'die Tasche', meta: 'f. · Pl. die Taschen', pos: 'noun', senses: [['bag; handbag', '包；手提包'], ['pocket', '口袋']] },
+  'termin': { lemma: 'der Termin', meta: 'm. · Pl. die Termine', pos: 'noun', senses: [['appointment', '预约；约会'], ['date; deadline', '日期；截止期限']] },
+  'erfahrung': { lemma: 'die Erfahrung', meta: 'f. · Pl. die Erfahrungen', pos: 'noun', senses: [['experience', '经验；经历']] },
+  'möglichkeit': { lemma: 'die Möglichkeit', meta: 'f. · Pl. die Möglichkeiten', pos: 'noun', senses: [['possibility', '可能性'], ['opportunity', '机会'], ['option; alternative', '选择；方案']] },
+  'entscheidung': { lemma: 'die Entscheidung', meta: 'f. · Pl. die Entscheidungen', pos: 'noun', senses: [['decision', '决定；抉择']] },
+  'meinung': { lemma: 'die Meinung', meta: 'f. · Pl. die Meinungen', pos: 'noun', senses: [['opinion; view', '观点；意见']] },
+  'vorschlag': { lemma: 'der Vorschlag', meta: 'm. · Pl. die Vorschläge', pos: 'noun', senses: [['suggestion; proposal', '建议；提议']] },
+  'geduld': { lemma: 'die Geduld', meta: 'f. · 不可数', pos: 'noun', senses: [['patience', '耐心']] },
+  'gesundheit': { lemma: 'die Gesundheit', meta: 'f. · 不可数', pos: 'noun', senses: [['health', '健康'], ['bless you! (after sneezing)', '祝你健康！（打喷嚏后）']] },
+  'gewohnheit': { lemma: 'die Gewohnheit', meta: 'f. · Pl. die Gewohnheiten', pos: 'noun', senses: [['habit; custom', '习惯；惯例']] },
+  'nachbarschaft': { lemma: 'die Nachbarschaft', meta: 'f. · Pl. die Nachbarschaften', pos: 'noun', senses: [['neighborhood', '社区；邻里'], ['vicinity', '附近；周边']] },
+  'nachricht': { lemma: 'die Nachricht', meta: 'f. · Pl. die Nachrichten', pos: 'noun', senses: [['message', '消息；短信'], ['news (Pl. Nachrichten)', '新闻（常用复数）']] },
+  'grund': { lemma: 'der Grund', meta: 'm. · Pl. die Gründe', pos: 'noun', senses: [['reason; cause', '原因；理由'], ['ground; bottom', '地面；底部'], ['property; land', '地产；土地']] },
+  'platz': { lemma: 'der Platz', meta: 'm. · Pl. die Plätze', pos: 'noun', senses: [['seat; spot', '座位；位置'], ['space; room', '空间；地方'], ['square; plaza', '广场'], ['rank; place (in competition)', '名次']] },
+  'fall': { lemma: 'der Fall', meta: 'm. · Pl. die Fälle', pos: 'noun', senses: [['case; instance', '情况；案例'], ['fall; drop', '跌落；下降'], ['grammatical case', '（语法）格']] },
+  'weg': { lemma: 'der Weg / weg', meta: 'm. (Pl. die Wege) / adv.', pos: 'noun', senses: [['way; path; route', '路；路线'], ['method; way', '方法；途径'], ['away; gone (weg)', '离开；不见了（副词）']] },
+  'entschuldigung': { lemma: 'die Entschuldigung', meta: 'f. · Pl. die Entschuldigungen', pos: 'noun', senses: [['excuse me; pardon', '不好意思；劳驾'], ['apology; sorry', '道歉；对不起']] },
+  'danke': { lemma: 'danke', meta: 'interj.', pos: 'interjection', senses: [['thank you; thanks', '谢谢；感谢']] },
+  'bitte': { lemma: 'bitte', meta: 'adv. / interj.', pos: 'adverb', senses: [['please', '请'], ['you are welcome', '不客气'], ['pardon? / excuse me?', '您说什么？请再说一遍']] },
+  'zum mitnehmen': { lemma: 'zum Mitnehmen', meta: '短语', pos: 'phrase', senses: [['to go; takeaway', '打包带走；外带']] },
+  'bezahlen': { lemma: 'bezahlen', meta: 'v. · hat bezahlt', pos: 'verb', senses: [['to pay (for)', '付款；支付']] },
+  'machen': { lemma: 'machen', meta: 'v. · hat gemacht', pos: 'verb', senses: [['to do', '做；干'], ['to make; to create', '制作；制造'], ['to cause; to render', '使；让'], ['to cost; to amount to', '共计；花费（口语）']] },
+  'gehen': { lemma: 'gehen', meta: 'v. · ist gegangen', pos: 'verb', senses: [['to go; to walk', '去；走；步行'], ['to work; to function', '运转；行得通'], ['to leave', '离开'], ['to be going (Wie geht es?)', '过得（怎么样）']] },
+  'arbeiten': { lemma: 'arbeiten', meta: 'v. · hat gearbeitet', pos: 'verb', senses: [['to work', '工作；劳动'], ['to operate; to run (machine)', '（机器）运转；工作']] },
+  'lernen': { lemma: 'lernen', meta: 'v. · hat gelernt', pos: 'verb', senses: [['to learn', '学习；学会'], ['to study (for a test)', '用功；温习']] },
+  'sprechen': { lemma: 'sprechen', meta: 'v. · hat gesprochen', pos: 'verb', senses: [['to speak; to talk', '说；讲话；交谈']] },
+  'verstehen': { lemma: 'verstehen', meta: 'v. · hat verstanden', pos: 'verb', senses: [['to understand; to comprehend', '理解；听懂；明白'], ['to get along (sich verstehen)', '相处融洽（反身）']] },
+  'erklären': { lemma: 'erklären', meta: 'v. · hat erklärt', pos: 'verb', senses: [['to explain', '解释；说明'], ['to declare; to state', '宣布；声明']] },
+  'entscheiden': { lemma: 'entscheiden', meta: 'v. · hat entschieden', pos: 'verb', senses: [['to decide; to determine', '决定；裁定'], ['to choose (sich entscheiden für)', '选择（反身搭配 für）']] },
+  'lesen': { lemma: 'lesen', meta: 'v. · hat gelesen', pos: 'verb', senses: [['to read', '阅读；读']] },
+  'schreiben': { lemma: 'schreiben', meta: 'v. · hat geschrieben', pos: 'verb', senses: [['to write', '写；写作'], ['to spell', '拼写']] },
+  'hören': { lemma: 'hören', meta: 'v. · hat gehört', pos: 'verb', senses: [['to hear', '听见'], ['to listen to', '听；收听']] },
+  'sehen': { lemma: 'sehen', meta: 'v. · hat gesehen', pos: 'verb', senses: [['to see', '看见'], ['to watch; to look at', '观看；看']] },
+  'kommen': { lemma: 'kommen', meta: 'v. · ist gekommen', pos: 'verb', senses: [['to come; to arrive', '来；到达'], ['to come from (origin)', '来自']] },
+  'fahren': { lemma: 'fahren', meta: 'v. · ist/hat gefahren', pos: 'verb', senses: [['to drive', '驾驶；开车'], ['to ride; to go (by vehicle)', '乘坐（交通工具）；出行']] },
+  'laufen': { lemma: 'laufen', meta: 'v. · ist gelaufen', pos: 'verb', senses: [['to run; to jog', '跑；慢跑'], ['to walk (on foot)', '步行；走路'], ['to run; to be on (film/program)', '（电影/程序）上映；运行'], ['to flow; to leak', '流动；漏水']] },
+  'essen': { lemma: 'essen', meta: 'v. · hat gegessen', pos: 'verb', senses: [['to eat', '吃；用餐']] },
+  'trinken': { lemma: 'trinken', meta: 'v. · hat getrunken', pos: 'verb', senses: [['to drink', '喝；饮用']] },
+  'kaufen': { lemma: 'kaufen', meta: 'v. · hat gekauft', pos: 'verb', senses: [['to buy; to purchase', '买；购买']] },
+  'bestellen': { lemma: 'bestellen', meta: 'v. · hat bestellt', pos: 'verb', senses: [['to order', '点单；订购'], ['to reserve; to book', '预订']] },
+  'wohnen': { lemma: 'wohnen', meta: 'v. · hat gewohnt', pos: 'verb', senses: [['to live; to reside', '居住；住']] },
+  'leben': { lemma: 'leben', meta: 'v. · hat gelebt', pos: 'verb', senses: [['to live; to be alive', '生活；生存；活着']] },
+  'schlafen': { lemma: 'schlafen', meta: 'v. · hat geschlafen', pos: 'verb', senses: [['to sleep', '睡觉']] },
+  'aufstehen': { lemma: 'aufstehen', meta: 'v. (可分) · ist aufgestanden', pos: 'verb', senses: [['to get up (out of bed)', '起床'], ['to stand up; to rise', '站起来；起立']] },
+  'anfangen': { lemma: 'anfangen', meta: 'v. (可分) · hat angefangen', pos: 'verb', senses: [['to begin; to start', '开始；着手']] },
+  'aufhören': { lemma: 'aufhören', meta: 'v. (可分) · hat aufgehört', pos: 'verb', senses: [['to stop; to quit; to end', '停止；戒掉；结束']] },
+  'einkaufen': { lemma: 'einkaufen', meta: 'v. (可分) · hat eingekauft', pos: 'verb', senses: [['to shop; to buy groceries', '购物；采买']] },
+  'mitnehmen': { lemma: 'mitnehmen', meta: 'v. (可分) · hat mitgenommen', pos: 'verb', senses: [['to take along; to take away', '带走；随身携带'], ['to give someone a ride', '顺路捎带（某人）']] },
+  'vorstellen': { lemma: 'vorstellen', meta: 'v. (可分) · hat vorgestellt', pos: 'verb', senses: [['to introduce', '介绍'], ['to imagine (sich vorstellen)', '想象（反身）'], ['to present', '展示；呈现']] },
+  'helfen': { lemma: 'helfen', meta: 'v. + D · hat geholfen', pos: 'verb', senses: [['to help; to assist', '帮助；协助']] },
+  'fragen': { lemma: 'fragen', meta: 'v. · hat gefragt', pos: 'verb', senses: [['to ask; to inquire', '问；询问']] },
+  'antworten': { lemma: 'antworten', meta: 'v. + D · hat geantwortet', pos: 'verb', senses: [['to answer; to reply', '回答；回复']] },
+  'suchen': { lemma: 'suchen', meta: 'v. · hat gesucht', pos: 'verb', senses: [['to look for; to search', '寻找；搜索']] },
+  'finden': { lemma: 'finden', meta: 'v. · hat gefunden', pos: 'verb', senses: [['to find; to discover', '找到；发现'], ['to think; to consider', '觉得；认为']] },
+  'brauchen': { lemma: 'brauchen', meta: 'v. · hat gebraucht', pos: 'verb', senses: [['to need; to require', '需要'], ['to take (time)', '耗时；花费（时间）']] },
+  'bekommen': { lemma: 'bekommen', meta: 'v. · hat bekommen', pos: 'verb', senses: [['to get; to receive', '得到；收到']] },
+  'lassen': { lemma: 'lassen', meta: 'v. · hat gelassen', pos: 'verb', senses: [['to let; to allow', '让；允许'], ['to leave (behind)', '留下；放着不管'], ['to have something done', '请人做；使……被做']] },
+  'halten': { lemma: 'halten', meta: 'v. · hat gehalten', pos: 'verb', senses: [['to hold', '拿住；握住'], ['to stop (vehicle)', '停车；停靠'], ['to keep (promise/rule)', '遵守；保持'], ['to consider (halten für)', '认为……是（搭配 für）']] },
+  'warten': { lemma: 'warten', meta: 'v. · hat gewartet', pos: 'verb', senses: [['to wait (warten auf)', '等待；等候'], ['to maintain; to service', '维护；保养']] },
+  'wiederholen': { lemma: 'wiederholen', meta: 'v. · hat wiederholt', pos: 'verb', senses: [['to repeat', '重复'], ['to review; to revise', '复习；温习']] },
+  'erinnern': { lemma: 'erinnern', meta: 'v. · hat erinnert', pos: 'verb', senses: [['to remember (sich erinnern an)', '记得；回忆起（反身）'], ['to remind (erinnern an)', '提醒；使想起']] },
+  'schaffen': { lemma: 'schaffen', meta: 'v. · hat geschafft / geschaffen', pos: 'verb', senses: [['to manage; to make it', '做到；成功完成'], ['to create', '创造；建立']] },
+  'klappen': { lemma: 'klappen', meta: 'v. · hat geklappt', pos: 'verb', senses: [['to work out; to succeed', '顺利进行；行得通'], ['to fold; to flip', '折叠；翻折']] },
+  'stimmen': { lemma: 'stimmen', meta: 'v. · hat gestimmt', pos: 'verb', senses: [['to be right; to be true', '正确；属实'], ['to vote (stimmen für)', '投票'], ['to tune (an instrument)', '调音']] },
+  'schön': { lemma: 'schön', meta: 'adj.', pos: 'adjective', senses: [['beautiful; lovely; pretty', '美丽的；漂亮的'], ['nice; pleasant', '美好的；愉快的']] },
+  'gemütlich': { lemma: 'gemütlich', meta: 'adj.', pos: 'adjective', senses: [['cozy; comfortable', '温馨舒适的；惬意的'], ['unhurried; leisurely', '悠闲自在的']] },
+  'bequem': { lemma: 'bequem', meta: 'adj.', pos: 'adjective', senses: [['comfortable', '舒服的；舒适的'], ['convenient; easy', '方便的；省事的'], ['lazy; ease-loving', '图安逸的；懒散的']] },
+  'freundlich': { lemma: 'freundlich', meta: 'adj.', pos: 'adjective', senses: [['friendly; kind', '友好的；亲切的'], ['bright; cheerful (room/weather)', '明亮宜人的']] },
+  'schnell': { lemma: 'schnell', meta: 'adj. / adv.', pos: 'adjective', senses: [['fast; quick', '快的；迅速的']] },
+  'langsam': { lemma: 'langsam', meta: 'adj. / adv.', pos: 'adjective', senses: [['slow', '慢的；缓慢的']] },
+  'wichtig': { lemma: 'wichtig', meta: 'adj.', pos: 'adjective', senses: [['important; significant', '重要的；关键的']] },
+  'einfach': { lemma: 'einfach', meta: 'adj. / adv.', pos: 'adjective', senses: [['simple; easy', '简单的；容易的'], ['simply; just', '简直；干脆'], ['one-way (ticket)', '单程的']] },
+  'schwierig': { lemma: 'schwierig', meta: 'adj.', pos: 'adjective', senses: [['difficult; tricky', '困难的；棘手的']] },
+  'schwer': { lemma: 'schwer', meta: 'adj.', pos: 'adjective', senses: [['heavy', '重的；沉重的'], ['difficult; hard', '困难的；艰难的'], ['severe; serious', '严重的']] },
+  'leicht': { lemma: 'leicht', meta: 'adj.', pos: 'adjective', senses: [['light (weight)', '轻的'], ['easy', '容易的；轻松的'], ['slight; mild', '轻微的']] },
+  'frisch': { lemma: 'frisch', meta: 'adj.', pos: 'adjective', senses: [['fresh', '新鲜的；清新的'], ['chilly; cool (weather)', '微凉的；凉爽的']] },
+  'ruhig': { lemma: 'ruhig', meta: 'adj. / adv.', pos: 'adjective', senses: [['quiet; calm; peaceful', '安静的；平静的'], ['feel free to (modal particle)', '尽管；放心地（语气词）']] },
+  'günstig': { lemma: 'günstig', meta: 'adj.', pos: 'adjective', senses: [['affordable; reasonably priced', '实惠的；便宜的'], ['favorable; convenient', '有利的；合适的']] },
+  'heute': { lemma: 'heute', meta: 'adv.', pos: 'adverb', senses: [['today', '今天'], ['nowadays', '如今；现今']] },
+  'gestern': { lemma: 'gestern', meta: 'adv.', pos: 'adverb', senses: [['yesterday', '昨天']] },
+  'immer': { lemma: 'immer', meta: 'adv.', pos: 'adverb', senses: [['always', '总是；一直']] },
+  'manchmal': { lemma: 'manchmal', meta: 'adv.', pos: 'adverb', senses: [['sometimes', '有时；有时候']] },
+  'vielleicht': { lemma: 'vielleicht', meta: 'adv.', pos: 'adverb', senses: [['maybe; perhaps', '也许；可能']] },
+  'eigentlich': { lemma: 'eigentlich', meta: 'adv.', pos: 'adverb', senses: [['actually; really', '其实；实际上'], ['originally', '本来；原本']] },
+  'trotzdem': { lemma: 'trotzdem', meta: 'adv.', pos: 'adverb', senses: [['nevertheless; still; anyway', '尽管如此；还是']] },
+  'zusammen': { lemma: 'zusammen', meta: 'adv.', pos: 'adverb', senses: [['together', '一起'], ['altogether; in total', '总共；合计']] },
+  'geradeaus': { lemma: 'geradeaus', meta: 'adv.', pos: 'adverb', senses: [['straight ahead', '直走；一直向前']] },
+  'links': { lemma: 'links', meta: 'adv.', pos: 'adverb', senses: [['left; on the left', '向左；左边']] },
+  'rechts': { lemma: 'rechts', meta: 'adv.', pos: 'adverb', senses: [['right; on the right', '向右；右边']] }
+};
+
+const VOCAB_SAMPLES = ['der Zug', 'Schloss', 'bequem', 'aufstehen'];
 const POS_LABELS = {
   noun: '名词',
   verb: '动词',
@@ -166,6 +268,9 @@ function vocabKey(text) {
 function cleanSpace(text) {
   return String(text || '').replace(/\s+/g, ' ').trim();
 }
+function stripArticle(text) {
+  return cleanSpace(text).replace(/^(der|die|das|ein|eine|einen|einem|einer)\s+/i, '');
+}
 function vocabValues() {
   return Object.values(state.vocabWords || {});
 }
@@ -174,7 +279,8 @@ function vocabRecycleValues() {
 }
 function vocabByText(text) {
   const key = vocabKey(text);
-  return vocabValues().find(x => vocabKey(x.de) === key);
+  const bare = vocabKey(stripArticle(text));
+  return vocabValues().find(x => vocabKey(x.de) === key || (bare && vocabKey(stripArticle(x.de)) === bare && vocabKey(x.de) === key));
 }
 function gardenVocabValues() {
   return vocabValues().filter(x => x.inGarden !== false);
@@ -217,252 +323,357 @@ function hasChinese(text) {
 function hasLatin(text) {
   return /[A-Za-z]/.test(String(text || ''));
 }
-function dedupeMeanings(list, lang = 'en') {
+
+function normalizeSenses(rawSenses) {
   const out = [];
-  const seen = new Set();
-  for (const raw of list || []) {
-    const t = cleanSpace(String(raw || '').replace(/^[•·\-\d.)\s]+(?=\S)/, '').replace(/[;；,，。.\s]+$/, ''));
-    if (!t) continue;
-    let norm = t.toLowerCase();
-    if (lang === 'en') {
-      norm = norm.replace(/^to\s+/, '').replace(/^(a|an|the)\s+/, '');
-      if (norm.endsWith('s') && seen.has(norm.slice(0, -1))) continue;
-      if (seen.has(`${norm}s`)) continue;
-    }
-    if (seen.has(norm)) continue;
-    seen.add(norm);
-    out.push(t);
+  const seenEn = new Set();
+  const seenZh = new Set();
+  for (const s of rawSenses || []) {
+    const en = cleanSpace(Array.isArray(s) ? s[0] : s?.en);
+    const zh = cleanSpace(Array.isArray(s) ? s[1] : s?.zh);
+    if (!en && !zh) continue;
+    const enKey = en.toLowerCase().replace(/^to\s+/, '');
+    const zhKey = zh.toLowerCase();
+    if (enKey && seenEn.has(enKey) && (!zhKey || seenZh.has(zhKey))) continue;
+    if (enKey) seenEn.add(enKey);
+    if (zhKey) seenZh.add(zhKey);
+    out.push({ en, zh });
     if (out.length >= TOP_MEANINGS_LIMIT) break;
   }
   return out;
 }
-function compactFive(list) {
-  return (list || []).map(cleanSpace).filter(Boolean).slice(0, TOP_MEANINGS_LIMIT);
-}
-function padFive(list) {
-  return compactFive(list);
-}
-function splitLegacyMeanings(primary, extras = [], lang = 'en') {
-  const pieces = [];
-  if (primary) {
-    String(primary).split(/[;；\n]+/).forEach(p => pieces.push(p));
-  }
-  (extras || []).forEach(x => pieces.push(x));
-  return dedupeMeanings(pieces, lang);
-}
-function getVocabMeanings(item, lang = 'en') {
+
+function getVocabSenses(item) {
   if (!item) return [];
-  const arrKey = lang === 'en' ? 'enList' : 'zhList';
-  if (Array.isArray(item[arrKey])) {
-    return compactFive(item[arrKey]);
+  if (Array.isArray(item.senses) && item.senses.length) {
+    return normalizeSenses(item.senses);
   }
-  const strKey = lang === 'en' ? 'en' : 'zh';
-  const extKey = lang === 'en' ? 'enExtra' : 'zhExtra';
-  return compactFive(splitLegacyMeanings(item[strKey], item[extKey], lang));
+  const enArr = Array.isArray(item.enList)
+    ? item.enList.map(cleanSpace).filter(Boolean)
+    : String(item.en || '').split(/[;；\n]+/).map(cleanSpace).filter(Boolean);
+  const zhArr = Array.isArray(item.zhList)
+    ? item.zhList.map(cleanSpace).filter(Boolean)
+    : String(item.zh || '').split(/[;；\n]+/).map(cleanSpace).filter(Boolean);
+  const count = Math.min(TOP_MEANINGS_LIMIT, Math.max(enArr.length, zhArr.length));
+  const pairs = [];
+  for (let i = 0; i < count; i++) {
+    pairs.push({ en: enArr[i] || '', zh: zhArr[i] || '' });
+  }
+  return normalizeSenses(pairs);
 }
-function formatInlineMeanings(list) {
-  const filled = compactFive(list);
-  if (!filled.length) return '—';
-  return filled.map((m, i) => `${i + 1}. ${m}`).join(' · ');
+
+function sensesToLegacyFields(senses) {
+  const clean = normalizeSenses(senses);
+  const enList = clean.map(s => s.en).filter(Boolean);
+  const zhList = clean.map(s => s.zh).filter(Boolean);
+  return {
+    senses: clean,
+    enList,
+    zhList,
+    en: enList.join('; '),
+    zh: zhList.join('；')
+  };
 }
-function renderMeaningSlotsList(list, lang = 'en') {
-  const filled = compactFive(list);
-  if (!filled.length) return `<p class="meaning-slots-empty">—</p>`;
-  return `<ol class="meaning-slots-list" ${lang === 'en' ? 'lang="en"' : ''}>${filled
-    .map((m, idx) => `<li><i>${idx + 1}</i><span>${esc(m)}</span></li>`)
+
+function formatInlineSenses(senses) {
+  const list = normalizeSenses(senses);
+  if (!list.length) return '—';
+  return list
+    .map((s, i) => `${i + 1}. ${[s.en, s.zh].filter(Boolean).join(' · ')}`)
+    .join('　');
+}
+
+function renderAlignedSensesTable(senses, { showEn = true, showZh = true } = {}) {
+  const list = normalizeSenses(senses);
+  if (!list.length) return `<p class="meaning-slots-empty">—</p>`;
+  return `<ol class="aligned-senses">${list
+    .map((s, idx) => `<li>
+      <i>${idx + 1}</i>
+      <span class="sense-en ${showEn ? '' : 'sense-masked'}" lang="en">${showEn ? esc(s.en || '—') : '••••'}</span>
+      <span class="sense-zh ${showZh ? '' : 'sense-masked'}">${showZh ? esc(s.zh || '—') : '••••'}</span>
+    </li>`)
     .join('')}</ol>`;
 }
 
-async function fetchJsonWithTimeout(url, timeoutMs = 4500) {
+async function fetchJsonWithTimeout(url, { method = 'GET', headers, body, timeoutMs = 6000 } = {}) {
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), timeoutMs);
   try {
-    const res = await fetch(url, { signal: controller.signal });
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    const ct = res.headers.get('content-type') || '';
+    const res = await fetch(url, {
+      method,
+      headers,
+      body: body ? JSON.stringify(body) : undefined,
+      signal: controller.signal
+    });
     const text = await res.text();
-    if (!ct.includes('json') && !text.trim().startsWith('[') && !text.trim().startsWith('{')) {
+    if (!res.ok) {
+      let msg = `HTTP ${res.status}`;
+      try {
+        const j = JSON.parse(text);
+        msg = j?.error?.message || j?.message || msg;
+      } catch {}
+      const err = new Error(msg);
+      err.status = res.status;
+      throw err;
+    }
+    const trimmed = text.trim();
+    if (!trimmed.startsWith('{') && !trimmed.startsWith('[')) {
       throw new Error('Non-JSON response');
     }
-    return JSON.parse(text);
+    return JSON.parse(trimmed);
   } finally {
     clearTimeout(timer);
   }
 }
 
-async function queryGoogleTranslate(de, targetLang) {
-  const url = `https://translate.googleapis.com/translate_a/single?client=gtx&sl=de&tl=${encodeURIComponent(targetLang)}&dt=t&dt=bd&q=${encodeURIComponent(de)}`;
-  const data = await fetchJsonWithTimeout(url, 3800);
-  const lang = targetLang.startsWith('zh') ? 'zh' : 'en';
-  const primary = cleanSpace((data?.[0] || []).map(part => part?.[0] || '').join(''));
-  const ranked = [];
-  let pos = '';
-  if (Array.isArray(data?.[1])) {
-    for (const group of data[1]) {
-      if (!pos && typeof group?.[0] === 'string') pos = group[0];
-      if (Array.isArray(group?.[2])) {
-        const sortedEntries = [...group[2]].sort((a, b) => (Number(b?.[3]) || 0) - (Number(a?.[3]) || 0));
-        for (const entry of sortedEntries) {
-          if (typeof entry?.[0] === 'string') ranked.push(entry[0]);
-        }
-      }
-      if (Array.isArray(group?.[1])) {
-        for (const term of group[1]) ranked.push(term);
-      }
-    }
+// ===== Layer 1: Authoritative AI Dictionary (Strict 1-to-1 Aligned EN↔ZH JSON) =====
+const AI_SYSTEM_PROMPT = `你是一位严谨的德语-英语-简体中文三语学习词典编纂专家（对标 Langenscheidt / Duden / 朗氏德汉双解词典）。
+用户会输入一个德语单词或短语，请你严格输出纯 JSON 对象（不要包含 Markdown 代码块或任何额外解释），格式如下：
+{
+  "lemma": "规范词形（名词请补全定冠词 der/die/das，如 der Zug；动词用不定式；短语保持原样）",
+  "pos": "noun|verb|adjective|adverb|phrase|preposition|conjunction|pronoun|interjection",
+  "meta": "简明语法要点（名词写词性与复数如 m. · Pl. die Züge；动词写完成时/可分/支配格如 v. · hat entschieden；形容词写 adj.）",
+  "senses": [
+    { "en": "该义项最地道简明的英文对应词（同义词用 ; 隔开）", "zh": "与本条英文严格一一对应的地道简体中文释义（同义词用 ； 隔开）" }
+  ],
+  "exampleDe": "一句自然实用的 A2-B1 德语例句",
+  "exampleZh": "该例句的地道简体中文翻译"
+}
+严格规则：
+1. senses 最多 5 条，按日常使用频率从高到低排列；如果该词只有 1 或 2 个常用义项，就只写 1 或 2 条，绝不要为了凑 5 条而硬塞生僻、方言、古语或重复意思。
+2. 每一条 senses[i] 的 en 和 zh 必须严格一一对应同一个义项，不能错位，不能出现英文 5 条中文 3 条。
+3. 中文必须使用自然地道的简体中文，不要夹杂拼音或繁体字。`;
+
+async function queryAiDictionary(de, cfg = aiConfig) {
+  if (!cfg?.enabled || !cfg?.apiKey || !cfg?.url || !cfg?.model) {
+    throw new Error('AI 未配置');
   }
-  const combined = dedupeMeanings([primary, ...ranked], lang).filter(t => (lang === 'zh' ? hasChinese(t) : hasLatin(t)));
-  if (!combined.length) throw new Error(`Invalid ${lang}`);
-  return { list: combined.slice(0, TOP_MEANINGS_LIMIT), pos, hasDict: Array.isArray(data?.[1]) && data[1].length > 0 };
+  const body = {
+    model: cfg.model,
+    temperature: 0.15,
+    messages: [
+      { role: 'system', content: AI_SYSTEM_PROMPT },
+      { role: 'user', content: `请查询德语词条：${de}` }
+    ]
+  };
+  const data = await fetchJsonWithTimeout(cfg.url, {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+      Authorization: `Bearer ${cfg.apiKey}`
+    },
+    body,
+    timeoutMs: 18000
+  });
+  const content = data?.choices?.[0]?.message?.content;
+  if (!content) throw new Error('AI 返回内容为空');
+  const jsonText = String(content)
+    .replace(/^```(?:json)?\s*/i, '')
+    .replace(/\s*```$/i, '')
+    .trim();
+  const match = jsonText.match(/\{[\s\S]*\}/);
+  if (!match) throw new Error('AI 返回格式无法解析');
+  const parsed = JSON.parse(match[0]);
+  const senses = normalizeSenses(parsed.senses).filter(s => s.en && s.zh);
+  if (!senses.length) throw new Error('AI 未返回有效释义');
+  const exampleDe = cleanSpace(parsed.exampleDe || '');
+  const exampleZh = cleanSpace(parsed.exampleZh || '');
+  const note = exampleDe ? (exampleZh ? `${exampleDe} — ${exampleZh}` : exampleDe) : '';
+  return {
+    lemma: cleanSpace(parsed.lemma || de),
+    pos: cleanSpace(parsed.pos || ''),
+    meta: cleanSpace(parsed.meta || ''),
+    senses,
+    note,
+    provider: `ai:${cfg.preset}`
+  };
 }
 
-const RARE_WIKT_LABEL_RE = /\b(archaic|obsolete|dated|vulgar|slang|euphemis\w*|rare|dialect\w*|regional|brewing|military|nautical|heraldry|zoology|botany|mining|hunting|fencing|poetic|humorous|derogatory|offensive|jocular|Switzerland|Austria|Bavaria|Southern Germany|Northern Germany|chiefly|sports|anatomy|medicine|chemistry|physics|mathematics|linguistics|grammar|music|architecture|woodworking|carpentry)\b/i;
-const AMBIGUOUS_EN_BRIDGE = new Set(['run', 'train', 'beat', 'bench', 'table', 'make', 'take', 'get', 'go', 'do', 'draw', 'draft', 'pull', 'move', 'work', 'play', 'set', 'stand', 'turn', 'pass', 'fall', 'hold', 'keep', 'leave', 'show', 'mean', 'charge', 'spring', 'match', 'lead', 'light', 'right', 'left', 'fine', 'fair', 'kind', 'well', 'order', 'plant', 'point', 'case', 'form', 'line', 'part', 'place', 'state', 'way', 'function', 'warp']);
+// ===== Layer 2: Curated Local Core German Lexicon (Instant & Offline) =====
+function lookupLocalGerman(de) {
+  const key = vocabKey(de);
+  const bare = vocabKey(stripArticle(de));
+  const hit = LOCAL_DE_DICT[key] || LOCAL_DE_DICT[bare];
+  if (!hit) return null;
+  return {
+    lemma: hit.lemma || de,
+    meta: hit.meta || '',
+    pos: hit.pos || '',
+    senses: normalizeSenses(hit.senses),
+    note: '',
+    provider: 'local'
+  };
+}
+
+// ===== Layer 3: Strict 1-to-1 Aligned Free Fallback (Never emits mismatched EN/ZH counts) =====
+const RARE_WIKT_LABEL_RE = /\b(archaic|obsolete|dated|vulgar|slang|euphemis\w*|rare|dialect\w*|regional|brewing|military|nautical|heraldry|zoology|botany|mining|hunting|fencing|poetic|humorous|derogatory|offensive|jocular|Switzerland|Austria|Bavaria|chiefly|sports|anatomy|medicine|chemistry|physics|mathematics|linguistics|grammar|music|architecture|woodworking|carpentry)\b/i;
 
 function parseWiktionaryDefHtml(html) {
-  // Strip nested sublists (<ol>, <ul>, <dl>) so child senses are never glued onto parent senses.
   let h = String(html || '').replace(/<(ol|ul|dl)\b[\s\S]*$/i, '').trim();
-  if (!h || /form-of-definition|use-with-mention/i.test(h)) return { terms: [], rare: true };
+  if (!h || /form-of-definition|use-with-mention/i.test(h)) return { term: '', rare: true };
   const labelMatch = h.match(/<span[^>]*class="[^"]*usage-label-sense[^"]*"[^>]*>([\s\S]*?)<\/span>/i);
   const labelText = labelMatch ? labelMatch[1].replace(/<[^>]+>/g, ' ').trim() : '';
-  const hasEmptyUsageSpan = !!labelMatch && !labelText;
-  const rare = (!!labelText && RARE_WIKT_LABEL_RE.test(labelText)) || hasEmptyUsageSpan;
+  const rare = (!!labelText && RARE_WIKT_LABEL_RE.test(labelText)) || (!!labelMatch && !labelText);
   h = h.replace(/<span[^>]*class="[^"]*mention-gloss[^"]*"[^>]*>[\s\S]*?<\/span>/gi, ' ');
   h = h.replace(/<span[^>]*class="[^"]*usage-label[^"]*"[^>]*>[\s\S]*?<\/span>/gi, ' ');
-  const text = h
-    .replace(/<[^>]+>/g, ' ')
-    .replace(/\([^)]*\)/g, ' ')
-    .replace(/\[[^\]]*\]/g, ' ')
-    .replace(/\s+/g, ' ')
-    .trim();
-  if (!text) return { terms: [], rare: true };
+  const text = h.replace(/<[^>]+>/g, ' ').replace(/\([^)]*\)/g, ' ').replace(/\[[^\]]*\]/g, ' ').replace(/\s+/g, ' ').trim();
+  if (!text) return { term: '', rare: true };
   if (/^(inflection|plural|genitive|dative|accusative|nominative|comparative|superlative|participle|past|present|imperative|subjunctive|alternative|archaic|obsolete|dated|misspelling|eye dialect|ellipsis|short for|clipping|initialism|abbreviation|form of|synonym of|a type of|any of|one who|someone who|something that|similar to|made from|used to|used for|the act of|the state of)\b/i.test(text)) {
-    return { terms: [], rare: true };
+    return { term: '', rare: true };
   }
-  const rawParts = text.split(/\s*[;,]\s*/).map(p => cleanSpace(p.replace(/^[:\-–—\s]+/, '').replace(/[.:\s]+$/, '')));
-  const allShort = rawParts.every(p => p && p.split(/\s+/).length <= 3 && p.length <= 24);
-  const terms = (allShort ? rawParts : [rawParts[0]])
+  // Keep one concise phrase per sense (up to 2 short synonyms joined by "; ")
+  const parts = text
+    .split(/\s*[;,]\s*/)
+    .map(p => cleanSpace(p.replace(/^[:\-–—\s]+/, '').replace(/^(a|an)\s+/i, '').replace(/[.:\s]+$/, '')))
     .filter(p => p && hasLatin(p) && p.length <= 24 && p.split(/\s+/).length <= 3 && !/^(similar to|made from|relating to|pertaining to|having|being|which|that)\b/i.test(p));
-  return { terms, rare };
+  if (!parts.length) return { term: '', rare: true };
+  return { term: parts.slice(0, 2).join('; '), rare };
 }
 
-async function queryWiktionaryEn(de) {
-  const head = cleanSpace(de).replace(/^(der|die|das|ein|eine|einen|einem|einer)\s+/i, '');
-  if (!head || /\s/.test(head)) throw new Error('Single word only');
+async function queryWiktionarySenses(de) {
+  const head = stripArticle(de);
+  if (!head || /\s/.test(head)) return null;
   const tryWord = async word => {
-    const url = `https://en.wiktionary.org/api/rest_v1/page/definition/${encodeURIComponent(word)}`;
-    const data = await fetchJsonWithTimeout(url, 4200);
+    const data = await fetchJsonWithTimeout(`https://en.wiktionary.org/api/rest_v1/page/definition/${encodeURIComponent(word)}`, { timeoutMs: 4000 });
     return Array.isArray(data?.de) && data.de.length ? data.de : null;
   };
   let entries = null;
   try { entries = await tryWord(head); } catch {}
-  if (!entries && head[0] !== head[0].toUpperCase()) {
-    try { entries = await tryWord(head[0].toUpperCase() + head.slice(1)); } catch {}
-  }
-  if (!entries && head[0] !== head[0].toLowerCase()) {
-    try { entries = await tryWord(head.toLowerCase()); } catch {}
-  }
-  if (!entries) throw new Error('No de entry');
-  const pos = entries[0]?.partOfSpeech || '';
+  if (!entries && head[0] !== head[0].toUpperCase()) { try { entries = await tryWord(head[0].toUpperCase() + head.slice(1)); } catch {} }
+  if (!entries && head[0] !== head[0].toLowerCase()) { try { entries = await tryWord(head.toLowerCase()); } catch {} }
+  if (!entries) return null;
   const core = [];
-  const fallback = [];
+  const fb = [];
   for (const e of entries) {
     for (const d of e.definitions || []) {
-      const { terms, rare } = parseWiktionaryDefHtml(d.definition);
-      for (const item of terms) (rare ? fallback : core).push(item);
+      const { term, rare } = parseWiktionaryDefHtml(d.definition);
+      if (!term) continue;
+      if (vocabKey(term) === vocabKey(head)) continue;
+      (rare ? fb : core).push(term);
     }
   }
-  const list = dedupeMeanings(core.length ? core : fallback.slice(0, 4), 'en');
-  if (!list.length) throw new Error('No clean senses');
-  return { list, pos };
-}
-
-async function queryDeWiktionary(de) {
-  const head = cleanSpace(de).replace(/^(der|die|das|ein|eine|einen|einem|einer)\s+/i, '');
-  if (!head || /\s/.test(head)) throw new Error('Single word only');
-  const url = `https://de.wiktionary.org/w/api.php?action=parse&page=${encodeURIComponent(head)}&prop=wikitext&format=json&origin=*`;
-  const data = await fetchJsonWithTimeout(url, 4200);
-  const wt = data?.parse?.wikitext?.['*'] || '';
-  if (!wt) throw new Error('No de.wiktionary entry');
-  const enRaw = [];
-  const zhRaw = [];
-  for (const m of wt.matchAll(/\*\{\{en\}\}:([^\n]+)/g)) {
-    for (const u of m[1].matchAll(/\{\{Ü\??\|en\|([^|}]+)/g)) {
-      const t = cleanSpace(u[1]);
-      if (t && hasLatin(t) && t.length <= 24 && t.split(/\s+/).length <= 3) enRaw.push(t);
+  const unique = arr => {
+    const out = [];
+    const seen = new Set();
+    for (const t of arr) {
+      const k = t.split(';')[0].trim().toLowerCase().replace(/^to\s+/, '');
+      if (seen.has(k)) continue;
+      seen.add(k);
+      out.push(t);
+      if (out.length >= 3) break;
     }
-  }
-  for (const m of wt.matchAll(/\*\{\{zh\}\}:([^\n]+)/g)) {
-    for (const u of m[1].matchAll(/\{\{Üt?\??\|zh\|([^|}]+)/g)) {
-      const t = cleanSpace(u[1].replace(/\([^)]*\)/g, '').replace(/[『』「」"']/g, ''));
-      if (t && hasChinese(t) && !/[A-Za-z]/.test(t) && t.length <= 8) zhRaw.push(t);
-    }
-  }
-  return {
-    enList: dedupeMeanings(enRaw, 'en'),
-    zhList: dedupeMeanings(zhRaw, 'zh')
+    return out;
   };
+  const list = unique(core.length ? core : fb);
+  return list.length ? { list, pos: entries[0]?.partOfSpeech || '' } : null;
 }
 
-function cleanMyMemoryTerm(raw, { isZh, singleWord, sourceDe }) {
+function cleanMtText(raw, { isZh, singleWord, sourceText }) {
   let t = cleanSpace(raw);
-  if (!t || isLikelyMojibake(t)) return '';
-  if (/MYMEMORY WARNING|QUERY LENGTH LIMIT/i.test(t)) return '';
+  if (!t || isLikelyMojibake(t) || /MYMEMORY WARNING|QUERY LENGTH LIMIT/i.test(t)) return '';
   t = t.replace(/\[[^\]]*\]/g, '').replace(/\([^)]*\)/g, '').replace(/[『』「」"']/g, '').trim();
   if (isZh) {
-    const cjkChunks = t.split(/\s+/).filter(p => hasChinese(p));
-    if (cjkChunks.length > 1 && cjkChunks.every(p => p.length <= 4)) {
-      t = cjkChunks[cjkChunks.length - 1];
-    }
+    const cjk = t.split(/\s+/).filter(hasChinese);
+    if (cjk.length > 1 && cjk.every(p => p.length <= 4)) t = cjk[cjk.length - 1];
   }
   t = cleanSpace(t.replace(/^[,，、;；:：\d.)\s]+/, '').replace(/\d+$/, '').replace(/[,，、;；:：]+$/, ''));
   if (!t) return '';
   if (isZh && (!hasChinese(t) || /[A-Za-z;；]/.test(t))) return '';
   if (!isZh && !hasLatin(t)) return '';
-  const head = cleanSpace(sourceDe).replace(/^(der|die|das|ein|eine)\s+/i, '');
-  if (vocabKey(t) === vocabKey(sourceDe) || (head && vocabKey(t) === vocabKey(head))) return '';
+  const head = stripArticle(sourceText);
+  if (vocabKey(t) === vocabKey(sourceText) || (head && vocabKey(t) === vocabKey(head))) return '';
   if (singleWord) {
     if (/[?!！？]/.test(t)) return '';
-    if (isZh && t.length > 6) return '';
-    if (!isZh && (t.length > 26 || t.split(/\s+/).length > 4)) return '';
+    if (isZh && t.length > 8) return '';
+    if (!isZh && (t.length > 28 || t.split(/\s+/).length > 4)) return '';
   }
   return t;
 }
 
-// Strict MT / primary-only MyMemory query (never pulls noisy crowd-sourced TM matches).
-async function queryMyMemoryPrimary(sourceText, sourceLang, targetLang, { singleWord = true } = {}) {
-  const url = `https://api.mymemory.translated.net/get?q=${encodeURIComponent(sourceText)}&langpair=${encodeURIComponent(`${sourceLang}|${targetLang}`)}`;
-  const data = await fetchJsonWithTimeout(url, 5500);
-  const isZh = targetLang.startsWith('zh');
-  const mtMatch = (data?.matches || []).find(
-    m => m?.['created-by'] === 'MT!' && cleanMyMemoryTerm(m.translation, { isZh, singleWord, sourceDe: sourceText })
-  );
-  const term =
-    cleanMyMemoryTerm(mtMatch?.translation, { isZh, singleWord, sourceDe: sourceText }) ||
-    cleanMyMemoryTerm(data?.responseData?.translatedText, { isZh, singleWord, sourceDe: sourceText });
-  if (!term) throw new Error('No valid MyMemory result');
-  return { list: [term] };
+async function querySimpleMt(text, sl, tl, singleWord = true) {
+  // Try Google GTX single translation first (fast, high quality when reachable), fallback to MyMemory MT!.
+  try {
+    const g = await fetchJsonWithTimeout(
+      `https://translate.googleapis.com/translate_a/single?client=gtx&sl=${encodeURIComponent(sl)}&tl=${encodeURIComponent(tl)}&dt=t&q=${encodeURIComponent(text)}`,
+      { timeoutMs: 3200 }
+    );
+    const primary = cleanSpace((g?.[0] || []).map(p => p?.[0] || '').join(''));
+    const cleaned = cleanMtText(primary, { isZh: tl.startsWith('zh'), singleWord, sourceText: text });
+    if (cleaned) return cleaned;
+  } catch {}
+  try {
+    const mm = await fetchJsonWithTimeout(
+      `https://api.mymemory.translated.net/get?q=${encodeURIComponent(text)}&langpair=${encodeURIComponent(`${sl}|${tl}`)}`,
+      { timeoutMs: 5000 }
+    );
+    const isZh = tl.startsWith('zh');
+    const mt = (mm?.matches || []).find(m => m?.['created-by'] === 'MT!' && cleanMtText(m.translation, { isZh, singleWord, sourceText: text }));
+    return (
+      cleanMtText(mt?.translation, { isZh, singleWord, sourceText: text }) ||
+      cleanMtText(mm?.responseData?.translatedText, { isZh, singleWord, sourceText: text })
+    );
+  } catch {
+    return '';
+  }
 }
 
-function lookupLocalGerman(de) {
-  const key = vocabKey(de);
-  const hit = LOCAL_DE_DICT[key] || LOCAL_DE_DICT[key.replace(/^(der|die|das|ein|eine)\s+/i, '')];
-  if (!hit) return null;
-  const enList = Array.isArray(hit.en) ? hit.en : splitLegacyMeanings(hit.en, [], 'en');
-  const zhList = Array.isArray(hit.zh) ? hit.zh : splitLegacyMeanings(hit.zh, [], 'zh');
-  return { enList: enList.slice(0, TOP_MEANINGS_LIMIT), zhList: zhList.slice(0, TOP_MEANINGS_LIMIT), pos: hit.pos || '', provider: 'local' };
+async function queryAlignedFreeFallback(de) {
+  const singleWord = !/\s/.test(stripArticle(de));
+  const [wikt, directZh] = await Promise.all([
+    singleWord ? queryWiktionarySenses(de).catch(() => null) : Promise.resolve(null),
+    querySimpleMt(de, 'de', 'zh-CN', singleWord)
+  ]);
+  const directEn = wikt?.list?.length ? wikt.list[0] : await querySimpleMt(de, 'de', 'en', singleWord);
+
+  const pairs = [];
+  if (directEn && directZh) {
+    pairs.push({ en: directEn, zh: directZh });
+  }
+  const extraEn = (wikt?.list || []).slice(1, 3).filter(sense => {
+    const headSense = sense.split(';')[0].trim().toLowerCase().replace(/^to\s+/, '');
+    const firstEn = (directEn || '').split(';')[0].trim().toLowerCase().replace(/^to\s+/, '');
+    return headSense && headSense !== firstEn;
+  });
+
+  if (extraEn.length) {
+    const translated = await Promise.all(
+      extraEn.map(async enSense => {
+        const primaryPiece = enSense.split(';')[0].trim();
+        const zh = await querySimpleMt(primaryPiece, 'en', 'zh-CN', true);
+        return zh ? { en: enSense, zh } : null;
+      })
+    );
+    for (const p of translated) {
+      if (p && !pairs.some(x => x.zh === p.zh)) pairs.push(p);
+    }
+  }
+
+  // Last resort if only one side succeeded
+  if (!pairs.length && (directEn || directZh)) {
+    pairs.push({ en: directEn || '', zh: directZh || '' });
+  }
+
+  return {
+    lemma: de,
+    meta: '',
+    pos: wikt?.pos || '',
+    senses: normalizeSenses(pairs),
+    note: '',
+    provider: wikt ? 'free+wiktionary' : 'free'
+  };
 }
 
 function cacheTranslation(de, result) {
   const key = vocabKey(de);
-  const enFilled = dedupeMeanings(result.enList || [], 'en');
-  const zhFilled = dedupeMeanings(result.zhList || [], 'zh');
-  if (!key || (!enFilled.length && !zhFilled.length)) return;
+  const senses = normalizeSenses(result.senses).filter(s => s.en && s.zh);
+  if (!key || !senses.length) return;
   state.vocabCache[key] = {
-    v: 3,
-    enList: enFilled,
-    zhList: zhFilled,
+    v: 4,
+    lemma: result.lemma || de,
+    meta: result.meta || '',
     pos: result.pos || '',
+    senses,
+    note: result.note || '',
     provider: result.provider || 'online',
     cachedAt: Date.now()
   };
@@ -483,15 +694,12 @@ async function translateGermanWord(rawDe, { forceRefresh = false } = {}) {
 
   const existing = vocabByText(de);
   if (existing && !forceRefresh) {
-    const enList = getVocabMeanings(existing, 'en');
-    const zhList = getVocabMeanings(existing, 'zh');
+    const senses = getVocabSenses(existing);
     return {
       de: existing.de,
-      enList,
-      zhList,
-      en: enList.filter(Boolean).join('; '),
-      zh: zhList.filter(Boolean).join('；'),
+      meta: existing.meta || '',
       pos: existing.pos || '',
+      ...sensesToLegacyFields(senses),
       note: existing.note || '',
       provider: existing.provider || 'saved',
       existingId: existing.id
@@ -499,141 +707,114 @@ async function translateGermanWord(rawDe, { forceRefresh = false } = {}) {
   }
 
   const cached = state.vocabCache[key];
-  if (!forceRefresh && cached?.v === 3 && (cached.enList?.length || cached.zhList?.length)) {
-    const enList = compactFive(cached.enList);
-    const zhList = compactFive(cached.zhList);
+  const cacheIsAi = String(cached?.provider || '').startsWith('ai:');
+  const allowCache = !forceRefresh && cached?.v === 4 && cached.senses?.length && (!aiConfig.enabled || cacheIsAi);
+  if (allowCache) {
     return {
-      de,
-      enList,
-      zhList,
-      en: enList.join('; '),
-      zh: zhList.join('；'),
+      de: cached.lemma || de,
+      meta: cached.meta || '',
       pos: cached.pos || '',
-      note: existing?.note || '',
+      ...sensesToLegacyFields(cached.senses),
+      note: existing?.note || cached.note || '',
       provider: cached.provider || 'cache',
       existingId: existing?.id || ''
     };
   }
 
+  // 1. If AI Dictionary is configured, ALWAYS prefer AI for authoritative, 1-to-1 aligned EN↔ZH + article/plural + example!
+  if (aiConfig.enabled && aiConfig.apiKey) {
+    try {
+      const aiRes = await queryAiDictionary(de);
+      const result = {
+        de: aiRes.lemma || de,
+        meta: aiRes.meta || '',
+        pos: aiRes.pos || '',
+        ...sensesToLegacyFields(aiRes.senses),
+        note: existing?.note || aiRes.note || '',
+        provider: aiRes.provider,
+        existingId: existing?.id || ''
+      };
+      cacheTranslation(de, { ...result, lemma: result.de });
+      if (vocabKey(result.de) !== key) cacheTranslation(result.de, { ...result, lemma: result.de });
+      return result;
+    } catch (err) {
+      vocabError = `AI 词典调用失败（${err.message || '请检查 Key/网络'}），已回退基础词典`;
+    }
+  }
+
+  // 2. Curated local core lexicon (strictly 1-to-1 aligned, instant, offline-ready!)
   const local = lookupLocalGerman(de);
-  const stripped = de.replace(/^(der|die|das|ein|eine|einen|einem|einer)\s+/i, '');
-  const isSingleWord = !/\s/.test(stripped);
-
-  const [gEn, gZh, wiktEn, deWikt] = await Promise.all([
-    queryGoogleTranslate(de, 'en').catch(() => null),
-    queryGoogleTranslate(de, 'zh-CN').catch(() => null),
-    isSingleWord ? queryWiktionaryEn(de).catch(() => null) : Promise.resolve(null),
-    isSingleWord ? queryDeWiktionary(de).catch(() => null) : Promise.resolve(null)
-  ]);
-
-  let mmEn = null;
-  let mmZh = null;
-  const enSoFar = dedupeMeanings([
-    ...(gEn?.list || []),
-    ...(local?.enList || []),
-    ...(wiktEn?.list || []),
-    ...(deWikt?.enList?.slice(0, 2) || [])
-  ], 'en').filter(t => vocabKey(t) !== vocabKey(de) && vocabKey(t) !== vocabKey(stripped));
-  if (!enSoFar.length) {
-    mmEn = await queryMyMemoryPrimary(de, 'de', 'en', { singleWord: isSingleWord }).catch(() => null);
+  if (local && local.senses.length) {
+    return {
+      de: local.lemma || de,
+      meta: local.meta || '',
+      pos: local.pos || '',
+      ...sensesToLegacyFields(local.senses),
+      note: existing?.note || '',
+      provider: 'local',
+      existingId: existing?.id || ''
+    };
   }
-  const enMerged = dedupeMeanings([...enSoFar, ...(mmEn?.list || [])], 'en');
 
-  const zhBase = dedupeMeanings([
-    ...(gZh?.list || []),
-    ...(local?.zhList || []),
-    ...(!local?.zhList?.length ? (deWikt?.zhList || []) : [])
-  ], 'zh');
-  if (!gZh?.list?.length && !local?.zhList?.length) {
-    mmZh = await queryMyMemoryPrimary(de, 'de', 'zh-CN', { singleWord: isSingleWord }).catch(() => null);
-  }
-  let zhSeeds = [...zhBase, ...(mmZh?.list || [])];
-  if (!gZh?.hasDict && !local?.zhList?.length && isSingleWord && dedupeMeanings(zhSeeds, 'zh').length < 2 && enMerged.length > 1) {
-    const safeTargets = enMerged
-      .filter(s => !AMBIGUOUS_EN_BRIDGE.has(s.toLowerCase().replace(/^to\s+/, '')))
-      .slice(0, 3);
-    const bridged = await Promise.all(
-      safeTargets.map(enSense =>
-        queryMyMemoryPrimary(enSense, 'en', 'zh-CN', { singleWord: true })
-          .then(r => r.list[0] || '')
-          .catch(() => '')
-      )
-    );
-    zhSeeds = [...zhSeeds, ...bridged];
-  }
-  const zhMerged = dedupeMeanings(zhSeeds, 'zh');
-
-  const enList = compactFive(enMerged);
-  const zhList = compactFive(zhMerged);
-  const pos = gEn?.pos || wiktEn?.pos || gZh?.pos || local?.pos || '';
-  const providers = [];
-  if (gEn || gZh) providers.push('google');
-  if (local) providers.push('local');
-  if (wiktEn || deWikt) providers.push('wiktionary');
-  if (mmEn || mmZh) providers.push('mymemory');
-  const provider = providers.length ? providers.join('+') : 'manual';
-
+  // 3. Free aligned fallback (strictly 1-to-1 paired rows)
+  const free = await queryAlignedFreeFallback(de);
   const result = {
-    de,
-    enList,
-    zhList,
-    en: enList.join('; '),
-    zh: zhList.join('；'),
-    pos,
+    de: free.lemma || de,
+    meta: free.meta || '',
+    pos: free.pos || '',
+    ...sensesToLegacyFields(free.senses),
     note: existing?.note || '',
-    provider,
+    provider: free.senses.length ? free.provider : 'manual',
     existingId: existing?.id || ''
   };
-  if (enList.length && zhList.length) cacheTranslation(de, result);
+  if (result.senses.some(s => s.en && s.zh)) {
+    cacheTranslation(de, { ...result, lemma: result.de });
+  }
   return result;
 }
 
 function providerBadgeText(provider) {
   if (!provider || provider === 'manual') return '手动填写';
   if (provider === 'saved') return '已在词本中';
-  if (provider === 'local') return '内置词库';
-  if (provider === 'cache') return '已缓存 · 前 5 常用释义';
-  if (provider.includes('google')) return '自动生成 · 双语词典（前 5 常用）';
-  if (provider.includes('wiktionary')) return '自动生成 · 维基词典 + 双语（前 5 常用）';
-  if (provider.includes('mymemory')) return '自动生成 · 备选词典（前 5 常用）';
-  return '自动生成 · 双语';
+  if (provider === 'local') return '内置精编词库 · 英中严格对齐';
+  if (provider.startsWith('ai:')) {
+    const p = provider.slice(3);
+    const label = AI_PRESETS[p]?.name?.split('（')[0] || 'AI';
+    return `✦ ${label} AI 专业词典 · 英中严格对齐`;
+  }
+  return '基础免费词典 · 建议开启 AI 词典获得更精准完整释义';
 }
 
-function readDraftListsFromDom() {
-  const enInputs = [...document.querySelectorAll('[data-slot-lang="en"]')];
-  const zhInputs = [...document.querySelectorAll('[data-slot-lang="zh"]')];
-  const enList = enInputs.length
-    ? compactFive(enInputs.map(el => el.value))
-    : compactFive(vocabDraft?.enList || []);
-  const zhList = zhInputs.length
-    ? compactFive(zhInputs.map(el => el.value))
-    : compactFive(vocabDraft?.zhList || []);
-  return { enList, zhList };
+function readDraftSensesFromDom() {
+  const rows = [...document.querySelectorAll('[data-sense-row]')];
+  if (!rows.length) return normalizeSenses(vocabDraft?.senses || []);
+  const pairs = rows.map(row => ({
+    en: cleanSpace(row.querySelector('[data-sense-field="en"]')?.value || ''),
+    zh: cleanSpace(row.querySelector('[data-sense-field="zh"]')?.value || '')
+  }));
+  return normalizeSenses(pairs);
 }
 
 function saveVocabDraft({ joinGarden = true, clearAfter = true } = {}) {
   const inputVal = cleanSpace($('#vocabInput')?.value || '');
-  if (vocabDraft && inputVal && vocabKey(inputVal) !== vocabKey(vocabDraft.de)) {
+  if (vocabDraft && inputVal && vocabKey(inputVal) !== vocabKey(vocabDraft.de) && vocabKey(stripArticle(inputVal)) !== vocabKey(stripArticle(vocabDraft.de))) {
     handleTranslateSubmit(inputVal);
     toast('检测到你输入了新单词，正在先生成新翻译…');
     return null;
   }
   const de = cleanSpace(vocabDraft?.de || inputVal);
-  const { enList, zhList } = readDraftListsFromDom();
-  const enFilled = enList.filter(Boolean);
-  const zhFilled = zhList.filter(Boolean);
-  const en = enFilled.join('; ');
-  const zh = zhFilled.join('；');
+  const senses = readDraftSensesFromDom();
   const note = cleanSpace($('#draftNote')?.value || vocabDraft?.note || '');
   if (!de) {
     toast('请先输入德语单词。');
     return null;
   }
-  if (!enFilled.length && !zhFilled.length) {
-    toast('请先生成或填写至少一条英语或中文翻译。');
+  if (!senses.length) {
+    toast('请先生成或填写至少一条英语/中文对应释义。');
     return null;
   }
 
+  const legacy = sensesToLegacyFields(senses);
   const existing = vocabByText(de);
   const recycled = vocabRecycleValues().find(x => vocabKey(x.de) === vocabKey(de));
   if (recycled) delete state.vocabRecycleBin[recycled.id];
@@ -645,12 +826,11 @@ function saveVocabDraft({ joinGarden = true, clearAfter = true } = {}) {
     entry = {
       ...existing,
       de,
-      en,
-      zh,
-      enList,
-      zhList,
+      meta: vocabDraft?.meta || existing.meta || '',
       pos: vocabDraft?.pos || existing.pos || '',
+      ...legacy,
       note,
+      provider: vocabDraft?.provider || existing.provider || 'manual',
       inGarden: joinGarden ? true : existing.inGarden,
       due: joinGarden && !wasInGarden ? now : (existing.due || now),
       updatedAt: now
@@ -661,11 +841,9 @@ function saveVocabDraft({ joinGarden = true, clearAfter = true } = {}) {
     entry = {
       id,
       de,
-      en,
-      zh,
-      enList,
-      zhList,
+      meta: vocabDraft?.meta || '',
       pos: vocabDraft?.pos || '',
+      ...legacy,
       note,
       provider: vocabDraft?.provider || 'manual',
       inGarden: joinGarden,
@@ -764,15 +942,12 @@ function loadVocabIntoEditor(id) {
   vocabInputValue = item.de;
   vocabError = '';
   vocabLoading = false;
-  const enList = getVocabMeanings(item, 'en');
-  const zhList = getVocabMeanings(item, 'zh');
+  const senses = getVocabSenses(item);
   vocabDraft = {
     de: item.de,
-    enList,
-    zhList,
-    en: enList.filter(Boolean).join('; '),
-    zh: zhList.filter(Boolean).join('；'),
+    meta: item.meta || '',
     pos: item.pos || '',
+    ...sensesToLegacyFields(senses),
     note: item.note || '',
     provider: 'saved',
     existingId: item.id
@@ -783,7 +958,6 @@ function loadVocabIntoEditor(id) {
     render();
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
-  setTimeout(() => $('#draftEn0')?.focus(), 40);
 }
 
 function filteredVocabList() {
@@ -798,9 +972,9 @@ function filteredVocabList() {
     })
     .filter(item => {
       if (!q) return true;
-      const enText = getVocabMeanings(item, 'en').join(' ');
-      const zhText = getVocabMeanings(item, 'zh').join(' ');
-      return `${item.de} ${enText} ${zhText} ${item.note || ''}`.toLowerCase().includes(q);
+      const senses = getVocabSenses(item);
+      const blob = `${item.de} ${item.meta || ''} ${senses.map(s => `${s.en} ${s.zh}`).join(' ')} ${item.note || ''}`.toLowerCase();
+      return blob.includes(q);
     })
     .sort((a, b) => {
       const aDue = a.inGarden !== false && (a.due || 0) <= now ? 0 : 1;
@@ -810,15 +984,125 @@ function filteredVocabList() {
     });
 }
 
+// ===== AI Dictionary Settings Modal =====
+function openAiSettingsModal() {
+  let selectedPreset = aiConfig.preset || 'deepseek';
+  const renderAiModal = () => {
+    const p = AI_PRESETS[selectedPreset] || AI_PRESETS.deepseek;
+    const currentUrl = selectedPreset === aiConfig.preset && aiConfig.url ? aiConfig.url : p.url;
+    const currentModel = selectedPreset === aiConfig.preset && aiConfig.model ? aiConfig.model : p.model;
+    modal(`<div class="ai-modal">
+      <div class="eyebrow">AI LEXICOGRAPHER · 专业三语词典引擎</div>
+      <h2>配置 AI 精准德语词典</h2>
+      <p class="dialog-note">免费公开翻译接口往往释义不全、英中错位。配置一个 AI Key 后，每个德语词都会生成<strong>精准的词性/冠词/复数 + 1–5 条英中严格一一对应的常用释义 + 地道德语例句</strong>。API Key 仅保存在当前浏览器本地。</p>
+      <div class="ai-preset-grid">
+        ${Object.entries(AI_PRESETS).map(([k, info]) => `<button type="button" class="ai-preset-btn ${selectedPreset === k ? 'selected' : ''}" data-ai-preset="${k}"><strong>${esc(info.name.split('（')[0])}</strong><small>${esc((info.name.match(/（(.+)）/) || [])[1] || '任意兼容接口')}</small></button>`).join('')}
+      </div>
+      <div class="ai-preset-tip">
+        <p>${esc(p.tip)}${p.keyUrl ? ` <a href="${p.keyUrl}" target="_blank" rel="noopener noreferrer">去获取 Key ↗</a>` : ''}</p>
+      </div>
+      <div class="ai-form-fields">
+        <label class="vocab-note-field">
+          <span>API Key（仅存本机浏览器）</span>
+          <div class="sync-token-row">
+            <input id="aiKeyInput" type="password" autocomplete="off" spellcheck="false" value="${esc(aiConfig.apiKey || '')}" placeholder="粘贴你的 API Key…">
+            <button type="button" class="secondary" id="toggleAiKeyVis">显示</button>
+          </div>
+        </label>
+        <div class="vocab-fields">
+          <label class="vocab-note-field">
+            <span>接口地址（Chat Completions URL）</span>
+            <input id="aiUrlInput" type="text" value="${esc(currentUrl)}" placeholder="https://.../chat/completions">
+          </label>
+          <label class="vocab-note-field">
+            <span>模型名称</span>
+            <input id="aiModelInput" type="text" value="${esc(currentModel)}" placeholder="如 deepseek-chat / gemini-2.5-flash">
+          </label>
+        </div>
+      </div>
+      <div id="aiTestResult" aria-live="polite"></div>
+      <div class="actions">
+        <button type="button" class="primary" id="saveAndTestAiBtn">测试连接并启用 AI 词典 →</button>
+        ${aiConfig.enabled ? '<button type="button" class="secondary danger-action" id="disableAiBtn">停用 AI 词典</button>' : ''}
+      </div>
+    </div>`);
+
+    document.querySelectorAll('[data-ai-preset]').forEach(b => {
+      b.onclick = () => {
+        selectedPreset = b.dataset.aiPreset;
+        renderAiModal();
+      };
+    });
+    if ($('#toggleAiKeyVis')) {
+      $('#toggleAiKeyVis').onclick = () => {
+        const inp = $('#aiKeyInput');
+        if (!inp) return;
+        const show = inp.type === 'password';
+        inp.type = show ? 'text' : 'password';
+        $('#toggleAiKeyVis').textContent = show ? '隐藏' : '显示';
+      };
+    }
+    if ($('#disableAiBtn')) {
+      $('#disableAiBtn').onclick = () => {
+        aiConfig.enabled = false;
+        saveAiConfig();
+        $('#lesson').close();
+        render();
+        toast('已切回免 Key 基础词典模式。');
+      };
+    }
+    if ($('#saveAndTestAiBtn')) {
+      $('#saveAndTestAiBtn').onclick = async () => {
+        const apiKey = cleanSpace($('#aiKeyInput')?.value || '');
+        const url = cleanSpace($('#aiUrlInput')?.value || '');
+        const model = cleanSpace($('#aiModelInput')?.value || '');
+        if (!apiKey || !url || !model) {
+          toast('请完整填写 API Key、接口地址和模型名称。');
+          return;
+        }
+        const btn = $('#saveAndTestAiBtn');
+        const box = $('#aiTestResult');
+        btn.disabled = true;
+        btn.textContent = '正在测试查询 “Schloss”…';
+        box.innerHTML = '';
+        const candidate = { preset: selectedPreset, apiKey, url, model, enabled: true };
+        try {
+          const sample = await queryAiDictionary('Schloss', candidate);
+          aiConfig = candidate;
+          saveAiConfig();
+          // Clear non-AI cached entries so future lookups use AI automatically.
+          for (const [k, v] of Object.entries(state.vocabCache || {})) {
+            if (!String(v?.provider || '').startsWith('ai:')) delete state.vocabCache[k];
+          }
+          save();
+          box.innerHTML = `<div class="feedback"><strong>✓ 连接成功！AI 词典已启用</strong><p>实测 “${esc(sample.lemma)}”（${esc(sample.meta)}）：${esc(formatInlineSenses(sample.senses))}</p></div>`;
+          btn.disabled = false;
+          btn.textContent = '✓ 已启用，关闭弹窗';
+          btn.onclick = () => {
+            $('#lesson').close();
+            render();
+          };
+          toast('AI 精准德语词典已启用！');
+        } catch (err) {
+          box.innerHTML = `<div class="feedback warn"><strong>连接测试未通过</strong><p>${esc(err.message || '网络或 Key 错误，请检查接口地址、模型名及余额/权限。')}</p></div>`;
+          btn.disabled = false;
+          btn.textContent = '重新测试并启用 →';
+        }
+      };
+    }
+  };
+  renderAiModal();
+}
+
 function renderVocabDraftCard() {
   if (vocabLoading) {
-    return `<div class="vocab-result loading"><span class="vocab-spinner" aria-hidden="true"></span><div><strong>正在查询 “${esc(vocabInputValue)}”…</strong><small>正在整理前 5 个最常用的英语和中文翻译，马上就好。</small></div></div>`;
+    return `<div class="vocab-result loading"><span class="vocab-spinner" aria-hidden="true"></span><div><strong>正在查询 “${esc(vocabInputValue)}”…</strong><small>${aiConfig.enabled ? 'AI 专业词典正在生成英中严格对齐的释义与例句…' : '正在整理英中一一对应的常用翻译…'}</small></div></div>`;
   }
   if (!vocabDraft) {
     return `<div class="vocab-placeholder">
       <div class="vocab-placeholder-copy">
-        <strong>输入任意德语单词或短语，自动生成最常用的英中翻译</strong>
-        <p>每个词按常用程度最多展示 5 条释义；支持带冠词输入（如 <code>der Bahnhof</code>）或直接输入动词、名词，也可按需微调后再加入记忆花园。</p>
+        <strong>输入任意德语单词或短语，生成英中严格一一对应的常用翻译</strong>
+        <p>每个义项英文与中文成对展示（按常用度最多 5 条，有几条显示几条，绝不错位）。${aiConfig.enabled ? '当前已启用 <b>✦ AI 专业词典</b>，自动附带冠词、复数与例句。' : '未配置 Key 时使用内置精编词库与免费兜底，也可以点右上角 <b>✦ 配置 AI 词典</b> 获得母语级精准释义。'}</p>
       </div>
       <div class="vocab-samples">
         <span>试试看：</span>
@@ -828,38 +1112,44 @@ function renderVocabDraftCard() {
   }
   const existing = vocabDraft.existingId ? state.vocabWords[vocabDraft.existingId] : vocabByText(vocabDraft.de);
   const inGarden = existing && existing.inGarden !== false;
-  const enRows = Array.isArray(vocabDraft.enList) && vocabDraft.enList.length ? vocabDraft.enList.slice(0, TOP_MEANINGS_LIMIT) : [''];
-  const zhRows = Array.isArray(vocabDraft.zhList) && vocabDraft.zhList.length ? vocabDraft.zhList.slice(0, TOP_MEANINGS_LIMIT) : [''];
+  const rows = Array.isArray(vocabDraft.senses) && vocabDraft.senses.length ? vocabDraft.senses.slice(0, TOP_MEANINGS_LIMIT) : [{ en: '', zh: '' }];
   return `<div class="vocab-result ready">
     <div class="vocab-result-head">
       <div>
         <div class="vocab-word-line">
           <strong class="vocab-headword" lang="de">${esc(vocabDraft.de)}</strong>
           ${vocabDraft.pos ? `<span class="vocab-pos">${esc(posLabel(vocabDraft.pos))}</span>` : ''}
+          ${vocabDraft.meta ? `<span class="vocab-meta-pill">${esc(vocabDraft.meta)}</span>` : ''}
         </div>
         <small class="vocab-source-tag">${esc(providerBadgeText(vocabDraft.provider))}${vocabError ? ` · ${esc(vocabError)}` : ''}</small>
       </div>
       <button type="button" class="secondary vocab-speak-btn" data-say="${esc(vocabDraft.de)}" aria-label="朗读德语单词">🔊 听发音</button>
     </div>
-    <div class="vocab-fields">
-      <div class="vocab-field">
-        <span>English <b>常用翻译（最多 5 条）</b></span>
-        <div class="meaning-slot-inputs">
-          ${enRows.map((val, idx) => `<div class="meaning-slot-row"><em>${idx + 1}</em><input id="draftEn${idx}" data-slot-lang="en" data-slot-idx="${idx}" type="text" lang="en" value="${esc(val)}" placeholder="输入英语翻译"></div>`).join('')}
-        </div>
-        ${enRows.length < TOP_MEANINGS_LIMIT ? `<button type="button" class="text-btn meaning-add-btn" data-add-slot="en">+ 补充一条英文</button>` : ''}
+
+    <div class="aligned-editor">
+      <div class="aligned-editor-head">
+        <span>#</span>
+        <span>English（英文释义）</span>
+        <span>中文（与左侧一一对应）</span>
+        <span></span>
       </div>
-      <div class="vocab-field">
-        <span>中文 <b>常用翻译（最多 5 条）</b></span>
-        <div class="meaning-slot-inputs">
-          ${zhRows.map((val, idx) => `<div class="meaning-slot-row"><em>${idx + 1}</em><input id="draftZh${idx}" data-slot-lang="zh" data-slot-idx="${idx}" type="text" lang="zh-CN" value="${esc(val)}" placeholder="输入中文翻译"></div>`).join('')}
-        </div>
-        ${zhRows.length < TOP_MEANINGS_LIMIT ? `<button type="button" class="text-btn meaning-add-btn" data-add-slot="zh">+ 补充一条中文</button>` : ''}
+      <div class="aligned-editor-rows">
+        ${rows.map((s, idx) => `<div class="aligned-editor-row" data-sense-row="${idx}">
+          <em>${idx + 1}</em>
+          <input type="text" lang="en" data-sense-field="en" data-sense-idx="${idx}" value="${esc(s.en || '')}" placeholder="English meaning">
+          <input type="text" lang="zh-CN" data-sense-field="zh" data-sense-idx="${idx}" value="${esc(s.zh || '')}" placeholder="对应的中文释义">
+          ${rows.length > 1 ? `<button type="button" class="sense-del-btn" data-remove-sense="${idx}" aria-label="删除第 ${idx + 1} 条释义">×</button>` : '<span></span>'}
+        </div>`).join('')}
+      </div>
+      <div class="aligned-editor-foot">
+        ${rows.length < TOP_MEANINGS_LIMIT ? `<button type="button" class="text-btn meaning-add-btn" id="addSenseRowBtn">+ 补充一条英中对应释义（最多 5 条）</button>` : '<span></span>'}
+        ${!aiConfig.enabled ? `<button type="button" class="text-btn ai-upgrade-link" id="openAiFromDraft">✦ 开启 AI 词典，释义更精准完整 →</button>` : ''}
       </div>
     </div>
+
     <label class="vocab-note-field">
-      <span>助记笔记 / 例句（可选）</span>
-      <input id="draftNote" type="text" value="${esc(vocabDraft.note || '')}" placeholder="例如：Ich warte am Bahnhof. / 词性复数提示…">
+      <span>例句 / 助记笔记（可选）</span>
+      <input id="draftNote" type="text" value="${esc(vocabDraft.note || '')}" placeholder="例如：Ich nehme den nächsten Zug. — 我坐下一班火车。">
     </label>
     <div class="vocab-result-actions">
       <button type="button" class="primary" id="saveVocabGarden">${inGarden ? '✓ 更新词条（已在记忆花园）' : '★ 保存并加入记忆花园'}</button>
@@ -883,7 +1173,7 @@ function renderVocabHome() {
       <div>
         <div class="eyebrow">WORTBUCH · GERMAN WORD STUDIO</div>
         <h1>输入德语单词，自动生成英中翻译。</h1>
-        <p>每个词按常用程度展示最多 5 个英语和中文翻译，听标准德语发音，一键同步进记忆花园。</p>
+        <p>每个义项英文与中文严格一一对应（最多 5 条），听标准德语发音，一键同步进记忆花园。</p>
       </div>
       <button class="passport-chip" id="goGardenChip">◷ 记忆花园 <b>${totalDue ? `${totalDue} 条待复习 →` : `${inGarden.length} 个单词在花园`}</b></button>
     </section>
@@ -891,13 +1181,13 @@ function renderVocabHome() {
       <article class="panel vocab-studio">
         <div class="panel-title">
           <div>
-            <div class="eyebrow">DE → EN · 中文（TOP 5）</div>
+            <div class="eyebrow">DE → EN ↔ 中文（逐条对齐）</div>
             <h2>德语生词翻译台</h2>
           </div>
-          <span class="pill">前 5 常用释义 · 联动花园</span>
+          <button type="button" class="ai-config-pill ${aiConfig.enabled ? 'active' : ''}" id="openAiConfigBtn">${aiConfig.enabled ? `✦ AI 词典已开启` : `✦ 配置 AI 精准词典`}</button>
         </div>
         <form class="vocab-form" id="vocabForm">
-          <input id="vocabInput" type="text" lang="de" autocomplete="off" autocapitalize="off" spellcheck="false" value="${esc(vocabInputValue)}" placeholder="输入德语单词或短语，如 der Bahnhof、Schloss、aufstehen…" aria-label="输入德语单词">
+          <input id="vocabInput" type="text" lang="de" autocomplete="off" autocapitalize="off" spellcheck="false" value="${esc(vocabInputValue)}" placeholder="输入德语单词或短语，如 der Zug、Schloss、bequem…" aria-label="输入德语单词">
           <button type="submit" class="primary" id="vocabTranslateBtn" ${vocabLoading ? 'disabled' : ''}>${vocabLoading ? '翻译中…' : '自动翻译 →'}</button>
         </form>
         <div class="umlaut-bar" aria-label="快速输入德语特殊字母">
@@ -952,25 +1242,20 @@ function renderVocabHome() {
       <div class="vocab-grid">
         ${shown.length ? shown.map(item => {
           const isDue = item.inGarden !== false && (item.due || 0) <= Date.now();
-          const enSlots = getVocabMeanings(item, 'en');
-          const zhSlots = getVocabMeanings(item, 'zh');
+          const senses = getVocabSenses(item);
           return `<article class="panel vocab-card ${isDue ? 'due' : ''}">
             <div class="vocab-card-top">
               <div>
                 <strong class="vocab-card-de" lang="de">${esc(item.de)}</strong>
-                ${item.pos ? `<span class="vocab-card-pos">${esc(posLabel(item.pos))}</span>` : ''}
+                <div class="vocab-card-tags">
+                  ${item.pos ? `<span class="vocab-card-pos">${esc(posLabel(item.pos))}</span>` : ''}
+                  ${item.meta ? `<span class="vocab-card-meta-tag">${esc(item.meta)}</span>` : ''}
+                </div>
               </div>
               <button type="button" class="secondary vocab-card-sound" data-say="${esc(item.de)}" aria-label="朗读 ${esc(item.de)}">🔊</button>
             </div>
-            <div class="vocab-card-slots-grid">
-              <div class="vocab-card-col">
-                <div class="vocab-col-label">EN</div>
-                ${renderMeaningSlotsList(enSlots, 'en')}
-              </div>
-              <div class="vocab-card-col">
-                <div class="vocab-col-label">中文</div>
-                ${renderMeaningSlotsList(zhSlots, 'zh')}
-              </div>
+            <div class="vocab-card-aligned-box">
+              ${renderAlignedSensesTable(senses)}
             </div>
             ${item.note ? `<p class="vocab-card-note">${esc(item.note)}</p>` : ''}
             <div class="vocab-card-meta">
@@ -986,7 +1271,7 @@ function renderVocabHome() {
           </article>`;
         }).join('') : `<div class="panel vocab-empty">
           <strong>${all.length ? '没有找到匹配的单词' : '你的德语词本还是空的'}</strong>
-          <p>${all.length ? '换一个搜索词或切换筛选条件看看。' : '在上方输入你遇到的第一个德语单词，自动生成前 5 个常用英中翻译，并加入记忆花园开始记忆。'}</p>
+          <p>${all.length ? '换一个搜索词或切换筛选条件看看。' : '在上方输入你遇到的第一个德语单词，自动生成英中严格对齐的常用翻译，并加入记忆花园开始记忆。'}</p>
         </div>`}
       </div>
     </section>`;
@@ -996,7 +1281,7 @@ function handleVocabInputChange(rawValue, isComposing = false) {
   vocabInputValue = rawValue;
   clearTimeout(vocabAutoTimer);
   const cleaned = cleanSpace(rawValue);
-  if (vocabDraft && vocabKey(cleaned) !== vocabKey(vocabDraft.de)) {
+  if (vocabDraft && vocabKey(cleaned) !== vocabKey(vocabDraft.de) && vocabKey(stripArticle(cleaned)) !== vocabKey(stripArticle(vocabDraft.de))) {
     vocabRequestSeq++;
     vocabLoading = false;
     vocabDraft = null;
@@ -1015,7 +1300,7 @@ function handleVocabInputChange(rawValue, isComposing = false) {
       if (page === 'home' && cleanSpace($('#vocabInput')?.value || '') === cleaned) {
         handleTranslateSubmit(cleaned);
       }
-    }, 650);
+    }, aiConfig.enabled ? 800 : 650);
   }
 }
 
@@ -1043,17 +1328,13 @@ async function handleTranslateSubmit(customWord = '', { forceRefresh = false } =
     if (reqId !== vocabRequestSeq) return;
     vocabLoading = false;
     vocabDraft = result;
-    const hasEn = result.enList?.some(Boolean);
-    const hasZh = result.zhList?.some(Boolean);
-    if (!hasEn && !hasZh) {
-      vocabError = '当前网络未返回结果，可手动填写翻译后保存';
-    } else if (!hasEn || !hasZh) {
-      vocabError = '部分语种未自动获取到，可直接补充';
+    if (!result.senses?.length) {
+      vocabError = '当前未获取到释义，可手动填写后保存';
     }
   } catch {
     if (reqId !== vocabRequestSeq) return;
     vocabLoading = false;
-    vocabDraft = { de: word, enList: padFive([]), zhList: padFive([]), en: '', zh: '', pos: '', note: '', provider: 'manual' };
+    vocabDraft = { de: word, meta: '', pos: '', senses: [{ en: '', zh: '' }], en: '', zh: '', enList: [], zhList: [], note: '', provider: 'manual' };
     vocabError = '网络暂时不可用，你可以手动输入翻译后保存';
   }
   if (page === 'home') {
@@ -1077,34 +1358,41 @@ function bindVocabDraft() {
       handleTranslateSubmit(vocabInputValue);
     };
   });
-  document.querySelectorAll('[data-slot-lang]').forEach(inp => {
+  document.querySelectorAll('[data-sense-field]').forEach(inp => {
     inp.oninput = e => {
       if (!vocabDraft) return;
-      const idx = Number(inp.dataset.slotIdx);
-      if (inp.dataset.slotLang === 'en') {
-        vocabDraft.enList = Array.isArray(vocabDraft.enList) && vocabDraft.enList.length ? [...vocabDraft.enList] : [''];
-        vocabDraft.enList[idx] = e.target.value;
-      } else {
-        vocabDraft.zhList = Array.isArray(vocabDraft.zhList) && vocabDraft.zhList.length ? [...vocabDraft.zhList] : [''];
-        vocabDraft.zhList[idx] = e.target.value;
-      }
+      const idx = Number(inp.dataset.senseIdx);
+      vocabDraft.senses = Array.isArray(vocabDraft.senses) && vocabDraft.senses.length ? [...vocabDraft.senses] : [{ en: '', zh: '' }];
+      while (vocabDraft.senses.length <= idx) vocabDraft.senses.push({ en: '', zh: '' });
+      vocabDraft.senses[idx] = { ...vocabDraft.senses[idx], [inp.dataset.senseField]: e.target.value };
     };
   });
-  document.querySelectorAll('[data-add-slot]').forEach(btn => {
+  document.querySelectorAll('[data-remove-sense]').forEach(btn => {
     btn.onclick = () => {
       if (!vocabDraft) return;
-      const key = btn.dataset.addSlot === 'en' ? 'enList' : 'zhList';
-      const list = Array.isArray(vocabDraft[key]) && vocabDraft[key].length ? [...vocabDraft[key]] : [''];
-      if (list.length >= TOP_MEANINGS_LIMIT) return;
-      list.push('');
-      vocabDraft[key] = list;
+      const idx = Number(btn.dataset.removeSense);
+      vocabDraft.senses = (vocabDraft.senses || []).filter((_, i) => i !== idx);
+      if (!vocabDraft.senses.length) vocabDraft.senses = [{ en: '', zh: '' }];
       if ($('#vocabResult')) {
         $('#vocabResult').innerHTML = renderVocabDraftCard();
         bindVocabDraft();
-        $(`#${key === 'enList' ? 'draftEn' : 'draftZh'}${list.length - 1}`)?.focus();
       }
     };
   });
+  if ($('#addSenseRowBtn')) {
+    $('#addSenseRowBtn').onclick = () => {
+      if (!vocabDraft) return;
+      vocabDraft.senses = Array.isArray(vocabDraft.senses) && vocabDraft.senses.length ? [...vocabDraft.senses] : [{ en: '', zh: '' }];
+      if (vocabDraft.senses.length >= TOP_MEANINGS_LIMIT) return;
+      vocabDraft.senses.push({ en: '', zh: '' });
+      if ($('#vocabResult')) {
+        $('#vocabResult').innerHTML = renderVocabDraftCard();
+        bindVocabDraft();
+        document.querySelector(`[data-sense-row="${vocabDraft.senses.length - 1}"] [data-sense-field="en"]`)?.focus();
+      }
+    };
+  }
+  if ($('#openAiFromDraft')) $('#openAiFromDraft').onclick = openAiSettingsModal;
   if ($('#draftNote')) $('#draftNote').oninput = e => { if (vocabDraft) vocabDraft.note = e.target.value; };
   if ($('#saveVocabGarden')) $('#saveVocabGarden').onclick = () => saveVocabDraft({ joinGarden: true, clearAfter: true });
   if ($('#saveVocabOnly')) $('#saveVocabOnly').onclick = () => saveVocabDraft({ joinGarden: false, clearAfter: true });
@@ -1141,6 +1429,7 @@ function bindVocabDraft() {
 function bindVocabHome() {
   bindAudio();
   bindVocabDraft();
+  if ($('#openAiConfigBtn')) $('#openAiConfigBtn').onclick = openAiSettingsModal;
   if ($('#vocabForm')) {
     $('#vocabForm').onsubmit = e => {
       e.preventDefault();
@@ -1225,8 +1514,7 @@ function showVocabReview(id, mode = state.vocabReviewMode || 'de-to-bi') {
   state.vocabReviewMode = mode;
   save();
 
-  const enSlots = getVocabMeanings(item, 'en');
-  const zhSlots = getVocabMeanings(item, 'zh');
+  const senses = getVocabSenses(item);
   let revealed = false;
   let enShown = false;
   let zhShown = false;
@@ -1243,31 +1531,24 @@ function showVocabReview(id, mode = state.vocabReviewMode || 'de-to-bi') {
       </div>
       ${!isReverse ? `
         <div class="vocab-flash-word" lang="de">${esc(item.de)}</div>
-        ${item.pos ? `<div class="vocab-flash-pos">${esc(posLabel(item.pos))}</div>` : ''}
+        ${item.pos || item.meta ? `<div class="vocab-flash-pos">${esc([posLabel(item.pos), item.meta].filter(Boolean).join(' · '))}</div>` : ''}
         ${favoriteAudioControls(item.de, '')}
-        <div class="vocab-flash-blocks">
-          <div class="vocab-flash-block">
-            <div class="vocab-flash-block-head"><b>English · 前 5 常用</b><button type="button" class="secondary translation-toggle" id="toggleFlashEn">${revealed || enShown ? '隐藏英文' : '显示英文'}</button></div>
-            ${revealed || enShown ? renderMeaningSlotsList(enSlots, 'en') : '<p class="translation-hidden flash-hidden-copy">翻译已隐藏</p>'}
+        <div class="vocab-flash-aligned-card">
+          <div class="vocab-flash-aligned-head">
+            <b>英中对照释义（${senses.length} 条）</b>
+            <div>
+              <button type="button" class="secondary translation-toggle" id="toggleFlashEn">${revealed || enShown ? '隐藏英文' : '显示英文'}</button>
+              <button type="button" class="secondary translation-toggle" id="toggleFlashZh">${revealed || zhShown ? '隐藏中文' : '显示中文'}</button>
+            </div>
           </div>
-          <div class="vocab-flash-block">
-            <div class="vocab-flash-block-head"><b>中文 · 前 5 常用</b><button type="button" class="secondary translation-toggle" id="toggleFlashZh">${revealed || zhShown ? '隐藏中文' : '显示中文'}</button></div>
-            ${revealed || zhShown ? renderMeaningSlotsList(zhSlots, 'zh') : '<p class="translation-hidden flash-hidden-copy">翻译已隐藏</p>'}
-          </div>
+          ${revealed || enShown || zhShown
+            ? renderAlignedSensesTable(senses, { showEn: revealed || enShown, showZh: revealed || zhShown })
+            : '<p class="translation-hidden flash-hidden-copy">翻译已隐藏 · 先回忆，再翻面或单独显示英文/中文</p>'}
         </div>
-        ${revealed && item.note ? `<div class="vocab-flash-note">笔记：${esc(item.note)}</div>` : ''}
+        ${revealed && item.note ? `<div class="vocab-flash-note">例句 / 笔记：${esc(item.note)}</div>` : ''}
       ` : `
         <div class="vocab-reverse-prompt">
-          <div class="vocab-card-slots-grid">
-            <div class="vocab-card-col">
-              <div class="vocab-col-label">English</div>
-              ${renderMeaningSlotsList(enSlots, 'en')}
-            </div>
-            <div class="vocab-card-col">
-              <div class="vocab-col-label">中文</div>
-              ${renderMeaningSlotsList(zhSlots, 'zh')}
-            </div>
-          </div>
+          ${renderAlignedSensesTable(senses)}
           ${item.note ? `<small class="vocab-reverse-note">提示：${esc(item.note)}</small>` : ''}
         </div>
         ${!revealed ? `
@@ -1277,12 +1558,12 @@ function showVocabReview(id, mode = state.vocabReviewMode || 'de-to-bi') {
           </div>
         ` : `
           <div class="vocab-flash-word revealed" lang="de">${esc(item.de)}</div>
-          ${item.pos ? `<div class="vocab-flash-pos">${esc(posLabel(item.pos))}</div>` : ''}
+          ${item.pos || item.meta ? `<div class="vocab-flash-pos">${esc([posLabel(item.pos), item.meta].filter(Boolean).join(' · '))}</div>` : ''}
           ${favoriteAudioControls(item.de, '')}
         `}
       `}
       ${!revealed ? `
-        <p class="dialog-note">${isReverse ? '先在心里回忆或拼出德语原词，再点击核对答案。' : '先凭声音和德语原词回忆意思，再翻面核对前 5 个常用英语与中文翻译。'}</p>
+        <p class="dialog-note">${isReverse ? '先在心里回忆或拼出德语原词，再点击核对答案。' : '先凭声音和德语原词回忆意思，再翻面核对英中对应释义。'}</p>
         <button type="button" class="primary wide" id="revealVocabCard"><span>${isReverse ? '核对德语原词与发音' : '翻面查看英语与中文翻译'}</span><span>→</span></button>
       ` : `
         <p class="dialog-note">刚才回忆起来有多轻松？如实选择，记忆花园会自动安排下一次相遇。</p>
@@ -1331,7 +1612,7 @@ function showVocabReview(id, mode = state.vocabReviewMode || 'de-to-bi') {
         renderModal();
         if (isReverse && typed) {
           const exact = vocabKey(typed) === vocabKey(item.de);
-          const strippedMatch = vocabKey(typed) === vocabKey(item.de.replace(/^(der|die|das)\s+/i, ''));
+          const strippedMatch = vocabKey(typed) === vocabKey(stripArticle(item.de));
           const banner = exact
             ? `<div class="feedback"><strong>✓ 拼写完全正确！</strong><p>你的输入：${esc(typed)}</p></div>`
             : strippedMatch
@@ -1425,16 +1706,12 @@ function renderVocabGarden() {
     <div class="favorite-list">
       ${items.length ? items.map(item => {
         const isDue = (item.due || 0) <= Date.now();
-        const enList = getVocabMeanings(item, 'en');
-        const zhList = getVocabMeanings(item, 'zh');
+        const senses = getVocabSenses(item);
         return `<article class="favorite-item vocab-garden-item ${isDue ? 'due' : ''}">
           <span class="favorite-star saved" aria-hidden="true">✦</span>
           <div class="favorite-item-copy">
-            <strong lang="de">${esc(item.de)}</strong>
-            <div class="vocab-garden-bi">
-              <span lang="en"><b>EN</b> ${esc(formatInlineMeanings(enList))}</span>
-              <span><b>中</b> ${esc(formatInlineMeanings(zhList))}</span>
-            </div>
+            <strong lang="de">${esc(item.de)} ${item.meta ? `<em class="garden-meta-inline">${esc(item.meta)}</em>` : ''}</strong>
+            <div class="vocab-garden-aligned">${renderAlignedSensesTable(senses)}</div>
             <small>${esc(vocabDueLabel(item))} · ${esc(vocabMasteryLabel(item))}${item.note ? ` · ${esc(item.note)}` : ''}</small>
           </div>
           <div class="favorite-item-actions">
@@ -1446,7 +1723,7 @@ function renderVocabGarden() {
       }).join('') : `<div class="favorite-empty">
         <span>✦</span>
         <strong>还没有加入记忆花园的德语单词</strong>
-        <p>去「我的词本」输入德语单词，自动生成前 5 个常用英中翻译后即可一键加入这里。</p>
+        <p>去「我的词本」输入德语单词，自动生成英中严格对齐的释义后即可一键加入这里。</p>
         <button type="button" class="secondary" id="emptyGoVocab">去添加第一个单词 →</button>
       </div>`}
     </div>
@@ -1488,7 +1765,7 @@ renderRecycleBin = function () {
     <h2>记忆回收站</h2>
     <p class="dialog-note">移入回收站的德语单词与教材收藏都可以恢复。彻底删除前会进行两次确认，删除后无法恢复。</p>
     ${vocItems.length ? `<div class="recycle-group-title">德语词本（${vocItems.length}）</div><div class="recycle-list">${vocItems.map(item => `<article class="favorite-item">
-      <div class="favorite-item-copy"><strong lang="de">${esc(item.de)}</strong><small>${esc(formatInlineMeanings(getVocabMeanings(item, 'en')))} · ${esc(formatInlineMeanings(getVocabMeanings(item, 'zh')))}</small></div>
+      <div class="favorite-item-copy"><strong lang="de">${esc(item.de)}</strong><small>${esc(formatInlineSenses(getVocabSenses(item)))}</small></div>
       <div class="favorite-item-actions"><button class="secondary" data-vbin-restore="${esc(item.id)}">恢复</button><button class="secondary danger-action" data-vbin-delete="${esc(item.id)}">彻底删除</button></div>
     </article>`).join('')}</div>` : ''}
     ${favItems.length ? `<div class="recycle-group-title">教材收藏（${favItems.length}）</div><div class="recycle-list">${favItems.map(item => `<article class="favorite-item">
@@ -1514,8 +1791,8 @@ const booksRender = render;
 render = function () {
   if (page === 'home') {
     document.querySelectorAll('nav button').forEach(b => b.classList.toggle('active', b.dataset.page === 'home'));
-    $('#pageLabel').textContent = '我的词本';
-    $('#app').innerHTML = renderVocabHome();
+    if ($('#pageLabel')) $('#pageLabel').textContent = '我的词本';
+    if ($('#app')) $('#app').innerHTML = renderVocabHome();
     syncDueBadge();
     bindVocabHome();
     return;

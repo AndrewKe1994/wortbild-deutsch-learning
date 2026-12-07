@@ -1,1 +1,17 @@
-{"name":"Wortbild · 德语生活练习","short_name":"Wortbild","lang":"zh-CN","start_url":"./","display":"standalone","background_color":"#f7f7f2","theme_color":"#3e5c45","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}]}
+{
+  "id": "./",
+  "name": "Wortbild · 德语生活练习",
+  "short_name": "Wortbild",
+  "description": "德语生词英中词本、记忆花园间隔重复、教材口语与每日 A2 播客",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f7f2",
+  "theme_color": "#3e5c45",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

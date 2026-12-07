@@ -236,7 +236,85 @@ const LOCAL_DE_DICT = {
   'zusammen': { lemma: 'zusammen', meta: 'adv.', pos: 'adverb', senses: [['together', '一起'], ['altogether; in total', '总共；合计']] },
   'geradeaus': { lemma: 'geradeaus', meta: 'adv.', pos: 'adverb', senses: [['straight ahead', '直走；一直向前']] },
   'links': { lemma: 'links', meta: 'adv.', pos: 'adverb', senses: [['left; on the left', '向左；左边']] },
-  'rechts': { lemma: 'rechts', meta: 'adv.', pos: 'adverb', senses: [['right; on the right', '向右；右边']] }
+  'rechts': { lemma: 'rechts', meta: 'adv.', pos: 'adverb', senses: [['right; on the right', '向右；右边']] },
+  'gleich': {
+    lemma: 'gleich',
+    meta: 'adj. / adv.',
+    pos: 'adverb',
+    senses: [
+      ['right away; in a moment; soon', '马上；立刻；一会儿（Bis gleich!）'],
+      ['same; identical', '相同的；一样的'],
+      ['equal', '相等的；平等的'],
+      ['indifferent; doesn’t matter', '无所谓；没关系（Das ist mir gleich）'],
+      ['right next to; directly', '紧挨着；正好在……旁']
+    ]
+  },
+  'blöd': {
+    lemma: 'blöd',
+    meta: 'adj. (口语常用)',
+    pos: 'adjective',
+    senses: [
+      ['stupid; dumb; silly', '愚蠢的；傻的；笨的'],
+      ['annoying; unfortunate; awkward', '讨厌的；糟糕的；倒霉的（Wie blöd!）']
+    ]
+  },
+  'egal': {
+    lemma: 'egal',
+    meta: 'adj. / adv.',
+    pos: 'adjective',
+    senses: [
+      ['doesn’t matter; indifferent', '无所谓；没关系（Das ist mir egal）'],
+      ['no matter (who/what/where)', '无论；不管（egal, was passiert）']
+    ]
+  },
+  'kaputt': {
+    lemma: 'kaputt',
+    meta: 'adj.',
+    pos: 'adjective',
+    senses: [
+      ['broken; damaged; out of order', '坏了的；破损的；出故障的'],
+      ['exhausted; worn out (colloq.)', '精疲力竭的；累垮的（口语）']
+    ]
+  },
+  'komisch': {
+    lemma: 'komisch',
+    meta: 'adj.',
+    pos: 'adjective',
+    senses: [
+      ['strange; weird; odd', '奇怪的；古怪的'],
+      ['funny; comical', '滑稽的；好笑的']
+    ]
+  },
+  'schon': {
+    lemma: 'schon',
+    meta: 'adv. / 语气词',
+    pos: 'adverb',
+    senses: [
+      ['already', '已经'],
+      ['as early as; even', '早在；单单；光……就'],
+      ['surely; probably (modal particle)', '会……的；没问题的（Das klappt schon!）']
+    ]
+  },
+  'doch': {
+    lemma: 'doch',
+    meta: 'adv. / conj. / 语气词',
+    pos: 'adverb',
+    senses: [
+      ['yes (contradicting a negative)', '不，是的（反驳否定问句）'],
+      ['but; however; yet', '但是；然而'],
+      ['after all; surely; come on (modal particle)', '毕竟；明明；就……吧（语气词）']
+    ]
+  },
+  'noch': {
+    lemma: 'noch',
+    meta: 'adv.',
+    pos: 'adverb',
+    senses: [
+      ['still; yet', '仍然；还'],
+      ['another; one more', '再；又（noch einmal / noch einen Kaffee）'],
+      ['even (before comparatives)', '甚至更（noch besser）']
+    ]
+  }
 };
 
 const VOCAB_SAMPLES = ['der Zug', 'Schloss', 'bequem', 'aufstehen'];
@@ -489,11 +567,35 @@ async function queryAiDictionary(de, cfg = aiConfig) {
   };
 }
 
+function umlautCandidates(word) {
+  const s = cleanSpace(word);
+  if (!s || /\s/.test(s) || /[äöüßÄÖÜ]/.test(s)) return [];
+  const out = [];
+  const add = cand => { if (cand && cand !== s && !out.includes(cand)) out.push(cand); };
+  add(s.replace(/ae/g, 'ä').replace(/oe/g, 'ö').replace(/ue/g, 'ü').replace(/Ae/g, 'Ä').replace(/Oe/g, 'Ö').replace(/Ue/g, 'Ü'));
+  if (/ss/i.test(s)) add(s.replace(/ss/g, 'ß'));
+  const pairs = [['o', 'ö'], ['a', 'ä'], ['u', 'ü'], ['O', 'Ö'], ['A', 'Ä'], ['U', 'Ü']];
+  for (const [plain, uml] of pairs) {
+    for (let i = 0; i < s.length; i++) {
+      if (s[i] === plain) add(s.slice(0, i) + uml + s.slice(i + 1));
+    }
+  }
+  return out.slice(0, 8);
+}
+
 // ===== Layer 2: Curated Local Core German Lexicon (Instant & Offline) =====
 function lookupLocalGerman(de) {
   const key = vocabKey(de);
   const bare = vocabKey(stripArticle(de));
-  const hit = LOCAL_DE_DICT[key] || LOCAL_DE_DICT[bare];
+  let hit = LOCAL_DE_DICT[key] || LOCAL_DE_DICT[bare];
+  if (!hit && bare) {
+    for (const cand of umlautCandidates(bare)) {
+      if (LOCAL_DE_DICT[vocabKey(cand)]) {
+        hit = LOCAL_DE_DICT[vocabKey(cand)];
+        break;
+      }
+    }
+  }
   if (!hit) return null;
   return {
     lemma: hit.lemma || de,
@@ -505,29 +607,36 @@ function lookupLocalGerman(de) {
   };
 }
 
-// ===== Layer 3: Strict 1-to-1 Aligned Free Fallback (Never emits mismatched EN/ZH counts) =====
-const RARE_WIKT_LABEL_RE = /\b(archaic|obsolete|dated|vulgar|slang|euphemis\w*|rare|dialect\w*|regional|brewing|military|nautical|heraldry|zoology|botany|mining|hunting|fencing|poetic|humorous|derogatory|offensive|jocular|Switzerland|Austria|Bavaria|chiefly|sports|anatomy|medicine|chemistry|physics|mathematics|linguistics|grammar|music|architecture|woodworking|carpentry)\b/i;
+// ===== Layer 3: Strict 1-to-1 Aligned Free Fallback (Multi-POS round-robin + auto-umlaut) =====
+const RARE_WIKT_LABEL_RE = /\b(archaic|obsolete|dated|vulgar|euphemis\w*|rare|dialect\w*|regional|brewing|military|nautical|heraldry|zoology|botany|mining|hunting|fencing|poetic|humorous|derogatory|offensive|jocular|Switzerland|Austria|Bavaria|anatomy|chemistry|physics|mathematics|linguistics|architecture|woodworking|carpentry)\b/i;
 
 function parseWiktionaryDefHtml(html) {
-  let h = String(html || '').replace(/<(ol|ul|dl)\b[\s\S]*$/i, '').trim();
+  let h = String(html || '').replace(/<(ol|ul|dl|style)\b[\s\S]*$/i, '').trim();
   if (!h || /form-of-definition|use-with-mention/i.test(h)) return { term: '', rare: true };
   const labelMatch = h.match(/<span[^>]*class="[^"]*usage-label-sense[^"]*"[^>]*>([\s\S]*?)<\/span>/i);
   const labelText = labelMatch ? labelMatch[1].replace(/<[^>]+>/g, ' ').trim() : '';
-  const rare = (!!labelText && RARE_WIKT_LABEL_RE.test(labelText)) || (!!labelMatch && !labelText);
+  const explicitRare = !!labelText && RARE_WIKT_LABEL_RE.test(labelText);
+  const hasUsageSpan = !!labelMatch;
+  h = h.replace(/<style[^>]*>[\s\S]*?<\/style>/gi, ' ');
   h = h.replace(/<span[^>]*class="[^"]*mention-gloss[^"]*"[^>]*>[\s\S]*?<\/span>/gi, ' ');
   h = h.replace(/<span[^>]*class="[^"]*usage-label[^"]*"[^>]*>[\s\S]*?<\/span>/gi, ' ');
-  const text = h.replace(/<[^>]+>/g, ' ').replace(/\([^)]*\)/g, ' ').replace(/\[[^\]]*\]/g, ' ').replace(/\s+/g, ' ').trim();
+  const text = h
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/\.mw-parser-output[^\n]*/g, ' ')
+    .replace(/\([^)]*\)/g, ' ')
+    .replace(/\[[^\]]*\]/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
   if (!text) return { term: '', rare: true };
   if (/^(inflection|plural|genitive|dative|accusative|nominative|comparative|superlative|participle|past|present|imperative|subjunctive|alternative|archaic|obsolete|dated|misspelling|eye dialect|ellipsis|short for|clipping|initialism|abbreviation|form of|synonym of|a type of|any of|one who|someone who|something that|similar to|made from|used to|used for|the act of|the state of)\b/i.test(text)) {
     return { term: '', rare: true };
   }
-  // Keep one concise phrase per sense (up to 2 short synonyms joined by "; ")
   const parts = text
     .split(/\s*[;,]\s*/)
     .map(p => cleanSpace(p.replace(/^[:\-–—\s]+/, '').replace(/^(a|an)\s+/i, '').replace(/[.:\s]+$/, '')))
-    .filter(p => p && hasLatin(p) && p.length <= 24 && p.split(/\s+/).length <= 3 && !/^(similar to|made from|relating to|pertaining to|having|being|which|that)\b/i.test(p));
+    .filter(p => p && hasLatin(p) && p.length <= 24 && p.split(/\s+/).length <= 3 && !/^(similar to|made from|relating to|pertaining to|having|being|which|that|used as)\b/i.test(p));
   if (!parts.length) return { term: '', rare: true };
-  return { term: parts.slice(0, 2).join('; '), rare };
+  return { term: parts.slice(0, 2).join('; '), rare: explicitRare, labeled: hasUsageSpan };
 }
 
 async function queryWiktionarySenses(de) {
@@ -535,37 +644,59 @@ async function queryWiktionarySenses(de) {
   if (!head || /\s/.test(head)) return null;
   const tryWord = async word => {
     const data = await fetchJsonWithTimeout(`https://en.wiktionary.org/api/rest_v1/page/definition/${encodeURIComponent(word)}`, { timeoutMs: 4000 });
-    return Array.isArray(data?.de) && data.de.length ? data.de : null;
+    return Array.isArray(data?.de) && data.de.length ? { word, entries: data.de } : null;
   };
-  let entries = null;
-  try { entries = await tryWord(head); } catch {}
-  if (!entries && head[0] !== head[0].toUpperCase()) { try { entries = await tryWord(head[0].toUpperCase() + head.slice(1)); } catch {} }
-  if (!entries && head[0] !== head[0].toLowerCase()) { try { entries = await tryWord(head.toLowerCase()); } catch {} }
-  if (!entries) return null;
-  const core = [];
-  const fb = [];
-  for (const e of entries) {
-    for (const d of e.definitions || []) {
-      const { term, rare } = parseWiktionaryDefHtml(d.definition);
-      if (!term) continue;
-      if (vocabKey(term) === vocabKey(head)) continue;
-      (rare ? fb : core).push(term);
+  let found = null;
+  try { found = await tryWord(head); } catch {}
+  if (!found && head[0] !== head[0].toUpperCase()) { try { found = await tryWord(head[0].toUpperCase() + head.slice(1)); } catch {} }
+  if (!found && head[0] !== head[0].toLowerCase()) { try { found = await tryWord(head.toLowerCase()); } catch {} }
+  if (!found) {
+    // Auto-umlaut fallback when user omits ä/ö/ü/ß (e.g. "blod" -> "blöd", "spass" -> "Spaß")
+    for (const cand of umlautCandidates(head)) {
+      try {
+        found = await tryWord(cand);
+        if (found) break;
+        if (cand[0] !== cand[0].toUpperCase()) {
+          found = await tryWord(cand[0].toUpperCase() + cand.slice(1));
+          if (found) break;
+        }
+      } catch {}
     }
   }
-  const unique = arr => {
-    const out = [];
-    const seen = new Set();
-    for (const t of arr) {
+  if (!found) return null;
+
+  // Group clean senses by partOfSpeech and round-robin across POS so multi-POS words (like gleich: adj + adv) get all key meanings.
+  const buckets = [];
+  for (const e of found.entries) {
+    const core = [];
+    const labeled = [];
+    for (const d of e.definitions || []) {
+      const parsed = parseWiktionaryDefHtml(d.definition);
+      if (!parsed.term || parsed.rare) continue;
+      if (vocabKey(parsed.term) === vocabKey(found.word)) continue;
+      (parsed.labeled ? labeled : core).push(parsed.term);
+    }
+    const items = core.length >= 2 ? core : [...core, ...labeled.slice(0, 2)];
+    if (items.length) buckets.push(items);
+  }
+
+  const out = [];
+  const seen = new Set();
+  for (let round = 0; round < 5 && out.length < TOP_MEANINGS_LIMIT; round++) {
+    let addedInRound = false;
+    for (const b of buckets) {
+      if (round >= b.length) continue;
+      const t = b[round];
       const k = t.split(';')[0].trim().toLowerCase().replace(/^to\s+/, '');
       if (seen.has(k)) continue;
       seen.add(k);
       out.push(t);
-      if (out.length >= 3) break;
+      addedInRound = true;
+      if (out.length >= TOP_MEANINGS_LIMIT) break;
     }
-    return out;
-  };
-  const list = unique(core.length ? core : fb);
-  return list.length ? { list, pos: entries[0]?.partOfSpeech || '' } : null;
+    if (!addedInRound) break;
+  }
+  return out.length ? { list: out, pos: found.entries[0]?.partOfSpeech || '', resolvedWord: found.word } : null;
 }
 
 function cleanMtText(raw, { isZh, singleWord, sourceText }) {
@@ -623,13 +754,14 @@ async function queryAlignedFreeFallback(de) {
     singleWord ? queryWiktionarySenses(de).catch(() => null) : Promise.resolve(null),
     querySimpleMt(de, 'de', 'zh-CN', singleWord)
   ]);
-  const directEn = wikt?.list?.length ? wikt.list[0] : await querySimpleMt(de, 'de', 'en', singleWord);
+  const resolvedDe = wikt?.resolvedWord && vocabKey(wikt.resolvedWord) !== vocabKey(stripArticle(de)) ? wikt.resolvedWord : de;
+  const directEn = wikt?.list?.length ? wikt.list[0] : await querySimpleMt(resolvedDe, 'de', 'en', singleWord);
 
   const pairs = [];
   if (directEn && directZh) {
     pairs.push({ en: directEn, zh: directZh });
   }
-  const extraEn = (wikt?.list || []).slice(1, 3).filter(sense => {
+  const extraEn = (wikt?.list || []).slice(1, TOP_MEANINGS_LIMIT).filter(sense => {
     const headSense = sense.split(';')[0].trim().toLowerCase().replace(/^to\s+/, '');
     const firstEn = (directEn || '').split(';')[0].trim().toLowerCase().replace(/^to\s+/, '');
     return headSense && headSense !== firstEn;
@@ -648,13 +780,12 @@ async function queryAlignedFreeFallback(de) {
     }
   }
 
-  // Last resort if only one side succeeded
   if (!pairs.length && (directEn || directZh)) {
     pairs.push({ en: directEn || '', zh: directZh || '' });
   }
 
   return {
-    lemma: de,
+    lemma: resolvedDe,
     meta: '',
     pos: wikt?.pos || '',
     senses: normalizeSenses(pairs),
@@ -668,7 +799,7 @@ function cacheTranslation(de, result) {
   const senses = normalizeSenses(result.senses).filter(s => s.en && s.zh);
   if (!key || !senses.length) return;
   state.vocabCache[key] = {
-    v: 4,
+    v: 5,
     lemma: result.lemma || de,
     meta: result.meta || '',
     pos: result.pos || '',
@@ -708,7 +839,7 @@ async function translateGermanWord(rawDe, { forceRefresh = false } = {}) {
 
   const cached = state.vocabCache[key];
   const cacheIsAi = String(cached?.provider || '').startsWith('ai:');
-  const allowCache = !forceRefresh && cached?.v === 4 && cached.senses?.length && (!aiConfig.enabled || cacheIsAi);
+  const allowCache = !forceRefresh && cached?.v === 5 && cached.senses?.length && (!aiConfig.enabled || cacheIsAi);
   if (allowCache) {
     return {
       de: cached.lemma || de,

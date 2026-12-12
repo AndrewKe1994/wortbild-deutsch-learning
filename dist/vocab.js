@@ -504,23 +504,35 @@ async function fetchJsonWithTimeout(url, { method = 'GET', headers, body, timeou
   }
 }
 
-// ===== Layer 1: Authoritative AI Dictionary (Strict 1-to-1 Aligned EN↔ZH JSON) =====
-const AI_SYSTEM_PROMPT = `你是一位严谨的德语-英语-简体中文三语学习词典编纂专家（对标 Langenscheidt / Duden / 朗氏德汉双解词典）。
-用户会输入一个德语单词或短语，请你严格输出纯 JSON 对象（不要包含 Markdown 代码块或任何额外解释），格式如下：
+// ===== Layer 1: Authoritative AI Dictionary (Duden / Langenscheidt Standard + Strict 1-to-1 Aligned EN↔ZH) =====
+const AI_SYSTEM_PROMPT = `你是一位严谨的德语-英语-简体中文三语权威词典编纂专家（严格对标 Duden / Langenscheidt / 朗氏德汉双解词典规范）。
+用户会输入一个德语单词、短语或漏打变音符的德语词（如 blod → blöd、kuhlschrank → der Kühlschrank），请你严格输出纯 JSON 对象（不要包含 Markdown 代码块或任何额外解释），格式如下：
 {
-  "lemma": "规范词形（名词请补全定冠词 der/die/das，如 der Zug；动词用不定式；短语保持原样）",
+  "lemma": "标准词形：名词必须补全定冠词并首字母大写（如 der Zug / die Möglichkeit / das Schloss）；动词用小写不定式（如 entscheiden / aufstehen）；形容词和副词用小写原级（如 bequem / blöd）；漏打变音符或大小写错误请自动纠正",
   "pos": "noun|verb|adjective|adverb|phrase|preposition|conjunction|pronoun|interjection",
-  "meta": "简明语法要点（名词写词性与复数如 m. · Pl. die Züge；动词写完成时/可分/支配格如 v. · hat entschieden；形容词写 adj.）",
+  "meta": "规范语法栏：名词写词性与复数（如 m. · Pl. die Züge，不可数写 不可数）；动词写过去式、完成时及可分/反身/支配格（如 Prät. entschied · Perf. hat entschieden · sich entscheiden für + A，可分动词加 可分）；形容词写常用比较级/最高级（如 Komp. bequemer · Sup. am bequemsten，不规则请标出）；其他词性写简明用法",
   "senses": [
-    { "en": "该义项最地道简明的英文对应词（同义词用 ; 隔开）", "zh": "与本条英文严格一一对应的地道简体中文释义（同义词用 ； 隔开）" }
+    { "en": "该义项最地道简明的英文对应词（动词以 to 开头，同义词用 ; 隔开）", "zh": "与本条英文严格一一对应的地道简体中文释义（同义词用 ； 隔开，必要时括号标注常见搭配或语境）" }
   ],
-  "exampleDe": "一句自然实用的 A2-B1 德语例句",
+  "exampleDe": "一句自然高频的 A2-B1 德语例句（优先展示第一常用义项）",
   "exampleZh": "该例句的地道简体中文翻译"
 }
-严格规则：
-1. senses 最多 5 条，按日常使用频率从高到低排列；如果该词只有 1 或 2 个常用义项，就只写 1 或 2 条，绝不要为了凑 5 条而硬塞生僻、方言、古语或重复意思。
-2. 每一条 senses[i] 的 en 和 zh 必须严格一一对应同一个义项，不能错位，不能出现英文 5 条中文 3 条。
-3. 中文必须使用自然地道的简体中文，不要夹杂拼音或繁体字。`;
+严格校准规则：
+1. senses 最多 5 条，严格按现代德语日常使用频率从高到低排列；如果该词只有 1 或 2 个常用义项，就只写 1 或 2 条，绝不要为了凑 5 条而硬塞生僻、古语、方言或重复意思。
+2. 每一条 senses[i] 的 en 和 zh 必须严格一一对应同一个义项，绝不错位、绝不数量不等。
+3. 多词性高频词（如 gleich、morgen、weg）可在 senses 中覆盖最常用的核心义项，并在括号里简注词性/语境。
+4. 中文必须使用自然地道的简体中文，禁止繁体字、禁止拼音、禁止生硬机翻腔。`;
+
+function isWordCalibrated(item) {
+  return !!(item?.calibrated || String(item?.provider || '').startsWith('ai:'));
+}
+
+function renderRefLinks(de) {
+  const head = stripArticle(de) || cleanSpace(de);
+  if (!head) return '';
+  const q = encodeURIComponent(head);
+  return `<div class="vocab-ref-links"><span>权威核对：</span><a href="https://www.duden.de/suchen/dudenonline/${q}" target="_blank" rel="noopener noreferrer">Duden ↗</a><a href="https://www.dwds.de/wb/${q}" target="_blank" rel="noopener noreferrer">DWDS ↗</a><a href="https://www.godic.net/dicts/de/${q}" target="_blank" rel="noopener noreferrer">德语助手 ↗</a></div>`;
+}
 
 async function queryAiDictionary(de, cfg = aiConfig) {
   if (!cfg?.enabled || !cfg?.apiKey || !cfg?.url || !cfg?.model) {
@@ -528,10 +540,10 @@ async function queryAiDictionary(de, cfg = aiConfig) {
   }
   const body = {
     model: cfg.model,
-    temperature: 0.15,
+    temperature: 0.1,
     messages: [
       { role: 'system', content: AI_SYSTEM_PROMPT },
-      { role: 'user', content: `请查询德语词条：${de}` }
+      { role: 'user', content: `请按权威德语词典规范校准并查询德语词条：${de}` }
     ]
   };
   const data = await fetchJsonWithTimeout(cfg.url, {
@@ -541,7 +553,7 @@ async function queryAiDictionary(de, cfg = aiConfig) {
       Authorization: `Bearer ${cfg.apiKey}`
     },
     body,
-    timeoutMs: 18000
+    timeoutMs: 20000
   });
   const content = data?.choices?.[0]?.message?.content;
   if (!content) throw new Error('AI 返回内容为空');
@@ -563,6 +575,7 @@ async function queryAiDictionary(de, cfg = aiConfig) {
     meta: cleanSpace(parsed.meta || ''),
     senses,
     note,
+    calibrated: true,
     provider: `ai:${cfg.preset}`
   };
 }
@@ -862,6 +875,7 @@ async function translateGermanWord(rawDe, { forceRefresh = false } = {}) {
         pos: aiRes.pos || '',
         ...sensesToLegacyFields(aiRes.senses),
         note: existing?.note || aiRes.note || '',
+        calibrated: !!aiRes.calibrated,
         provider: aiRes.provider,
         existingId: existing?.id || ''
       };
@@ -951,6 +965,7 @@ function saveVocabDraft({ joinGarden = true, clearAfter = true } = {}) {
   if (recycled) delete state.vocabRecycleBin[recycled.id];
 
   const now = Date.now();
+  const calibrated = !!(vocabDraft?.calibrated || String(vocabDraft?.provider || '').startsWith('ai:'));
   let entry;
   if (existing) {
     const wasInGarden = existing.inGarden !== false;
@@ -962,6 +977,8 @@ function saveVocabDraft({ joinGarden = true, clearAfter = true } = {}) {
       ...legacy,
       note,
       provider: vocabDraft?.provider || existing.provider || 'manual',
+      calibrated: calibrated || !!existing.calibrated,
+      calibratedAt: calibrated ? now : (existing.calibratedAt || 0),
       inGarden: joinGarden ? true : existing.inGarden,
       due: joinGarden && !wasInGarden ? now : (existing.due || now),
       updatedAt: now
@@ -977,6 +994,8 @@ function saveVocabDraft({ joinGarden = true, clearAfter = true } = {}) {
       ...legacy,
       note,
       provider: vocabDraft?.provider || 'manual',
+      calibrated,
+      calibratedAt: calibrated ? now : 0,
       inGarden: joinGarden,
       due: now,
       interval: 0,
@@ -1115,6 +1134,161 @@ function filteredVocabList() {
     });
 }
 
+function applyCalibrationToWord(id, aiRes) {
+  const existing = state.vocabWords[id];
+  if (!existing || !aiRes?.senses?.length) return null;
+  const legacy = sensesToLegacyFields(aiRes.senses);
+  const now = Date.now();
+  const updated = {
+    ...existing,
+    de: aiRes.lemma || existing.de,
+    pos: aiRes.pos || existing.pos || '',
+    meta: aiRes.meta || existing.meta || '',
+    ...legacy,
+    note: aiRes.note || existing.note || '',
+    provider: aiRes.provider || `ai:${aiConfig.preset}`,
+    calibrated: true,
+    calibratedAt: now,
+    updatedAt: now
+  };
+  state.vocabWords[id] = updated;
+  cacheTranslation(updated.de, { ...updated, lemma: updated.de });
+  save();
+  return updated;
+}
+
+async function calibrateSingleWord(id) {
+  if (!aiConfig.enabled || !aiConfig.apiKey) {
+    toast('请先配置一个 AI 词典 Key，再进行权威校准。');
+    openAiSettingsModal();
+    return;
+  }
+  const item = state.vocabWords[id];
+  if (!item) return;
+  const safeId = typeof CSS !== 'undefined' && CSS.escape ? CSS.escape(id) : id;
+  const btn = document.querySelector(`[data-vocab-calibrate="${safeId}"]`);
+  if (btn) {
+    btn.disabled = true;
+    btn.textContent = '校准中…';
+  }
+  try {
+    const aiRes = await queryAiDictionary(item.de);
+    const updated = applyCalibrationToWord(id, aiRes);
+    render();
+    toast(`✓ 已按权威词典校准「${updated?.de || item.de}」`);
+  } catch (err) {
+    if (btn) {
+      btn.disabled = false;
+      btn.textContent = '✦ 校准';
+    }
+    toast(`校准失败：${err.message || '请检查 AI Key 或网络'}`);
+  }
+}
+
+let calibrationCancelled = false;
+
+function openBatchCalibrationModal() {
+  if (!aiConfig.enabled || !aiConfig.apiKey) {
+    toast('先花 1 分钟填好 AI Key，即可一键批量校准所有词条。');
+    openAiSettingsModal();
+    return;
+  }
+  const all = vocabValues();
+  const uncalibrated = all.filter(x => !isWordCalibrated(x));
+  if (!all.length) {
+    toast('词本里还没有单词，先在翻译台查几个德语词吧。');
+    return;
+  }
+
+  let running = false;
+  let doneCount = 0;
+  let okCount = 0;
+  let failCount = 0;
+  let targetTotal = 0;
+  let currentWord = '';
+  let logs = [];
+
+  const renderCalModal = () => {
+    const pct = targetTotal ? Math.round((doneCount / targetTotal) * 100) : 0;
+    modal(`<div class="ai-modal">
+      <div class="eyebrow">DICTIONARY CALIBRATION · 权威词典批量校准</div>
+      <h2>一键校准我的德语词本</h2>
+      <p class="dialog-note">使用当前已启用的 <strong>${esc(AI_PRESETS[aiConfig.preset]?.name?.split('（')[0] || 'AI')} 词典</strong>，按 Duden / 朗氏规范为词本补全<strong>冠词/复数/动词三态 + 1–5 条英中严格对齐释义 + 实用例句</strong>。<br>记忆花园的复习时间与熟练度会<strong>100% 完整保留</strong>。</p>
+      <div class="vocab-mini-stats">
+        <span><strong>${all.length}</strong>词本总数</span>
+        <span><strong>${uncalibrated.length}</strong>待校准旧词</span>
+        <span><strong>${all.length - uncalibrated.length}</strong>已校准</span>
+      </div>
+      ${running || doneCount ? `
+        <div class="cal-progress-wrap">
+          <div class="cal-progress-head">
+            <span>${running ? `正在校准：${esc(currentWord)}…` : calibrationCancelled ? '已手动停止校准' : '校准完成'}</span>
+            <b>${doneCount} / ${targetTotal}（成功 ${okCount}${failCount ? `，失败 ${failCount}` : ''}）</b>
+          </div>
+          <div class="bar"><i style="width:${pct}%"></i></div>
+        </div>
+        ${logs.length ? `<div class="cal-log">${logs.slice(-6).map(l => `<div class="cal-log-row ${l.ok ? 'ok' : 'err'}"><span>${l.ok ? '✓' : '×'} ${esc(l.title)}</span><small>${esc(l.detail)}</small></div>`).join('')}</div>` : ''}
+      ` : ''}
+      <div class="actions">
+        ${running ? `
+          <button type="button" class="secondary danger-action" id="stopCalBtn">停止校准</button>
+        ` : `
+          ${uncalibrated.length ? `<button type="button" class="primary" id="calPendingBtn">校准待处理旧词（${uncalibrated.length} 个）→</button>` : ''}
+          <button type="button" class="${uncalibrated.length ? 'secondary' : 'primary'}" id="calAllBtn">全部重新校准（${all.length} 个）</button>
+          <button type="button" class="text-btn" id="closeCalBtn">关闭</button>
+        `}
+      </div>
+    </div>`);
+
+    const runBatch = async list => {
+      if (!list.length) return;
+      calibrationCancelled = false;
+      running = true;
+      doneCount = 0;
+      okCount = 0;
+      failCount = 0;
+      targetTotal = list.length;
+      logs = [];
+      renderCalModal();
+
+      for (const item of list) {
+        if (calibrationCancelled) break;
+        currentWord = item.de;
+        renderCalModal();
+        try {
+          const aiRes = await queryAiDictionary(item.de);
+          const updated = applyCalibrationToWord(item.id, aiRes);
+          okCount++;
+          logs.push({
+            ok: true,
+            title: updated.de,
+            detail: `${updated.meta ? updated.meta + ' · ' : ''}${updated.senses.length} 条对齐释义`
+          });
+        } catch (err) {
+          failCount++;
+          logs.push({ ok: false, title: item.de, detail: err.message || '请求失败' });
+        }
+        doneCount++;
+        renderCalModal();
+        if (!calibrationCancelled && doneCount < targetTotal) {
+          await new Promise(r => setTimeout(r, 250));
+        }
+      }
+      running = false;
+      render();
+      renderCalModal();
+      toast(`词本校准完成：成功 ${okCount} 个${failCount ? `，失败 ${failCount} 个` : ''}。`);
+    };
+
+    if ($('#calPendingBtn')) $('#calPendingBtn').onclick = () => runBatch(uncalibrated);
+    if ($('#calAllBtn')) $('#calAllBtn').onclick = () => runBatch(all);
+    if ($('#stopCalBtn')) $('#stopCalBtn').onclick = () => { calibrationCancelled = true; };
+    if ($('#closeCalBtn')) $('#closeCalBtn').onclick = () => { $('#lesson').close(); render(); };
+  };
+
+  renderCalModal();
+}
+
 // ===== AI Dictionary Settings Modal =====
 function openAiSettingsModal() {
   let selectedPreset = aiConfig.preset || 'deepseek';
@@ -1206,7 +1380,9 @@ function openAiSettingsModal() {
             if (!String(v?.provider || '').startsWith('ai:')) delete state.vocabCache[k];
           }
           save();
-          box.innerHTML = `<div class="feedback"><strong>✓ 连接成功！AI 词典已启用</strong><p>实测 “${esc(sample.lemma)}”（${esc(sample.meta)}）：${esc(formatInlineSenses(sample.senses))}</p></div>`;
+          const uncalCount = vocabValues().filter(x => !isWordCalibrated(x)).length;
+          box.innerHTML = `<div class="feedback"><strong>✓ 连接成功！AI 精准词典已启用</strong><p>实测 “${esc(sample.lemma)}”（${esc(sample.meta)}）：${esc(formatInlineSenses(sample.senses))}</p></div>${uncalCount ? `<button type="button" class="primary wide" id="startCalAfterAi" style="margin-top:8px"><span>立即一键校准已保存的 ${uncalCount} 个旧词</span><span>→</span></button>` : ''}`;
+          if ($('#startCalAfterAi')) $('#startCalAfterAi').onclick = openBatchCalibrationModal;
           btn.disabled = false;
           btn.textContent = '✓ 已启用，关闭弹窗';
           btn.onclick = () => {
@@ -1285,9 +1461,10 @@ function renderVocabDraftCard() {
     <div class="vocab-result-actions">
       <button type="button" class="primary" id="saveVocabGarden">${inGarden ? '✓ 更新词条（已在记忆花园）' : '★ 保存并加入记忆花园'}</button>
       ${inGarden ? `<button type="button" class="secondary" id="reviewDraftNow">立即记忆 →</button>` : `<button type="button" class="secondary" id="saveVocabOnly">仅存词本</button>`}
-      <button type="button" class="text-btn" id="retranslateDraft">↻ 重新翻译</button>
+      <button type="button" class="text-btn" id="retranslateDraft">${aiConfig.enabled ? '↻ AI 重新校准' : '↻ 重新翻译'}</button>
       <button type="button" class="text-btn" id="clearDraft">清空</button>
     </div>
+    ${renderRefLinks(vocabDraft.de)}
   </div>`;
 }
 
@@ -1364,6 +1541,10 @@ function renderVocabHome() {
           <h2>我的德语词本 <span>MY VOCABULARY · ${all.length}</span></h2>
         </div>
         <div class="vocab-bank-tools">
+          ${all.length ? (() => {
+            const uncal = all.filter(x => !isWordCalibrated(x)).length;
+            return `<button type="button" class="secondary vocab-calibrate-btn" id="batchCalibrateBtn">${uncal ? `✦ 校准 ${uncal} 个旧词` : '✦ 词本校准'}</button>`;
+          })() : ''}
           <label class="vocab-search"><span>⌕</span><input id="vocabSearch" type="search" value="${esc(vocabQuery)}" placeholder="搜索德语 / English / 中文" aria-label="搜索已收录单词"></label>
           <div class="vocab-filters" role="tablist" aria-label="筛选单词">
             ${[['all', `全部 ${all.length}`], ['due', `待复习 ${dueList.length}`], ['steady', `已稳定 ${steady}`]].map(([k, label]) => `<button type="button" class="vocab-filter ${vocabFilter === k ? 'active' : ''}" data-vocab-filter="${k}">${label}</button>`).join('')}
@@ -1374,6 +1555,7 @@ function renderVocabHome() {
         ${shown.length ? shown.map(item => {
           const isDue = item.inGarden !== false && (item.due || 0) <= Date.now();
           const senses = getVocabSenses(item);
+          const calibrated = isWordCalibrated(item);
           return `<article class="panel vocab-card ${isDue ? 'due' : ''}">
             <div class="vocab-card-top">
               <div>
@@ -1381,6 +1563,7 @@ function renderVocabHome() {
                 <div class="vocab-card-tags">
                   ${item.pos ? `<span class="vocab-card-pos">${esc(posLabel(item.pos))}</span>` : ''}
                   ${item.meta ? `<span class="vocab-card-meta-tag">${esc(item.meta)}</span>` : ''}
+                  ${calibrated ? `<span class="vocab-cal-badge">✓ 已校准</span>` : ''}
                 </div>
               </div>
               <button type="button" class="secondary vocab-card-sound" data-say="${esc(item.de)}" aria-label="朗读 ${esc(item.de)}">🔊</button>
@@ -1396,6 +1579,7 @@ function renderVocabHome() {
             <div class="vocab-card-actions">
               <button type="button" class="primary" data-vocab-review="${esc(item.id)}">记忆复习</button>
               <button type="button" class="secondary ${item.inGarden !== false ? 'in-garden' : ''}" data-vocab-garden="${esc(item.id)}">${item.inGarden !== false ? '★ 花园中' : '☆ 入花园'}</button>
+              ${!calibrated ? `<button type="button" class="text-btn cal-inline-btn" data-vocab-calibrate="${esc(item.id)}">✦ 校准</button>` : ''}
               <button type="button" class="text-btn" data-vocab-edit="${esc(item.id)}">编辑</button>
               <button type="button" class="text-btn danger-text" data-vocab-trash="${esc(item.id)}">删除</button>
             </div>
@@ -1561,6 +1745,7 @@ function bindVocabHome() {
   bindAudio();
   bindVocabDraft();
   if ($('#openAiConfigBtn')) $('#openAiConfigBtn').onclick = openAiSettingsModal;
+  if ($('#batchCalibrateBtn')) $('#batchCalibrateBtn').onclick = openBatchCalibrationModal;
   if ($('#vocabForm')) {
     $('#vocabForm').onsubmit = e => {
       e.preventDefault();
@@ -1614,6 +1799,9 @@ function bindVocabHome() {
   });
   document.querySelectorAll('[data-vocab-garden]').forEach(b => {
     b.onclick = () => toggleVocabGarden(b.dataset.vocabGarden);
+  });
+  document.querySelectorAll('[data-vocab-calibrate]').forEach(b => {
+    b.onclick = () => calibrateSingleWord(b.dataset.vocabCalibrate);
   });
   document.querySelectorAll('[data-vocab-edit]').forEach(b => {
     b.onclick = () => loadVocabIntoEditor(b.dataset.vocabEdit);

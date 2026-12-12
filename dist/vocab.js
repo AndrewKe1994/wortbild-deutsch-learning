@@ -322,29 +322,38 @@ const LOCAL_DE_DICT = {
   }
 };
 
-let builtInDict = { entries: {}, forms: {}, count: 0, loaded: false };
+let builtInDict = { entries: {}, forms: {}, count: 0, loaded: false, extLoaded: false };
 
-async function loadBuiltInDict() {
-  if (typeof fetch !== 'function') return builtInDict;
+async function loadDictTier(url, isExt = false) {
+  if (typeof fetch !== 'function') {
+    if (isExt) builtInDict.extLoaded = true;
+    else builtInDict.loaded = true;
+    return builtInDict;
+  }
   try {
-    const data = await fetchJsonWithTimeout('./content/de-dict.json?v=13', { timeoutMs: 8000 });
+    const data = await fetchJsonWithTimeout(url, { timeoutMs: 12000 });
     if (data && data.entries && typeof data.entries === 'object') {
-      builtInDict = {
-        entries: data.entries,
-        forms: data.forms && typeof data.forms === 'object' ? data.forms : {},
-        count: data.count || Object.keys(data.entries).length,
-        loaded: true
-      };
+      Object.assign(builtInDict.entries, data.entries);
+      if (data.forms && typeof data.forms === 'object') {
+        Object.assign(builtInDict.forms, data.forms);
+      }
+      builtInDict.count = Object.keys(builtInDict.entries).length;
+      if (isExt) builtInDict.extLoaded = true;
+      else builtInDict.loaded = true;
       const btn = typeof document !== 'undefined' && document.getElementById('openAiConfigBtn');
       if (btn && !aiConfig.enabled) {
         btn.textContent = `✓ 内置权威词库 · ${builtInDict.count} 词`;
       }
+      return builtInDict;
     }
   } catch {}
+  if (isExt) builtInDict.extLoaded = true;
+  else builtInDict.loaded = true;
   return builtInDict;
 }
 
-const builtInDictReady = loadBuiltInDict();
+const builtInDictReady = loadDictTier('./content/de-dict.json?v=14', false);
+const builtInDictExtReady = loadDictTier('./content/de-dict-ext.json?v=14', true);
 
 const VOCAB_SAMPLES = ['der Zug', 'Schloss', 'bequem', 'aufstehen'];
 const POS_LABELS = {
@@ -770,6 +779,95 @@ function resolveBuiltInEntry(candKey) {
   return null;
 }
 
+function unUmlautVariants(s) {
+  const out = [s];
+  if (/äu/.test(s)) out.push(s.replace(/äu/g, 'au'));
+  const pairs = [['ä', 'a'], ['ö', 'o'], ['ü', 'u']];
+  for (const [u, base] of pairs) {
+    if (s.includes(u)) out.push(s.replace(new RegExp(u, 'g'), base));
+  }
+  return [...new Set(out)];
+}
+
+const SEP_PREFIX_RE = /^(ab|an|auf|aus|bei|durch|ein|entgegen|fern|fest|fort|frei|heim|her|herab|herauf|heraus|herein|herunter|hin|hinab|hinauf|hinaus|hinein|hinunter|los|mit|nach|nieder|teil|über|um|unter|vor|vorbei|weg|weiter|wieder|zu|zurück|zusammen)/;
+
+function resolveGermanMorphology(bare) {
+  if (!bare || bare.length < 4 || /\s/.test(bare)) return null;
+
+  // 1. Separable zu-infinitive (e.g. aufzumachen -> aufmachen)
+  const sepZu = bare.match(/^([a-zäöüß]{2,9})zu([a-zäöüß]{4,})$/);
+  if (sepZu && SEP_PREFIX_RE.test(sepZu[1])) {
+    const r = resolveBuiltInEntry(sepZu[1] + sepZu[2]);
+    if (r?.hit?.pos === 'verb') return r;
+  }
+
+  // 2. Separable past participle (e.g. aufgemacht -> aufmachen)
+  const sepGe = bare.match(/^([a-zäöüß]{2,9})ge([a-zäöüß]{3,})(?:en|et|t)$/);
+  if (sepGe && SEP_PREFIX_RE.test(sepGe[1])) {
+    for (const suf of ['en', 'n']) {
+      const r = resolveBuiltInEntry(sepGe[1] + sepGe[2] + suf);
+      if (r?.hit?.pos === 'verb') return r;
+    }
+  }
+
+  // 3. Regular past participle ge-...-t / ge-...-en
+  if (bare.startsWith('ge') && bare.length >= 6) {
+    for (const end of ['en', 'et', 't']) {
+      if (bare.endsWith(end) && bare.length - 2 - end.length >= 3) {
+        const root = bare.slice(2, -end.length);
+        for (const suf of ['en', 'n']) {
+          const r = resolveBuiltInEntry(root + suf);
+          if (r?.hit?.pos === 'verb') return r;
+        }
+      }
+    }
+  }
+
+  // 4. Conjugated/participial verb inflections
+  for (const end of ['test', 'tet', 'ten', 'te', 'end', 'ende', 'enden', 'ender', 'endes', 'st', 'et', 't', 'e']) {
+    if (!bare.endsWith(end)) continue;
+    const stem = bare.slice(0, -end.length);
+    if (stem.length < 3) continue;
+    for (const suf of ['en', 'n', 'eln', 'ern']) {
+      const cand = suf.length === 3 && stem.endsWith(suf[0]) ? stem + suf.slice(1) : stem + suf;
+      const r = resolveBuiltInEntry(cand);
+      if (r?.hit?.pos === 'verb') return r;
+    }
+  }
+
+  // 5. Adjective declensions & comparatives/superlatives
+  if (bare.length >= 5) {
+    for (const end of ['eren', 'erer', 'eres', 'erem', 'ere', 'sten', 'ster', 'stes', 'stem', 'ste', 'en', 'er', 'es', 'em', 'e']) {
+      if (!bare.endsWith(end)) continue;
+      const stem = bare.slice(0, -end.length);
+      if (stem.length < 4) continue;
+      for (const v of unUmlautVariants(stem)) {
+        for (const cand of [v, `${v}e`]) {
+          const r = resolveBuiltInEntry(cand);
+          if (r?.hit?.pos === 'adjective') return r;
+        }
+      }
+    }
+  }
+
+  // 6. Noun plurals / genitive / feminine (-in/-innen)
+  if (bare.length >= 4) {
+    for (const end of ['innen', 'in', 'ern', 'nen', 'en', 'er', 'es', 'e', 'n', 's']) {
+      if (!bare.endsWith(end)) continue;
+      const stem = bare.slice(0, -end.length);
+      if (stem.length < 4) continue;
+      for (const v of unUmlautVariants(stem)) {
+        for (const cand of [v, `${v}e`]) {
+          const r = resolveBuiltInEntry(cand);
+          if (r?.hit?.pos === 'noun') return r;
+        }
+      }
+    }
+  }
+
+  return null;
+}
+
 function lookupLocalGerman(de) {
   const key = vocabKey(de);
   const bare = vocabKey(stripArticle(de));
@@ -778,6 +876,15 @@ function lookupLocalGerman(de) {
     for (const cand of umlautCandidates(bare)) {
       resolved = resolveBuiltInEntry(vocabKey(cand));
       if (resolved) break;
+    }
+  }
+  if (!resolved && bare) {
+    resolved = resolveGermanMorphology(bare);
+    if (!resolved) {
+      for (const cand of umlautCandidates(bare)) {
+        resolved = resolveGermanMorphology(vocabKey(cand));
+        if (resolved) break;
+      }
     }
   }
   if (!resolved?.hit) return null;
@@ -985,7 +1092,7 @@ function cacheTranslation(de, result) {
   const senses = normalizeSenses(result.senses).filter(s => s.en && s.zh);
   if (!key || !senses.length) return;
   state.vocabCache[key] = {
-    v: 6,
+    v: 7,
     lemma: result.lemma || de,
     meta: result.meta || '',
     pos: result.pos || '',
@@ -1003,6 +1110,16 @@ function cacheTranslation(de, result) {
       .forEach(k => delete state.vocabCache[k]);
   }
   save();
+}
+
+async function lookupBuiltInDualTier(de) {
+  await builtInDictReady;
+  let local = lookupLocalGerman(de);
+  if (!local && !builtInDict.extLoaded) {
+    await builtInDictExtReady;
+    local = lookupLocalGerman(de);
+  }
+  return local;
 }
 
 async function translateGermanWord(rawDe, { forceRefresh = false } = {}) {
@@ -1029,7 +1146,7 @@ async function translateGermanWord(rawDe, { forceRefresh = false } = {}) {
 
   const cached = state.vocabCache[key];
   const cacheIsAi = String(cached?.provider || '').startsWith('ai:');
-  const allowCache = !forceRefresh && cached?.v === 6 && cached.senses?.length && (!aiConfig.enabled || cacheIsAi);
+  const allowCache = !forceRefresh && cached?.v === 7 && cached.senses?.length && (!aiConfig.enabled || cacheIsAi);
   if (allowCache) {
     return {
       de: cached.lemma || de,
@@ -1043,7 +1160,7 @@ async function translateGermanWord(rawDe, { forceRefresh = false } = {}) {
     };
   }
 
-  // 1. If AI Dictionary is explicitly enabled, try AI first and fall back seamlessly to built-in lexicon on error.
+  // 1. If AI Dictionary is explicitly enabled, try AI first and fall back seamlessly to dual-tier built-in lexicon on error.
   if (aiConfig.enabled && aiConfig.apiKey) {
     try {
       const aiRes = await queryAiDictionary(de);
@@ -1061,7 +1178,7 @@ async function translateGermanWord(rawDe, { forceRefresh = false } = {}) {
       if (vocabKey(result.de) !== key) cacheTranslation(result.de, { ...result, lemma: result.de });
       return result;
     } catch (err) {
-      const localFallback = lookupLocalGerman(de);
+      const localFallback = await lookupBuiltInDualTier(de);
       if (localFallback && localFallback.senses.length) {
         return {
           de: localFallback.lemma || de,
@@ -1078,8 +1195,8 @@ async function translateGermanWord(rawDe, { forceRefresh = false } = {}) {
     }
   }
 
-  // 2. Built-in Duden/Langenscheidt-calibrated German lexicon (zero API key, instant, offline-ready!)
-  const local = lookupLocalGerman(de);
+  // 2. Dual-tier Duden/Langenscheidt-calibrated German lexicon (core + extended A1-C1 + morphology, zero API key!)
+  const local = await lookupBuiltInDualTier(de);
   if (local && local.senses.length) {
     return {
       de: local.lemma || de,
@@ -1365,7 +1482,7 @@ async function calibrateSingleWord(id) {
     btn.textContent = '校准中…';
   }
   try {
-    await builtInDictReady;
+    await Promise.all([builtInDictReady, builtInDictExtReady]);
     const localRes = lookupLocalGerman(item.de);
     let resolved = null;
     if (aiConfig.enabled && aiConfig.apiKey) {
@@ -1406,7 +1523,7 @@ async function calibrateSingleWord(id) {
 let calibrationCancelled = false;
 
 async function openBatchCalibrationModal() {
-  await builtInDictReady;
+  await Promise.all([builtInDictReady, builtInDictExtReady]);
   const all = vocabValues();
   const uncalibrated = all.filter(x => !isWordCalibrated(x));
   if (!all.length) {

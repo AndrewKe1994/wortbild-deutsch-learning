@@ -322,6 +322,30 @@ const LOCAL_DE_DICT = {
   }
 };
 
+let builtInDict = { entries: {}, forms: {}, count: 0, loaded: false };
+
+async function loadBuiltInDict() {
+  if (typeof fetch !== 'function') return builtInDict;
+  try {
+    const data = await fetchJsonWithTimeout('./content/de-dict.json?v=13', { timeoutMs: 8000 });
+    if (data && data.entries && typeof data.entries === 'object') {
+      builtInDict = {
+        entries: data.entries,
+        forms: data.forms && typeof data.forms === 'object' ? data.forms : {},
+        count: data.count || Object.keys(data.entries).length,
+        loaded: true
+      };
+      const btn = typeof document !== 'undefined' && document.getElementById('openAiConfigBtn');
+      if (btn && !aiConfig.enabled) {
+        btn.textContent = `✓ 内置权威词库 · ${builtInDict.count} 词`;
+      }
+    }
+  } catch {}
+  return builtInDict;
+}
+
+const builtInDictReady = loadBuiltInDict();
+
 const VOCAB_SAMPLES = ['der Zug', 'Schloss', 'bequem', 'aufstehen'];
 const POS_LABELS = {
   noun: '名词',
@@ -529,7 +553,12 @@ const AI_SYSTEM_PROMPT = `你是一位严谨的德语-英语-简体中文三语�
 4. 中文必须使用自然地道的简体中文，禁止繁体字、禁止拼音、禁止生硬机翻腔。`;
 
 function isWordCalibrated(item) {
-  return !!(item?.calibrated || String(item?.provider || '').startsWith('ai:'));
+  return !!(
+    item?.calibrated ||
+    item?.provider === 'dict' ||
+    item?.provider === 'local' ||
+    String(item?.provider || '').startsWith('ai:')
+  );
 }
 
 function renderRefLinks(de) {
@@ -562,6 +591,25 @@ const GEMINI_DICT_SCHEMA = {
   required: ['lemma', 'pos', 'meta', 'senses', 'exampleDe', 'exampleZh']
 };
 
+function formatAiErrorMessage(err, isGemini = true) {
+  const raw = cleanSpace(err?.message || '');
+  if (/User location is not supported/i.test(raw)) {
+    return '当前网络所在地区（如国内直连或香港节点）不支持 Gemini API，请切换代理至美国/日本/新加坡节点后再试。（注：日常 A1–B1 词汇已全部内置免 Key 权威词库，不配 Key 也能直接使用）';
+  }
+  if (/API key not valid|API_KEY_INVALID|invalid.*key|incorrect api key/i.test(raw) || err?.status === 401 || err?.status === 403) {
+    return 'API Key 无效或权限未开通，请确认复制了完整的密钥（Gemini 以 AIza 开头）。';
+  }
+  if (/quota|RESOURCE_EXHAUSTED|rate limit/i.test(raw) || err?.status === 429) {
+    return '当前 Key 触发免费额度频率限制（429），请稍等几十秒后再试。';
+  }
+  if (/Failed to fetch|NetworkError|Load failed|AbortError/i.test(raw) || err?.name === 'AbortError' || err?.name === 'TypeError') {
+    return isGemini
+      ? '网络连接超时或被拦截（国内访问 Google 接口需可用代理；日常学习可直接用免 Key 内置权威词库）。'
+      : '网络连接超时或被跨域拦截，请检查网络或接口地址。';
+  }
+  return raw || '请求失败，请检查模型名称与网络连接。';
+}
+
 async function queryAiDictionary(de, cfg = aiConfig) {
   if (!cfg?.enabled || !cfg?.apiKey || !cfg?.url || !cfg?.model) {
     throw new Error('AI 未配置');
@@ -570,51 +618,99 @@ async function queryAiDictionary(de, cfg = aiConfig) {
     cfg.preset === 'gemini' || /generativelanguage\.googleapis\.com\/v1beta\/models/i.test(cfg.url);
 
   let content = '';
+  let usedModel = cleanSpace(cfg.model);
   if (useNativeGemini) {
     const rawBase = cleanSpace(cfg.url);
     const baseUrl = /\/openai\/chat\/completions/i.test(rawBase)
       ? AI_PRESETS.gemini.url
       : rawBase.replace(/\/+$/, '');
-    const modelName = cleanSpace(cfg.model || AI_PRESETS.gemini.model);
-    const endpoint = /generateContent$/i.test(baseUrl)
-      ? baseUrl
-      : `${baseUrl}/${encodeURIComponent(modelName)}:generateContent`;
-    const data = await fetchJsonWithTimeout(endpoint, {
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/json',
-        'x-goog-api-key': cfg.apiKey
-      },
-      body: {
-        system_instruction: { parts: [{ text: AI_SYSTEM_PROMPT }] },
-        contents: [{ role: 'user', parts: [{ text: `请按权威德语词典规范校准并查询德语词条：${de}` }] }],
-        generationConfig: {
-          temperature: 0.1,
-          responseMimeType: 'application/json',
-          responseSchema: GEMINI_DICT_SCHEMA
+    const explicitEndpoint = /generateContent$/i.test(baseUrl);
+    const modelCandidates = explicitEndpoint
+      ? [usedModel]
+      : [...new Set([usedModel, 'gemini-2.5-flash', 'gemini-2.5-flash-lite', 'gemini-2.0-flash', 'gemini-flash-latest'].filter(Boolean))];
+    const payload = {
+      systemInstruction: { parts: [{ text: AI_SYSTEM_PROMPT }] },
+      contents: [{ role: 'user', parts: [{ text: `请按权威德语词典规范校准并查询德语词条：${de}` }] }],
+      generationConfig: {
+        temperature: 0.1,
+        responseMimeType: 'application/json',
+        responseSchema: GEMINI_DICT_SCHEMA
+      }
+    };
+
+    let data = null;
+    let lastErr = null;
+    for (let i = 0; i < modelCandidates.length; i++) {
+      const m = modelCandidates[i];
+      const endpoint = explicitEndpoint ? baseUrl : `${baseUrl}/${encodeURIComponent(m)}:generateContent`;
+      try {
+        data = await fetchJsonWithTimeout(endpoint, {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'x-goog-api-key': cfg.apiKey
+          },
+          body: payload,
+          timeoutMs: 20000
+        });
+        usedModel = m;
+        break;
+      } catch (err) {
+        lastErr = err;
+        const msg = String(err?.message || '');
+        if (/User location is not supported|API key not valid|API_KEY_INVALID/i.test(msg)) {
+          throw new Error(formatAiErrorMessage(err, true));
         }
-      },
-      timeoutMs: 20000
-    });
+        // If custom header triggered CORS/network error, try ?key= without custom header before moving on
+        if (!err?.status && (err?.name === 'TypeError' || /Failed to fetch|NetworkError|Load failed/i.test(msg))) {
+          try {
+            const sep = endpoint.includes('?') ? '&' : '?';
+            data = await fetchJsonWithTimeout(`${endpoint}${sep}key=${encodeURIComponent(cfg.apiKey)}`, {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: payload,
+              timeoutMs: 20000
+            });
+            usedModel = m;
+            break;
+          } catch (err2) {
+            lastErr = err2;
+            const msg2 = String(err2?.message || '');
+            if (/User location is not supported|API key not valid|API_KEY_INVALID/i.test(msg2)) {
+              throw new Error(formatAiErrorMessage(err2, true));
+            }
+          }
+        }
+        const retryable = err?.status === 404 || err?.status === 400 || err?.status === 429 || /not found|unsupported|quota/i.test(msg);
+        if (!retryable) throw new Error(formatAiErrorMessage(err, true));
+      }
+    }
+    if (!data) {
+      throw new Error(formatAiErrorMessage(lastErr, true));
+    }
     content = (data?.candidates?.[0]?.content?.parts || []).map(p => p?.text || '').join('');
   } else {
-    const data = await fetchJsonWithTimeout(cfg.url, {
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/json',
-        Authorization: `Bearer ${cfg.apiKey}`
-      },
-      body: {
-        model: cfg.model,
-        temperature: 0.1,
-        messages: [
-          { role: 'system', content: AI_SYSTEM_PROMPT },
-          { role: 'user', content: `请按权威德语词典规范校准并查询德语词条：${de}` }
-        ]
-      },
-      timeoutMs: 20000
-    });
-    content = data?.choices?.[0]?.message?.content || '';
+    try {
+      const data = await fetchJsonWithTimeout(cfg.url, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Authorization: `Bearer ${cfg.apiKey}`
+        },
+        body: {
+          model: cfg.model,
+          temperature: 0.1,
+          messages: [
+            { role: 'system', content: AI_SYSTEM_PROMPT },
+            { role: 'user', content: `请按权威德语词典规范校准并查询德语词条：${de}` }
+          ]
+        },
+        timeoutMs: 20000
+      });
+      content = data?.choices?.[0]?.message?.content || '';
+    } catch (err) {
+      throw new Error(formatAiErrorMessage(err, false));
+    }
   }
 
   if (!content) throw new Error('AI 返回内容为空');
@@ -637,6 +733,7 @@ async function queryAiDictionary(de, cfg = aiConfig) {
     senses,
     note,
     calibrated: true,
+    usedModel,
     provider: `ai:${cfg.preset}`
   };
 }
@@ -657,27 +754,42 @@ function umlautCandidates(word) {
   return out.slice(0, 8);
 }
 
-// ===== Layer 2: Curated Local Core German Lexicon (Instant & Offline) =====
+// ===== Layer 2: Curated Built-in & Offline Authoritative German Lexicon =====
+function resolveBuiltInEntry(candKey) {
+  if (!candKey) return null;
+  if (builtInDict.entries[candKey]) {
+    return { hit: builtInDict.entries[candKey], fromBuiltIn: true };
+  }
+  const mappedKey = builtInDict.forms[candKey];
+  if (mappedKey && builtInDict.entries[mappedKey]) {
+    return { hit: builtInDict.entries[mappedKey], fromBuiltIn: true };
+  }
+  if (LOCAL_DE_DICT[candKey]) {
+    return { hit: LOCAL_DE_DICT[candKey], fromBuiltIn: false };
+  }
+  return null;
+}
+
 function lookupLocalGerman(de) {
   const key = vocabKey(de);
   const bare = vocabKey(stripArticle(de));
-  let hit = LOCAL_DE_DICT[key] || LOCAL_DE_DICT[bare];
-  if (!hit && bare) {
+  let resolved = resolveBuiltInEntry(key) || resolveBuiltInEntry(bare);
+  if (!resolved && bare) {
     for (const cand of umlautCandidates(bare)) {
-      if (LOCAL_DE_DICT[vocabKey(cand)]) {
-        hit = LOCAL_DE_DICT[vocabKey(cand)];
-        break;
-      }
+      resolved = resolveBuiltInEntry(vocabKey(cand));
+      if (resolved) break;
     }
   }
-  if (!hit) return null;
+  if (!resolved?.hit) return null;
+  const { hit, fromBuiltIn } = resolved;
   return {
     lemma: hit.lemma || de,
     meta: hit.meta || '',
     pos: hit.pos || '',
     senses: normalizeSenses(hit.senses),
-    note: '',
-    provider: 'local'
+    note: hit.note || '',
+    calibrated: true,
+    provider: fromBuiltIn ? 'dict' : 'local'
   };
 }
 
@@ -873,12 +985,13 @@ function cacheTranslation(de, result) {
   const senses = normalizeSenses(result.senses).filter(s => s.en && s.zh);
   if (!key || !senses.length) return;
   state.vocabCache[key] = {
-    v: 5,
+    v: 6,
     lemma: result.lemma || de,
     meta: result.meta || '',
     pos: result.pos || '',
     senses,
     note: result.note || '',
+    calibrated: !!result.calibrated,
     provider: result.provider || 'online',
     cachedAt: Date.now()
   };
@@ -897,6 +1010,8 @@ async function translateGermanWord(rawDe, { forceRefresh = false } = {}) {
   const key = vocabKey(de);
   if (!de) return null;
 
+  await builtInDictReady;
+
   const existing = vocabByText(de);
   if (existing && !forceRefresh) {
     const senses = getVocabSenses(existing);
@@ -906,6 +1021,7 @@ async function translateGermanWord(rawDe, { forceRefresh = false } = {}) {
       pos: existing.pos || '',
       ...sensesToLegacyFields(senses),
       note: existing.note || '',
+      calibrated: isWordCalibrated(existing),
       provider: existing.provider || 'saved',
       existingId: existing.id
     };
@@ -913,7 +1029,7 @@ async function translateGermanWord(rawDe, { forceRefresh = false } = {}) {
 
   const cached = state.vocabCache[key];
   const cacheIsAi = String(cached?.provider || '').startsWith('ai:');
-  const allowCache = !forceRefresh && cached?.v === 5 && cached.senses?.length && (!aiConfig.enabled || cacheIsAi);
+  const allowCache = !forceRefresh && cached?.v === 6 && cached.senses?.length && (!aiConfig.enabled || cacheIsAi);
   if (allowCache) {
     return {
       de: cached.lemma || de,
@@ -921,12 +1037,13 @@ async function translateGermanWord(rawDe, { forceRefresh = false } = {}) {
       pos: cached.pos || '',
       ...sensesToLegacyFields(cached.senses),
       note: existing?.note || cached.note || '',
+      calibrated: !!(cached.calibrated || cacheIsAi),
       provider: cached.provider || 'cache',
       existingId: existing?.id || ''
     };
   }
 
-  // 1. If AI Dictionary is configured, ALWAYS prefer AI for authoritative, 1-to-1 aligned EN↔ZH + article/plural + example!
+  // 1. If AI Dictionary is explicitly enabled, try AI first and fall back seamlessly to built-in lexicon on error.
   if (aiConfig.enabled && aiConfig.apiKey) {
     try {
       const aiRes = await queryAiDictionary(de);
@@ -944,11 +1061,24 @@ async function translateGermanWord(rawDe, { forceRefresh = false } = {}) {
       if (vocabKey(result.de) !== key) cacheTranslation(result.de, { ...result, lemma: result.de });
       return result;
     } catch (err) {
+      const localFallback = lookupLocalGerman(de);
+      if (localFallback && localFallback.senses.length) {
+        return {
+          de: localFallback.lemma || de,
+          meta: localFallback.meta || '',
+          pos: localFallback.pos || '',
+          ...sensesToLegacyFields(localFallback.senses),
+          note: existing?.note || localFallback.note || '',
+          calibrated: true,
+          provider: localFallback.provider,
+          existingId: existing?.id || ''
+        };
+      }
       vocabError = `AI 词典调用失败（${err.message || '请检查 Key/网络'}），已回退基础词典`;
     }
   }
 
-  // 2. Curated local core lexicon (strictly 1-to-1 aligned, instant, offline-ready!)
+  // 2. Built-in Duden/Langenscheidt-calibrated German lexicon (zero API key, instant, offline-ready!)
   const local = lookupLocalGerman(de);
   if (local && local.senses.length) {
     return {
@@ -956,13 +1086,14 @@ async function translateGermanWord(rawDe, { forceRefresh = false } = {}) {
       meta: local.meta || '',
       pos: local.pos || '',
       ...sensesToLegacyFields(local.senses),
-      note: existing?.note || '',
-      provider: 'local',
+      note: existing?.note || local.note || '',
+      calibrated: true,
+      provider: local.provider,
       existingId: existing?.id || ''
     };
   }
 
-  // 3. Free aligned fallback (strictly 1-to-1 paired rows)
+  // 3. Free aligned fallback (strictly 1-to-1 paired rows) for rare out-of-dictionary words
   const free = await queryAlignedFreeFallback(de);
   const result = {
     de: free.lemma || de,
@@ -982,13 +1113,14 @@ async function translateGermanWord(rawDe, { forceRefresh = false } = {}) {
 function providerBadgeText(provider) {
   if (!provider || provider === 'manual') return '手动填写';
   if (provider === 'saved') return '已在词本中';
-  if (provider === 'local') return '内置精编词库 · 英中严格对齐';
+  if (provider === 'dict') return '✓ 内置德语权威词库（免 Key 离线）· 英中严格对齐';
+  if (provider === 'local') return '✓ 内置精编词库 · 英中严格对齐';
   if (provider.startsWith('ai:')) {
     const p = provider.slice(3);
     const label = AI_PRESETS[p]?.name?.split('（')[0] || 'AI';
     return `✦ ${label} AI 专业词典 · 英中严格对齐`;
   }
-  return '基础免费词典 · 建议开启 AI 词典获得更精准完整释义';
+  return '在线基础词典 · 可点下方 Duden 核对或可选配置 AI 查生僻词';
 }
 
 function readDraftSensesFromDom() {
@@ -1026,7 +1158,12 @@ function saveVocabDraft({ joinGarden = true, clearAfter = true } = {}) {
   if (recycled) delete state.vocabRecycleBin[recycled.id];
 
   const now = Date.now();
-  const calibrated = !!(vocabDraft?.calibrated || String(vocabDraft?.provider || '').startsWith('ai:'));
+  const calibrated = !!(
+    vocabDraft?.calibrated ||
+    vocabDraft?.provider === 'dict' ||
+    vocabDraft?.provider === 'local' ||
+    String(vocabDraft?.provider || '').startsWith('ai:')
+  );
   let entry;
   if (existing) {
     const wasInGarden = existing.inGarden !== false;
@@ -1219,11 +1356,6 @@ function applyCalibrationToWord(id, aiRes) {
 }
 
 async function calibrateSingleWord(id) {
-  if (!aiConfig.enabled || !aiConfig.apiKey) {
-    toast('请先配置一个 AI 词典 Key，再进行权威校准。');
-    openAiSettingsModal();
-    return;
-  }
   const item = state.vocabWords[id];
   if (!item) return;
   const safeId = typeof CSS !== 'undefined' && CSS.escape ? CSS.escape(id) : id;
@@ -1233,8 +1365,33 @@ async function calibrateSingleWord(id) {
     btn.textContent = '校准中…';
   }
   try {
-    const aiRes = await queryAiDictionary(item.de);
-    const updated = applyCalibrationToWord(id, aiRes);
+    await builtInDictReady;
+    const localRes = lookupLocalGerman(item.de);
+    let resolved = null;
+    if (aiConfig.enabled && aiConfig.apiKey) {
+      try {
+        resolved = await queryAiDictionary(item.de);
+      } catch (err) {
+        if (localRes) {
+          resolved = localRes;
+        } else {
+          throw err;
+        }
+      }
+    } else if (localRes) {
+      resolved = localRes;
+    }
+
+    if (!resolved) {
+      if (btn) {
+        btn.disabled = false;
+        btn.textContent = '✦ 校准';
+      }
+      toast(`「${item.de}」暂未收录在内置权威词库，可点进编辑看 Duden 或可选配置 AI 查生僻词。`);
+      return;
+    }
+
+    const updated = applyCalibrationToWord(id, resolved);
     render();
     toast(`✓ 已按权威词典校准「${updated?.de || item.de}」`);
   } catch (err) {
@@ -1242,18 +1399,14 @@ async function calibrateSingleWord(id) {
       btn.disabled = false;
       btn.textContent = '✦ 校准';
     }
-    toast(`校准失败：${err.message || '请检查 AI Key 或网络'}`);
+    toast(`校准失败：${err.message || '请稍后重试'}`);
   }
 }
 
 let calibrationCancelled = false;
 
-function openBatchCalibrationModal() {
-  if (!aiConfig.enabled || !aiConfig.apiKey) {
-    toast('先花 1 分钟填好 AI Key，即可一键批量校准所有词条。');
-    openAiSettingsModal();
-    return;
-  }
+async function openBatchCalibrationModal() {
+  await builtInDictReady;
   const all = vocabValues();
   const uncalibrated = all.filter(x => !isWordCalibrated(x));
   if (!all.length) {
@@ -1268,13 +1421,18 @@ function openBatchCalibrationModal() {
   let targetTotal = 0;
   let currentWord = '';
   let logs = [];
+  const hasAi = !!(aiConfig.enabled && aiConfig.apiKey);
+  const dictTotal = builtInDict.count || Object.keys(LOCAL_DE_DICT).length;
 
   const renderCalModal = () => {
     const pct = targetTotal ? Math.round((doneCount / targetTotal) * 100) : 0;
     modal(`<div class="ai-modal">
-      <div class="eyebrow">DICTIONARY CALIBRATION · 权威词典批量校准</div>
+      <div class="eyebrow">DICTIONARY CALIBRATION · 权威词典一键校准</div>
       <h2>一键校准我的德语词本</h2>
-      <p class="dialog-note">使用当前已启用的 <strong>${esc(AI_PRESETS[aiConfig.preset]?.name?.split('（')[0] || 'AI')} 词典</strong>，按 Duden / 朗氏规范为词本补全<strong>冠词/复数/动词三态 + 1–5 条英中严格对齐释义 + 实用例句</strong>。<br>记忆花园的复习时间与熟练度会<strong>100% 完整保留</strong>。</p>
+      <p class="dialog-note">${hasAi
+        ? `优先使用内置权威词库（${dictTotal} 词免 Key 秒校），未收录生僻词自动调用 <strong>${esc(AI_PRESETS[aiConfig.preset]?.name?.split('（')[0] || 'AI')} 词典</strong>。`
+        : `直接使用已内置的 <strong>Duden / 朗氏精编词库（共 ${dictTotal} 词 · 无需任何 API Key · 离线可用）</strong>，自动补全<strong>冠词/复数/动词三态 + 1–5 条英中严格对齐释义 + 实用例句</strong>。`}
+        <br>记忆花园的复习时间与熟练度会<strong>100% 完整保留</strong>。</p>
       <div class="vocab-mini-stats">
         <span><strong>${all.length}</strong>词本总数</span>
         <span><strong>${uncalibrated.length}</strong>待校准旧词</span>
@@ -1284,17 +1442,17 @@ function openBatchCalibrationModal() {
         <div class="cal-progress-wrap">
           <div class="cal-progress-head">
             <span>${running ? `正在校准：${esc(currentWord)}…` : calibrationCancelled ? '已手动停止校准' : '校准完成'}</span>
-            <b>${doneCount} / ${targetTotal}（成功 ${okCount}${failCount ? `，失败 ${failCount}` : ''}）</b>
+            <b>${doneCount} / ${targetTotal}（成功 ${okCount}${failCount ? `，未收录/跳过 ${failCount}` : ''}）</b>
           </div>
           <div class="bar"><i style="width:${pct}%"></i></div>
         </div>
-        ${logs.length ? `<div class="cal-log">${logs.slice(-6).map(l => `<div class="cal-log-row ${l.ok ? 'ok' : 'err'}"><span>${l.ok ? '✓' : '×'} ${esc(l.title)}</span><small>${esc(l.detail)}</small></div>`).join('')}</div>` : ''}
+        ${logs.length ? `<div class="cal-log">${logs.slice(-6).map(l => `<div class="cal-log-row ${l.ok ? 'ok' : 'err'}"><span>${l.ok ? '✓' : '·'} ${esc(l.title)}</span><small>${esc(l.detail)}</small></div>`).join('')}</div>` : ''}
       ` : ''}
       <div class="actions">
         ${running ? `
           <button type="button" class="secondary danger-action" id="stopCalBtn">停止校准</button>
         ` : `
-          ${uncalibrated.length ? `<button type="button" class="primary" id="calPendingBtn">校准待处理旧词（${uncalibrated.length} 个）→</button>` : ''}
+          ${uncalibrated.length ? `<button type="button" class="primary" id="calPendingBtn">一键校准待处理旧词（${uncalibrated.length} 个）→</button>` : ''}
           <button type="button" class="${uncalibrated.length ? 'secondary' : 'primary'}" id="calAllBtn">全部重新校准（${all.length} 个）</button>
           <button type="button" class="text-btn" id="closeCalBtn">关闭</button>
         `}
@@ -1317,28 +1475,40 @@ function openBatchCalibrationModal() {
         currentWord = item.de;
         renderCalModal();
         try {
-          const aiRes = await queryAiDictionary(item.de);
-          const updated = applyCalibrationToWord(item.id, aiRes);
-          okCount++;
-          logs.push({
-            ok: true,
-            title: updated.de,
-            detail: `${updated.meta ? updated.meta + ' · ' : ''}${updated.senses.length} 条对齐释义`
-          });
+          let resolved = lookupLocalGerman(item.de);
+          let usedRemoteAi = false;
+          if (!resolved && hasAi) {
+            resolved = await queryAiDictionary(item.de);
+            usedRemoteAi = true;
+          }
+          if (resolved) {
+            const updated = applyCalibrationToWord(item.id, resolved);
+            okCount++;
+            logs.push({
+              ok: true,
+              title: updated.de,
+              detail: `${updated.meta ? updated.meta + ' · ' : ''}${updated.senses.length} 条对齐释义`
+            });
+          } else {
+            failCount++;
+            logs.push({ ok: false, title: item.de, detail: '内置词库暂未收录（保留原词条）' });
+          }
+          doneCount++;
+          renderCalModal();
+          if (usedRemoteAi && !calibrationCancelled && doneCount < targetTotal) {
+            await new Promise(r => setTimeout(r, 250));
+          }
         } catch (err) {
           failCount++;
           logs.push({ ok: false, title: item.de, detail: err.message || '请求失败' });
-        }
-        doneCount++;
-        renderCalModal();
-        if (!calibrationCancelled && doneCount < targetTotal) {
-          await new Promise(r => setTimeout(r, 250));
+          doneCount++;
+          renderCalModal();
         }
       }
       running = false;
       render();
       renderCalModal();
-      toast(`词本校准完成：成功 ${okCount} 个${failCount ? `，失败 ${failCount} 个` : ''}。`);
+      toast(`词本校准完成：成功校准 ${okCount} 个${failCount ? `，未收录/跳过 ${failCount} 个` : ''}。`);
     };
 
     if ($('#calPendingBtn')) $('#calPendingBtn').onclick = () => runBatch(uncalibrated);
@@ -1363,9 +1533,9 @@ function openAiSettingsModal() {
     const isGemini = selectedPreset === 'gemini';
     const showAdvancedDirectly = selectedPreset === 'custom';
     modal(`<div class="ai-modal">
-      <div class="eyebrow">AI LEXICOGRAPHER · 默认 GOOGLE GEMINI 词典引擎</div>
-      <h2>配置 AI 精准德语词典</h2>
-      <p class="dialog-note">免费公开翻译接口往往释义不全、英中错位。默认接入 <strong>Google Gemini 原生词典</strong>（通过官方 Schema 强制返回严格 1-to-1 对齐释义），自动补全<strong>冠词/复数/动词三态 + 例句</strong>。API Key 仅保存在当前浏览器本地。</p>
+      <div class="eyebrow">OPTIONAL AI EXTENSION · 选配扩展（日常词库已免 Key 内置）</div>
+      <h2>词典引擎与可选 AI 扩展</h2>
+      <p class="dialog-note">本站已内置 <strong>Duden / 朗氏规范德语词库（覆盖全教材 32 课 + A1–B1 高频词，免 Key 离线可用）</strong>，日常查词与旧词校准已直接生效。<br>如果你经常查 <strong>C1/C2 专业生僻词或复杂整句</strong>，才需要选配一个 AI 词典 Key；API Key 仅保存在本机浏览器。</p>
       <div class="ai-preset-grid">
         ${Object.entries(AI_PRESETS).map(([k, info]) => `<button type="button" class="ai-preset-btn ${selectedPreset === k ? 'selected' : ''}" data-ai-preset="${k}"><strong>${esc(info.name.split('（')[0])}</strong><small>${esc((info.name.match(/（(.+)）/) || [])[1] || '任意兼容接口')}</small></button>`).join('')}
       </div>
@@ -1435,7 +1605,7 @@ function openAiSettingsModal() {
         saveAiConfig();
         $('#lesson').close();
         render();
-        toast('已切回免 Key 基础词典模式。');
+        toast('已切回免 Key 内置权威词库模式。');
       };
     }
     if ($('#saveAndTestAiBtn')) {
@@ -1455,6 +1625,7 @@ function openAiSettingsModal() {
         const candidate = { preset: selectedPreset, apiKey, url, model, enabled: true };
         try {
           const sample = await queryAiDictionary('Schloss', candidate);
+          if (sample.usedModel) candidate.model = sample.usedModel;
           aiConfig = candidate;
           saveAiConfig();
           // Clear non-AI cached entries so future lookups use AI automatically.
@@ -1463,7 +1634,7 @@ function openAiSettingsModal() {
           }
           save();
           const uncalCount = vocabValues().filter(x => !isWordCalibrated(x)).length;
-          box.innerHTML = `<div class="feedback"><strong>✓ 连接成功！AI 精准词典已启用</strong><p>实测 “${esc(sample.lemma)}”（${esc(sample.meta)}）：${esc(formatInlineSenses(sample.senses))}</p></div>${uncalCount ? `<button type="button" class="primary wide" id="startCalAfterAi" style="margin-top:8px"><span>立即一键校准已保存的 ${uncalCount} 个旧词</span><span>→</span></button>` : ''}`;
+          box.innerHTML = `<div class="feedback"><strong>✓ 连接成功！AI 精准词典已启用${sample.usedModel ? `（模型：${esc(sample.usedModel)}）` : ''}</strong><p>实测 “${esc(sample.lemma)}”（${esc(sample.meta)}）：${esc(formatInlineSenses(sample.senses))}</p></div>${uncalCount ? `<button type="button" class="primary wide" id="startCalAfterAi" style="margin-top:8px"><span>立即一键校准已保存的 ${uncalCount} 个旧词</span><span>→</span></button>` : ''}`;
           if ($('#startCalAfterAi')) $('#startCalAfterAi').onclick = openBatchCalibrationModal;
           btn.disabled = false;
           btn.textContent = '✓ 已启用，关闭弹窗';
@@ -1473,7 +1644,8 @@ function openAiSettingsModal() {
           };
           toast('AI 精准德语词典已启用！');
         } catch (err) {
-          box.innerHTML = `<div class="feedback warn"><strong>连接测试未通过</strong><p>${esc(err.message || '网络或 Key 错误，请检查接口地址、模型名及余额/权限。')}</p></div>`;
+          const friendlyMsg = formatAiErrorMessage(err, isGemini);
+          box.innerHTML = `<div class="feedback warn"><strong>连接测试未通过</strong><p>${esc(friendlyMsg)}</p></div>`;
           btn.disabled = false;
           btn.textContent = '重新测试并启用 →';
         }
@@ -1491,7 +1663,7 @@ function renderVocabDraftCard() {
     return `<div class="vocab-placeholder">
       <div class="vocab-placeholder-copy">
         <strong>输入任意德语单词或短语，生成英中严格一一对应的常用翻译</strong>
-        <p>每个义项英文与中文成对展示（按常用度最多 5 条，有几条显示几条，绝不错位）。${aiConfig.enabled ? '当前已启用 <b>✦ AI 专业词典</b>，自动附带冠词、复数与例句。' : '未配置 Key 时使用内置精编词库与免费兜底，也可以点右上角 <b>✦ 配置 AI 词典</b> 获得母语级精准释义。'}</p>
+        <p>已内置 <strong>Duden / 朗氏规范德语权威词库</strong>（覆盖全教材 32 课 + A1–B1 高频词，支持自动补全变音符 ä/ö/ü 与动词变位/名词复数，无需任何 Key）。${aiConfig.enabled ? '当前同时已启用 <b>✦ AI 生僻词扩展</b>。' : ''}</p>
       </div>
       <div class="vocab-samples">
         <span>试试看：</span>
@@ -1532,7 +1704,7 @@ function renderVocabDraftCard() {
       </div>
       <div class="aligned-editor-foot">
         ${rows.length < TOP_MEANINGS_LIMIT ? `<button type="button" class="text-btn meaning-add-btn" id="addSenseRowBtn">+ 补充一条英中对应释义（最多 5 条）</button>` : '<span></span>'}
-        ${!aiConfig.enabled ? `<button type="button" class="text-btn ai-upgrade-link" id="openAiFromDraft">✦ 开启 AI 词典，释义更精准完整 →</button>` : ''}
+        ${!aiConfig.enabled && !['dict', 'local', 'saved'].includes(vocabDraft.provider) ? `<button type="button" class="text-btn ai-upgrade-link" id="openAiFromDraft">✦ 未收录词 · 可选配置 AI 词典 →</button>` : ''}
       </div>
     </div>
 
@@ -1574,7 +1746,7 @@ function renderVocabHome() {
             <div class="eyebrow">DE → EN ↔ 中文（逐条对齐）</div>
             <h2>德语生词翻译台</h2>
           </div>
-          <button type="button" class="ai-config-pill ${aiConfig.enabled ? 'active' : ''}" id="openAiConfigBtn">${aiConfig.enabled ? (aiConfig.preset === 'gemini' ? '✦ Gemini 词典已开启' : '✦ AI 词典已开启') : '✦ 连接 Google Gemini 词典'}</button>
+          <button type="button" class="ai-config-pill active" id="openAiConfigBtn">${aiConfig.enabled ? (aiConfig.preset === 'gemini' ? '✦ Gemini 词典已开启' : '✦ AI 词典已开启') : `✓ 内置权威词库${builtInDict.count ? ` · ${builtInDict.count} 词` : ''}`}</button>
         </div>
         <form class="vocab-form" id="vocabForm">
           <input id="vocabInput" type="text" lang="de" autocomplete="off" autocapitalize="off" spellcheck="false" value="${esc(vocabInputValue)}" placeholder="输入德语单词或短语，如 der Zug、Schloss、bequem…" aria-label="输入德语单词">

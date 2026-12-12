@@ -8,6 +8,14 @@ const TOP_MEANINGS_LIMIT = 5;
 const AI_STORAGE_KEY = 'wortbild-ai-v1';
 
 const AI_PRESETS = {
+  gemini: {
+    name: 'Google Gemini（推荐 · 免费额度 · 原生结构化词典）',
+    url: 'https://generativelanguage.googleapis.com/v1beta/models',
+    model: 'gemini-2.5-flash',
+    keyUrl: 'https://aistudio.google.com/apikey',
+    nativeGemini: true,
+    tip: 'Google AI Studio 免费额度即可使用，原生强制 JSON 结构输出，德英中对齐最稳。'
+  },
   deepseek: {
     name: 'DeepSeek（国内直连 · 德英中精准）',
     url: 'https://api.deepseek.com/chat/completions',
@@ -21,13 +29,6 @@ const AI_PRESETS = {
     model: 'Qwen/Qwen2.5-7B-Instruct',
     keyUrl: 'https://cloud.siliconflow.cn/account/ak',
     tip: '国内直连无需代理，内置免费 Qwen2.5-7B 模型，注册拿 Key 即可免费使用。'
-  },
-  gemini: {
-    name: 'Google Gemini（免费额度 · 速度极快）',
-    url: 'https://generativelanguage.googleapis.com/v1beta/openai/chat/completions',
-    model: 'gemini-2.5-flash',
-    keyUrl: 'https://aistudio.google.com/apikey',
-    tip: 'Google AI Studio 提供免费 API 额度，德语词典质量极高（需要能访问 Google 的网络）。'
   },
   openai: {
     name: 'OpenAI（GPT-4o-mini）',
@@ -49,21 +50,25 @@ function loadAiConfig() {
   try {
     const raw = JSON.parse(localStorage.getItem(AI_STORAGE_KEY));
     if (raw && typeof raw === 'object') {
-      const preset = AI_PRESETS[raw.preset] ? raw.preset : 'deepseek';
+      const preset = AI_PRESETS[raw.preset] ? raw.preset : 'gemini';
+      let url = String(raw.url || AI_PRESETS[preset].url || '').trim();
+      if (preset === 'gemini' && /\/openai\/chat\/completions/i.test(url)) {
+        url = AI_PRESETS.gemini.url;
+      }
       return {
         preset,
         apiKey: String(raw.apiKey || '').trim(),
-        url: String(raw.url || AI_PRESETS[preset].url || '').trim(),
+        url,
         model: String(raw.model || AI_PRESETS[preset].model || '').trim(),
         enabled: !!raw.enabled && !!String(raw.apiKey || '').trim()
       };
     }
   } catch {}
   return {
-    preset: 'deepseek',
+    preset: 'gemini',
     apiKey: '',
-    url: AI_PRESETS.deepseek.url,
-    model: AI_PRESETS.deepseek.model,
+    url: AI_PRESETS.gemini.url,
+    model: AI_PRESETS.gemini.model,
     enabled: false
   };
 }
@@ -534,28 +539,84 @@ function renderRefLinks(de) {
   return `<div class="vocab-ref-links"><span>权威核对：</span><a href="https://www.duden.de/suchen/dudenonline/${q}" target="_blank" rel="noopener noreferrer">Duden ↗</a><a href="https://www.dwds.de/wb/${q}" target="_blank" rel="noopener noreferrer">DWDS ↗</a><a href="https://www.godic.net/dicts/de/${q}" target="_blank" rel="noopener noreferrer">德语助手 ↗</a></div>`;
 }
 
+const GEMINI_DICT_SCHEMA = {
+  type: 'OBJECT',
+  properties: {
+    lemma: { type: 'STRING' },
+    pos: { type: 'STRING' },
+    meta: { type: 'STRING' },
+    senses: {
+      type: 'ARRAY',
+      items: {
+        type: 'OBJECT',
+        properties: {
+          en: { type: 'STRING' },
+          zh: { type: 'STRING' }
+        },
+        required: ['en', 'zh']
+      }
+    },
+    exampleDe: { type: 'STRING' },
+    exampleZh: { type: 'STRING' }
+  },
+  required: ['lemma', 'pos', 'meta', 'senses', 'exampleDe', 'exampleZh']
+};
+
 async function queryAiDictionary(de, cfg = aiConfig) {
   if (!cfg?.enabled || !cfg?.apiKey || !cfg?.url || !cfg?.model) {
     throw new Error('AI 未配置');
   }
-  const body = {
-    model: cfg.model,
-    temperature: 0.1,
-    messages: [
-      { role: 'system', content: AI_SYSTEM_PROMPT },
-      { role: 'user', content: `请按权威德语词典规范校准并查询德语词条：${de}` }
-    ]
-  };
-  const data = await fetchJsonWithTimeout(cfg.url, {
-    method: 'POST',
-    headers: {
-      'Content-Type': 'application/json',
-      Authorization: `Bearer ${cfg.apiKey}`
-    },
-    body,
-    timeoutMs: 20000
-  });
-  const content = data?.choices?.[0]?.message?.content;
+  const useNativeGemini =
+    cfg.preset === 'gemini' || /generativelanguage\.googleapis\.com\/v1beta\/models/i.test(cfg.url);
+
+  let content = '';
+  if (useNativeGemini) {
+    const rawBase = cleanSpace(cfg.url);
+    const baseUrl = /\/openai\/chat\/completions/i.test(rawBase)
+      ? AI_PRESETS.gemini.url
+      : rawBase.replace(/\/+$/, '');
+    const modelName = cleanSpace(cfg.model || AI_PRESETS.gemini.model);
+    const endpoint = /generateContent$/i.test(baseUrl)
+      ? baseUrl
+      : `${baseUrl}/${encodeURIComponent(modelName)}:generateContent`;
+    const data = await fetchJsonWithTimeout(endpoint, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        'x-goog-api-key': cfg.apiKey
+      },
+      body: {
+        system_instruction: { parts: [{ text: AI_SYSTEM_PROMPT }] },
+        contents: [{ role: 'user', parts: [{ text: `请按权威德语词典规范校准并查询德语词条：${de}` }] }],
+        generationConfig: {
+          temperature: 0.1,
+          responseMimeType: 'application/json',
+          responseSchema: GEMINI_DICT_SCHEMA
+        }
+      },
+      timeoutMs: 20000
+    });
+    content = (data?.candidates?.[0]?.content?.parts || []).map(p => p?.text || '').join('');
+  } else {
+    const data = await fetchJsonWithTimeout(cfg.url, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        Authorization: `Bearer ${cfg.apiKey}`
+      },
+      body: {
+        model: cfg.model,
+        temperature: 0.1,
+        messages: [
+          { role: 'system', content: AI_SYSTEM_PROMPT },
+          { role: 'user', content: `请按权威德语词典规范校准并查询德语词条：${de}` }
+        ]
+      },
+      timeoutMs: 20000
+    });
+    content = data?.choices?.[0]?.message?.content || '';
+  }
+
   if (!content) throw new Error('AI 返回内容为空');
   const jsonText = String(content)
     .replace(/^```(?:json)?\s*/i, '')
@@ -1291,43 +1352,64 @@ function openBatchCalibrationModal() {
 
 // ===== AI Dictionary Settings Modal =====
 function openAiSettingsModal() {
-  let selectedPreset = aiConfig.preset || 'deepseek';
+  let selectedPreset = aiConfig.preset || 'gemini';
   const renderAiModal = () => {
-    const p = AI_PRESETS[selectedPreset] || AI_PRESETS.deepseek;
-    const currentUrl = selectedPreset === aiConfig.preset && aiConfig.url ? aiConfig.url : p.url;
+    const p = AI_PRESETS[selectedPreset] || AI_PRESETS.gemini;
+    let currentUrl = selectedPreset === aiConfig.preset && aiConfig.url ? aiConfig.url : p.url;
+    if (selectedPreset === 'gemini' && /\/openai\/chat\/completions/i.test(currentUrl)) {
+      currentUrl = AI_PRESETS.gemini.url;
+    }
     const currentModel = selectedPreset === aiConfig.preset && aiConfig.model ? aiConfig.model : p.model;
+    const isGemini = selectedPreset === 'gemini';
+    const showAdvancedDirectly = selectedPreset === 'custom';
     modal(`<div class="ai-modal">
-      <div class="eyebrow">AI LEXICOGRAPHER · 专业三语词典引擎</div>
+      <div class="eyebrow">AI LEXICOGRAPHER · 默认 GOOGLE GEMINI 词典引擎</div>
       <h2>配置 AI 精准德语词典</h2>
-      <p class="dialog-note">免费公开翻译接口往往释义不全、英中错位。配置一个 AI Key 后，每个德语词都会生成<strong>精准的词性/冠词/复数 + 1–5 条英中严格一一对应的常用释义 + 地道德语例句</strong>。API Key 仅保存在当前浏览器本地。</p>
+      <p class="dialog-note">免费公开翻译接口往往释义不全、英中错位。默认接入 <strong>Google Gemini 原生词典</strong>（通过官方 Schema 强制返回严格 1-to-1 对齐释义），自动补全<strong>冠词/复数/动词三态 + 例句</strong>。API Key 仅保存在当前浏览器本地。</p>
       <div class="ai-preset-grid">
         ${Object.entries(AI_PRESETS).map(([k, info]) => `<button type="button" class="ai-preset-btn ${selectedPreset === k ? 'selected' : ''}" data-ai-preset="${k}"><strong>${esc(info.name.split('（')[0])}</strong><small>${esc((info.name.match(/（(.+)）/) || [])[1] || '任意兼容接口')}</small></button>`).join('')}
       </div>
       <div class="ai-preset-tip">
-        <p>${esc(p.tip)}${p.keyUrl ? ` <a href="${p.keyUrl}" target="_blank" rel="noopener noreferrer">去获取 Key ↗</a>` : ''}</p>
+        <p>${esc(p.tip)}${p.keyUrl ? ` <a href="${p.keyUrl}" target="_blank" rel="noopener noreferrer">${isGemini ? '1. 点此打开 Google AI Studio 复制免费 Key ↗' : '去获取 Key ↗'}</a>` : ''}</p>
       </div>
       <div class="ai-form-fields">
         <label class="vocab-note-field">
-          <span>API Key（仅存本机浏览器）</span>
+          <span>${isGemini ? '2. 粘贴你的 Google Gemini API Key（仅存本机浏览器）' : 'API Key（仅存本机浏览器）'}</span>
           <div class="sync-token-row">
-            <input id="aiKeyInput" type="password" autocomplete="off" spellcheck="false" value="${esc(aiConfig.apiKey || '')}" placeholder="粘贴你的 API Key…">
+            <input id="aiKeyInput" type="password" autocomplete="off" spellcheck="false" value="${esc(aiConfig.apiKey || '')}" placeholder="${isGemini ? '粘贴你的 Gemini API Key（AIza...）' : '粘贴你的 API Key…'}">
             <button type="button" class="secondary" id="toggleAiKeyVis">显示</button>
           </div>
         </label>
-        <div class="vocab-fields">
-          <label class="vocab-note-field">
-            <span>接口地址（Chat Completions URL）</span>
-            <input id="aiUrlInput" type="text" value="${esc(currentUrl)}" placeholder="https://.../chat/completions">
-          </label>
-          <label class="vocab-note-field">
-            <span>模型名称</span>
-            <input id="aiModelInput" type="text" value="${esc(currentModel)}" placeholder="如 deepseek-chat / gemini-2.5-flash">
-          </label>
-        </div>
+        ${showAdvancedDirectly ? `
+          <div class="vocab-fields">
+            <label class="vocab-note-field">
+              <span>接口地址（Chat Completions URL）</span>
+              <input id="aiUrlInput" type="text" value="${esc(currentUrl)}" placeholder="https://.../chat/completions">
+            </label>
+            <label class="vocab-note-field">
+              <span>模型名称</span>
+              <input id="aiModelInput" type="text" value="${esc(currentModel)}" placeholder="如 gpt-4o-mini">
+            </label>
+          </div>
+        ` : `
+          <details class="sync-advanced">
+            <summary>高级设置（模型 / 接口地址，默认 ${esc(currentModel)}）</summary>
+            <div class="vocab-fields" style="margin-top:8px">
+              <label class="vocab-note-field">
+                <span>接口地址</span>
+                <input id="aiUrlInput" type="text" value="${esc(currentUrl)}" placeholder="${esc(p.url)}">
+              </label>
+              <label class="vocab-note-field">
+                <span>模型名称</span>
+                <input id="aiModelInput" type="text" value="${esc(currentModel)}" placeholder="${esc(p.model)}">
+              </label>
+            </div>
+          </details>
+        `}
       </div>
       <div id="aiTestResult" aria-live="polite"></div>
       <div class="actions">
-        <button type="button" class="primary" id="saveAndTestAiBtn">测试连接并启用 AI 词典 →</button>
+        <button type="button" class="primary" id="saveAndTestAiBtn">${isGemini ? '测试连接并启用 Gemini 词典 →' : '测试连接并启用 AI 词典 →'}</button>
         ${aiConfig.enabled ? '<button type="button" class="secondary danger-action" id="disableAiBtn">停用 AI 词典</button>' : ''}
       </div>
     </div>`);
@@ -1492,7 +1574,7 @@ function renderVocabHome() {
             <div class="eyebrow">DE → EN ↔ 中文（逐条对齐）</div>
             <h2>德语生词翻译台</h2>
           </div>
-          <button type="button" class="ai-config-pill ${aiConfig.enabled ? 'active' : ''}" id="openAiConfigBtn">${aiConfig.enabled ? `✦ AI 词典已开启` : `✦ 配置 AI 精准词典`}</button>
+          <button type="button" class="ai-config-pill ${aiConfig.enabled ? 'active' : ''}" id="openAiConfigBtn">${aiConfig.enabled ? (aiConfig.preset === 'gemini' ? '✦ Gemini 词典已开启' : '✦ AI 词典已开启') : '✦ 连接 Google Gemini 词典'}</button>
         </div>
         <form class="vocab-form" id="vocabForm">
           <input id="vocabInput" type="text" lang="de" autocomplete="off" autocapitalize="off" spellcheck="false" value="${esc(vocabInputValue)}" placeholder="输入德语单词或短语，如 der Zug、Schloss、bequem…" aria-label="输入德语单词">

@@ -322,24 +322,62 @@ const LOCAL_DE_DICT = {
   }
 };
 
-let builtInDict = { entries: {}, forms: {}, count: 0, loaded: false, extLoaded: false };
+let builtInDict = { entries: {}, forms: {}, count: 0, loaded: false, extLoaded: false, ext2Loaded: false };
 
-async function loadDictTier(url, isExt = false) {
-  if (typeof fetch !== 'function') {
-    if (isExt) builtInDict.extLoaded = true;
+function mergeAltEntries(targetEntry, alts) {
+  if (!targetEntry || !Array.isArray(alts) || !alts.length) return;
+  const sig = obj => `${cleanSpace(obj?.lemma || '').toLowerCase()}||${cleanSpace(obj?.pos || '').toLowerCase()}`;
+  const seen = new Set([sig(targetEntry), ...(Array.isArray(targetEntry.alt) ? targetEntry.alt.map(sig) : [])]);
+  const list = Array.isArray(targetEntry.alt) ? [...targetEntry.alt] : [];
+  for (const a of alts) {
+    if (!a || !a.lemma) continue;
+    const s = sig(a);
+    if (seen.has(s)) continue;
+    seen.add(s);
+    list.push(a);
+  }
+  if (list.length) targetEntry.alt = list;
+}
+
+async function loadDictTier(url, tier = 'core') {
+  const markDone = () => {
+    if (tier === 'ext') builtInDict.extLoaded = true;
+    else if (tier === 'ext2') builtInDict.ext2Loaded = true;
     else builtInDict.loaded = true;
+  };
+  if (typeof fetch !== 'function') {
+    markDone();
     return builtInDict;
   }
   try {
-    const data = await fetchJsonWithTimeout(url, { timeoutMs: 12000 });
+    const data = await fetchJsonWithTimeout(url, { timeoutMs: 14000 });
     if (data && data.entries && typeof data.entries === 'object') {
-      Object.assign(builtInDict.entries, data.entries);
+      for (const [k, entry] of Object.entries(data.entries)) {
+        const prev = builtInDict.entries[k];
+        if (!prev) {
+          builtInDict.entries[k] = entry;
+        } else {
+          const prevAlts = prev.alt;
+          builtInDict.entries[k] = { ...entry };
+          mergeAltEntries(builtInDict.entries[k], prevAlts);
+          mergeAltEntries(builtInDict.entries[k], [prev]);
+          mergeAltEntries(builtInDict.entries[k], entry.alt);
+        }
+      }
+      if (data.alts && typeof data.alts === 'object') {
+        for (const [k, altList] of Object.entries(data.alts)) {
+          if (builtInDict.entries[k]) {
+            mergeAltEntries(builtInDict.entries[k], altList);
+          } else if (Array.isArray(altList) && altList.length) {
+            builtInDict.entries[k] = { ...altList[0], alt: altList.slice(1) };
+          }
+        }
+      }
       if (data.forms && typeof data.forms === 'object') {
         Object.assign(builtInDict.forms, data.forms);
       }
       builtInDict.count = Object.keys(builtInDict.entries).length;
-      if (isExt) builtInDict.extLoaded = true;
-      else builtInDict.loaded = true;
+      markDone();
       const btn = typeof document !== 'undefined' && document.getElementById('openAiConfigBtn');
       if (btn && !aiConfig.enabled) {
         btn.textContent = `✓ 内置权威词库 · ${builtInDict.count} 词`;
@@ -347,13 +385,13 @@ async function loadDictTier(url, isExt = false) {
       return builtInDict;
     }
   } catch {}
-  if (isExt) builtInDict.extLoaded = true;
-  else builtInDict.loaded = true;
+  markDone();
   return builtInDict;
 }
 
-const builtInDictReady = loadDictTier('./content/de-dict.json?v=14', false);
-const builtInDictExtReady = loadDictTier('./content/de-dict-ext.json?v=14', true);
+const builtInDictReady = loadDictTier('./content/de-dict.json?v=15', 'core');
+const builtInDictExtReady = loadDictTier('./content/de-dict-ext.json?v=15', 'ext');
+const builtInDictExt2Ready = loadDictTier('./content/de-dict-ext2.json?v=15', 'ext2');
 
 const VOCAB_SAMPLES = ['der Zug', 'Schloss', 'bequem', 'aufstehen'];
 const POS_LABELS = {
@@ -868,14 +906,88 @@ function resolveGermanMorphology(bare) {
   return null;
 }
 
+function formatSibling(hit, fromBuiltIn, fallbackDe = '') {
+  return {
+    lemma: hit.lemma || fallbackDe,
+    meta: hit.meta || '',
+    pos: hit.pos || '',
+    senses: normalizeSenses(hit.senses),
+    note: hit.note || '',
+    calibrated: true,
+    provider: fromBuiltIn ? 'dict' : 'local'
+  };
+}
+
+function orderHomographCandidates(rawInput, resolved) {
+  const { hit, fromBuiltIn, matchedKey } = resolved;
+  const rawList = [hit, ...(Array.isArray(hit.alt) ? hit.alt : [])];
+  // If user looked up a key directly (e.g. "macht") that ALSO exists in forms (e.g. macht -> machen), include form target!
+  const kFormTarget = matchedKey && builtInDict.forms[matchedKey];
+  if (kFormTarget && builtInDict.entries[kFormTarget]) {
+    rawList.push(builtInDict.entries[kFormTarget]);
+  }
+  const seen = new Set();
+  const deduped = [];
+  for (const item of rawList) {
+    if (!item || !item.lemma) continue;
+    const s = `${cleanSpace(item.lemma).toLowerCase()}||${cleanSpace(item.pos).toLowerCase()}`;
+    if (seen.has(s)) continue;
+    seen.add(s);
+    deduped.push(formatSibling(item, fromBuiltIn, rawInput));
+  }
+  if (!deduped.length) return null;
+
+  const trimmed = cleanSpace(rawInput);
+  const artMatch = trimmed.match(/^(der|die|das)\s+/i);
+  const bareOrig = stripArticle(trimmed);
+  const isCap = /^[A-ZÄÖÜ]/.test(bareOrig);
+
+  let ordered = [...deduped];
+  if (artMatch) {
+    const artPrefix = `${artMatch[1].toLowerCase()} `;
+    ordered.sort((a, b) => {
+      const aHit = a.lemma.toLowerCase().startsWith(artPrefix) ? 0 : 1;
+      const bHit = b.lemma.toLowerCase().startsWith(artPrefix) ? 0 : 1;
+      return aHit - bHit;
+    });
+  } else if (isCap) {
+    ordered.sort((a, b) => {
+      const aHit = a.pos === 'noun' ? 0 : 1;
+      const bHit = b.pos === 'noun' ? 0 : 1;
+      return aHit - bHit;
+    });
+  } else {
+    ordered.sort((a, b) => {
+      const aHit = a.pos !== 'noun' ? 0 : 1;
+      const bHit = b.pos !== 'noun' ? 0 : 1;
+      return aHit - bHit;
+    });
+  }
+
+  return {
+    ...ordered[0],
+    siblings: ordered
+  };
+}
+
 function lookupLocalGerman(de) {
   const key = vocabKey(de);
   const bare = vocabKey(stripArticle(de));
-  let resolved = resolveBuiltInEntry(key) || resolveBuiltInEntry(bare);
+  let resolved = null;
+  let matchedKey = '';
+  const tryKey = k => {
+    const r = resolveBuiltInEntry(k);
+    if (r) {
+      resolved = r;
+      matchedKey = k;
+      return true;
+    }
+    return false;
+  };
+  tryKey(key) || tryKey(bare);
   if (!resolved && bare) {
     for (const cand of umlautCandidates(bare)) {
-      resolved = resolveBuiltInEntry(vocabKey(cand));
-      if (resolved) break;
+      if (tryKey(vocabKey(cand))) break;
     }
   }
   if (!resolved && bare) {
@@ -888,16 +1000,39 @@ function lookupLocalGerman(de) {
     }
   }
   if (!resolved?.hit) return null;
-  const { hit, fromBuiltIn } = resolved;
-  return {
-    lemma: hit.lemma || de,
-    meta: hit.meta || '',
-    pos: hit.pos || '',
-    senses: normalizeSenses(hit.senses),
-    note: hit.note || '',
-    calibrated: true,
-    provider: fromBuiltIn ? 'dict' : 'local'
-  };
+  return orderHomographCandidates(de, { ...resolved, matchedKey });
+}
+
+function resolveGermanCompound(de) {
+  const bare = vocabKey(stripArticle(de));
+  if (!bare || bare.length < 8 || /\s/.test(bare)) return null;
+  const fugen = ['', 's', 'es', 'n', 'en', 'er'];
+  // Prefer longer head noun on the right (at least 4 chars) and meaningful modifier on the left (at least 3 chars)
+  for (let i = 3; i <= bare.length - 4; i++) {
+    const left = bare.slice(0, i);
+    const leftEntry = resolveBuiltInEntry(left);
+    if (!leftEntry?.hit || leftEntry.hit.pos === 'article' || leftEntry.hit.pos === 'pronoun') continue;
+    for (const f of fugen) {
+      if (f && !bare.startsWith(f, i)) continue;
+      const right = bare.slice(i + f.length);
+      if (right.length < 4) continue;
+      const rightEntry = resolveBuiltInEntry(right);
+      if (!rightEntry?.hit || rightEntry.hit.pos !== 'noun') continue;
+      const artMatch = cleanSpace(rightEntry.hit.lemma).match(/^(der|die|das)\s+/i);
+      const article = artMatch ? artMatch[1].toLowerCase() : '';
+      const origBare = stripArticle(de);
+      const capHead = origBare ? origBare[0].toUpperCase() + origBare.slice(1) : bare;
+      const leftZh = normalizeSenses(leftEntry.hit.senses)[0]?.zh?.split('；')[0] || '';
+      const rightZh = normalizeSenses(rightEntry.hit.senses)[0]?.zh?.split('；')[0] || '';
+      return {
+        article,
+        lemmaWithArticle: article ? `${article} ${capHead}` : capHead,
+        meta: rightEntry.hit.meta || '',
+        note: `复合词构成：${leftEntry.hit.lemma}${leftZh ? `（${leftZh}）` : ''} + ${rightEntry.hit.lemma}${rightZh ? `（${rightZh}）` : ''}`
+      };
+    }
+  }
+  return null;
 }
 
 // ===== Layer 3: Strict 1-to-1 Aligned Free Fallback (Multi-POS round-robin + auto-umlaut) =====
@@ -1092,7 +1227,7 @@ function cacheTranslation(de, result) {
   const senses = normalizeSenses(result.senses).filter(s => s.en && s.zh);
   if (!key || !senses.length) return;
   state.vocabCache[key] = {
-    v: 7,
+    v: 8,
     lemma: result.lemma || de,
     meta: result.meta || '',
     pos: result.pos || '',
@@ -1113,13 +1248,8 @@ function cacheTranslation(de, result) {
 }
 
 async function lookupBuiltInDualTier(de) {
-  await builtInDictReady;
-  let local = lookupLocalGerman(de);
-  if (!local && !builtInDict.extLoaded) {
-    await builtInDictExtReady;
-    local = lookupLocalGerman(de);
-  }
-  return local;
+  await Promise.all([builtInDictReady, builtInDictExtReady, builtInDictExt2Ready]);
+  return lookupLocalGerman(de);
 }
 
 async function translateGermanWord(rawDe, { forceRefresh = false } = {}) {
@@ -1132,6 +1262,7 @@ async function translateGermanWord(rawDe, { forceRefresh = false } = {}) {
   const existing = vocabByText(de);
   if (existing && !forceRefresh) {
     const senses = getVocabSenses(existing);
+    const localSibs = (await lookupBuiltInDualTier(de))?.siblings;
     return {
       de: existing.de,
       meta: existing.meta || '',
@@ -1140,13 +1271,14 @@ async function translateGermanWord(rawDe, { forceRefresh = false } = {}) {
       note: existing.note || '',
       calibrated: isWordCalibrated(existing),
       provider: existing.provider || 'saved',
-      existingId: existing.id
+      existingId: existing.id,
+      ...(localSibs && localSibs.length > 1 ? { siblings: localSibs } : {})
     };
   }
 
   const cached = state.vocabCache[key];
   const cacheIsAi = String(cached?.provider || '').startsWith('ai:');
-  const allowCache = !forceRefresh && cached?.v === 7 && cached.senses?.length && (!aiConfig.enabled || cacheIsAi);
+  const allowCache = !forceRefresh && cached?.v === 8 && cached.senses?.length && (!aiConfig.enabled || cacheIsAi);
   if (allowCache) {
     return {
       de: cached.lemma || de,
@@ -1160,7 +1292,7 @@ async function translateGermanWord(rawDe, { forceRefresh = false } = {}) {
     };
   }
 
-  // 1. If AI Dictionary is explicitly enabled, try AI first and fall back seamlessly to dual-tier built-in lexicon on error.
+  // 1. If AI Dictionary is explicitly enabled, try AI first and fall back seamlessly to 3-tier built-in lexicon on error.
   if (aiConfig.enabled && aiConfig.apiKey) {
     try {
       const aiRes = await queryAiDictionary(de);
@@ -1188,14 +1320,15 @@ async function translateGermanWord(rawDe, { forceRefresh = false } = {}) {
           note: existing?.note || localFallback.note || '',
           calibrated: true,
           provider: localFallback.provider,
-          existingId: existing?.id || ''
+          existingId: existing?.id || '',
+          ...(localFallback.siblings?.length > 1 ? { siblings: localFallback.siblings } : {})
         };
       }
       vocabError = `AI 词典调用失败（${err.message || '请检查 Key/网络'}），已回退基础词典`;
     }
   }
 
-  // 2. Dual-tier Duden/Langenscheidt-calibrated German lexicon (core + extended A1-C1 + morphology, zero API key!)
+  // 2. 3-Tier Duden/Langenscheidt-calibrated German lexicon (11,000+ lemmas + homographs + morphology, zero API key!)
   const local = await lookupBuiltInDualTier(de);
   if (local && local.senses.length) {
     return {
@@ -1206,18 +1339,28 @@ async function translateGermanWord(rawDe, { forceRefresh = false } = {}) {
       note: existing?.note || local.note || '',
       calibrated: true,
       provider: local.provider,
-      existingId: existing?.id || ''
+      existingId: existing?.id || '',
+      ...(local.siblings?.length > 1 ? { siblings: local.siblings } : {})
     };
   }
 
-  // 3. Free aligned fallback (strictly 1-to-1 paired rows) for rare out-of-dictionary words
+  // 3. Free aligned fallback (enriched with compound noun article & component breakdown if recognized)
+  const compound = resolveGermanCompound(de);
   const free = await queryAlignedFreeFallback(de);
+  let resolvedLemma = free.lemma || de;
+  let resolvedPos = free.pos || '';
+  let resolvedMeta = free.meta || '';
+  if (compound) {
+    if (!/^(der|die|das)\s+/i.test(resolvedLemma)) resolvedLemma = compound.lemmaWithArticle;
+    if (!resolvedPos) resolvedPos = 'noun';
+    if (!resolvedMeta && compound.meta) resolvedMeta = compound.meta;
+  }
   const result = {
-    de: free.lemma || de,
-    meta: free.meta || '',
-    pos: free.pos || '',
+    de: resolvedLemma,
+    meta: resolvedMeta,
+    pos: resolvedPos,
     ...sensesToLegacyFields(free.senses),
-    note: existing?.note || '',
+    note: existing?.note || compound?.note || '',
     provider: free.senses.length ? free.provider : 'manual',
     existingId: existing?.id || ''
   };
@@ -1482,7 +1625,7 @@ async function calibrateSingleWord(id) {
     btn.textContent = '校准中…';
   }
   try {
-    await Promise.all([builtInDictReady, builtInDictExtReady]);
+    await Promise.all([builtInDictReady, builtInDictExtReady, builtInDictExt2Ready]);
     const localRes = lookupLocalGerman(item.de);
     let resolved = null;
     if (aiConfig.enabled && aiConfig.apiKey) {
@@ -1523,7 +1666,7 @@ async function calibrateSingleWord(id) {
 let calibrationCancelled = false;
 
 async function openBatchCalibrationModal() {
-  await Promise.all([builtInDictReady, builtInDictExtReady]);
+  await Promise.all([builtInDictReady, builtInDictExtReady, builtInDictExt2Ready]);
   const all = vocabValues();
   const uncalibrated = all.filter(x => !isWordCalibrated(x));
   if (!all.length) {
@@ -1803,6 +1946,20 @@ function renderVocabDraftCard() {
       </div>
       <button type="button" class="secondary vocab-speak-btn" data-say="${esc(vocabDraft.de)}" aria-label="朗读德语单词">🔊 听发音</button>
     </div>
+    ${Array.isArray(vocabDraft.siblings) && vocabDraft.siblings.length > 1 ? `
+      <div class="vocab-homograph-bar" role="tablist" aria-label="同形多词性切换">
+        <span class="vocab-homograph-label">同形多词性</span>
+        ${vocabDraft.siblings.map((sib, i) => {
+          const isActive = vocabKey(sib.lemma) === vocabKey(vocabDraft.de) && cleanSpace(sib.pos).toLowerCase() === cleanSpace(vocabDraft.pos).toLowerCase();
+          const zhPreview = cleanSpace(sib.senses?.[0]?.zh || '').split('；')[0];
+          const posShort = POS_LABELS[String(sib.pos || '').toLowerCase()] || sib.pos || '';
+          return `<button type="button" class="vocab-homograph-tab ${isActive ? 'active' : ''}" data-homograph-idx="${i}">
+            <strong>${esc(sib.lemma)}</strong>
+            <span>${esc([posShort, zhPreview].filter(Boolean).join(' · '))}</span>
+          </button>`;
+        }).join('')}
+      </div>
+    ` : ''}
 
     <div class="aligned-editor">
       <div class="aligned-editor-head">
@@ -2037,6 +2194,29 @@ async function handleTranslateSubmit(customWord = '', { forceRefresh = false } =
 
 function bindVocabDraft() {
   bindAudio();
+  document.querySelectorAll('[data-homograph-idx]').forEach(btn => {
+    btn.onclick = () => {
+      if (!vocabDraft || !Array.isArray(vocabDraft.siblings)) return;
+      const sib = vocabDraft.siblings[Number(btn.dataset.homographIdx)];
+      if (!sib) return;
+      const saved = vocabByText(sib.lemma);
+      vocabDraft = {
+        de: sib.lemma,
+        meta: sib.meta || '',
+        pos: sib.pos || '',
+        ...sensesToLegacyFields(sib.senses),
+        note: saved?.note || sib.note || '',
+        calibrated: true,
+        provider: sib.provider || 'dict',
+        existingId: saved?.id || '',
+        siblings: vocabDraft.siblings
+      };
+      if ($('#vocabResult')) {
+        $('#vocabResult').innerHTML = renderVocabDraftCard();
+        bindVocabDraft();
+      }
+    };
+  });
   document.querySelectorAll('[data-sample]').forEach(b => {
     b.onclick = () => {
       vocabInputValue = b.dataset.sample;

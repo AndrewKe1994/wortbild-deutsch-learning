@@ -1108,3 +1108,51 @@
     margin-left: 0;
   }
 }
+
+.vocab-homograph-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 14px;
+  padding: 10px 12px;
+  border-radius: 9px;
+  background: #f4f7ec;
+  border: 1px solid #d9e2cc;
+}
+.vocab-homograph-label {
+  font-size: 11px;
+  font-weight: 600;
+  color: #5b7152;
+  letter-spacing: 0.03em;
+  margin-right: 2px;
+}
+.vocab-homograph-tab {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 6px;
+  padding: 6px 11px;
+  border-radius: 7px;
+  border: 1px solid #d5dec9;
+  background: #fffef9;
+  color: #364b37;
+  font-size: 12px;
+  cursor: pointer;
+  transition: background .15s, border-color .15s, color .15s;
+}
+.vocab-homograph-tab:hover {
+  background: #edf3e4;
+  border-color: #9bb08c;
+}
+.vocab-homograph-tab.active {
+  background: var(--green);
+  border-color: var(--green);
+  color: #fff;
+}
+.vocab-homograph-tab strong {
+  font-weight: 600;
+}
+.vocab-homograph-tab span {
+  font-size: 11px;
+  opacity: 0.85;
+}

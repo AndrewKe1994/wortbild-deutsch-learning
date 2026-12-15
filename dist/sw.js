@@ -1,6 +1,6 @@
 // Lightweight network-first service worker enabling native PWA "Install App" on Android & clean updates.
-const CACHE_NAME = 'wortbild-shell-v15';
-const SHELL_URLS = ['./', './index.html', './manifest.webmanifest', './icon-180.png', './icon-192.png', './icon-512.png', './content/de-dict.json?v=15', './content/de-dict-ext.json?v=15', './content/de-dict-ext2.json?v=15'];
+const CACHE_NAME = 'wortbild-shell-v16';
+const SHELL_URLS = ['./', './index.html', './manifest.webmanifest', './icon-180.png', './icon-192.png', './icon-512.png', './content/de-dict.json?v=16', './content/de-dict-ext.json?v=16', './content/de-dict-ext2.json?v=16'];
 
 self.addEventListener('install', event => {
   event.waitUntil(

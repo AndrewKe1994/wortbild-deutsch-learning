@@ -322,7 +322,194 @@ const LOCAL_DE_DICT = {
   }
 };
 
-let builtInDict = { entries: {}, forms: {}, count: 0, loaded: false, extLoaded: false, ext2Loaded: false };
+let builtInDict = {
+  entries: {},
+  forms: {},
+  count: 0,
+  loaded: false,
+  extLoaded: false,
+  ext2Loaded: false,
+  phoneticMap: new Map(),
+  searchIndex: []
+};
+
+function foldGermanAscii(s) {
+  return cleanSpace(s)
+    .toLowerCase()
+    .replace(/ä/g, 'a')
+    .replace(/ö/g, 'o')
+    .replace(/ü/g, 'u')
+    .replace(/ß/g, 'ss');
+}
+
+function dePhoneticKey(word) {
+  let s = vocabKey(stripArticle(word));
+  if (!s || /\s/.test(s)) return '';
+  return s
+    .replace(/äu|eu/g, 'eu')
+    .replace(/ä|ae/g, 'a')
+    .replace(/ö|oe/g, 'o')
+    .replace(/ü|ue/g, 'u')
+    .replace(/ß/g, 's')
+    .replace(/sch/g, 'S')
+    .replace(/ch/g, 'C')
+    .replace(/ph/g, 'f')
+    .replace(/qu/g, 'kw')
+    .replace(/ck/g, 'k')
+    .replace(/tz/g, 'z')
+    .replace(/dt|th/g, 't')
+    .replace(/ie/g, 'i')
+    .replace(/ey|ay|ei/g, 'ai')
+    .replace(/v/g, 'f')
+    .replace(/y/g, 'i')
+    .replace(/([aeiou])h/g, '$1')
+    .replace(/([a-zSC])\1+/g, '$1');
+}
+
+function rebuildBuiltInSearchIndex() {
+  const index = [];
+  const pMap = new Map();
+  const seenKeys = new Set();
+  const addEntryToIndex = (k, entry) => {
+    if (!k || !entry || seenKeys.has(k) || /\s/.test(k)) return;
+    seenKeys.add(k);
+    const firstZh = cleanSpace((entry.senses?.[0]?.[1] ?? entry.senses?.[0]?.zh) || '').split('；')[0];
+    const rec = {
+      key: k,
+      folded: foldGermanAscii(k),
+      phonetic: dePhoneticKey(k),
+      lemma: entry.lemma || k,
+      pos: entry.pos || '',
+      zh: firstZh
+    };
+    index.push(rec);
+    if (rec.phonetic) {
+      let arr = pMap.get(rec.phonetic);
+      if (!arr) {
+        arr = [];
+        pMap.set(rec.phonetic, arr);
+      }
+      arr.push(rec);
+    }
+  };
+  for (const [k, entry] of Object.entries(builtInDict.entries)) addEntryToIndex(k, entry);
+  for (const [k, entry] of Object.entries(LOCAL_DE_DICT)) addEntryToIndex(k, entry);
+  builtInDict.searchIndex = index;
+  builtInDict.phoneticMap = pMap;
+}
+
+function editDistance(a, b, maxDist = 2) {
+  const m = a.length;
+  const n = b.length;
+  if (Math.abs(m - n) > maxDist) return maxDist + 1;
+  const dp = Array.from({ length: m + 1 }, () => new Array(n + 1).fill(0));
+  for (let i = 0; i <= m; i++) dp[i][0] = i;
+  for (let j = 0; j <= n; j++) dp[0][j] = j;
+  for (let i = 1; i <= m; i++) {
+    let rowMin = maxDist + 1;
+    for (let j = 1; j <= n; j++) {
+      const cost = a[i - 1] === b[j - 1] ? 0 : 1;
+      let val = Math.min(dp[i - 1][j] + 1, dp[i][j - 1] + 1, dp[i - 1][j - 1] + cost);
+      if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) {
+        val = Math.min(val, dp[i - 2][j - 2] + 1);
+      }
+      dp[i][j] = val;
+      if (val < rowMin) rowMin = val;
+    }
+    if (rowMin > maxDist) return maxDist + 1;
+  }
+  return dp[m][n];
+}
+
+function findFuzzyGermanSuggestions(rawDe, limit = 7) {
+  const bare = vocabKey(stripArticle(rawDe));
+  if (!bare || bare.length < 3 || /\s/.test(bare)) return [];
+  const foldedQ = foldGermanAscii(bare);
+  const phonQ = dePhoneticKey(bare);
+  const results = [];
+  const seen = new Set();
+  const pushRec = (rec, reason, rank) => {
+    if (!rec || seen.has(rec.key)) return;
+    seen.add(rec.key);
+    results.push({ ...rec, reason, rank });
+  };
+
+  // 1. Exact phonetic hits (e.g. Gebur -> die Gebühr, Frustuck -> das Frühstück)
+  if (phonQ.length >= 3) {
+    const phonHits = builtInDict.phoneticMap.get(phonQ) || [];
+    const sorted = [...phonHits].sort((a, b) => editDistance(foldedQ, a.folded, 4) - editDistance(foldedQ, b.folded, 4));
+    for (const rec of sorted) pushRec(rec, 'phonetic', 0);
+  }
+
+  // 2. Prefix hits on ASCII-folded keys (e.g. Gebur -> die Geburt, der Geburtstag)
+  const prefixHits = [];
+  const typo1Hits = [];
+  const typo2Hits = [];
+  for (const rec of builtInDict.searchIndex) {
+    if (seen.has(rec.key)) continue;
+    if (rec.folded.startsWith(foldedQ)) {
+      prefixHits.push(rec);
+      continue;
+    }
+    if (foldedQ.length >= 4 && Math.abs(rec.folded.length - foldedQ.length) <= 2) {
+      const d = editDistance(foldedQ, rec.folded, foldedQ.length >= 5 ? 2 : 1);
+      if (d === 1) typo1Hits.push(rec);
+      else if (d === 2 && foldedQ.length >= 5 && rec.phonetic[0] === phonQ[0]) typo2Hits.push(rec);
+    }
+  }
+  prefixHits.sort((a, b) => a.folded.length - b.folded.length).slice(0, 6).forEach(r => pushRec(r, 'prefix', 1));
+  typo1Hits.sort((a, b) => a.folded.length - b.folded.length).slice(0, 5).forEach(r => pushRec(r, 'typo1', 2));
+  typo2Hits.sort((a, b) => a.folded.length - b.folded.length).slice(0, 4).forEach(r => pushRec(r, 'typo2', 3));
+
+  return results.slice(0, limit);
+}
+
+function findAutocompleteSuggestions(rawDe, limit = 7) {
+  const bare = vocabKey(stripArticle(rawDe));
+  if (!bare || bare.length < 2 || /\s/.test(bare)) return [];
+  const foldedQ = foldGermanAscii(bare);
+  const phonQ = dePhoneticKey(bare);
+  const out = [];
+  const seen = new Set();
+  const pushRec = (rec, reason) => {
+    if (!rec || seen.has(rec.key)) return;
+    seen.add(rec.key);
+    out.push({ ...rec, reason });
+  };
+
+  // Exact key match first
+  const exact = builtInDict.entries[bare] || LOCAL_DE_DICT[bare];
+  if (exact) {
+    pushRec({
+      key: bare,
+      folded: foldedQ,
+      phonetic: phonQ,
+      lemma: exact.lemma || bare,
+      pos: exact.pos || '',
+      zh: cleanSpace((exact.senses?.[0]?.[1] ?? exact.senses?.[0]?.zh) || '').split('；')[0]
+    }, 'exact');
+  }
+
+  // Exact phonetic hits (surfaces die Gebühr while typing "Gebur"!)
+  if (bare.length >= 3 && phonQ) {
+    const phonHits = builtInDict.phoneticMap.get(phonQ) || [];
+    for (const rec of phonHits) pushRec(rec, 'phonetic');
+  }
+
+  // Prefix matches (surfaces die Geburt, der Geburtstag)
+  const prefixes = [];
+  for (const rec of builtInDict.searchIndex) {
+    if (!seen.has(rec.key) && rec.folded.startsWith(foldedQ)) {
+      prefixes.push(rec);
+    }
+  }
+  prefixes.sort((a, b) => a.folded.length - b.folded.length);
+  for (const rec of prefixes) {
+    if (out.length >= limit) break;
+    pushRec(rec, 'prefix');
+  }
+  return out.slice(0, limit);
+}
 
 function mergeAltEntries(targetEntry, alts) {
   if (!targetEntry || !Array.isArray(alts) || !alts.length) return;
@@ -377,6 +564,7 @@ async function loadDictTier(url, tier = 'core') {
         Object.assign(builtInDict.forms, data.forms);
       }
       builtInDict.count = Object.keys(builtInDict.entries).length;
+      rebuildBuiltInSearchIndex();
       markDone();
       const btn = typeof document !== 'undefined' && document.getElementById('openAiConfigBtn');
       if (btn && !aiConfig.enabled) {
@@ -389,9 +577,10 @@ async function loadDictTier(url, tier = 'core') {
   return builtInDict;
 }
 
-const builtInDictReady = loadDictTier('./content/de-dict.json?v=15', 'core');
-const builtInDictExtReady = loadDictTier('./content/de-dict-ext.json?v=15', 'ext');
-const builtInDictExt2Ready = loadDictTier('./content/de-dict-ext2.json?v=15', 'ext2');
+rebuildBuiltInSearchIndex();
+const builtInDictReady = loadDictTier('./content/de-dict.json?v=16', 'core');
+const builtInDictExtReady = loadDictTier('./content/de-dict-ext.json?v=16', 'ext');
+const builtInDictExt2Ready = loadDictTier('./content/de-dict-ext2.json?v=16', 'ext2');
 
 const VOCAB_SAMPLES = ['der Zug', 'Schloss', 'bequem', 'aufstehen'];
 const POS_LABELS = {
@@ -1227,7 +1416,7 @@ function cacheTranslation(de, result) {
   const senses = normalizeSenses(result.senses).filter(s => s.en && s.zh);
   if (!key || !senses.length) return;
   state.vocabCache[key] = {
-    v: 8,
+    v: 9,
     lemma: result.lemma || de,
     meta: result.meta || '',
     pos: result.pos || '',
@@ -1252,7 +1441,7 @@ async function lookupBuiltInDualTier(de) {
   return lookupLocalGerman(de);
 }
 
-async function translateGermanWord(rawDe, { forceRefresh = false } = {}) {
+async function translateGermanWord(rawDe, { forceRefresh = false, skipFuzzy = false } = {}) {
   const de = cleanSpace(rawDe);
   const key = vocabKey(de);
   if (!de) return null;
@@ -1278,7 +1467,7 @@ async function translateGermanWord(rawDe, { forceRefresh = false } = {}) {
 
   const cached = state.vocabCache[key];
   const cacheIsAi = String(cached?.provider || '').startsWith('ai:');
-  const allowCache = !forceRefresh && cached?.v === 8 && cached.senses?.length && (!aiConfig.enabled || cacheIsAi);
+  const allowCache = !forceRefresh && !skipFuzzy && cached?.v === 9 && cached.senses?.length && (!aiConfig.enabled || cacheIsAi);
   if (allowCache) {
     return {
       de: cached.lemma || de,
@@ -1328,7 +1517,7 @@ async function translateGermanWord(rawDe, { forceRefresh = false } = {}) {
     }
   }
 
-  // 2. 3-Tier Duden/Langenscheidt-calibrated German lexicon (11,000+ lemmas + homographs + morphology, zero API key!)
+  // 2. 3-Tier Duden/Langenscheidt-calibrated German lexicon (11,300+ lemmas + homographs + morphology, zero API key!)
   const local = await lookupBuiltInDualTier(de);
   if (local && local.senses.length) {
     return {
@@ -1344,8 +1533,37 @@ async function translateGermanWord(rawDe, { forceRefresh = false } = {}) {
     };
   }
 
-  // 3. Free aligned fallback (enriched with compound noun article & component breakdown if recognized)
+  // 2b. Offline German phonetic & typo spell-correction (e.g. Gebur -> die Gebühr, Frustuck -> das Frühstück)
   const compound = resolveGermanCompound(de);
+  const fuzzy = !skipFuzzy ? findFuzzyGermanSuggestions(de, 6) : [];
+  if (!skipFuzzy && fuzzy.length && !compound) {
+    const bareLen = stripArticle(de).length;
+    const top = fuzzy[0];
+    const highConfidence =
+      (top.reason === 'phonetic' && bareLen >= 4) ||
+      (top.reason === 'typo1' && bareLen >= 5);
+    if (highConfidence) {
+      const correctedLocal = lookupLocalGerman(top.lemma);
+      if (correctedLocal && correctedLocal.senses.length) {
+        const savedMatch = vocabByText(correctedLocal.lemma);
+        return {
+          de: correctedLocal.lemma,
+          meta: correctedLocal.meta || '',
+          pos: correctedLocal.pos || '',
+          ...sensesToLegacyFields(correctedLocal.senses),
+          note: savedMatch?.note || correctedLocal.note || '',
+          calibrated: true,
+          provider: correctedLocal.provider,
+          existingId: savedMatch?.id || '',
+          correctedFrom: de,
+          suggestions: fuzzy.slice(1, 5),
+          ...(correctedLocal.siblings?.length > 1 ? { siblings: correctedLocal.siblings } : {})
+        };
+      }
+    }
+  }
+
+  // 3. Free aligned fallback (enriched with compound noun article & component breakdown if recognized)
   const free = await queryAlignedFreeFallback(de);
   let resolvedLemma = free.lemma || de;
   let resolvedPos = free.pos || '';
@@ -1362,7 +1580,8 @@ async function translateGermanWord(rawDe, { forceRefresh = false } = {}) {
     ...sensesToLegacyFields(free.senses),
     note: existing?.note || compound?.note || '',
     provider: free.senses.length ? free.provider : 'manual',
-    existingId: existing?.id || ''
+    existingId: existing?.id || '',
+    ...(fuzzy.length ? { suggestions: fuzzy.slice(0, 5) } : {})
   };
   if (result.senses.some(s => s.en && s.zh)) {
     cacheTranslation(de, { ...result, lemma: result.de });
@@ -1395,7 +1614,13 @@ function readDraftSensesFromDom() {
 
 function saveVocabDraft({ joinGarden = true, clearAfter = true } = {}) {
   const inputVal = cleanSpace($('#vocabInput')?.value || '');
-  if (vocabDraft && inputVal && vocabKey(inputVal) !== vocabKey(vocabDraft.de) && vocabKey(stripArticle(inputVal)) !== vocabKey(stripArticle(vocabDraft.de))) {
+  if (
+    vocabDraft &&
+    inputVal &&
+    vocabKey(inputVal) !== vocabKey(vocabDraft.de) &&
+    vocabKey(stripArticle(inputVal)) !== vocabKey(stripArticle(vocabDraft.de)) &&
+    vocabKey(inputVal) !== vocabKey(vocabDraft.correctedFrom || '')
+  ) {
     handleTranslateSubmit(inputVal);
     toast('检测到你输入了新单词，正在先生成新翻译…');
     return null;
@@ -1946,6 +2171,25 @@ function renderVocabDraftCard() {
       </div>
       <button type="button" class="secondary vocab-speak-btn" data-say="${esc(vocabDraft.de)}" aria-label="朗读德语单词">🔊 听发音</button>
     </div>
+    ${vocabDraft.correctedFrom ? `
+      <div class="vocab-correction-bar">
+        <span>已自动按德语发音/拼写纠错「${esc(vocabDraft.correctedFrom)}」→ <strong>${esc(vocabDraft.de)}</strong></span>
+        ${Array.isArray(vocabDraft.suggestions) && vocabDraft.suggestions.length ? `
+          <div class="vocab-correction-chips">
+            <span>相近词：</span>
+            ${vocabDraft.suggestions.map(s => `<button type="button" class="vocab-suggest-chip" data-suggest-pick="${esc(s.lemma)}">${esc(s.lemma)}${s.zh ? ` · ${esc(s.zh)}` : ''}</button>`).join('')}
+          </div>
+        ` : ''}
+        <button type="button" class="text-btn vocab-force-raw" id="forceOriginalQuery">仍按「${esc(vocabDraft.correctedFrom)}」联网查</button>
+      </div>
+    ` : Array.isArray(vocabDraft.suggestions) && vocabDraft.suggestions.length ? `
+      <div class="vocab-correction-bar soft">
+        <span>你是不是想查：</span>
+        <div class="vocab-correction-chips">
+          ${vocabDraft.suggestions.map(s => `<button type="button" class="vocab-suggest-chip" data-suggest-pick="${esc(s.lemma)}">${esc(s.lemma)}${s.zh ? ` · ${esc(s.zh)}` : ''}</button>`).join('')}
+        </div>
+      </div>
+    ` : ''}
     ${Array.isArray(vocabDraft.siblings) && vocabDraft.siblings.length > 1 ? `
       <div class="vocab-homograph-bar" role="tablist" aria-label="同形多词性切换">
         <span class="vocab-homograph-label">同形多词性</span>
@@ -2023,7 +2267,10 @@ function renderVocabHome() {
           <button type="button" class="ai-config-pill active" id="openAiConfigBtn">${aiConfig.enabled ? (aiConfig.preset === 'gemini' ? '✦ Gemini 词典已开启' : '✦ AI 词典已开启') : `✓ 内置权威词库${builtInDict.count ? ` · ${builtInDict.count} 词` : ''}`}</button>
         </div>
         <form class="vocab-form" id="vocabForm">
-          <input id="vocabInput" type="text" lang="de" autocomplete="off" autocapitalize="off" spellcheck="false" value="${esc(vocabInputValue)}" placeholder="输入德语单词或短语，如 der Zug、Schloss、bequem…" aria-label="输入德语单词">
+          <div class="vocab-input-wrap">
+            <input id="vocabInput" type="text" lang="de" autocomplete="off" autocapitalize="off" spellcheck="false" value="${esc(vocabInputValue)}" placeholder="输入德语单词或短语，如 Gebühr、Fest、das Fest、bequem…" aria-label="输入德语单词">
+            <div id="vocabSuggestBox" class="vocab-suggest-box" hidden></div>
+          </div>
           <button type="submit" class="primary" id="vocabTranslateBtn" ${vocabLoading ? 'disabled' : ''}>${vocabLoading ? '翻译中…' : '自动翻译 →'}</button>
         </form>
         <div class="umlaut-bar" aria-label="快速输入德语特殊字母">
@@ -2120,11 +2367,54 @@ function renderVocabHome() {
     </section>`;
 }
 
+function renderVocabSuggestBox(rawValue) {
+  const box = typeof document !== 'undefined' && $('#vocabSuggestBox');
+  if (!box) return;
+  const cleaned = cleanSpace(rawValue);
+  if (cleaned.length < 2) {
+    box.hidden = true;
+    box.innerHTML = '';
+    return;
+  }
+  const items = findAutocompleteSuggestions(cleaned, 7);
+  if (!items.length) {
+    box.hidden = true;
+    box.innerHTML = '';
+    return;
+  }
+  box.innerHTML = items
+    .map(item => {
+      const posShort = POS_LABELS[String(item.pos || '').toLowerCase()] || item.pos || '';
+      return `<button type="button" class="vocab-suggest-item" data-ac-pick="${esc(item.lemma)}">
+        <strong lang="de">${esc(item.lemma)}</strong>
+        <span>${esc([posShort, item.zh].filter(Boolean).join(' · '))}</span>
+      </button>`;
+    })
+    .join('');
+  box.hidden = false;
+  box.querySelectorAll('[data-ac-pick]').forEach(btn => {
+    btn.onmousedown = e => {
+      e.preventDefault();
+      const word = btn.dataset.acPick;
+      vocabInputValue = word;
+      if ($('#vocabInput')) $('#vocabInput').value = word;
+      box.hidden = true;
+      handleTranslateSubmit(word);
+    };
+  });
+}
+
 function handleVocabInputChange(rawValue, isComposing = false) {
   vocabInputValue = rawValue;
   clearTimeout(vocabAutoTimer);
   const cleaned = cleanSpace(rawValue);
-  if (vocabDraft && vocabKey(cleaned) !== vocabKey(vocabDraft.de) && vocabKey(stripArticle(cleaned)) !== vocabKey(stripArticle(vocabDraft.de))) {
+  if (!isComposing) renderVocabSuggestBox(cleaned);
+  const matchesCurrent =
+    vocabDraft &&
+    (vocabKey(cleaned) === vocabKey(vocabDraft.de) ||
+      vocabKey(stripArticle(cleaned)) === vocabKey(stripArticle(vocabDraft.de)) ||
+      (vocabDraft.correctedFrom && vocabKey(cleaned) === vocabKey(vocabDraft.correctedFrom)));
+  if (vocabDraft && !matchesCurrent) {
     vocabRequestSeq++;
     vocabLoading = false;
     vocabDraft = null;
@@ -2138,7 +2428,7 @@ function handleVocabInputChange(rawValue, isComposing = false) {
       $('#vocabTranslateBtn').textContent = '自动翻译 →';
     }
   }
-  if (!isComposing && cleaned.length >= 2 && (!vocabDraft || vocabKey(cleaned) !== vocabKey(vocabDraft.de))) {
+  if (!isComposing && cleaned.length >= 2 && !matchesCurrent) {
     vocabAutoTimer = setTimeout(() => {
       if (page === 'home' && cleanSpace($('#vocabInput')?.value || '') === cleaned) {
         handleTranslateSubmit(cleaned);
@@ -2147,8 +2437,10 @@ function handleVocabInputChange(rawValue, isComposing = false) {
   }
 }
 
-async function handleTranslateSubmit(customWord = '', { forceRefresh = false } = {}) {
+async function handleTranslateSubmit(customWord = '', { forceRefresh = false, skipFuzzy = false } = {}) {
   clearTimeout(vocabAutoTimer);
+  const box = typeof document !== 'undefined' && $('#vocabSuggestBox');
+  if (box) box.hidden = true;
   const input = $('#vocabInput');
   const word = cleanSpace(customWord || input?.value || vocabInputValue);
   if (!word) {
@@ -2167,7 +2459,7 @@ async function handleTranslateSubmit(customWord = '', { forceRefresh = false } =
   }
   const reqId = ++vocabRequestSeq;
   try {
-    const result = await translateGermanWord(word, { forceRefresh });
+    const result = await translateGermanWord(word, { forceRefresh, skipFuzzy });
     if (reqId !== vocabRequestSeq) return;
     vocabLoading = false;
     vocabDraft = result;
@@ -2194,6 +2486,21 @@ async function handleTranslateSubmit(customWord = '', { forceRefresh = false } =
 
 function bindVocabDraft() {
   bindAudio();
+  document.querySelectorAll('[data-suggest-pick]').forEach(btn => {
+    btn.onclick = () => {
+      const word = btn.dataset.suggestPick;
+      if (!word) return;
+      vocabInputValue = word;
+      if ($('#vocabInput')) $('#vocabInput').value = word;
+      handleTranslateSubmit(word);
+    };
+  });
+  if ($('#forceOriginalQuery')) {
+    $('#forceOriginalQuery').onclick = () => {
+      const orig = vocabDraft?.correctedFrom;
+      if (orig) handleTranslateSubmit(orig, { forceRefresh: true, skipFuzzy: true });
+    };
+  }
   document.querySelectorAll('[data-homograph-idx]').forEach(btn => {
     btn.onclick = () => {
       if (!vocabDraft || !Array.isArray(vocabDraft.siblings)) return;
@@ -2307,6 +2614,16 @@ function bindVocabHome() {
   if ($('#vocabInput')) {
     $('#vocabInput').oninput = e => {
       handleVocabInputChange(e.target.value, !!e.isComposing);
+    };
+    $('#vocabInput').onkeydown = e => {
+      if (e.key === 'Escape' && $('#vocabSuggestBox')) {
+        $('#vocabSuggestBox').hidden = true;
+      }
+    };
+    $('#vocabInput').onblur = () => {
+      setTimeout(() => {
+        if ($('#vocabSuggestBox')) $('#vocabSuggestBox').hidden = true;
+      }, 150);
     };
   }
   document.querySelectorAll('[data-insert-char]').forEach(b => {

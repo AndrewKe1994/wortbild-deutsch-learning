@@ -101,7 +101,8 @@ function buildSyncPayload() {
     chapterQuestStats: state.chapterQuestStats || {},
     vocabWords: state.vocabWords || {},
     vocabRecycleBin: state.vocabRecycleBin || {},
-    vocabReviewMode: state.vocabReviewMode || 'de-to-bi'
+    vocabReviewMode: state.vocabReviewMode || 'de-to-bi',
+    weiqi: state.weiqi || {}
   };
   return copy;
 }
@@ -263,6 +264,33 @@ function mergeStates(local, remote) {
   const mergedVocab = mergeVocabState(local.vocabWords, local.vocabRecycleBin, remote.vocabWords, remote.vocabRecycleBin);
   const mergedFavs = mergeFavoritesState(local.courseFavorites, local.favoriteRecycleBin, remote.courseFavorites, remote.favoriteRecycleBin);
 
+  const lw = local.weiqi && typeof local.weiqi === 'object' ? local.weiqi : {};
+  const rw = remote.weiqi && typeof remote.weiqi === 'object' ? remote.weiqi : {};
+  const mergedSolved = { ...(lw.solved || {}) };
+  for (const [k, ts] of Object.entries(rw.solved || {})) {
+    if (!mergedSolved[k] || Number(ts) > Number(mergedSolved[k])) mergedSolved[k] = Number(ts);
+  }
+  const mergedWrong = { ...(lw.wrong || {}), ...(rw.wrong || {}) };
+  for (const k of Object.keys(mergedSolved)) {
+    if (mergedWrong[k] && Number(mergedSolved[k]) >= Number(mergedWrong[k])) delete mergedWrong[k];
+  }
+  const mergedWeiqi = {
+    unlockedStage: Math.max(Number(lw.unlockedStage || 0), Number(rw.unlockedStage || 0)),
+    solved: mergedSolved,
+    wrong: mergedWrong,
+    stats: {
+      attempted: Math.max(Number(lw.stats?.attempted || 0), Number(rw.stats?.attempted || 0)),
+      correct: Math.max(Number(lw.stats?.correct || 0), Number(rw.stats?.correct || 0)),
+      streak: preferRemote ? Number(rw.stats?.streak || 0) : Number(lw.stats?.streak || 0),
+      bestStreak: Math.max(Number(lw.stats?.bestStreak || 0), Number(rw.stats?.bestStreak || 0)),
+      clearedStages: unionNums(lw.stats?.clearedStages, rw.stats?.clearedStages)
+    },
+    dailyDone: { ...(lw.dailyDone || {}), ...(rw.dailyDone || {}) },
+    confirmMode: preferRemote ? !!rw.confirmMode : !!lw.confirmMode,
+    timerEnabled: preferRemote ? (rw.timerEnabled !== false) : (lw.timerEnabled !== false),
+    soundEnabled: preferRemote ? (rw.soundEnabled !== false) : (lw.soundEnabled !== false)
+  };
+
   return {
     schemaVersion: 1,
     syncUpdatedAt: Math.max(localTs, remoteTs, Date.now()),
@@ -286,7 +314,8 @@ function mergeStates(local, remote) {
     chapterQuestStats: mergedStats,
     vocabWords: mergedVocab.active,
     vocabRecycleBin: mergedVocab.bin,
-    vocabReviewMode: preferRemote ? (remote.vocabReviewMode || local.vocabReviewMode || 'de-to-bi') : (local.vocabReviewMode || remote.vocabReviewMode || 'de-to-bi')
+    vocabReviewMode: preferRemote ? (remote.vocabReviewMode || local.vocabReviewMode || 'de-to-bi') : (local.vocabReviewMode || remote.vocabReviewMode || 'de-to-bi'),
+    weiqi: mergedWeiqi
   };
 }
 

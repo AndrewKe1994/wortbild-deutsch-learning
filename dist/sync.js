@@ -276,6 +276,7 @@ function mergeStates(local, remote) {
   }
   const mergedWeiqi = {
     unlockedStage: Math.max(Number(lw.unlockedStage || 0), Number(rw.unlockedStage || 0)),
+    danUnlockedStage: Math.max(Number(lw.danUnlockedStage || 0), Number(rw.danUnlockedStage || 0)),
     solved: mergedSolved,
     wrong: mergedWrong,
     stats: {
@@ -283,12 +284,14 @@ function mergeStates(local, remote) {
       correct: Math.max(Number(lw.stats?.correct || 0), Number(rw.stats?.correct || 0)),
       streak: preferRemote ? Number(rw.stats?.streak || 0) : Number(lw.stats?.streak || 0),
       bestStreak: Math.max(Number(lw.stats?.bestStreak || 0), Number(rw.stats?.bestStreak || 0)),
-      clearedStages: unionNums(lw.stats?.clearedStages, rw.stats?.clearedStages)
+      clearedStages: unionNums(lw.stats?.clearedStages, rw.stats?.clearedStages),
+      danClearedStages: unionNums(lw.stats?.danClearedStages, rw.stats?.danClearedStages)
     },
     dailyDone: { ...(lw.dailyDone || {}), ...(rw.dailyDone || {}) },
     confirmMode: preferRemote ? !!rw.confirmMode : !!lw.confirmMode,
     timerEnabled: preferRemote ? (rw.timerEnabled !== false) : (lw.timerEnabled !== false),
-    soundEnabled: preferRemote ? (rw.soundEnabled !== false) : (lw.soundEnabled !== false)
+    soundEnabled: preferRemote ? (rw.soundEnabled !== false) : (lw.soundEnabled !== false),
+    randomOrient: preferRemote ? !!rw.randomOrient : !!lw.randomOrient
   };
 
   return {

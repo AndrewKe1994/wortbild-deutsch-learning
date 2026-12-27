@@ -880,6 +880,8 @@ let weiqiPracticeStage = 'all';
 let weiqiPracticeLimit = WEIQI_PAGE_SIZE;
 let weiqiPracticeQueue = [];
 let weiqiPracticeIdx = 0;
+let weiqiQuestionGraded = false;
+let weiqiQuestionOutcome = '';
 
 function currentBank() {
   return weiqiTier === 'kyu' ? tsumegoKyuBank : tsumegoDanBank;
@@ -929,12 +931,12 @@ function currentWeiqiRankLabel() {
 function startWeiqiCountdown() {
   clearInterval(weiqiTimerId);
   weiqiTimerId = 0;
-  if (weiqiView !== 'play' || weiqiMode !== 'stage' || !state.weiqi.timerEnabled) return;
+  if (weiqiView !== 'play' || weiqiMode !== 'stage' || !state.weiqi.timerEnabled || weiqiQuestionGraded) return;
   if (!weiqiGame || weiqiGame.status !== 'playing' || weiqiGame.sandboxMode) return;
   const limit = currentTimeLimit();
   weiqiSecondsLeft = limit;
   weiqiTimerId = setInterval(() => {
-    if (page !== 'missions' || missionsSubTab !== 'weiqi' || weiqiView !== 'play' || !weiqiGame || weiqiGame.status !== 'playing' || weiqiGame.sandboxMode) {
+    if (page !== 'missions' || missionsSubTab !== 'weiqi' || weiqiView !== 'play' || weiqiQuestionGraded || !weiqiGame || weiqiGame.status !== 'playing' || weiqiGame.sandboxMode) {
       clearInterval(weiqiTimerId);
       weiqiTimerId = 0;
       return;
@@ -981,11 +983,17 @@ function handleWeiqiTimeout() {
   if (!weiqiGame || weiqiGame.status !== 'playing') return;
   weiqiGame.status = 'failed';
   weiqiFeedback = 'timeout';
-  weiqiFeedbackNote = '思考超时！本题已收入错题本，可点「看正解 / 变化图」或「试下研究」复盘。';
-  recordWeiqiAttempt(weiqiGame.problem.id, false);
-  if (weiqiMode === 'stage' && weiqiSession) {
-    weiqiSession.hearts = Math.max(0, weiqiSession.hearts - 1);
-    weiqiSession.wrongIds.push(weiqiGame.problem.id);
+  weiqiFeedbackNote = '思考超时！本题已收入错题本，可点「看正解 / 变化图」或「试下研究」复盘（复盘不再重复计错）。';
+  if (!weiqiQuestionGraded) {
+    weiqiQuestionGraded = true;
+    weiqiQuestionOutcome = 'failed';
+    recordWeiqiAttempt(weiqiGame.problem.id, false);
+    if (weiqiMode === 'stage' && weiqiSession) {
+      weiqiSession.hearts = Math.max(0, weiqiSession.hearts - 1);
+      if (!weiqiSession.wrongIds.includes(weiqiGame.problem.id)) {
+        weiqiSession.wrongIds.push(weiqiGame.problem.id);
+      }
+    }
   }
   renderWeiqiBoardUpdate();
 }
@@ -1055,6 +1063,8 @@ function openWeiqiProblem(id) {
     ? Math.floor(Math.random() * 8)
     : (Array.isArray(prob.rows) ? prob.id % 8 : 0);
   weiqiGame = new TsumegoGame(prob, { orient });
+  weiqiQuestionGraded = false;
+  weiqiQuestionOutcome = '';
   weiqiBusy = false;
   weiqiFeedback = '';
   weiqiFeedbackNote = '';
@@ -1294,6 +1304,12 @@ function renderWeiqiFeedbackHtml() {
   if (weiqiFeedback === 'continue') {
     return `<div class="weiqi-banner info"><strong>${whoText} 好棋！请继续</strong><p>${weiqiGame.oppPassed ? '对手脱先，请继续补完正解！' : '对手已应手（红点处），请走出下一手关键点。'}</p></div>`;
   }
+  if (weiqiQuestionGraded) {
+    return `<div class="weiqi-banner neutral">
+      <strong>复盘试下中 · ${esc(problemPromptLabel(weiqiGame.problem))}</strong>
+      <p>可自由在棋盘摆各种变化验证算路，本题已结算，不再扣心或重复计错。</p>
+    </div>`;
+  }
   return `<div class="weiqi-banner neutral">
     <strong>${esc(problemPromptLabel(weiqiGame.problem))}</strong>
     <p>${weiqiGame.problem.c ? esc(weiqiGame.problem.c) : `${whoText}先手。${state.weiqi.confirmMode ? '点选交叉点预览，再点确认落子。' : '点击交叉点直接落子。'}`}</p>
@@ -1341,6 +1357,11 @@ function renderWeiqiControlsHtml(isStage, solvedNow) {
     </div>`;
 }
 
+function renderWeiqiHeartsContent() {
+  if (!weiqiSession) return '';
+  return `${'♥'.repeat(weiqiSession.hearts)}<i>${'♥'.repeat(Math.max(0, WEIQI_MAX_HEARTS - weiqiSession.hearts))}</i>`;
+}
+
 function renderWeiqiBoardView() {
   if (!weiqiGame) return renderWeiqiLobby();
   const prob = weiqiGame.problem;
@@ -1348,9 +1369,9 @@ function renderWeiqiBoardView() {
   const bank = weiqiSession?.tier === 'kyu' ? tsumegoKyuBank : tsumegoDanBank;
   const st = isStage ? bank?.stages?.[weiqiSession.stageIdx] : null;
   const heartsHtml = isStage
-    ? `<span class="weiqi-hearts" aria-label="剩余生命 ${weiqiSession.hearts}">${'♥'.repeat(weiqiSession.hearts)}<i>${'♥'.repeat(Math.max(0, WEIQI_MAX_HEARTS - weiqiSession.hearts))}</i></span>`
+    ? `<span class="weiqi-hearts" id="weiqiHearts" aria-label="剩余生命 ${weiqiSession.hearts}">${renderWeiqiHeartsContent()}</span>`
     : '';
-  const solvedNow = weiqiGame.status === 'solved' || weiqiGame.status === 'failed';
+  const solvedNow = weiqiGame.status === 'solved' || weiqiGame.status === 'failed' || weiqiQuestionGraded;
   const limit = currentTimeLimit();
   const timerPct = Math.round((weiqiSecondsLeft / limit) * 100);
 
@@ -1426,8 +1447,13 @@ function renderWeiqiBoardUpdate() {
   const boardMount = $('#weiqiBoardMount');
   const fbMount = $('#weiqiFeedbackMount');
   const ctrlMount = $('#weiqiControlsMount');
+  const heartsEl = $('#weiqiHearts');
   const isStage = weiqiMode === 'stage' && !!weiqiSession;
-  const solvedNow = weiqiGame.status === 'solved' || weiqiGame.status === 'failed';
+  const solvedNow = weiqiGame.status === 'solved' || weiqiGame.status === 'failed' || weiqiQuestionGraded;
+  if (isStage && heartsEl) {
+    heartsEl.innerHTML = renderWeiqiHeartsContent();
+    heartsEl.setAttribute('aria-label', `剩余生命 ${weiqiSession.hearts}`);
+  }
   if (boardMount) boardMount.innerHTML = renderGobanSvg(weiqiGame);
   if (fbMount) fbMount.innerHTML = renderWeiqiFeedbackHtml();
   if (ctrlMount) ctrlMount.innerHTML = renderWeiqiControlsHtml(isStage, solvedNow);
@@ -1465,11 +1491,20 @@ function handleBoardCellTap(r, c) {
     weiqiTimerId = 0;
     weiqiFeedback = 'solved';
     const clean = !weiqiGame.usedHint && !weiqiGame.usedSolution;
-    weiqiFeedbackNote = clean
-      ? '精准走出正解！可点「正解/变化图」核对古谱全部变化或「试下研究」。'
-      : '解答正确（使用提示/变化图后不计入无提示通关）。';
-    recordWeiqiAttempt(weiqiGame.problem.id, true, { clean });
-    if (weiqiMode === 'stage' && weiqiSession) weiqiSession.correct++;
+    const firstGrade = !weiqiQuestionGraded;
+    if (firstGrade) {
+      weiqiQuestionGraded = true;
+      weiqiQuestionOutcome = 'solved';
+      weiqiFeedbackNote = clean
+        ? '精准走出正解！可点「正解/变化图」核对古谱全部变化或「试下研究」。'
+        : '解答正确（使用提示/变化图后不计入无提示通关）。';
+      recordWeiqiAttempt(weiqiGame.problem.id, true, { clean });
+      if (weiqiMode === 'stage' && weiqiSession) weiqiSession.correct++;
+    } else {
+      weiqiFeedbackNote = weiqiQuestionOutcome === 'failed'
+        ? '复盘走出正解！（本题首次作答已结算，复盘不再重复计分或计错）'
+        : '再次走出正解！（本题已结算，不再重复计数）';
+    }
     renderWeiqiBoardUpdate();
     return;
   }
@@ -1490,10 +1525,17 @@ function handleBoardCellTap(r, c) {
     clearInterval(weiqiTimerId);
     weiqiTimerId = 0;
     weiqiBusy = true;
-    recordWeiqiAttempt(weiqiGame.problem.id, false);
-    if (weiqiMode === 'stage' && weiqiSession) {
-      weiqiSession.hearts = Math.max(0, weiqiSession.hearts - 1);
-      weiqiSession.wrongIds.push(weiqiGame.problem.id);
+    const firstGrade = !weiqiQuestionGraded;
+    if (firstGrade) {
+      weiqiQuestionGraded = true;
+      weiqiQuestionOutcome = 'failed';
+      recordWeiqiAttempt(weiqiGame.problem.id, false);
+      if (weiqiMode === 'stage' && weiqiSession) {
+        weiqiSession.hearts = Math.max(0, weiqiSession.hearts - 1);
+        if (!weiqiSession.wrongIds.includes(weiqiGame.problem.id)) {
+          weiqiSession.wrongIds.push(weiqiGame.problem.id);
+        }
+      }
     }
     if (res.reply) {
       renderWeiqiBoardUpdate();
@@ -1503,13 +1545,17 @@ function handleBoardCellTap(r, c) {
         weiqiGame.applyReply(res.reply);
         playStoneSound(weiqiGame.oppColor === WEIQI_WHITE);
         weiqiFeedback = 'failed';
-        weiqiFeedbackNote = '对手已下出反击（红点处）。可点「正解/变化图」对比研究。';
+        weiqiFeedbackNote = firstGrade
+          ? '对手已下出反击（红点处）。可点「正解/变化图」对比研究，或点「复盘」继续摆变化（不再重复计错）。'
+          : '对手已下出反击（红点处）。本题已结算，复盘摆变化不再扣心或重复计错。';
         renderWeiqiBoardUpdate();
       }, 220);
     } else {
       weiqiBusy = false;
       weiqiFeedback = 'failed';
-      weiqiFeedbackNote = '这一手偏离正解变化。可点「正解/变化图」或「试下研究」核对算路。';
+      weiqiFeedbackNote = firstGrade
+        ? '这一手偏离正解变化。可点「正解/变化图」或点「复盘」继续摆变化（不再重复计错）。'
+        : '这一手偏离正解变化。本题已结算，复盘摆变化不再扣心或重复计错。';
       renderWeiqiBoardUpdate();
     }
   }
